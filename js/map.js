@@ -747,13 +747,23 @@ export class MapView {
     if (!m.getSource('openmaptiles')) return;
     const visibility = this.trailsOn ? 'visible' : 'none';
     const night = this.theme === 'night';
-    const trail = ['match', ['get', 'class'], ['path', 'track'], true, false];
+    // Real trails only: tracks, paths and bridleways, and footpaths that aren't
+    // paved. A city's pavements and park walks are footpaths too; drawn as
+    // trails, they'd cover it in dashes.
+    const trail = ['any',
+      ['==', ['get', 'class'], 'track'],
+      ['all',
+        ['==', ['get', 'class'], 'path'],
+        ['!=', ['get', 'surface'], 'paved'],
+        ['match', ['get', 'subclass'], ['path', 'bridleway'], true, 'footway', ['==', ['get', 'surface'], 'unpaved'], false]]];
+    // On the ground, under the 3D buildings, so they never cover a building.
+    const under = m.getLayer('pintu-3d') ? 'pintu-3d' : beforeId;
     if (!m.getLayer('pintu-trails-edge')) {
       m.addLayer({
         id: 'pintu-trails-edge', type: 'line', source: 'openmaptiles', 'source-layer': 'transportation', minzoom: 11, filter: trail,
         layout: { 'line-join': 'round', 'line-cap': 'round', visibility },
-        paint: { 'line-color': night ? '#141A1D' : '#FFFFFF', 'line-opacity': 0.7, 'line-width': ['interpolate', ['linear'], ['zoom'], 11, 2.5, 16, 6] },
-      }, beforeId);
+        paint: { 'line-color': night ? '#141A1D' : '#FFFFFF', 'line-opacity': 0.55, 'line-width': ['interpolate', ['linear'], ['zoom'], 11, 2, 16, 5] },
+      }, under);
     }
     if (!m.getLayer('pintu-trails')) {
       m.addLayer({
@@ -761,10 +771,10 @@ export class MapView {
         layout: { 'line-join': 'round', visibility },
         paint: {
           'line-color': ['match', ['get', 'class'], 'track', night ? '#D9A066' : '#9A5B2E', night ? '#F0A35A' : '#C0501F'],
-          'line-width': ['interpolate', ['linear'], ['zoom'], 11, 1.2, 16, 3],
+          'line-width': ['interpolate', ['linear'], ['zoom'], 11, 1, 16, 2.6],
           'line-dasharray': [2.2, 1.2],
         },
-      }, beforeId);
+      }, under);
     }
     if (!m.hasImage?.('pintu-peak')) {
       try {

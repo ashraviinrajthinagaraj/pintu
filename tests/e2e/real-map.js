@@ -121,6 +121,10 @@ const STREETS = (() => {
 const TRAILS = [
   { id: 990, line: [[101.7210, 3.1455], [101.7228, 3.1470], [101.7236, 3.1492], [101.7251, 3.1510]], props: { class: 'path', subclass: 'path' } },
   { id: 991, line: [[101.7180, 3.1440], [101.7215, 3.1452]], props: { class: 'track' } },
+  // A paved walk and a pavement: a city's paths, not trails.
+  { id: 992, line: [[101.7200, 3.1460], [101.7230, 3.1462]], props: { class: 'path', subclass: 'footway', surface: 'paved' } },
+  { id: 993, line: [[101.7195, 3.1470], [101.7240, 3.1475]], props: { class: 'path', subclass: 'footway' } },
+  { id: 994, line: [[101.7220, 3.1430], [101.7245, 3.1440]], props: { class: 'path', subclass: 'footway', surface: 'unpaved' } },
 ];
 const PEAKS = [{ id: 995, lng: 101.7251, lat: 3.1510, props: { name: 'Bukit Demo', ele: 412, class: 'peak' } }];
 
@@ -786,6 +790,13 @@ await check('hiking trails on the real renderer: paths and tracks drawn dashed a
     }
     const kinds = await page.evaluate(() => [...new Set(window.__map.queryRenderedFeatures({ layers: ['pintu-trails'] }).map((f) => f.properties.class))].sort());
     assert.deepEqual(kinds, ['path', 'track'], theme);
+    // An earth footpath is a trail; a pavement or a paved walk isn't.
+    const footways = await page.evaluate(() => [...new Set(window.__map.queryRenderedFeatures({ layers: ['pintu-trails'] }).filter((f) => f.properties.subclass === 'footway').map((f) => f.properties.surface))]);
+    assert.deepEqual(footways, ['unpaved'], `${theme}: only unpaved footpaths`);
+    // Under the 3D buildings, so it never covers one.
+    const order = await page.evaluate(() => window.__map.getStyle().layers.map((l) => l.id));
+    assert.ok(order.indexOf('pintu-trails') < order.indexOf('pintu-3d'), `${theme}: trails under the buildings`);
+    assert.ok(order.indexOf('pintu-3d') > 0);
     assert.equal(await page.evaluate(() => window.__map.queryRenderedFeatures({ layers: ['pintu-trails'] }).some((f) => f.properties.class === 'minor')), false, `${theme}: not the streets`);
     const peak = await page.evaluate(() => window.__map.queryRenderedFeatures({ layers: ['pintu-peaks'] })[0].properties);
     assert.equal(peak.name, 'Bukit Demo');

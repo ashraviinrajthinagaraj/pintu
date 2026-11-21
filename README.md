@@ -341,10 +341,11 @@ The other way is also drawn on the map, dashed, with its own label.
 
 ## Hiking trails
 
-The mountain button on the main map (under the bus one) shows trails: footpaths and tracks,
+The mountain button on the main map (under the bus one) shows trails: paths and tracks,
 which is what most trails up Malaysia's hills are on the map, drawn dashed in brown over the
-base map's faint grey (tracks a little darker), and every peak with a small brown triangle,
-its name and height ("Bukit Broga 400 m"). It's all in the map tiles already on the phone, so
+base map's faint grey (tracks a little darker), on the ground under the 3D buildings. A city's
+pavements and paved park walks are footpaths on the map too, so footpaths only count as trails
+when they're marked as earth or gravel; that keeps towns free of dashes. Every peak is shown with a small brown triangle, its name and height ("Bukit Broga 400 m"). It's all in the map tiles already on the phone, so
 nothing more is fetched. With trails on, a walk may also take mountain paths: the routing
 server keeps walks to easy paths unless told otherwise, and Pintu then allows up to
 "demanding mountain hiking" (`max_hiking_difficulty` 3), so directions to a peak go up the trail
