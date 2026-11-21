@@ -65,6 +65,7 @@ import * as voice from './voice.js';
 import { LABEL_BOX, clearOf, clearOfBoxes, labelSize, labelSpots, trafficBar, trafficGradient } from './route-labels.js';
 import { loadStates, shapesOf, stretchIn } from './states.js';
 import { arrowFor, turnArrow } from './turn-arrow.js';
+import { fuelFactor, thriftiest } from './eco.js';
 import { JourneyError, journeyCoords, journeyFeatures, mergeTrips, planTrips, prepareTrips, summaryLegs } from './journeys.js';
 import { LiveTransit, MIN_ZOOM as TRANSIT_MIN_ZOOM, lineFeatures, loadTransit, routeOf, stationFeatures, vehicleFeatures } from './transit.js';
 
@@ -2013,6 +2014,11 @@ function renderJourney() {
 
 const withTraffic = (r) => r.time + (r.traffic?.delay || 0);
 
+// A route with the traffic lights known along it, for working out its fuel.
+const withLights = (r) => ({ ...r, lights: !onFoot() && alongOf(r) ? countLights(alongOf(r).features) : 0 });
+// How much more or less fuel this route takes than the car's figure says for its length.
+const fuelOf = (r) => (onFoot() ? 1 : fuelFactor(withLights(r), vehicle(), driveMode()));
+
 function fastestNow(routes) {
   let best = 0;
   routes.forEach((r, i) => { if (withTraffic(r) < withTraffic(routes[best])) best = i; });
@@ -2073,6 +2079,7 @@ function renderRoutes() {
   const list = $('route-list');
   list.setAttribute('role', 'radiogroup');
   const pv = onFoot() ? null : pricedVehicle();
+  const eco = onFoot() ? null : thriftiest(S.routes.map(withLights), vehicle(), driveMode(), withTraffic);
   list.replaceChildren(...S.routes.map((r, i) => {
     const li = document.createElement('li');
     const btn = document.createElement('button');
@@ -2106,7 +2113,7 @@ function renderRoutes() {
     // Motorcycles don't pay tolls in Malaysia, so the tag would only mislead.
     if (r.hasToll && S.mode !== 'motorcycle') tags.append(tag(tollTag(r)));
     if (r.hasFerry) tags.append(tag(t('ferry')));
-    const cost = pv ? tripPlan(pv, r.distanceKm)?.cost : null;
+    const cost = pv ? tripPlan(pv, r.distanceKm, fuelOf(r))?.cost : null;
     if (cost != null) tags.append(tag(t(pv.kind === 'ev' ? 'costEv' : 'costFuel', { cost: money(cost) }), 'tag-cost'));
     const lights = !onFoot() && alongOf(r) ? countLights(alongOf(r).features) : 0;
     if (lights) tags.append(tag(t('lightsCount', { n: lights }), 'tag-cost'));
@@ -2115,6 +2122,14 @@ function renderRoutes() {
     if (r.traffic) {
       const slow = r.traffic.delay >= 120;
       tags.append(tag(slow ? t('trafficDelayTag', { time: fmtDuration(r.traffic.delay, getLang()) }) : t('trafficClearTag'), slow ? 'tag-slow' : 'tag-clear'));
+    }
+    // The one that uses least fuel, and how much less than the quickest.
+    if (eco && i === eco.index) {
+      const word = vehicle()?.kind === 'ev' ? 'ecoEv' : 'ecoFuel';
+      const pct = Math.round(eco.share * 100);
+      const leaf = tag(pct >= 1 ? t(`${word}Less`, { pct }) : t(word), 'tag-eco');
+      leaf.insertAdjacentHTML('afterbegin', UI.leaf);
+      tags.append(leaf);
     }
     // The quickest of the routes on offer: "now" once the traffic on each is known.
     if (S.routes.length > 1 && i === fastestNow(S.routes)) {
@@ -2406,7 +2421,7 @@ function renderPlanFuel(route) {
     $('plan-fuel-detail').textContent = t('vehAddDetail');
     return;
   }
-  const plan = tripPlan(v, route.distanceKm);
+  const plan = tripPlan(v, route.distanceKm, fuelOf(route));
   const refill = refillWord(v.kind);
   if (plan.used != null) {
     $('plan-fuel-title').textContent = plan.cost != null

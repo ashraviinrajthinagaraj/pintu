@@ -147,6 +147,25 @@ test('asks for lane data', async () => {
   assert.equal(body.turn_lanes, true);
 });
 
+test('heights along a drive are asked for, and the climbs kept with the route', async () => {
+  resetRouting();
+  const bodies = [];
+  const withHeights = () => {
+    const trip = cityTrip();
+    trip.legs[0].elevation = [40, 41, 60, 90, 88, 70, 40];
+    trip.legs[0].elevation_interval = 100;
+    return trip;
+  };
+  const fetchImpl = async (u, init) => { bodies.push(JSON.parse(init.body)); return json({ trip: withHeights() }); };
+  const [r] = await fetchRoutes({ from, to, mode: 'car' }, { fetchImpl, providers });
+  assert.equal(bodies[0].elevation_interval, 100);
+  assert.deepEqual(r.climb, { up: 50, down: 50 });
+  await fetchRoutes({ from, to, mode: 'walk' }, { fetchImpl, providers });
+  assert.equal(bodies[1].elevation_interval, undefined, 'not for a walk');
+  // A server that sends no heights: no climb known, rather than none.
+  assert.equal(prepareTrip(cityTrip()).climb, null);
+});
+
 test('stops become extra points, with no alternatives requested', async () => {
   resetRouting();
   let body;

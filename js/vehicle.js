@@ -79,15 +79,17 @@ export function rangeLeft(v, drivenKm = 0) {
   return (v.range * v.level) / 100 - drivenKm;
 }
 
-export function tripPlan(v, tripKm) {
+// `factor` is how much more or less this route uses than the car's own figure
+// says for its distance (from eco.js): hills, highways and jams cost more.
+export function tripPlan(v, tripKm, factor = 1) {
   if (!v) return null;
-  const used = v.consumption ? (tripKm * v.consumption) / 100 : null;
+  const used = v.consumption ? (tripKm * factor * v.consumption) / 100 : null;
   const cost = used != null && v.price ? used * v.price : null;
   const plan = { kind: v.kind, unit: v.kind === 'ev' ? 'kWh' : 'L', used, cost, status: 'unknown', rangeNow: null, rangeAtEnd: null, refillWithinKm: null };
   if (v.range) {
     const reserve = reserveKm(v);
     plan.rangeNow = rangeLeft(v);
-    plan.rangeAtEnd = plan.rangeNow - tripKm;
+    plan.rangeAtEnd = plan.rangeNow - tripKm * factor;
     if (plan.rangeAtEnd >= reserve) plan.status = 'enough';
     else if (plan.rangeAtEnd >= 0) plan.status = 'tight';
     else plan.status = 'short';

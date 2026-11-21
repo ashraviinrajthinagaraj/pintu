@@ -915,6 +915,42 @@ await check('dragging the map stops following; recentre brings it back', async (
   await ctx.close();
 });
 
+await check('fuel-saving route: the steady road marked with a leaf and how much less it uses, its fuel and cost from its own figure', async () => {
+  const highway = buildTrip(P.a, [
+    { to: [101.7045, 3.15], type: 1, street: 'Jalan Satu', kph: 30 },
+    { to: [101.84, 3.15], type: 8, street: 'Lebuhraya', kph: 110 },
+    { to: [101.84, 3.1535], type: 10, street: 'Jalan Akhir', kph: 30 },
+  ]);
+  const trunk = buildTrip(P.a, [
+    { to: [101.7045, 3.15], type: 1, street: 'Jalan Satu', kph: 30 },
+    { to: [101.82, 3.15], type: 8, street: 'Jalan Besar', kph: 70 },
+    { to: [101.82, 3.1535], type: 10, street: 'Jalan Akhir', kph: 30 },
+  ]);
+  const { ctx, page, log } = await newApp(browser, {
+    ...quiet,
+    scale: 2,
+    routeResponse: () => ({ trip: highway, alternates: [{ trip: trunk }] }),
+    storage: { 'pintu.safetySeen': 'true', 'pintu.vehicles': { car: { kind: 'petrol', consumption: 7, price: 2.05, range: 500, level: 80 } } },
+  });
+  await toPreview(page);
+  await page.waitForSelector('.route-opt >> nth=1');
+  assert.equal(log.fossgis[0].elevation_interval, 100, 'heights asked for');
+  const cards = await page.$$eval('.route-opt', (els) => els.map((e) => ({ eco: e.querySelector('.tag-eco')?.textContent || null, cost: e.querySelector('.tag-cost')?.textContent || '' })));
+  assert.equal(cards[0].eco, null, 'the fast highway is not the thrifty one');
+  assert.match(cards[1].eco, /^Jimat minyak \d+%$/);
+  assert.equal(await page.$$eval('.tag-eco svg', (e) => e.length), 1, 'with a leaf');
+  const rm = (c) => Number(/RM\s?([\d.]+)/.exec(c)[1]);
+  assert.ok(rm(cards[1].cost) < rm(cards[0].cost), `${cards[1].cost} < ${cards[0].cost}`);
+  // The plan for the thrifty one: less than its length alone would say.
+  await page.click('.route-opt >> nth=1');
+  const used = Number(/([\d.]+) L/.exec(await text(page, '#plan-fuel-title'))[1]);
+  const km = await page.evaluate(() => Number(document.querySelectorAll('.route-opt')[1].querySelector('.route-dist').textContent.replace(/[^\d.]/g, '')));
+  assert.ok(used < km * 0.07, `${used} L for ${km} km`);
+  await page.screenshot({ path: `${shots}/97-eco.png` });
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
 await check('back seat: a reminder on arriving by car, none on a motorbike or with it turned off', async () => {
   const short = buildTrip(P.a, [
     { to: [101.7012, 3.15], type: 1, street: 'Jalan Satu', kph: 40 },

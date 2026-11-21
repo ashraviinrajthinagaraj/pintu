@@ -357,6 +357,22 @@ A full toll price, like "RM27.10" from Juru to Sungai Besi, needs every plaza's 
 highways with one fixed car fare are in the app (see Tolls); the rest fill in as Pintu's drivers
 say what they paid.
 
+## Using less fuel
+
+Of the routes on offer, the one that uses clearly least petrol (or charge, in an electric car)
+gets a leaf: **Jimat minyak 12%** says how much less than the quickest, or just **Jimat minyak**
+when the quickest is also the thriftiest. Nothing is marked when they're within 3% of each other.
+
+Each route is costed in `js/eco.js` from what makes a car use more: its speed along every
+stretch (pushing air at 110 costs far more than a steady 70), the turns where it slows almost to
+a stop and pulls away again, the traffic lights along it (half of them a stop), the minutes lost
+in jams with the engine running, and the hills, from heights every 100 m that the routing server
+now sends with each drive (a heavier car or SUV pays more for those; an electric car gets some
+back coming down and braking). That's then scaled so ordinary mixed driving uses exactly the
+figure set for the car, so the litres and ringgit on each route, and in the plan, are for that
+route rather than its length alone: up Genting costs more than the same distance on the flat.
+It's an estimate, good for comparing one way with another.
+
 ## Along the way
 
 Toll plazas, cameras, R&Rs and lay-bys come from `data/along.json`, so they show as soon as the

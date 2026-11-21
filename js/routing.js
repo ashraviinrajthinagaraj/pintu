@@ -2,6 +2,7 @@ import { CONFIG } from './config.js';
 import { countUse, overCap } from './usage.js';
 import { cumulative, decodePolyline, encodePolyline } from './geo.js';
 import { roadNames } from './instructions.js';
+import { climbOf } from './eco.js';
 
 const MIN_GAP_MS = 1200;   // the public routing servers ask for about one call a second
 const TIMEOUT_MS = 15000;
@@ -38,6 +39,8 @@ function buildBody({ from, to, stops = [], through = [], mode, avoidTolls, headi
     language: 'en-GB',
     turn_lanes: true,
   };
+  // Heights every 100 m on a drive, for the hills that cost fuel.
+  if (mode === 'car' || mode === 'motorcycle') body.elevation_interval = 100;
   // Valhalla can't offer alternatives once a route has stops.
   if (alternates && !stops.length && !through.length) body.alternates = alternates;
   if (mode === 'car' && avoidTolls) body.costing_options = { auto: { use_tolls: 0 } };
@@ -246,9 +249,11 @@ export function prepareTrip(trip) {
 
   const coords = [];
   const maneuvers = [];
+  const heights = [];
   for (let l = 0; l < legs.length; l++) {
     const leg = legs[l];
     if (!leg.shape || !leg.maneuvers || !leg.maneuvers.length) return null;
+    if (Array.isArray(leg.elevation)) heights.push(...leg.elevation);
     const part = decodePolyline(leg.shape, 6);
     // Each leg starts where the last one ended, so that point is already there.
     const offset = coords.length ? coords.length - 1 : 0;
@@ -289,6 +294,8 @@ export function prepareTrip(trip) {
     hasHighway: !!summary.has_highway || maneuvers.some((m) => m.highway),
     hasFerry: !!summary.has_ferry || maneuvers.some((m) => m.ferry),
     via: mainRoads(maneuvers),
+    // Metres climbed and come down, when the server sent heights.
+    climb: heights.length > 1 ? climbOf(heights) : null,
   };
 }
 
