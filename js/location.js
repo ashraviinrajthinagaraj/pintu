@@ -86,6 +86,9 @@ export class Gps {
       accuracy: c.accuracy,
       speed: c.speed != null && c.speed >= 0 ? c.speed : null,
       heading: c.heading != null && !Number.isNaN(c.heading) ? c.heading : null,
+      // Height from the GPS, when the phone gives one: rough, but there with no signal.
+      altitude: Number.isFinite(c.altitude) ? c.altitude : null,
+      altitudeAccuracy: Number.isFinite(c.altitudeAccuracy) ? c.altitudeAccuracy : null,
       time: pos.timestamp || Date.now(),
     };
     if (this.prev) {

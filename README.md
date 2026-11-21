@@ -26,6 +26,7 @@ folder as it is.
 | Satellite photos (if chosen) | Maxar's, through [TomTom's Map Display API](https://docs.tomtom.com/map-display-api/documentation/raster/satellite-tile), via Pintu's server | TomTom's key. 200,000 tiles a month free, no card. See Satellite map |
 | Traffic lights, bumps and railway crossings | The [Overpass API](https://wiki.openstreetmap.org/wiki/Overpass_API), asked after the tolls, in small boxes along the routes | Too many to keep with the app. No more than two requests at a time |
 | Singapore crossing photos | [data.gov.sg](https://data.gov.sg/datasets/354/view) traffic images (LTA) | Singapore Open Data Licence; credited under the photos |
+| Heights of the ground, for hiking | [Terrain Tiles on AWS](https://registry.opendata.aws/terrain-tiles/) (Mapzen's "terrarium" tiles), straight from the phone | Open data from public-domain sources (SRTM and GMTED2010 from the USGS, ETOPO1 from NOAA); credited on the map and in settings |
 | Street photos of a place | [Mapillary](https://www.mapillary.com/developer), photos people take along the road, asked through Pintu's server | Free key, kept on the server. Photos are CC BY-SA 4.0; each is credited with who took it, the licence and a link to it |
 | Trips by bus and train | [Transitous](https://transitous.org/sources/), a free community journey planner fed with the operators' timetables (Prasarana, KTMB, BAS.MY, Rapid Penang, Singapore's LTA and more) and OpenStreetMap, asked through Pintu's server | For open-source, non-commercial apps; each request names Pintu and links here; no more than 600 searches a day from the server. Credited under the trips |
 | Buses and trains (if shown) | Lines, stations and route names in `data/transit.json`, from the [GTFS timetables](https://developer.data.gov.my/realtime-api/gtfs-static) on data.gov.my, refreshed every Monday (`scripts/transit-data.mjs`); live positions from the [GTFS Realtime feeds](https://developer.data.gov.my/realtime-api/gtfs-realtime), asked for by the phone | Prasarana, KTMB and BAS.MY, CC BY 4.0, credited on the map. 4 requests a minute, so no more than one every 16 s |
@@ -339,19 +340,39 @@ difference: how much longer it takes, how much further it is, and what it saves 
 whose fare is known. With "Avoid tolls" on, it shows the other way round. One tap switches.
 The other way is also drawn on the map, dashed, with its own label.
 
-## Hiking trails
+## Hiking mode
 
-The mountain button on the main map (under the bus one) shows trails: paths and tracks,
-which is what most trails up Malaysia's hills are on the map, drawn dashed in brown over the
-base map's faint grey (tracks a little darker), on the ground under the 3D buildings. A city's
-pavements and paved park walks are footpaths on the map too, so footpaths only count as trails
-when they're marked as earth or gravel; that keeps towns free of dashes. Every peak is shown with a small brown triangle, its name and height ("Bukit Broga 400 m"). It's all in the map tiles already on the phone, so
-nothing more is fetched. With trails on, a walk may also take mountain paths: the routing
-server keeps walks to easy paths unless told otherwise, and Pintu then allows up to
-"demanding mountain hiking" (`max_hiking_difficulty` 3), so directions to a peak go up the trail
-rather than stopping at the road. The plan says how much climbing there is. It stays on or off
-as left. Trails are only as good as OpenStreetMap's mapping of them, so take a proper map, water
-and someone who knows the way on anything serious.
+The mountain button on the main map (under the bus one) turns Pintu into a walking mode made for
+hiking, and it stays that way, through reloads, until you end it.
+
+- **The map** shows trails: paths and tracks, which is what most trails up Malaysia's hills are on
+  the map, drawn dashed in brown, on the ground under the 3D buildings. A city's pavements and paved
+  park walks are footpaths on the map too, so footpaths only count as trails when they're marked as
+  earth or gravel; that keeps towns free of dashes. Every peak has a small brown triangle with its
+  name and height ("Bukit Broga 400 m"), and the hills are shaded so you can see their shape.
+- **How high you are** shows at the top, in metres above the sea, read from open terrain tiles for
+  the ground under you (`js/terrain.js`), or from the GPS's own height, which is rougher, when there's
+  no signal to fetch them. The tiles come straight from Amazon's open data, so Amazon sees which
+  area they're for (as it would for anyone's map), and nothing else.
+- **The hike so far**, at the bottom: how far up and down you've been, how far you've walked and for
+  how long. Up and down only count as you move, and only once the ground has changed by a few metres
+  (10 m for the GPS's height), so standing still or the GPS wandering doesn't add climbs. The way
+  you've come is drawn in violet from where you started, and **Back to the start** finds the way
+  there. All of it stays on the phone. **End hike** asks first once you've walked 200 m, since the
+  track goes with it.
+- **Routes** follow trails up to alpine hiking (`max_hiking_difficulty` 4), with hills welcome, and
+  are timed by the slope rather than as a stroll on the flat, using Tobler's hiking function (about
+  5 km/h on the level, slower up a steep hill, quicker gently down). The routing server sends the
+  height every 30 m for this. The plan draws the climb, with how far up and down and the highest
+  point, and warns if you'd get there after sunset or within half an hour of it, or if it's dark
+  already, with the times (worked out on the phone for that place and day).
+- **On the way**, the height and how much climbing is left sit at the bottom left, and the climb is
+  drawn above the trip line with where you are on it.
+
+The car's things are put away while hiking: no food and fuel chips, no home and work buttons, and
+the mode buttons in the plan give way to a line saying routes follow trails. Trails are only as
+good as OpenStreetMap's mapping of them, so take a proper map, water and someone who knows the way
+on anything serious.
 
 ## By bicycle
 

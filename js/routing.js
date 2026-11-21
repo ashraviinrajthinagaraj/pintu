@@ -3,6 +3,7 @@ import { countUse, overCap } from './usage.js';
 import { cumulative, decodePolyline, encodePolyline } from './geo.js';
 import { roadNames } from './instructions.js';
 import { climbOf } from './eco.js';
+import { retimeForHiking } from './hike.js';
 
 const MIN_GAP_MS = 1200;   // the public routing servers ask for about one call a second
 const TIMEOUT_MS = 15000;
@@ -43,9 +44,13 @@ function buildBody({ from, to, stops = [], through = [], mode, avoidTolls, headi
   body.elevation_interval = 100;
   // A town bike, kept to quieter roads and paths where it can be, and spared the worst hills.
   if (mode === 'bicycle') body.costing_options = { bicycle: { bicycle_type: 'Hybrid', use_roads: 0.25, use_hills: 0.3 } };
-  // With trails on the map, a walk may take a mountain path (the routing server
-  // keeps to easy ones otherwise): up to "demanding mountain hiking".
-  if (mode === 'walk' && hiking) body.costing_options = { pedestrian: { max_hiking_difficulty: 3 } };
+  // Hiking: any trail but the alpine ones (the routing server keeps a walk to
+  // easy paths otherwise), hills welcome, and a height every 30 m to draw the
+  // climb and time it.
+  if (mode === 'walk' && hiking) {
+    body.costing_options = { pedestrian: { max_hiking_difficulty: 4, use_hills: 1 } };
+    body.elevation_interval = 30;
+  }
   // Valhalla can't offer alternatives once a route has stops.
   if (alternates && !stops.length && !through.length) body.alternates = alternates;
   if (mode === 'car' && avoidTolls) body.costing_options = { auto: { use_tolls: 0 } };
@@ -111,6 +116,7 @@ export async function fetchRoutes(opts, { fetchImpl = (...a) => fetch(...a), pro
       const routes = parseResponse(data);
       if (!routes.length) { lastError = new RouteError('no_route'); continue; }
       for (const r of routes) r.provider = provider.name;
+      if (opts.mode === 'walk' && opts.hiking) routes.forEach(retimeForHiking);
       return routes;
     }
     // Not set up for this site. Don't ask again until the app next opens.
@@ -299,8 +305,9 @@ export function prepareTrip(trip) {
     hasHighway: !!summary.has_highway || maneuvers.some((m) => m.highway),
     hasFerry: !!summary.has_ferry || maneuvers.some((m) => m.ferry),
     via: mainRoads(maneuvers),
-    // Metres climbed and come down, when the server sent heights.
+    // Metres climbed and come down, when the server sent heights, and the heights.
     climb: heights.length > 1 ? climbOf(heights) : null,
+    heights: heights.length > 1 ? heights : null,
   };
 }
 

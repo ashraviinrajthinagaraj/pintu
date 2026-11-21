@@ -1897,3 +1897,36 @@ a { color: inherit; }
 .area-main { flex: 1; min-width: 0; display: grid; }
 .area-main strong { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .area-main span { color: var(--mute); font-size: 14px; }
+
+/* Hiking: an earthy amber for the climb, and violet for the way you've come,
+   as on the map. */
+:root { --trail: #E8924F; --walked: #A47BEA; }
+.hud-height { display: inline-flex; align-items: center; gap: 6px; font-family: var(--condensed); font-size: 22px; font-weight: 700; font-variant-numeric: tabular-nums; pointer-events: none; }
+.hud-height svg { width: 20px; height: 20px; color: var(--trail); margin: 0; }
+.hike-panel { background: var(--panel); border: 1px solid var(--line); border-radius: 16px; padding: 10px 12px 12px; box-shadow: var(--lift); }
+.hike-stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 4px; margin: 0 0 10px; }
+.hike-stats > div { min-width: 0; }
+.hike-stats dt { font-size: 13px; color: var(--mute); font-weight: 600; }
+.hike-stats dd { margin: 0; font-family: var(--condensed); font-size: 22px; font-weight: 700; font-variant-numeric: tabular-nums; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.hike-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.hike-btn { min-height: 52px; font-weight: 700; font-size: 16px; box-shadow: none; background: var(--panel-2); }
+.hike-btn .saved-icon { background: var(--panel-3); color: var(--trail); }
+.hike-btn:disabled { opacity: .5; }
+.hike-banner { display: flex; align-items: center; gap: 8px; font-size: 15px; font-weight: 600; color: var(--trail); }
+.hike-banner svg { width: 20px; height: 20px; flex: none; }
+.plan-dark .plan-icon { background: #2A2350; color: #C9B8FF; }
+.plan-dark .plan-main strong { color: #C9B8FF; }
+.plan-profile { flex-wrap: wrap; row-gap: 6px; }
+.profile-chart { position: relative; width: 100%; height: 72px; }
+.profile-chart svg { display: block; width: 100%; height: 100%; overflow: visible; }
+.profile-ground { fill: color-mix(in srgb, var(--trail) 22%, transparent); }
+.profile-done { fill: color-mix(in srgb, var(--walked) 45%, transparent); }
+.profile-line { fill: none; stroke: var(--trail); stroke-width: 2; stroke-linejoin: round; }
+.profile-here { fill: #fff; stroke: var(--walked); stroke-width: 3; }
+.profile-labels { position: absolute; inset: 0 auto 0 4px; display: flex; flex-direction: column; justify-content: space-between; pointer-events: none; font-family: var(--condensed); font-size: 13px; font-weight: 600; color: var(--mute); font-variant-numeric: tabular-nums; }
+.nav-profile { height: 40px; margin: 2px 0 8px; }
+.nav-profile .profile-labels { display: none; }
+.height-box { background: var(--panel); border-radius: 12px; padding: 6px 10px; box-shadow: var(--lift); display: flex; flex-direction: column; font-variant-numeric: tabular-nums; }
+.height-box strong { font-family: var(--condensed); font-size: 26px; font-weight: 800; line-height: 1.05; }
+.height-box span { font-size: 13px; font-weight: 600; color: var(--trail); }
+.height-box span:empty { display: none; }

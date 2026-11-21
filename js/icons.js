@@ -135,6 +135,12 @@ export const UI = {
   moto: line('<circle cx="5.5" cy="16" r="3"/><circle cx="18.5" cy="16" r="3"/><path d="M5.5 16 9 11h5l2.5 5h2M14 11l1.6-4H18M8 9h4"/>'),
   bike: line('<circle cx="5.5" cy="16" r="3.5"/><circle cx="18.5" cy="16" r="3.5"/><path d="M5.5 16 9.5 9h6l3 7M9.5 9l2.5 7 3.5-7M8 6.5h3M15.5 9l-1-3h2"/>'),
   mountain: line('<path d="m3 19 6.5-11 4 6.5 2-3L21 19Z"/><path d="m7.6 11.2 1.9 1.3 1.9-1.4"/>'),
+  // Back the way you came: a path turning round to where it began.
+  turnBack: line('<path d="M9 14 4 9l5-5"/><path d="M4 9h10.5a5.5 5.5 0 0 1 0 11H11"/>'),
+  // The end of a hike: a flag planted.
+  flag: line('<path d="M5 21V4"/><path d="M5 4h11l-2 4 2 4H5"/>'),
+  // Darkness coming: the moon.
+  moon: line('<path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5Z"/>'),
   // Fetch again, and throw away: for saved maps.
   refresh: line('<path d="M19.5 12a7.5 7.5 0 1 1-2.2-5.3M19.5 4v4.5H15"/>'),
   trash: line('<path d="M4.5 6.5h15M9.5 6.5V4.5h5v2M6.5 6.5l1 13h9l1-13M10 10.5v6M14 10.5v6"/>'),

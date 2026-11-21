@@ -27,6 +27,8 @@
 <!-- Idle -->
 <div id="hud" class="hud">
   <strong id="hud-clock" class="hud-clock"></strong>
+  <!-- Hiking: how high you are -->
+  <div id="hud-height" class="pill hud-height" role="status" hidden><span id="hud-height-icon"></span><strong id="hud-height-m"></strong></div>
   <button id="hud-prayer" class="pill pill-yellow" type="button" hidden></button>
   <button id="hud-range" class="pill" type="button" hidden></button>
   <div id="explore-row" class="explore-row" role="group">
@@ -66,6 +68,26 @@
     </div>
   </div>
   <button id="car-pill" class="saved-btn car-pill" type="button" hidden><span id="car-pill-icon" class="saved-icon"></span><span class="saved-text"><strong id="car-pill-title"></strong><span id="car-pill-detail"></span></span></button>
+  <!-- Hiking: the hike so far, the way back, and the end of it -->
+  <div id="hike-ask" class="resume" role="alert" hidden>
+    <p id="hike-ask-text"></p>
+    <div class="resume-actions">
+      <button id="hike-ask-no" class="link-btn" type="button"></button>
+      <button id="hike-ask-yes" class="plate plate-btn plate-small" type="button"></button>
+    </div>
+  </div>
+  <div id="hike-panel" class="hike-panel" hidden>
+    <dl class="hike-stats">
+      <div><dt id="hike-up-label"></dt><dd id="hike-up"></dd></div>
+      <div><dt id="hike-down-label"></dt><dd id="hike-down"></dd></div>
+      <div><dt id="hike-dist-label"></dt><dd id="hike-dist"></dd></div>
+      <div><dt id="hike-time-label"></dt><dd id="hike-time"></dd></div>
+    </dl>
+    <div class="hike-actions">
+      <button id="hike-back" class="saved-btn hike-btn" type="button"><span id="hike-back-icon" class="saved-icon"></span><span id="hike-back-label"></span></button>
+      <button id="hike-stop" class="saved-btn hike-btn" type="button"><span id="hike-stop-icon" class="saved-icon"></span><span id="hike-stop-label"></span></button>
+    </div>
+  </div>
   <div id="saved-row" class="saved-row">
     <button id="saved-home" class="saved-btn" type="button"><span id="saved-home-icon" class="saved-icon"></span><span class="saved-text"><strong id="saved-home-name"></strong><span id="saved-home-detail"></span></span></button>
     <button id="saved-work" class="saved-btn" type="button"><span id="saved-work-icon" class="saved-icon"></span><span class="saved-text"><strong id="saved-work-name"></strong><span id="saved-work-detail"></span></span></button>
@@ -139,6 +161,7 @@
       <button id="mode-walk" type="button" role="radio"></button>
       <button id="mode-transit" type="button" role="radio"></button>
     </div>
+    <p id="hike-banner" class="hike-banner" hidden><span id="hike-banner-icon"></span><span id="hike-banner-text"></span></p>
     <label class="switch" id="toll-wrap">
       <input id="avoid-tolls" type="checkbox">
       <span class="switch-track" aria-hidden="true"></span>
@@ -250,6 +273,15 @@
       <button id="plan-other-go" class="link-btn" type="button"></button>
     </div>
     <!-- On a bicycle or on foot: how much climbing there is -->
+    <!-- Hiking: the climb drawn, and the daylight left -->
+    <div id="plan-dark" class="plan-row plan-dark" role="note" hidden>
+      <span class="plan-icon" id="plan-dark-icon"></span>
+      <span class="plan-main"><strong id="plan-dark-title"></strong><span id="plan-dark-detail"></span></span>
+    </div>
+    <div id="plan-profile" class="plan-row plan-profile" hidden>
+      <span class="plan-main"><strong id="plan-profile-title"></strong><span id="plan-profile-detail"></span></span>
+      <div id="plan-profile-chart" class="profile-chart" aria-hidden="true"></div>
+    </div>
     <div id="plan-climb" class="plan-row" hidden>
       <span class="plan-icon" id="plan-climb-icon"></span>
       <span class="plan-main"><strong id="plan-climb-title"></strong><span id="plan-climb-detail"></span></span>
@@ -372,6 +404,8 @@
     </div>
   </div>
   <div class="nav-left">
+    <!-- Hiking: how high you are, and how much climbing is left -->
+    <div id="nav-height" class="height-box" role="status" hidden><strong id="nav-height-m"></strong><span id="nav-height-left"></span></div>
     <div id="speed-limit" class="limit-sign" hidden></div>
     <div id="speed" class="speed" hidden><strong id="speed-value"></strong><span id="speed-unit"></span></div>
     <div id="camera-alert" class="camera-alert" role="status" hidden><span id="camera-icon" class="camera-icon"></span><span id="camera-distance"></span><span id="camera-limit" class="camera-limit" hidden></span></div>
@@ -433,6 +467,7 @@
       <button id="sim-next" class="sim-btn" type="button"></button>
       <button id="sim-list" class="sim-btn" type="button"></button>
     </div>
+    <div id="nav-profile" class="profile-chart nav-profile" aria-hidden="true" hidden></div>
     <div class="strip-wrap">
       <div id="nav-strip" class="strip" aria-hidden="true"></div>
       <!-- In a simulated drive, the trip line is what you drag to go anywhere. -->
@@ -1057,7 +1092,8 @@
         <a href="https://www.tomtom.com/" target="_blank" rel="noopener">traffic, speed limits, addresses and EV charging by TomTom</a>,
         <a href="https://developer.data.gov.my/" target="_blank" rel="noopener">MET Malaysia via data.gov.my</a>,
         <a href="https://data.gov.my/data-catalogue/fuelprice" target="_blank" rel="noopener">fuel prices from data.gov.my</a>,
-        <a href="https://www.mapillary.com/" target="_blank" rel="noopener">street photos from Mapillary</a> (CC BY-SA 4.0).
+        <a href="https://www.mapillary.com/" target="_blank" rel="noopener">street photos from Mapillary</a> (CC BY-SA 4.0),
+        <a href="https://github.com/tilezen/joerd/blob/master/docs/attribution.md" target="_blank" rel="noopener">heights of the ground from Mapzen's terrain tiles</a> (SRTM and GMTED2010 from the U.S. Geological Survey, ETOPO1 from NOAA).
       </p>
       <p id="version" class="tip"></p>
     </div>

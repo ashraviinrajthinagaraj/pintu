@@ -66,6 +66,8 @@ import { LABEL_BOX, clearOf, clearOfBoxes, labelSize, labelSpots, trafficBar, tr
 import { loadStates, shapesOf, stretchIn } from './states.js';
 import { arrowFor, turnArrow } from './turn-arrow.js';
 import { fuelFactor, thriftiest } from './eco.js';
+import { HikeLog, climbLeft, darkness, heightAt, profileOf, profileShape, profileStats } from './hike.js';
+import { Ground } from './terrain.js';
 import { barHeights, departures, leaveTimes, MIN_TRIP_S, quickest } from './leave-times.js';
 import { cleanAreas, estimate as areaEstimate, removeArea, saveArea } from './areas.js';
 import { fetchPhotos, photoKey, photoPage } from './photos.js';
@@ -127,7 +129,7 @@ const S = {
   routeError: null,
   mode: load('mode', 'car'),
   avoidTolls: load('avoidTolls', false),
-  settings: { lang: 'ms', theme: 'auto', muted: false, view3d: true, solat: true, simSpeed: 4, voiceLevel: 'full', voiceCharacter: 'standard', speedLimit: true, weather: true, hudMirror: true, hudInk: 'white', speedCameras: true, camerasMap: true, satellite: false, transit: false, trails: false, backSeat: true, photos: true, roadWarnings: true, sayLights: false, traffic: true, trafficMap: true, offlineMap: true, keepDrive: true, keepTrips: true, saver: 'auto', name: '', commute: { ...COMMUTE_DEFAULTS }, ...load('settings', {}) },
+  settings: { lang: 'ms', theme: 'auto', muted: false, view3d: true, solat: true, simSpeed: 4, voiceLevel: 'full', voiceCharacter: 'standard', speedLimit: true, weather: true, hudMirror: true, hudInk: 'white', speedCameras: true, camerasMap: true, satellite: false, transit: false, hiking: false, backSeat: true, photos: true, roadWarnings: true, sayLights: false, traffic: true, trafficMap: true, offlineMap: true, keepDrive: true, keepTrips: true, saver: 'auto', name: '', commute: { ...COMMUTE_DEFAULTS }, ...load('settings', {}) },
   vehicles: load('vehicles', {}),
   looks: { ...DEFAULT_LOOKS, ...load('looks', {}) },
   scene: null,
@@ -201,6 +203,11 @@ const S = {
   photos: new Map(),
   photoView: null,
   noPhotoKey: false,
+  // Hiking: the hike so far, the height under you, and the terrain read for it.
+  hike: null,
+  hikeHeight: null,
+  hikeReturnMode: null,
+  ground: null,
 };
 
 const gps = new Gps(onGpsFix, onGpsError);
@@ -517,7 +524,21 @@ function applyStaticText() {
   $('look-note').textContent = t('lookNote');
   label($('btn-sat'), t('satBtn'), UI.satellite);
   label($('btn-transit'), t('transitBtn'), UI.bus);
-  label($('btn-trails'), t('trailsBtn'), UI.mountain);
+  label($('btn-trails'), t('hikeBtn'), UI.mountain);
+  $('hud-height-icon').innerHTML = UI.mountain;
+  $('hike-up-label').textContent = t('hikeUp');
+  $('hike-down-label').textContent = t('hikeDown');
+  $('hike-dist-label').textContent = t('hikeDist');
+  $('hike-time-label').textContent = t('hikeTime');
+  $('hike-back-icon').innerHTML = UI.turnBack;
+  $('hike-back-label').textContent = t('hikeBack');
+  $('hike-stop-icon').innerHTML = UI.flag;
+  $('hike-stop-label').textContent = t('hikeStop');
+  $('hike-ask-no').textContent = t('hikeAskNo');
+  $('hike-ask-yes').textContent = t('hikeAskYes');
+  $('hike-banner-icon').innerHTML = UI.mountain;
+  $('hike-banner-text').textContent = t('hikeBanner');
+  $('plan-dark-icon').innerHTML = UI.moon;
   $('set-theme-title').textContent = t('setTheme');
   $('theme-auto').textContent = t('themeAuto');
   $('theme-day').textContent = t('themeDay');
@@ -547,7 +568,7 @@ function applyStaticText() {
   render3DButtons();
   renderSatButton();
   renderTransitBtn();
-  renderTrailsBtn();
+  renderHiking();
   renderMute();
   renderVoiceStatus();
   renderInstall();
@@ -686,6 +707,7 @@ function renderSegments() {
 function renderClock() {
   $('hud-clock').textContent = fmtClock(new Date(), getLang());
   if (S.view === 'idle') renderSaved();
+  if (hiking()) renderHiking();
   if (S.view === 'preview' && S.routes[S.selected]) renderPlanArrive(S.routes[S.selected]);
 }
 
@@ -762,22 +784,226 @@ function toggleTrafficMap() {
 // On the main map only: on the way somewhere, they'd be in the way.
 const transitShown = () => !!S.settings.transit && S.view === 'idle';
 
-/* ---------- Hiking trails ---------- */
+/* ---------- Hiking ---------- */
+
+// A walking mode made for hiking. The mountain button starts it: trails, peaks
+// and the shape of the hills on the map, routes along trails timed by the
+// slope, how high you are, and a record of the way you've come, with a way
+// back to the start. It lasts until ended, through reloads, as hikes are long.
+const hiking = () => !!S.settings.hiking;
+const metres = (m) => Math.round(m).toLocaleString(localeOf(getLang()));
 
 function renderTrailsBtn() {
   const b = $('btn-trails');
-  b.classList.toggle('is-on', !!S.settings.trails);
-  b.setAttribute('aria-pressed', String(!!S.settings.trails));
+  b.classList.toggle('is-on', hiking());
+  b.setAttribute('aria-pressed', String(hiking()));
 }
 
-// Paths and tracks drawn as trails, and the peaks with their heights; walks may
-// then go along mountain paths too.
-function toggleTrails() {
-  setSetting('trails', !S.settings.trails);
+function toggleHiking() {
+  if (!hiking()) { startHiking(); return; }
+  // A hike with some way behind it is asked about first, as ending it clears the track.
+  if ((S.hike?.dist || 0) >= 200) {
+    $('hike-ask-text').textContent = t('hikeAsk', { dist: fmtDistance(S.hike.dist) });
+    $('hike-ask').hidden = false;
+    return;
+  }
+  stopHiking();
+}
+
+function startHiking() {
+  setSetting('hiking', true);
+  S.hikeReturnMode = onFoot() ? (S.returnMode || load('mode', 'car')) : S.mode;
+  S.mode = 'walk';
+  S.returnMode = null;
+  S.carDirty = true;
+  S.hike = new HikeLog();
+  saveHike();
+  if (S.fix) noteHike(S.fix);
+  gps.start();
+  mapView?.setHiking(true);
+  showHikeTrack();
+  toast(t('hikeOn'), 6000);
+  renderHiking();
+  renderSegments();
+  renderRangePill();
+  render();
+  if (S.view === 'preview') loadRoutes();
+}
+
+function stopHiking() {
+  const log = S.hike;
+  $('hike-ask').hidden = true;
+  setSetting('hiking', false);
+  S.mode = S.hikeReturnMode || load('mode', 'car');
+  S.hikeReturnMode = null;
+  S.carDirty = true;
+  S.hike = null;
+  S.hikeHeight = null;
+  save('hike', null);
+  mapView?.setHiking(false);
+  mapView?.setHikeTrack([], null);
+  toast(log && log.dist >= 200
+    ? t('hikeDone', { dist: fmtDistance(log.dist), up: metres(log.up), time: fmtDuration(log.seconds(), getLang()) })
+    : t('hikeOff'));
+  renderHiking();
+  renderSegments();
+  renderRangePill();
+  render();
+  if (S.view === 'preview') loadRoutes();
+}
+
+const saveHike = () => save('hike', S.hike ? S.hike.toJSON() : null);
+const showHikeTrack = () => mapView?.setHikeTrack(S.hike?.points || [], S.hike?.start || null);
+
+// The ground's height under you: from the terrain tiles, or failing those (no
+// signal), from the GPS, which is rougher.
+async function heightHere(fix) {
+  S.ground ||= new Ground();
+  const m = await S.ground.heightAt(fix.lng, fix.lat).catch(() => null);
+  if (m != null) return { m, source: 'dem' };
+  if (Number.isFinite(fix.altitude) && (fix.altitudeAccuracy == null || fix.altitudeAccuracy < 60)) return { m: fix.altitude, source: 'gps' };
+  return null;
+}
+
+// Each fix while hiking: the height, and a point on the way you've come.
+async function noteHike(fix) {
+  if (!hiking() || !S.hike) return;
+  const height = await heightHere(fix);
+  if (!hiking() || !S.hike) return;
+  if (height) S.hikeHeight = height;
+  if (S.hike.add(fix, height)) {
+    // Not stored at every step: often enough not to lose much.
+    if (Date.now() - (S.hikeSavedAt || 0) > 15000) { S.hikeSavedAt = Date.now(); saveHike(); }
+    showHikeTrack();
+  }
+  renderHiking();
+}
+
+function renderHiking() {
   renderTrailsBtn();
-  mapView?.setTrails(S.settings.trails);
-  toast(t(S.settings.trails ? 'trailsOn' : 'trailsOff'), S.settings.trails ? 6000 : undefined);
-  if (S.view === 'preview' && S.mode === 'walk') loadRoutes();
+  const on = hiking();
+  const h = S.hikeHeight?.m ?? S.hike?.height;
+  const showHeight = on && h != null && S.view === 'idle';
+  $('hud-height').hidden = !showHeight;
+  if (showHeight) {
+    $('hud-height-m').textContent = `${metres(h)} m`;
+    $('hud-height').setAttribute('aria-label', t('hikeHeightAria', { m: metres(h) }));
+  }
+  $('explore-row').hidden = on;
+  $('saved-row').hidden = on;
+  if (on) $('car-pill').hidden = true;
+  else renderCarPill();
+  $('hike-panel').hidden = !on;
+  if (!on) $('hike-ask').hidden = true;
+  $('hike-banner').hidden = !on;
+  $('mode-group').hidden = on;
+  if (!on || !S.hike) return;
+  const log = S.hike;
+  $('hike-up').textContent = `${metres(log.up)} m`;
+  $('hike-down').textContent = `${metres(log.down)} m`;
+  $('hike-dist').textContent = fmtDistance(log.dist);
+  $('hike-time').textContent = log.start ? fmtDuration(log.seconds(), getLang()) : '–';
+  $('hike-back').disabled = !log.start;
+}
+
+// Back to where the hike began, along the trails.
+function hikeBack() {
+  const start = S.hike?.start;
+  if (!start) return;
+  goTo({ name: t('hikeStartName'), detail: '', lng: start.lng, lat: start.lat, country: '' }, { remember: false });
+}
+
+// In the plan: the climb drawn, and whether you'd finish in the dark.
+function renderPlanProfile(route) {
+  const profile = hiking() ? profileOf(route) : null;
+  $('plan-profile').hidden = !profile;
+  if (!profile) return;
+  const stats = profileStats(profile);
+  $('plan-profile-title').textContent = t('profileTitle', { up: metres(stats.up), down: metres(stats.down) });
+  $('plan-profile-detail').textContent = t('profileDetail', { top: metres(stats.top) });
+  drawProfile($('plan-profile-chart'), profile, route.id, { w: 320, h: 72 });
+}
+
+function renderPlanDark(route) {
+  const end = route?.coords?.at(-1);
+  const dark = hiking() && end ? darkness(Date.now(), withTraffic(route), end[1], end[0]) : null;
+  $('plan-dark').hidden = !dark;
+  if (!dark) return;
+  const clock = (ms) => fmtClock(new Date(ms), getLang());
+  const key = { dark: 'darkNow', after: 'darkAfter', close: 'darkClose' }[dark.kind];
+  $('plan-dark-title').textContent = t(key);
+  $('plan-dark-detail').textContent = t(`${key}Detail`, { sunset: clock(dark.sun.set), sunrise: clock(dark.sun.rise), arrive: dark.end ? clock(dark.end) : '' });
+}
+
+// A profile as a small picture: the ground under the line shaded, the top
+// marked, and, on the way, how far along you are.
+function drawProfile(box, profile, key, { w, h }) {
+  if (box.dataset.key === `${key}|${w}`) return;
+  box.dataset.key = `${key}|${w}`;
+  const shape = profileShape(profile, w, h);
+  const NS = 'http://www.w3.org/2000/svg';
+  const svg = document.createElementNS(NS, 'svg');
+  svg.setAttribute('viewBox', `0 0 ${w} ${h}`);
+  svg.setAttribute('preserveAspectRatio', 'none');
+  const el = (name, attrs) => {
+    const e = document.createElementNS(NS, name);
+    for (const [k, v] of Object.entries(attrs)) e.setAttribute(k, v);
+    return e;
+  };
+  const clip = `pc-${box.id}`;
+  const done = el('clipPath', { id: clip });
+  done.append(el('rect', { class: 'profile-done-box', x: 0, y: 0, width: 0, height: h }));
+  svg.append(
+    done,
+    el('path', { class: 'profile-ground', d: shape.area }),
+    el('path', { class: 'profile-ground profile-done', d: shape.area, 'clip-path': `url(#${clip})` }),
+    el('path', { class: 'profile-line', d: shape.line, 'vector-effect': 'non-scaling-stroke' }),
+    el('circle', { class: 'profile-here', cx: -10, cy: -10, r: 4, hidden: '' }),
+  );
+  const labels = document.createElement('div');
+  labels.className = 'profile-labels';
+  const hi = document.createElement('span');
+  hi.textContent = `${metres(shape.hi)} m`;
+  const lo = document.createElement('span');
+  lo.textContent = `${metres(shape.lo)} m`;
+  labels.append(hi, lo);
+  box.replaceChildren(svg, labels);
+  box._shape = shape;
+}
+
+// How far along the profile you are, shaded behind you.
+function markProfile(box, s, height) {
+  const shape = box._shape;
+  if (!shape) return;
+  const x = shape.x(s);
+  box.querySelector('.profile-done-box')?.setAttribute('width', String(x));
+  const dot = box.querySelector('.profile-here');
+  if (!dot) return;
+  dot.removeAttribute('hidden');
+  dot.setAttribute('cx', String(x));
+  dot.setAttribute('cy', String(shape.y(height)));
+}
+
+// While hiking somewhere: how high you are, the climbing left, and where you
+// are on the climb.
+function renderNavHeight(st) {
+  const route = S.route;
+  const profile = hiking() ? profileOf(route) : null;
+  const on = hiking() && (profile || S.hikeHeight);
+  $('nav-height').hidden = !on;
+  $('nav-profile').hidden = !profile;
+  if (!on) return;
+  const s = st?.s ?? 0;
+  const onRoute = st?.onRoute !== false;
+  // On the route, its own heights, which don't jump about as the GPS's do.
+  const h = profile && onRoute ? heightAt(profile, s) : S.hikeHeight?.m;
+  $('nav-height-m').textContent = h != null ? `${metres(h)} m` : '–';
+  const left = profile ? climbLeft(profile, s) : null;
+  $('nav-height-left').textContent = left >= 5 ? t('heightLeft', { up: metres(left) }) : '';
+  if (profile) {
+    drawProfile($('nav-profile'), profile, route.id, { w: 320, h: 40 });
+    markProfile($('nav-profile'), s, heightAt(profile, s));
+  }
 }
 
 function renderTransitBtn() {
@@ -886,6 +1112,7 @@ function render() {
   $('name-sheet').hidden = overlay !== 'name';
   $('watch').hidden = overlay !== 'watch';
   $('stops').hidden = overlay !== 'stops';
+  renderHiking();
   renderMapExtras();
   observeBottom();
 }
@@ -959,6 +1186,7 @@ function bottomElement() {
   if (S.overlay === 'pickmap' || S.overlay === 'hudmode' || S.overlay === 'area-pick' || S.overlay === 'photoview') return null;
   if (S.view === 'preview') return $('preview');
   if (S.view === 'nav') return $('nav-bar');
+  if (S.view === 'idle' && hiking()) return $('hike-panel');
   if (S.view === 'idle') return savedCar() ? $('car-pill') : $('saved-row');
   return null;
 }
@@ -1029,7 +1257,8 @@ function receiveFix(fix) {
     mapView?.centerOn(fix.lng, fix.lat);
   }
   if (S.view === 'preview' && S.start) renderActions();
-  if (S.view === 'idle') { refreshSavedEtas(); renderCarPill(); }
+  if (S.view === 'idle' && !hiking()) { refreshSavedEtas(); renderCarPill(); }
+  if (hiking() && !S.sim) noteHike(fix);
   flushFixWaiters(fix);
 }
 
@@ -1858,7 +2087,7 @@ async function loadRoutes() {
   }
   try {
     const routes = await fetchRoutes({
-      from, to: routeEnd(), stops: S.stops, mode: S.mode, avoidTolls: S.avoidTolls, alternates: 2, signal: ctrl.signal, hiking: !!S.settings.trails,
+      from, to: routeEnd(), stops: S.stops, mode: S.mode, avoidTolls: S.avoidTolls, alternates: 2, signal: ctrl.signal, hiking: hiking(),
     });
     if (ctrl.signal.aborted) return;
     S.routes = routes;
@@ -2570,6 +2799,8 @@ function renderPlan() {
   renderPlanTng(route);
   renderPlanOtherWay(route);
   renderPlanClimb(route);
+  renderPlanProfile(route);
+  renderPlanDark(route);
   renderPlanArrive(route);
   renderPlanBest(route);
   renderPlanConvoy();
@@ -3368,7 +3599,8 @@ function renderPlanArrive(route) {
 
 function renderPlanClimb(route) {
   const climb = route?.climb;
-  const shown = (S.mode === 'bicycle' || S.mode === 'walk') && climb?.up >= 20;
+  // While hiking, the climb is drawn instead.
+  const shown = (S.mode === 'bicycle' || S.mode === 'walk') && climb?.up >= 20 && !(hiking() && profileOf(route));
   $('plan-climb').hidden = !shown;
   if (!shown) return;
   $('plan-climb-title').textContent = t('climbTitle', { up: Math.round(climb.up), down: Math.round(climb.down) });
@@ -4549,6 +4781,7 @@ function onNavFix(fix, takenAt) {
   renderEta(st);
   renderRoadNow(st);
   renderSpeed(fix, st);
+  renderNavHeight(st);
   updateScene(st, fix);
   renderNavRange(st);
   keepWeatherFresh(st);
@@ -4961,7 +5194,7 @@ async function considerFaster() {
   try {
     const fix = S.fix;
     const [route] = await fetchRoutes({
-      from: fix, to: routeEnd(), through, mode: S.mode, avoidTolls: S.avoidTolls, hiking: !!S.settings.trails,
+      from: fix, to: routeEnd(), through, mode: S.mode, avoidTolls: S.avoidTolls, hiking: hiking(),
       heading: (fix.speed ?? 0) > 3 ? fix.heading : null,
     });
     if (S.view !== 'nav' || S.traffic !== traffic) return;
@@ -5576,7 +5809,7 @@ async function reroute(fix, { added = false } = {}) {
       to: routeEnd(),
       stops: S.stops,
       mode: S.mode,
-      hiking: !!S.settings.trails,
+      hiking: hiking(),
       avoidTolls: S.avoidTolls,
       heading: moving ? fix.heading : null,
     });
@@ -5932,7 +6165,7 @@ function walkToDoor() {
 
 // Walking was only for this last bit. Next time, you're back in the car.
 function backOnWheels() {
-  if (!onFoot() || !S.returnMode) return;
+  if (!onFoot() || !S.returnMode || hiking()) return;
   S.mode = S.returnMode;
   S.returnMode = null;
   S.carDirty = true;
@@ -7027,7 +7260,13 @@ function wire() {
   $('look-map').addEventListener('click', () => setSatellite(false));
   $('look-sat').addEventListener('click', () => setSatellite(true));
   $('btn-transit').addEventListener('click', toggleTransit);
-  $('btn-trails').addEventListener('click', toggleTrails);
+  $('btn-trails').addEventListener('click', toggleHiking);
+  $('hike-back').addEventListener('click', hikeBack);
+  $('hike-stop').addEventListener('click', toggleHiking);
+  $('hike-ask-no').addEventListener('click', () => { $('hike-ask').hidden = true; });
+  $('hike-ask-yes').addEventListener('click', stopHiking);
+  // The hike is kept every so often; and always as Pintu goes into the background.
+  document.addEventListener('visibilitychange', () => { if (document.hidden && S.hike) saveHike(); });
   $('btn-sat').addEventListener('click', () => {
     setSatellite(!S.settings.satellite);
     toast(t(S.settings.satellite ? 'satOn' : 'satOff'));
@@ -8090,7 +8329,8 @@ async function startMap() {
     mapView.setCarOn(S.settings.view3d);
     syncTrafficMap();
     syncTransit();
-    mapView.setTrails(!!S.settings.trails);
+    mapView.setHiking(hiking());
+    showHikeTrack();
   } catch {
     $('map-problem-text').textContent = t('mapFailed');
     $('map-problem').hidden = false;
@@ -8117,6 +8357,12 @@ async function main() {
   voice.setVoiceCharacter(S.settings.voiceCharacter);
   voice.checkHumanVoice();
   applyTheme();
+  // A hike carries on after a reload: on foot, with the way you've come.
+  if (hiking()) {
+    S.hikeReturnMode = load('mode', 'car');
+    S.mode = 'walk';
+    S.hike = new HikeLog(load('hike', null));
+  }
   applyStaticText();
   renderSegments();
   wire();
@@ -8124,6 +8370,8 @@ async function main() {
   show('idle');
   offerResume();
   startGpsIfAllowed();
+  // Mid-hike, where you are matters from the start.
+  if (hiking()) gps.start();
   // A trip shared before Pintu was closed: kept for the trip if it's picked up again.
   const shared = TripShare.resume();
   if (shared) {

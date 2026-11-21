@@ -20,9 +20,10 @@ test('in the app, its parts are found by name, and only if installed', () => {
 });
 
 test('the app\'s location reads like a browser\'s', () => {
-  assert.deepEqual(asPosition({ latitude: 3.15, longitude: 101.7, accuracy: 6, speed: 12, bearing: 90, time: 5 }), {
-    coords: { latitude: 3.15, longitude: 101.7, accuracy: 6, speed: 12, heading: 90 }, timestamp: 5,
+  assert.deepEqual(asPosition({ latitude: 3.15, longitude: 101.7, accuracy: 6, speed: 12, bearing: 90, time: 5, altitude: 812, altitudeAccuracy: 9 }), {
+    coords: { latitude: 3.15, longitude: 101.7, accuracy: 6, speed: 12, heading: 90, altitude: 812, altitudeAccuracy: 9 }, timestamp: 5,
   });
+  assert.equal(asPosition({ latitude: 1, longitude: 2 }).coords.altitude, null);
   assert.equal(asPosition({ latitude: 1, longitude: 2 }).coords.heading, null);
 });
 

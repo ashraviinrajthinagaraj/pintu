@@ -1,5 +1,6 @@
 // Full-app checks: drives Pintu in a real browser against stand-in map, search
 // and routing services, with a scripted GPS.
+import { terrainAsked, terrainTile } from '../helpers/terrain-tile.js';
 import { createServer } from 'node:http';
 import { readFile } from 'node:fs/promises';
 import { createRequire } from 'node:module';
@@ -88,9 +89,9 @@ async function pickPlace(page, n = 0) {
   if (await page.locator('#placecard').isVisible()) await page.click('#placecard-go');
 }
 
-async function newApp(browser, { humanVoices = true, realAudio = false, tiles, hangAll = false, forecast, warnings, appServer, photonFeatures, url: startUrl, viewport = { width: 390, height: 844 }, stadia = 401, voices = [{ lang: 'ms-MY', name: 'Malay' }, { lang: 'en-GB', name: 'British' }], routeResponse, storage, mapFail, sw = 'block', scale = 1, locale = 'ms-MY', overpass = OVERPASS, alongData, solat, traffic, tomtom, fuel, init, hub, transit } = {}) {
+async function newApp(browser, { humanVoices = true, realAudio = false, tiles, hangAll = false, forecast, warnings, appServer, photonFeatures, url: startUrl, viewport = { width: 390, height: 844 }, stadia = 401, voices = [{ lang: 'ms-MY', name: 'Malay' }, { lang: 'en-GB', name: 'British' }], routeResponse, storage, mapFail, sw = 'block', scale = 1, locale = 'ms-MY', overpass = OVERPASS, alongData, solat, traffic, tomtom, fuel, init, hub, transit, terrain } = {}) {
   const ctx = await browser.newContext({ viewport, deviceScaleFactor: scale, hasTouch: true, serviceWorkers: sw, locale, timezoneId: 'Asia/Kuala_Lumpur' });
-  const log = { stadia: 0, alongData: 0, sgCameras: 0, transit: [], fossgis: [], matrix: [], compare: [], photon: [], overpass: [], solat: [], trace: [], tiles: [], forecast: [], warnings: 0, server: [], traffic: [], tomtom: [], fuel: [], hub: [], errors: [], external: new Set() };
+  const log = { stadia: 0, alongData: 0, sgCameras: 0, transit: [], fossgis: [], matrix: [], compare: [], photon: [], overpass: [], solat: [], trace: [], tiles: [], forecast: [], warnings: 0, server: [], traffic: [], tomtom: [], fuel: [], hub: [], terrain: [], errors: [], external: new Set() };
   // Never the real server: a stand-in if the test wants one, and otherwise as if there were none.
   await ctx.route('**/js/config.js', async (route) => {
     const original = await readFile(path.join(root, 'js/config.js'), 'utf8');
@@ -134,6 +135,13 @@ async function newApp(browser, { humanVoices = true, realAudio = false, tiles, h
     }
     if (host === 'images.data.gov.sg') {
       return route.fulfill({ contentType: 'image/png', body: Buffer.from('iVBORw0KGgoAAAANSUhEUgAAABAAAAAJCAIAAAC0SDtlAAAAGklEQVR4nGNk+M+ADzAxEADDRsGoBqMagGEAADwPAREI6MEbAAAAAElFTkSuQmCC', 'base64') });
+    }
+    // The ground's height, for hiking: a terrain tile made from `terrain(lng, lat)`.
+    if (host === 's3.amazonaws.com' && terrainAsked(url)) {
+      const t = terrainAsked(url);
+      log.terrain.push(t);
+      if (!terrain) return route.abort();
+      return route.fulfill({ contentType: 'image/png', body: terrainTile(t.z, t.x, t.y, terrain), headers: CORS });
     }
     if (host === 'photos.example') {
       // A street photo: a shopfront with its door, in a colour of its own for each photo.
@@ -1048,30 +1056,154 @@ await check('bicycle: a fifth way to travel, routed for a bike, with the hills s
   await ctx.close();
 });
 
-await check('hiking trails: a map button, kept on, and walks may then take mountain paths', async () => {
-  const { ctx, page, log } = await newApp(browser, quiet);
-  assert.equal(await page.getAttribute('#btn-trails', 'aria-label'), 'Denai mendaki');
+// Ground that rises to the north: 800 m at KLCC's latitude, 1 m more every 10 m or so.
+const RISING = (lng, lat) => 800 + (lat - 3.158) * 11000;
+// A hike up a hill: 2 km from KLCC, the last 1.4 km climbing 300 m, heights every 30 m.
+const hillTrip = () => {
+  const trip = buildTrip(P.a, [{ to: [P.a[0] + 0.006, P.a[1] + 0.017], type: 1, street: 'Denai Bukit', kph: 5 }]);
+  const n = Math.round(trip.summary.length * 1000 / 30) + 1;
+  const k = Math.round(n * 0.3);
+  trip.legs[0].elevation = Array.from({ length: n }, (_, i) => (i <= k ? 120 : 120 + ((i - k) / (n - 1 - k)) * 300));
+  return trip;
+};
+const heightOf = (t) => Number(t.replace(/[^\d]/g, ''));
+
+await check('hiking mode: the mountain button starts it, with hills, trails, your height, and the way you\'ve come; ending it is asked about', async () => {
+  const { ctx, page, log } = await newApp(browser, { ...quiet, scale: 2, terrain: RISING, routeResponse: () => ({ trip: hillTrip() }) });
+  assert.equal(await page.getAttribute('#btn-trails', 'aria-label'), 'Mod mendaki');
   assert.equal(await page.getAttribute('#btn-trails', 'aria-pressed'), 'false');
+  assert.equal(await vis(page, '#hike-panel'), false);
+  const start = [101.7123, 3.158];
+  await page.evaluate(([lng, lat]) => window.__gps.push(lng, lat, { accuracy: 8 }), start);
   await page.click('#btn-trails');
   assert.equal(await page.getAttribute('#btn-trails', 'aria-pressed'), 'true');
-  assert.equal(await text(page, '#toast'), 'Denai dan puncak bukit ditunjukkan. Arah jalan kaki kini boleh ikut denai mendaki.');
-  assert.equal(await page.evaluate(() => window.__map.layout['pintu-trails'] ?? window.__map.getLayer('pintu-trails')?.layout?.visibility), 'visible');
-  assert.equal(await page.evaluate(() => JSON.parse(localStorage.getItem('pintu.settings')).trails), true);
-  await toPreview(page);
-  await page.click('#mode-walk');
-  await page.waitForFunction(() => document.querySelector('.route-opt'));
-  assert.deepEqual(log.fossgis.at(-1).costing_options, { pedestrian: { max_hiking_difficulty: 3 } });
-  // Off: walks keep to easy paths again.
+  assert.match(await text(page, '#toast'), /^Mod mendaki: denai, puncak dan bentuk bukit ditunjukkan/);
+  const shown = (id) => page.evaluate((i) => window.__map.layout[i] ?? window.__map.getLayer(i)?.layout?.visibility, id);
+  // (The peaks need the map's lettering, which the stand-in map hasn't.)
+  for (const id of ['pintu-hillshade', 'pintu-trails', 'pintu-hike', 'pintu-hike-start']) assert.equal(await shown(id), 'visible', id);
+  assert.equal(await page.evaluate(() => window.__map.sources['pintu-dem'].encoding), 'terrarium');
+  assert.equal(await page.evaluate(() => JSON.parse(localStorage.getItem('pintu.settings')).hiking), true);
+  // Pure hiking: no food and fuel chips, no home and work, but the hike instead.
+  assert.equal(await vis(page, '#explore-row'), false);
+  assert.equal(await vis(page, '#saved-row'), false);
+  assert.equal(await vis(page, '#hike-panel'), true);
+  // How high you are, from the terrain.
+  await page.waitForSelector('#hud-height:not([hidden])');
+  assert.equal(await text(page, '#hud-height-m'), '800 m');
+  assert.ok(log.terrain.every((t) => t.z === 13));
+  // Walking 300 m north, up the slope.
+  for (let i = 1; i <= 15; i++) {
+    await page.evaluate(([lng, lat]) => window.__gps.push(lng, lat, { accuracy: 8 }), [start[0], start[1] + (i * 20) / 111320]);
+    await page.waitForTimeout(30);
+  }
+  await page.waitForFunction(() => /^8[23]\d m$/.test(document.getElementById('hud-height-m').textContent));
+  const up = heightOf(await text(page, '#hike-up'));
+  assert.ok(up >= 25 && up <= 35, `climbed ${up} m`);
+  assert.equal(await text(page, '#hike-down'), '0 m');
+  assert.equal(await text(page, '#hike-dist'), '300 m');
+  assert.equal(await page.evaluate(() => window.__map.sources['pintu-hike'].data.features.find((f) => f.geometry.type === 'LineString').geometry.coordinates.length), 16);
+  await page.waitForTimeout(200);
+  await page.screenshot({ path: `${shots}/88-hiking.png` });
+  await noOverflow(page, 'hiking');
+
+  // Somewhere to go: along trails, timed by the slope, with the climb drawn.
+  await page.click('#where');
+  await page.fill('#search-input', 'klcc');
+  await page.waitForSelector('#search-results .place');
+  await pickPlace(page);
+  await page.waitForSelector('.route-opt');
+  assert.equal(log.fossgis.at(-1).costing, 'pedestrian');
+  assert.deepEqual(log.fossgis.at(-1).costing_options, { pedestrian: { max_hiking_difficulty: 4, use_hills: 1 } });
+  assert.equal(log.fossgis.at(-1).elevation_interval, 30);
+  assert.equal(await vis(page, '#mode-group'), false, 'hiking is the mode');
+  assert.equal(await text(page, '#hike-banner'), 'Mod mendaki: laluan ikut denai, masa ikut kecerunan');
+  await page.waitForSelector('#plan-profile:not([hidden])');
+  assert.equal(await text(page, '#plan-profile-title'), 'Naik 300 m, turun 0 m');
+  assert.equal(await text(page, '#plan-profile-detail'), 'Paling tinggi 420 m dari aras laut');
+  assert.equal(await vis(page, '#plan-climb'), false, 'drawn rather than said');
+  assert.equal(await page.locator('#plan-profile-chart path.profile-line').count(), 1);
+  // 2 km with a 300 m climb: well over the 25 minutes it would take on the flat.
+  const mins = await page.evaluate(() => document.querySelector('.route-opt').textContent.match(/(\d+) min/)?.[1]);
+  assert.ok(Number(mins) >= 35 || /\d+ j/.test(await text(page, '.route-opt')), `${mins} min`);
+  await page.waitForTimeout(150);
+  await page.screenshot({ path: `${shots}/89-hike-plan.png` });
+  await noOverflow(page, 'hike plan');
   await page.click('#preview-back');
   await page.waitForSelector('#idle:not([hidden])');
+
+  // Ending it: asked first, as the track goes with it.
+  await page.click('#hike-stop');
+  await page.waitForSelector('#hike-ask:not([hidden])');
+  assert.equal(await text(page, '#hike-ask-text'), 'Tamatkan pendakian? Jejak 300 m anda akan dipadam.');
+  await page.click('#hike-ask-no');
+  assert.equal(await page.getAttribute('#btn-trails', 'aria-pressed'), 'true');
   await page.click('#btn-trails');
-  assert.equal(await text(page, '#toast'), 'Denai disembunyikan');
-  const before = log.fossgis.length;
-  await toPreview(page);
-  await page.waitForFunction(() => document.querySelector('.route-opt'));
-  assert.ok(log.fossgis.length > before);
-  assert.equal(log.fossgis.at(-1).costing, 'pedestrian', 'still walking');
-  assert.equal(log.fossgis.at(-1).costing_options, undefined);
+  await page.click('#hike-ask-yes');
+  assert.match(await text(page, '#toast'), /^Pendakian tamat: 300 m, naik \d+ m dalam \d+ min\.$/);
+  assert.equal(await page.getAttribute('#btn-trails', 'aria-pressed'), 'false');
+  for (const id of ['pintu-hillshade', 'pintu-trails', 'pintu-hike']) assert.equal(await shown(id), 'none', id);
+  assert.equal(await vis(page, '#explore-row'), true);
+  assert.equal(await vis(page, '#saved-row'), true);
+  assert.equal(await vis(page, '#hud-height'), false);
+  assert.equal(await page.evaluate(() => localStorage.getItem('pintu.hike')), 'null');
+  // Back in the car.
+  await page.click('#where');
+  await page.fill('#search-input', 'klcc');
+  await page.waitForSelector('#search-results .place');
+  await pickPlace(page);
+  await page.waitForSelector('.route-opt');
+  assert.equal(log.fossgis.at(-1).costing, 'auto');
+  assert.equal(await vis(page, '#mode-group'), true);
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
+await check('hiking mode: carries on after a reload, finds the way back to the start, warns of the dark, and shows the climb on the way', async () => {
+  const start = { lng: 101.7123, lat: 3.17, at: Date.parse('2026-11-22T14:00:00+08:00') };
+  const hike = { start, points: [[start.lng, start.lat], [start.lng, start.lat - 0.002]], dist: 2400, up: 410, down: 35, top: 1010, base: 990, source: 'dem', height: 990 };
+  const { ctx, page, log } = await newApp(browser, {
+    scale: 2,
+    storage: { 'pintu.safetySeen': 'true', 'pintu.settings': { hiking: true }, 'pintu.hike': hike },
+    routeResponse: () => ({ trip: hillTrip() }),
+  });
+  await page.clock.setFixedTime(new Date('2026-11-22T18:30:00+08:00'));
+  assert.equal(await page.getAttribute('#btn-trails', 'aria-pressed'), 'true');
+  assert.equal(await vis(page, '#hike-panel'), true);
+  assert.equal(await text(page, '#hike-up'), '410 m');
+  assert.equal(await text(page, '#hike-dist'), '2.4 km');
+  // No terrain tiles (no signal): the GPS's own height, rougher, will do.
+  await page.evaluate(() => {
+    const p = { coords: { longitude: 101.7123, latitude: 3.168, accuracy: 8, altitude: 972.4, altitudeAccuracy: 12, speed: null, heading: null }, timestamp: Date.now() };
+    window.__gps.last = p;
+    window.__gps.cb?.(p);
+  });
+  await page.waitForFunction(() => document.getElementById('hud-height-m').textContent === '972 m');
+
+  // The way back: to where the hike began, on foot along trails.
+  await page.click('#hike-back');
+  await page.waitForSelector('.route-opt');
+  assert.equal(await text(page, '#dest-name'), 'Permulaan pendakian');
+  const to = log.fossgis.at(-1).locations.at(-1);
+  assert.deepEqual([to.lon, to.lat], [start.lng, start.lat]);
+  assert.equal(log.fossgis.at(-1).costing, 'pedestrian');
+  // Sunset is at 6:59 pm; it's 6:30, and the climb takes the best part of an hour.
+  await page.waitForSelector('#plan-dark:not([hidden])');
+  assert.equal(await text(page, '#plan-dark-title'), 'Gelap sebelum anda sampai');
+  assert.match(await text(page, '#plan-dark-detail'), /^Matahari terbenam 6:59 PTG, anda sampai lebih kurang \d+:\d\d (PTG|MLM)\. Bawa lampu suluh, atau mula lebih awal\.$/);
+  await page.screenshot({ path: `${shots}/90-hike-dark.png` });
+
+  // On the way: the height and the climbing left, and where you are on the climb.
+  await page.click('#start');
+  if (await page.locator('#safety').isVisible()) await page.click('#safety-ok');
+  await page.waitForSelector('#nav-bar');
+  await page.evaluate(([lng, lat]) => window.__gps.push(lng, lat, { accuracy: 8 }), P.a);
+  await page.waitForSelector('#nav-height:not([hidden])');
+  assert.equal(await text(page, '#nav-height-m'), '120 m');
+  assert.equal(await text(page, '#nav-height-left'), 'naik 300 m lagi');
+  assert.equal(await vis(page, '#nav-profile'), true);
+  assert.equal(await vis(page, '#speed'), false, 'no speedometer on foot');
+  await page.waitForTimeout(200);
+  await page.screenshot({ path: `${shots}/91-hike-nav.png` });
   assert.deepEqual(log.errors, []);
   await ctx.close();
 });

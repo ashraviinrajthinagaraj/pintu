@@ -1,6 +1,7 @@
 // Runs Pintu on the real MapLibre library, which the stub-based tests can't do.
 // Needs a local copy: MAPLIBRE_DIR=/path/with/maplibre-gl.js[.css] and, for the
 // style checks, style-liberty.json and style-dark.json from openfreemap-styles.
+import { terrainAsked, terrainTile } from '../helpers/terrain-tile.js';
 import { lngLatToTile, readPlaces } from '../../js/tiles.js';
 import { encodeTile } from '../helpers/mvt.js';
 import { pointAt } from '../../js/motion.js';
@@ -127,6 +128,11 @@ const TRAILS = [
   { id: 994, line: [[101.7220, 3.1430], [101.7245, 3.1440]], props: { class: 'path', subclass: 'footway', surface: 'unpaved' } },
 ];
 const PEAKS = [{ id: 995, lng: 101.7251, lat: 3.1510, props: { name: 'Bukit Demo', ele: 412, class: 'peak' } }];
+// Ground rising to Bukit Demo, with a valley beside it, for the shaded hills.
+const RIDGE = (lng, lat) => {
+  const d = Math.hypot((lng - 101.7251) * 111, (lat - 3.1510) * 111);
+  return 60 + 352 * Math.exp(-d * d / 0.5) + 40 * Math.sin(lng * 900) * Math.cos(lat * 700);
+};
 
 // A stand-in for photos from above: fields, trees and roofs, the same for the
 // same tile, as a PNG made here (the browser reads it whatever it's called).
@@ -249,6 +255,11 @@ async function open(browser, { styleFor, viewport = { width: 390, height: 844 },
       return route.fulfill({ status: 503, json: { error: 'no key' }, headers: CORS });
     }
     if (route.request().method() === 'OPTIONS') return route.fulfill({ status: 204, headers: CORS });
+    // The ground's height, for hiking: a ridge running up to the demo peak.
+    if (host === 's3.amazonaws.com' && terrainAsked(url)) {
+      const t = terrainAsked(url);
+      return route.fulfill({ body: terrainTile(t.z, t.x, t.y, RIDGE), contentType: 'image/png', headers: CORS });
+    }
     if (host === 'api.stadiamaps.com') return route.fulfill({ status: 401, json: {}, headers: CORS });
     if (host === 'valhalla1.openstreetmap.de' && url.includes('/trace_attributes')) {
       return route.fulfill({ json: { edges: [{ length: 30, lane_count: laneCount }] }, headers: CORS });
@@ -778,13 +789,20 @@ await check('a trip by bus and train on the real renderer: valid layers, rides i
   }
 });
 
-await check('hiking trails on the real renderer: paths and tracks drawn dashed and brown, the peak with its height, off again', async () => {
+await check('hiking mode on the real renderer: shaded hills, trails dashed and brown, the peak with its height, the way you\'ve come, off again', async () => {
   for (const theme of ['day', 'night']) {
     const { ctx, page, errors } = await open(browser, { styleFor: realStyle, scale: 2, theme, tiles: true });
+    // Walking up the trail towards the peak, the way you've come drawn behind you.
+    const trail = TRAILS[0].line;
+    await page.evaluate(([lng, lat]) => window.__gps.push(lng, lat, { accuracy: 8 }), trail[0]);
     await page.click('#btn-trails');
     assert.equal(await page.getAttribute('#btn-trails', 'aria-pressed'), 'true');
+    for (const [lng, lat] of trail.slice(1, 3)) {
+      await page.evaluate(([a, b]) => window.__gps.push(a, b, { accuracy: 8 }), [lng, lat]);
+      await page.waitForTimeout(50);
+    }
     await page.evaluate(() => window.__map.jumpTo({ center: [101.7225, 3.148], zoom: 15.6 }));
-    for (const id of ['pintu-trails', 'pintu-peaks']) {
+    for (const id of ['pintu-trails', 'pintu-peaks', 'pintu-hike', 'pintu-hike-start']) {
       await page.waitForFunction((i) => window.__map.queryRenderedFeatures({ layers: [i] }).length > 0, id, { timeout: 15000 })
         .catch(() => assert.fail(`${theme}: ${id} drawn`));
     }
@@ -800,10 +818,22 @@ await check('hiking trails on the real renderer: paths and tracks drawn dashed a
     assert.equal(await page.evaluate(() => window.__map.queryRenderedFeatures({ layers: ['pintu-trails'] }).some((f) => f.properties.class === 'minor')), false, `${theme}: not the streets`);
     const peak = await page.evaluate(() => window.__map.queryRenderedFeatures({ layers: ['pintu-peaks'] })[0].properties);
     assert.equal(peak.name, 'Bukit Demo');
+    // The hills shaded on the ground, under the roads and the water.
+    const firstRoad = order.findIndex((id) => /road|street|highway|transportation|minor|major/.test(id) && !id.startsWith('pintu-'));
+    assert.ok(order.indexOf('pintu-hillshade') >= 0 && (firstRoad < 0 || order.indexOf('pintu-hillshade') < firstRoad), `${theme}: hills under the roads`);
+    await page.waitForFunction(() => window.__map.isSourceLoaded('pintu-dem'), null, { timeout: 15000 }).catch(() => assert.fail(`${theme}: terrain loaded`));
+    // Your height, read from the same terrain.
+    await page.waitForSelector('#hud-height:not([hidden])');
+    assert.match(await page.textContent('#hud-height-m'), /^\d{2,3} m$/);
     await settle(page, 600);
     if (theme === 'day') await page.screenshot({ path: `${shots}/real-trails.png` });
+    if (theme === 'night') await page.screenshot({ path: `${shots}/real-trails-night.png` });
+    // Ending it: with half a kilometre walked, asked first.
     await page.click('#btn-trails');
-    assert.equal(await page.evaluate(() => window.__map.getLayoutProperty('pintu-trails', 'visibility')), 'none');
+    await page.click('#hike-ask-yes');
+    for (const id of ['pintu-trails', 'pintu-hillshade', 'pintu-hike']) {
+      assert.equal(await page.evaluate((i) => window.__map.getLayoutProperty(i, 'visibility'), id), 'none', `${theme}: ${id} off`);
+    }
     const bad = (await page.evaluate(() => window.__mapErrors)).filter((e) => !/Failed to fetch|sprite|glyph|404|AJAXError|204|Unexpected end|Could not load/i.test(e));
     assert.deepEqual(bad, [], theme);
     assert.deepEqual(errors, [], theme);

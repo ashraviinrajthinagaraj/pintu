@@ -22,6 +22,8 @@ export function asPosition(loc) {
       accuracy: loc.accuracy ?? 30,
       speed: loc.speed ?? null,
       heading: loc.bearing ?? null,
+      altitude: loc.altitude ?? null,
+      altitudeAccuracy: loc.altitudeAccuracy ?? null,
     },
     timestamp: loc.time || Date.now(),
   };

@@ -168,6 +168,29 @@ test('heights along the way are asked for, and the climbs kept with the route', 
   assert.deepEqual(bodies[2].costing_options, { bicycle: { bicycle_type: 'Hybrid', use_roads: 0.25, use_hills: 0.3 } });
   // A server that sends no heights: no climb known, rather than none.
   assert.equal(prepareTrip(cityTrip()).climb, null);
+  assert.equal(prepareTrip(cityTrip()).heights, null);
+});
+
+test('hiking: onto trails, hills welcome, heights every 30 m, and timed by the slope', async () => {
+  resetRouting();
+  const bodies = [];
+  const steep = () => {
+    const trip = cityTrip();
+    trip.legs[0].elevation = Array.from({ length: 12 }, (_, i) => 40 + i * 25);
+    return trip;
+  };
+  const fetchImpl = async (u, init) => { bodies.push(JSON.parse(init.body)); return json({ trip: steep() }); };
+  const [flat] = await fetchRoutes({ from, to, mode: 'walk' }, { fetchImpl, providers });
+  const [hike] = await fetchRoutes({ from, to, mode: 'walk', hiking: true }, { fetchImpl, providers });
+  assert.equal(bodies[0].costing_options, undefined);
+  assert.deepEqual(bodies[1].costing_options, { pedestrian: { max_hiking_difficulty: 4, use_hills: 1 } });
+  assert.equal(bodies[1].elevation_interval, 30);
+  assert.equal(hike.heights.length, 12);
+  assert.equal(hike.hiking, true);
+  assert.ok(hike.time > flat.time, `${hike.time} s up a steep hill, against ${flat.time} s on the flat`);
+  // Only on foot: a car with the setting on isn't sent up a trail.
+  await fetchRoutes({ from, to, mode: 'car', hiking: true }, { fetchImpl, providers });
+  assert.equal(bodies[2].costing_options, undefined);
 });
 
 test('stops become extra points, with no alternatives requested', async () => {

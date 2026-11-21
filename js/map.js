@@ -4,6 +4,7 @@ import { landmarkLayer } from './landmarks.js';
 import { boundsOf, sliceBetween, sliceFrom } from './geo.js';
 import { INCIDENTS, drawIncident, flowFilter, flowPaint, incidentFilter, incidentImageId } from './traffic-map.js';
 import { CATEGORY_ICONS, UI, destPinSvg, puckSvg } from './icons.js';
+import { DEM_CREDIT, DEM_MAX_Z, DEM_TILES } from './terrain.js';
 
 const load = (tag, attrs) => new Promise((resolve, reject) => {
   const el = document.createElement(tag);
@@ -33,6 +34,8 @@ const COLORS = {
   night: { route: '#5AA6FF', glow: '#2F7FF0', casing: '#0A1F3C', alt: '#74838B', altCasing: '#141A1D', building: '#2B3439', road: '#23292E', edge: '#DDE3E6', carpet: '#3C97FF', tintBest: '#2F8BFF', tintOk: '#5E9BE8', arrowDim: '#6D777E' },
 };
 
+// The way you've come on a hike: violet, unlike the route, the trails or the roads.
+export const HIKE_COLOUR = '#7B3FD6';
 const EMPTY = { type: 'FeatureCollection', features: [] };
 const line = (coords, properties = {}) => ({ type: 'Feature', properties, geometry: { type: 'LineString', coordinates: coords } });
 const collection = (features) => ({ type: 'FeatureCollection', features });
@@ -307,10 +310,11 @@ export class MapView {
     this.onTransitTap = onTransitTap;
     this.transitOn = false;
     this.trailsOn = false;
+    this.hikeOn = false;    // hiking: trails, peaks, shaded hills and the way you've come
     this.carPin = null;
     this.carKey = '';
     this.map = null;
-    this.data = { active: EMPTY, far: EMPTY, alts: EMPTY, lanes: EMPTY, other: EMPTY, cams: EMPTY, warn: EMPTY, signs: EMPTY, turn: EMPTY, railLines: EMPTY, stations: EMPTY, vehicles: EMPTY, journey: EMPTY };
+    this.data = { active: EMPTY, far: EMPTY, alts: EMPTY, lanes: EMPTY, other: EMPTY, cams: EMPTY, warn: EMPTY, signs: EMPTY, turn: EMPTY, railLines: EMPTY, stations: EMPTY, vehicles: EMPTY, journey: EMPTY, hike: EMPTY };
     this.junctionRoads = false;
     this.routeLabels = [];
     this.routeLabelKey = '';
@@ -437,6 +441,7 @@ export class MapView {
     const c = COLORS[this.theme];
     const beforeId = this._routeInsertPoint(m.getStyle().layers);
     this._addSatellite(m.getStyle().layers, beforeId);
+    this._addHillshade(m.getStyle().layers, beforeId);
     this._addTrafficLayers(beforeId);
 
     // One set of 3D buildings for day and night, so the switch behaves the same.
@@ -476,6 +481,7 @@ export class MapView {
     this._addJunctionRoads(m.getLayer('pintu-3d') ? 'pintu-3d' : beforeId, c);
 
     this._addTrails(beforeId);
+    this._addHikeTrack(beforeId);
     this._addTransitLines(beforeId);
     this._addJourney(beforeId);
 
@@ -808,6 +814,72 @@ export class MapView {
     if (!m) return;
     for (const id of ['pintu-trails-edge', 'pintu-trails', 'pintu-peaks']) {
       if (m.getLayer?.(id)) m.setLayoutProperty(id, 'visibility', this.trailsOn ? 'visible' : 'none');
+    }
+  }
+
+  // Hills shaded from the terrain, for hiking: on the ground, under the water,
+  // the roads and the buildings.
+  _addHillshade(layers, beforeId) {
+    const m = this.map;
+    if (!m.getSource('pintu-dem')) {
+      m.addSource('pintu-dem', { type: 'raster-dem', tiles: [DEM_TILES], encoding: 'terrarium', tileSize: 256, maxzoom: DEM_MAX_Z, attribution: DEM_CREDIT });
+    }
+    if (m.getLayer('pintu-hillshade')) return;
+    const ground = layers.find((l) => ['water', 'waterway', 'transportation', 'building', 'aeroway'].includes(l['source-layer']))?.id;
+    const night = this.theme === 'night';
+    m.addLayer({
+      id: 'pintu-hillshade',
+      type: 'hillshade',
+      source: 'pintu-dem',
+      layout: { visibility: this.hikeOn ? 'visible' : 'none' },
+      paint: night
+        ? { 'hillshade-exaggeration': 0.45, 'hillshade-shadow-color': '#000000', 'hillshade-highlight-color': '#4A5A60', 'hillshade-accent-color': '#0B1012' }
+        : { 'hillshade-exaggeration': 0.4, 'hillshade-shadow-color': '#5C4B3A', 'hillshade-highlight-color': '#FFFFFF', 'hillshade-accent-color': '#7A6A58' },
+    }, ground || beforeId);
+  }
+
+  // Where you've walked on this hike, and where it began.
+  _addHikeTrack(beforeId) {
+    const m = this.map;
+    if (!m.getSource('pintu-hike')) m.addSource('pintu-hike', { type: 'geojson', data: this.data.hike });
+    const visibility = this.hikeOn ? 'visible' : 'none';
+    const line = ['==', ['geometry-type'], 'LineString'];
+    const look = { 'line-cap': 'round', 'line-join': 'round', visibility };
+    const width = (a, b) => ['interpolate', ['linear'], ['zoom'], 12, a, 17, b];
+    if (!m.getLayer('pintu-hike-edge')) {
+      m.addLayer({ id: 'pintu-hike-edge', type: 'line', source: 'pintu-hike', filter: line, layout: look, paint: { 'line-color': '#FFFFFF', 'line-opacity': 0.85, 'line-width': width(4, 9) } }, beforeId);
+    }
+    if (!m.getLayer('pintu-hike')) {
+      m.addLayer({ id: 'pintu-hike', type: 'line', source: 'pintu-hike', filter: line, layout: look, paint: { 'line-color': HIKE_COLOUR, 'line-width': width(2, 5) } }, beforeId);
+    }
+    if (!m.getLayer('pintu-hike-start')) {
+      m.addLayer({
+        id: 'pintu-hike-start',
+        type: 'circle',
+        source: 'pintu-hike',
+        filter: ['==', ['geometry-type'], 'Point'],
+        layout: { visibility },
+        paint: { 'circle-radius': width(5, 9), 'circle-color': HIKE_COLOUR, 'circle-stroke-color': '#FFFFFF', 'circle-stroke-width': 2.5 },
+      }, beforeId);
+    }
+  }
+
+  setHikeTrack(points, start) {
+    const features = [];
+    if (points?.length > 1) features.push({ type: 'Feature', properties: {}, geometry: { type: 'LineString', coordinates: points } });
+    if (start) features.push({ type: 'Feature', properties: { start: true }, geometry: { type: 'Point', coordinates: [start.lng, start.lat] } });
+    this.data.hike = { type: 'FeatureCollection', features };
+    this.map?.getSource?.('pintu-hike')?.setData(this.data.hike);
+  }
+
+  // Hiking: trails and peaks, shaded hills, and the way you've come.
+  setHiking(on) {
+    this.hikeOn = !!on;
+    this.setTrails(this.hikeOn);
+    const m = this.map;
+    if (!m) return;
+    for (const id of ['pintu-hillshade', 'pintu-hike-edge', 'pintu-hike', 'pintu-hike-start']) {
+      if (m.getLayer?.(id)) m.setLayoutProperty(id, 'visibility', this.hikeOn ? 'visible' : 'none');
     }
   }
 
