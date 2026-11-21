@@ -1930,3 +1930,24 @@ a { color: inherit; }
 .height-box strong { font-family: var(--condensed); font-size: 26px; font-weight: 800; line-height: 1.05; }
 .height-box span { font-size: 13px; font-weight: 600; color: var(--trail); }
 .height-box span:empty { display: none; }
+
+/* Pointing the way back: a dial with north on its ring, and one broad arrow
+   that turns green when you're facing the right way. The compass is eased in
+   the script, the short way round, so no transition here spins past north. */
+.pointback { position: fixed; inset: 0; z-index: 40; display: flex; flex-direction: column; align-items: center; gap: 14px; background: var(--bg); padding: calc(8px + var(--safe-t)) calc(16px + var(--safe-r)) calc(18px + var(--safe-b)) calc(16px + var(--safe-l)); overflow-y: auto; }
+.pointback-top { align-self: stretch; display: flex; align-items: center; gap: 6px; }
+.pointback-top h2 { flex: 1; min-width: 0; font-family: var(--condensed); font-size: 24px; font-weight: 700; }
+.pointback-modes { width: min(100%, 360px); }
+.pointback-modes button { flex: 1 1 0; }
+.pointback-dial { position: relative; width: min(78vw, 46vh, 320px); aspect-ratio: 1; margin-top: 8px; flex: none; }
+.pointback-ring { position: absolute; inset: 0; border-radius: 50%; border: 3px solid var(--panel-3); background: radial-gradient(circle, var(--panel) 0 62%, transparent 63%); }
+.pointback-north { position: absolute; top: 6px; left: 50%; transform: translateX(-50%); font-family: var(--condensed); font-weight: 800; font-size: 20px; color: var(--red); }
+.pointback-arrow { position: absolute; inset: 16%; color: var(--trail, #E8924F); }
+.pointback-arrow svg { width: 100%; height: 100%; display: block; }
+.pointback-arrow path { fill: currentColor; stroke: #fff; stroke-width: 3; stroke-linejoin: round; }
+.pointback-arrow.is-ahead { color: #2FBF71; }
+.pointback-far { display: flex; flex-direction: column; align-items: center; text-align: center; }
+.pointback-far strong { font-family: var(--condensed); font-size: 56px; font-weight: 800; line-height: 1; font-variant-numeric: tabular-nums; }
+.pointback-far span { font-size: 16px; color: var(--mute); font-weight: 600; }
+.pointback-note { min-height: 2.6em; max-width: 34ch; text-align: center; font-size: 16px; color: var(--ink); }
+.pointback-route { width: min(100%, 360px); margin-top: auto; }

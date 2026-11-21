@@ -545,6 +545,7 @@
   </div>
   <button id="car-go" class="plate plate-btn sheet-action" type="button"></button>
   <div class="car-links">
+    <button id="car-point" class="link-btn" type="button"></button>
     <button id="car-here" class="link-btn" type="button"></button>
     <button id="car-found" class="link-btn" type="button"></button>
   </div>
@@ -694,6 +695,25 @@
   </div>
   <div id="camview-photos" class="cam-photos"></div>
   <p id="camview-credit" class="tip"></p>
+</section>
+
+<!-- Pointing the way back: an arrow by the compass, and how far -->
+<section id="pointback" class="pointback" hidden aria-labelledby="pointback-title">
+  <div class="pointback-top">
+    <button id="pointback-close" class="icon-btn" type="button"></button>
+    <h2 id="pointback-title"></h2>
+  </div>
+  <div id="pointback-modes" class="segmented pointback-modes" role="radiogroup">
+    <button id="pointback-track" type="button" role="radio"></button>
+    <button id="pointback-straight" type="button" role="radio"></button>
+  </div>
+  <div class="pointback-dial" role="img" id="pointback-dial">
+    <div id="pointback-ring" class="pointback-ring"><span id="pointback-north" class="pointback-north"></span></div>
+    <div id="pointback-arrow" class="pointback-arrow"></div>
+  </div>
+  <p class="pointback-far"><strong id="pointback-distance"></strong><span id="pointback-how"></span></p>
+  <p id="pointback-note" class="pointback-note" role="status"></p>
+  <button id="pointback-route" class="plate plate-btn pointback-route" type="button"></button>
 </section>
 
 <!-- Street photos of a place, large, one at a time: swipe for the next -->

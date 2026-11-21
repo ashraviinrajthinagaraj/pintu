@@ -68,6 +68,7 @@ import { arrowFor, turnArrow } from './turn-arrow.js';
 import { fuelFactor, thriftiest } from './eco.js';
 import { HikeLog, climbLeft, darkness, heightAt, profileOf, profileShape, profileStats } from './hike.js';
 import { Ground } from './terrain.js';
+import { Compass, easeAngle, pointOf, pointing, turnTo } from './compass.js';
 import { barHeights, departures, leaveTimes, MIN_TRIP_S, quickest } from './leave-times.js';
 import { cleanAreas, estimate as areaEstimate, removeArea, saveArea } from './areas.js';
 import { fetchPhotos, photoKey, photoPage } from './photos.js';
@@ -380,6 +381,13 @@ function applyStaticText() {
   $('arrival-car-note').placeholder = t('carNotePlaceholder');
   $('car-found').textContent = t('carFound');
   $('car-here').textContent = t('carHere');
+  $('car-point').textContent = t('carPoint');
+  label($('pointback-close'), t('back'), UI.close);
+  $('pointback-track').textContent = t('pointTrack');
+  $('pointback-straight').textContent = t('pointStraight');
+  $('pointback-route').textContent = t('pointRoute');
+  $('pointback-north').textContent = t('dirN').slice(0, 1).toUpperCase();
+  $('pointback-arrow').innerHTML = POINT_ARROW;
   label($('car-back'), t('back'), UI.close);
   label($('placecard-back'), t('back'), UI.close);
   label($('explore-back'), t('back'), UI.close);
@@ -791,6 +799,8 @@ const transitShown = () => !!S.settings.transit && S.view === 'idle';
 // slope, how high you are, and a record of the way you've come, with a way
 // back to the start. It lasts until ended, through reloads, as hikes are long.
 const hiking = () => !!S.settings.hiking;
+// The arrow that points the way back: broad, so it reads at a glance outdoors.
+const POINT_ARROW = '<svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 6 84 88 50 70 16 88Z"/></svg>';
 const metres = (m) => Math.round(m).toLocaleString(localeOf(getLang()));
 
 function renderTrailsBtn() {
@@ -904,6 +914,93 @@ function renderHiking() {
   $('hike-dist').textContent = fmtDistance(log.dist);
   $('hike-time').textContent = log.start ? fmtDuration(log.seconds(), getLang()) : '–';
   $('hike-back').disabled = !log.start;
+}
+
+/* ---------- Pointing the way back ---------- */
+
+// An arrow by the compass, and how far: back to where the hike began (along the
+// way you came, or straight), or to the car. For when the trail is lost, or the
+// car park is a maze. Nothing is asked of anyone: it's the GPS and the compass.
+function openPointBack(kind) {
+  const place = kind === 'car' ? savedCar() : S.hike?.start;
+  if (!place) return;
+  const track = kind === 'start' ? S.hike?.points || [] : [];
+  S.point = { kind, place, track, mode: track.length > 2 ? 'track' : 'straight', heading: null, compass: false, gpsHeading: null };
+  openOverlay('pointback');
+  S.compass ||= new Compass((h) => {
+    if (!S.point) return;
+    S.point.compass = true;
+    S.point.heading = easeAngle(S.point.heading, h);
+    requestPointBack();
+  });
+  // Asked from the tap, as an iPhone wants.
+  S.compass.start().then(() => {
+    // A phone with no compass simply never says which way it faces.
+    setTimeout(() => { if (S.point && !S.point.compass) { S.point.compassAsked = true; renderPointBack(); } }, 1500);
+  });
+  gps.start();
+  renderPointBack();
+}
+
+function closePointBack() {
+  S.compass?.stop();
+  S.point = null;
+}
+
+function requestPointBack() {
+  if (S.pointFrame) return;
+  S.pointFrame = requestAnimationFrame(() => { S.pointFrame = 0; renderPointBack(); });
+}
+
+function renderPointBack() {
+  const v = S.point;
+  if (!v || S.overlay !== 'pointback') return;
+  $('pointback-title').textContent = t(v.kind === 'car' ? 'pointTitleCar' : 'hikeBack');
+  $('pointback-modes').hidden = v.kind !== 'start' || v.track.length < 3;
+  $('pointback-track').setAttribute('aria-checked', String(v.mode === 'track'));
+  $('pointback-straight').setAttribute('aria-checked', String(v.mode === 'straight'));
+  const fix = S.fix;
+  const p = fix ? pointing([fix.lng, fix.lat], { place: v.place, track: v.track, mode: v.mode }) : null;
+  const arrow = $('pointback-arrow'), ring = $('pointback-ring');
+  arrow.hidden = !p || p.there;
+  if (!p) {
+    $('pointback-distance').textContent = '';
+    $('pointback-how').textContent = '';
+    $('pointback-note').textContent = t('pointNoFix');
+    return;
+  }
+  // Walking along, the GPS knows which way you're going, if the compass can't say.
+  if (Number.isFinite(fix.heading) && (fix.speed ?? 0) > 0.7) v.gpsHeading = fix.heading;
+  const heading = v.compass ? v.heading : v.gpsHeading;
+  const dir = t(`dir${pointOf(p.bearing)}`);
+  $('pointback-distance').textContent = fmtDistance(p.distance);
+  $('pointback-how').textContent = t(v.mode === 'track' && v.kind === 'start' ? 'pointHowTrack' : 'pointHowStraight');
+  $('pointback-dial').setAttribute('aria-label', t('pointAria', { dir, distance: fmtDistance(p.distance) }));
+  // The arrow turns to where you're going from where you face; with no way of
+  // telling which way that is, north is at the top, as on a map.
+  const turn = heading != null ? turnTo(heading, p.bearing) : p.bearing;
+  arrow.style.transform = `rotate(${turn.toFixed(1)}deg)`;
+  ring.style.transform = `rotate(${(heading != null ? -heading : 0).toFixed(1)}deg)`;
+  arrow.classList.toggle('is-ahead', heading != null && Math.abs(turnTo(heading, p.bearing)) < 15);
+  let note = '';
+  if (p.there) note = t('pointThere');
+  else if (p.toTrack) note = t('pointToTrack', { distance: fmtDistance(p.gap) });
+  else if (v.compass) note = t('pointFlat');
+  else if (v.gpsHeading != null) note = t('pointWalking');
+  else if (v.compassAsked) note = t('pointNoCompass', { dir });
+  $('pointback-note').textContent = note;
+}
+
+function pointBackRoute() {
+  const v = S.point;
+  if (!v) return;
+  if (v.kind === 'car') {
+    S.afterBack = () => walkToCar();
+    history.back();
+    return;
+  }
+  S.afterBack = () => hikeBack();
+  history.back();
 }
 
 // Back to where the hike began, along the trails.
@@ -1082,12 +1179,12 @@ function onTransitTap({ feed, id }) {
 
 function render() {
   const { view, overlay } = S;
-  $('idle').hidden = view !== 'idle' || IDLE_SHEETS.has(overlay) || overlay === 'area-pick' || overlay === 'photoview';
+  $('idle').hidden = view !== 'idle' || IDLE_SHEETS.has(overlay) || overlay === 'area-pick' || overlay === 'photoview' || overlay === 'pointback';
   $('explore').hidden = overlay !== 'explore';
   $('placecard').hidden = overlay !== 'placecard';
   $('car').hidden = overlay !== 'car';
   mapView?.setCarPin(view === 'idle' ? savedCar() : null);
-  $('hud').hidden = view !== 'idle' || overlay === 'area-pick' || overlay === 'photoview';
+  $('hud').hidden = view !== 'idle' || overlay === 'area-pick' || overlay === 'photoview' || overlay === 'pointback';
   $('scrim').hidden = !(view === 'idle' || view === 'nav');
   $('search').hidden = !((view === 'search' && overlay !== 'pickmap') || overlay === 'stopsearch' || overlay === 'endsearch');
   // The stops panel takes the same space, so there's no need to draw both.
@@ -1098,6 +1195,7 @@ function render() {
   $('weather').hidden = overlay !== 'weather';
   $('camview').hidden = overlay !== 'camview';
   $('photoview').hidden = overlay !== 'photoview';
+  $('pointback').hidden = overlay !== 'pointback';
   $('mall').hidden = overlay !== 'mall';
   $('hudmode').hidden = overlay !== 'hudmode';
   $('nav').hidden = view !== 'nav';
@@ -1149,6 +1247,7 @@ addEventListener('popstate', (e) => {
   if (was === 'mall') S.mallCtrl?.abort();
   if (was === 'area-pick') { clearInterval(S.areaTimer); S.areaTimer = null; }
   if (was === 'photoview' && S.overlay !== 'photoview') S.photoView = null;
+  if (was === 'pointback' && S.overlay !== 'pointback') closePointBack();
   if (was === 'sos') S.sosCtrl?.abort();
   if (was === 'explore' && S.overlay !== 'explore') closeExplore();
   if (was === 'placecard' && S.overlay !== 'placecard' && S.view === 'idle') mapView?.setDestination(null);
@@ -1183,7 +1282,7 @@ function bottomElement() {
   if (IDLE_SHEETS.has(S.overlay)) return $(S.overlay);
   if (S.overlay === 'steps') return $('steps');
   if (S.overlay === 'weather') return $('weather');
-  if (S.overlay === 'pickmap' || S.overlay === 'hudmode' || S.overlay === 'area-pick' || S.overlay === 'photoview') return null;
+  if (S.overlay === 'pickmap' || S.overlay === 'hudmode' || S.overlay === 'area-pick' || S.overlay === 'photoview' || S.overlay === 'pointback') return null;
   if (S.view === 'preview') return $('preview');
   if (S.view === 'nav') return $('nav-bar');
   if (S.view === 'idle' && hiking()) return $('hike-panel');
@@ -1259,6 +1358,7 @@ function receiveFix(fix) {
   if (S.view === 'preview' && S.start) renderActions();
   if (S.view === 'idle' && !hiking()) { refreshSavedEtas(); renderCarPill(); }
   if (hiking() && !S.sim) noteHike(fix);
+  if (S.overlay === 'pointback') renderPointBack();
   flushFixWaiters(fix);
 }
 
@@ -7261,7 +7361,12 @@ function wire() {
   $('look-sat').addEventListener('click', () => setSatellite(true));
   $('btn-transit').addEventListener('click', toggleTransit);
   $('btn-trails').addEventListener('click', toggleHiking);
-  $('hike-back').addEventListener('click', hikeBack);
+  $('hike-back').addEventListener('click', () => openPointBack('start'));
+  $('car-point').addEventListener('click', () => openPointBack('car'));
+  $('pointback-close').addEventListener('click', () => history.back());
+  $('pointback-route').addEventListener('click', pointBackRoute);
+  $('pointback-track').addEventListener('click', () => { if (S.point) { S.point.mode = 'track'; renderPointBack(); } });
+  $('pointback-straight').addEventListener('click', () => { if (S.point) { S.point.mode = 'straight'; renderPointBack(); } });
   $('hike-stop').addEventListener('click', toggleHiking);
   $('hike-ask-no').addEventListener('click', () => { $('hike-ask').hidden = true; });
   $('hike-ask-yes').addEventListener('click', stopHiking);

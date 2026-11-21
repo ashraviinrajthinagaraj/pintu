@@ -1208,6 +1208,70 @@ await check('hiking mode: carries on after a reload, finds the way back to the s
   await ctx.close();
 });
 
+await check('pointing back: an arrow by the compass, back along your track or straight, to your car too, and said plainly with no compass', async () => {
+  // A hike that went 400 m north, then 200 m east.
+  const m = (dx, dy) => [101.7 + dx / 111320, 3.2 + dy / 110574];
+  const points = [];
+  for (let y = 0; y <= 400; y += 20) points.push(m(0, y));
+  for (let x = 20; x <= 200; x += 20) points.push(m(x, 400));
+  const hike = { start: { lng: points[0][0], lat: points[0][1], at: Date.now() - 3600000 }, points, dist: 600, up: 80, down: 0, top: 300, base: 300, source: 'dem', height: 300 };
+  const car = { lng: 101.69, lat: 3.19, at: Date.now(), note: '' };
+  const { ctx, page, log } = await newApp(browser, { scale: 2, storage: { 'pintu.safetySeen': 'true', 'pintu.settings': { hiking: true }, 'pintu.hike': hike, 'pintu.car': car } });
+  const face = (heading) => page.evaluate((h) => window.dispatchEvent(Object.assign(new Event('deviceorientationabsolute'), { absolute: true, alpha: (360 - h) % 360 })), heading);
+  const turn = () => page.evaluate(() => Number(/rotate\((-?[\d.]+)deg\)/.exec(document.getElementById('pointback-arrow').style.transform)?.[1]));
+  await page.evaluate(([lng, lat]) => window.__gps.push(lng, lat, { accuracy: 8 }), m(200, 400));
+  await page.click('#hike-back');
+  await page.waitForSelector('#pointback:not([hidden])');
+  assert.equal(await text(page, '#pointback-title'), 'Balik ke permulaan');
+  assert.equal(await page.getAttribute('#pointback-track', 'aria-checked'), 'true', 'along the track to begin with');
+  await page.waitForFunction(() => document.getElementById('pointback-distance').textContent === '600 m');
+  assert.equal(await text(page, '#pointback-how'), 'ikut jejak anda');
+  // With no compass heard from yet, north is up: back along the eastward leg is west.
+  assert.equal(Math.round(await turn()), 270);
+  await page.waitForFunction(() => /^Telefon ini tiada kompas/.test(document.getElementById('pointback-note').textContent));
+  assert.match(await text(page, '#pointback-note'), /Pergi ke arah barat/);
+  // Facing north: the arrow turns left, a quarter turn.
+  await face(0);
+  await page.waitForFunction(() => /rotate\(-90/.test(document.getElementById('pointback-arrow').style.transform));
+  assert.equal(await text(page, '#pointback-note'), 'Pegang telefon rata, skrin menghadap ke atas.');
+  assert.equal(await page.evaluate(() => document.getElementById('pointback-arrow').classList.contains('is-ahead')), false);
+  // Turning to face west, bit by bit: straight ahead, and green.
+  for (let i = 0; i < 12; i++) await face(270);
+  await page.waitForFunction(() => document.getElementById('pointback-arrow').classList.contains('is-ahead'));
+  assert.match(await page.getAttribute('#pointback-dial', 'aria-label'), /^Ke arah barat, 600 m$/);
+  await page.screenshot({ path: `${shots}/92-point-back.png` });
+  // Straight there instead: south-west, and nearer.
+  await page.click('#pointback-straight');
+  assert.equal(await text(page, '#pointback-distance'), '450 m');
+  assert.equal(await text(page, '#pointback-how'), 'garis lurus');
+  // Wandered 60 m off the track: back to it first.
+  await page.click('#pointback-track');
+  await page.evaluate(([lng, lat]) => window.__gps.push(lng, lat, { accuracy: 8 }), m(100, 460));
+  await page.waitForFunction(() => /^Kembali ke jejak anda dahulu, 60 m dari sini\.$/.test(document.getElementById('pointback-note').textContent));
+  // A route there instead.
+  await page.click('#pointback-route');
+  await page.waitForSelector('.route-opt');
+  assert.equal(await text(page, '#dest-name'), 'Permulaan pendakian');
+  await page.click('#preview-back');
+  await page.waitForSelector('#idle:not([hidden])');
+  assert.equal(await vis(page, '#pointback'), false);
+
+  // The car, from its sheet: straight there, no track to follow.
+  await page.click('#btn-trails');
+  await page.click('#hike-ask-yes');
+  await page.click('#car-pill');
+  await page.waitForSelector('#car:not([hidden])');
+  await page.click('#car-point');
+  await page.waitForSelector('#pointback:not([hidden])');
+  assert.equal(await text(page, '#pointback-title'), 'Ke kereta anda');
+  assert.equal(await vis(page, '#pointback-modes'), false);
+  assert.equal(await text(page, '#pointback-how'), 'garis lurus');
+  await page.click('#pointback-close');
+  await page.waitForSelector('#car:not([hidden])');
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
 await check('saving an area: chosen in a frame on the map, too big said, every piece kept and listed, then deleted', async () => {
   const { ctx, page, log } = await newApp(browser, { ...quiet, scale: 2, tiles: [] });
   await page.evaluate(() => { window.__map.sources.openmaptiles.tiles = ['https://tiles.openfreemap.org/planet/20251112_001001_pt/{z}/{x}/{y}.pbf']; });

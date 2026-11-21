@@ -357,8 +357,14 @@ hiking, and it stays that way, through reloads, until you end it.
 - **The hike so far**, at the bottom: how far up and down you've been, how far you've walked and for
   how long. Up and down only count as you move, and only once the ground has changed by a few metres
   (10 m for the GPS's height), so standing still or the GPS wandering doesn't add climbs. The way
-  you've come is drawn in violet from where you started, and **Back to the start** finds the way
-  there. All of it stays on the phone. **End hike** asks first once you've walked 200 m, since the
+  you've come is drawn in violet from where you started. All of it stays on the phone.
+- **Back to the start** points the way with a big arrow, by the phone's compass (`js/compass.js`),
+  and says how far: back along your own track (from the point on it nearest you, a little way
+  towards the start, so it leads along the trail you walked; wandered off it, back to it first), or
+  straight there. The arrow turns green when you face the right way. A phone without a compass has
+  north at the top and the direction said in words, or takes the direction from your steps as you
+  walk. **Route there** finds a way along the trails instead. The car's sheet has the same arrow,
+  **Point the way**, for a car park that's a maze. **End hike** asks first once you've walked 200 m, since the
   track goes with it.
 - **Routes** follow trails up to alpine hiking (`max_hiking_difficulty` 4), with hills welcome, and
   are timed by the slope rather than as a stroll on the flat, using Tobler's hiking function (about
