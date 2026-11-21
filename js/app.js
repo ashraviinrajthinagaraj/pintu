@@ -66,6 +66,7 @@ import { LABEL_BOX, clearOf, clearOfBoxes, labelSize, labelSpots, trafficBar, tr
 import { loadStates, shapesOf, stretchIn } from './states.js';
 import { arrowFor, turnArrow } from './turn-arrow.js';
 import { fuelFactor, thriftiest } from './eco.js';
+import { barHeights, departures, leaveTimes, MIN_TRIP_S, quickest } from './leave-times.js';
 import { JourneyError, journeyCoords, journeyFeatures, mergeTrips, planTrips, prepareTrips, summaryLegs } from './journeys.js';
 import { LiveTransit, MIN_ZOOM as TRANSIT_MIN_ZOOM, lineFeatures, loadTransit, routeOf, stationFeatures, vehicleFeatures } from './transit.js';
 
@@ -425,6 +426,9 @@ function applyStaticText() {
   $('saved-work-icon').innerHTML = UI.work;
   $('plan-arrive-icon').innerHTML = UI.clock;
   $('plan-parking-icon').innerHTML = UI.parking;
+  $('plan-best-icon').innerHTML = UI.clock;
+  $('plan-best-title').textContent = t('bestTitle');
+  $('plan-best-detail').textContent = t('bestDetail');
   $('plan-toll-icon').innerHTML = UI.toll;
   $('plan-other-icon').innerHTML = UI.route;
   $('plan-tng-icon').innerHTML = UI.card;
@@ -2389,6 +2393,7 @@ function renderPlan() {
   renderPlanTng(route);
   renderPlanOtherWay(route);
   renderPlanArrive(route);
+  renderPlanBest(route);
   renderPlanConvoy();
   renderPlanParking();
   renderPlanWeather(route);
@@ -3178,6 +3183,97 @@ function renderPlanArrive(route) {
     $('plan-arrive-detail').textContent = t(usual ? 'leaveByUsual' : 'leaveByDetail', { clock: clock(plan.arrive, plan.tomorrow) });
   }
   $('plan-arrive').classList.toggle('is-late', !!plan?.late);
+}
+
+/* ---------- The best time to leave ---------- */
+
+// Only for a drive long enough for the hour to matter, with traffic to ask.
+const bestShown = (route) => !!route && !onFoot() && !!CONFIG.server && S.settings.traffic && !S.noTrafficKey && withTraffic(route) >= MIN_TRIP_S;
+
+function askBest(route, day) {
+  const key = `${route.id}|${day}|${new Date().toDateString()}`;
+  if (S.best?.key === key && S.best.state !== 'error') return;
+  S.bestCtrl?.abort();
+  const ctrl = new AbortController();
+  S.bestCtrl = ctrl;
+  const times = departures(Date.now(), day);
+  S.best = { key, state: 'loading', results: times.map((at) => ({ at, seconds: null })) };
+  leaveTimes(times, async (at) => (await fetchTraffic(route, 0, { departAt: at, signal: ctrl.signal })).travel, { signal: ctrl.signal })
+    .then((results) => { if (S.best?.key === key) S.best = { key, state: 'ready', results }; })
+    .catch((err) => {
+      if (ctrl.signal.aborted || S.best?.key !== key) return;
+      S.best = { key, state: 'error', results: [], why: err?.kind === 'daily limit' ? 'bestLimit' : 'bestFailed' };
+    })
+    .finally(() => { if (S.view === 'preview' && S.routes[S.selected] === route) renderPlanBest(route); });
+}
+
+const dayName = (day) => {
+  if (day === 0) return t('bestToday');
+  if (day === 1) return t('bestTomorrow');
+  const d = new Date();
+  d.setDate(d.getDate() + day);
+  return new Intl.DateTimeFormat(localeOf(getLang()), { weekday: 'long' }).format(d);
+};
+// "3:10" for a bar too narrow for "3 j 10 min".
+const hoursMinutes = (s) => { const m = Math.round(s / 60); return `${Math.floor(m / 60)}:${String(m % 60).padStart(2, '0')}`; };
+
+function renderPlanBest(route) {
+  const wrap = $('plan-best-wrap');
+  const shown = bestShown(route);
+  wrap.hidden = !shown;
+  if (!shown) return;
+  const open = !!S.bestOpen;
+  $('plan-best').setAttribute('aria-expanded', String(open));
+  $('best-panel').hidden = !open;
+  if (!open) return;
+  const day = S.bestDay ?? 0;
+  for (const d of [0, 1, 2]) {
+    const b = $(`best-day-${d}`);
+    b.textContent = dayName(d);
+    b.setAttribute('aria-checked', String(d === day));
+  }
+  askBest(route, day);
+  const best = S.best;
+  const lang = getLang();
+  const status = $('best-status');
+  status.hidden = best.state === 'ready';
+  status.textContent = best.state === 'loading' ? t('bestLoading') : best.state === 'error' ? t(best.why) : '';
+  const results = best.state === 'ready' ? best.results : [];
+  const top = quickest(results);
+  const heights = barHeights(results);
+  const pick = S.bestPick ?? top?.index ?? null;
+  $('best-chart').replaceChildren(...results.map((r, i) => {
+    const li = document.createElement('li');
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = `best-bar${top && i === top.index ? ' is-best' : ''}${r.seconds == null ? ' is-none' : ''}`;
+    btn.setAttribute('aria-pressed', String(i === pick));
+    btn.disabled = r.seconds == null;
+    const value = document.createElement('span');
+    value.className = 'best-value';
+    value.textContent = r.seconds == null ? '–' : hoursMinutes(r.seconds);
+    const bar = document.createElement('span');
+    bar.className = 'best-fill';
+    bar.style.height = `${Math.round(heights[i] * 100)}%`;
+    const hour = document.createElement('span');
+    hour.className = 'best-hour';
+    hour.textContent = fmtClock(r.at, lang).replace(':00', '');
+    btn.append(value, bar, hour);
+    btn.setAttribute('aria-label', r.seconds == null ? fmtClock(r.at, lang) : t('bestBar', { leave: fmtClock(r.at, lang), time: fmtDuration(r.seconds, lang) }));
+    btn.addEventListener('click', () => { S.bestPick = i; renderPlanBest(route); });
+    li.append(btn);
+    return li;
+  }));
+  const chosen = pick != null ? results[pick] : null;
+  const line = $('best-pick');
+  line.hidden = !chosen?.seconds;
+  if (chosen?.seconds) {
+    const arrive = new Date(chosen.at.getTime() + chosen.seconds * 1000);
+    const parts = [t('bestPick', { leave: fmtClock(chosen.at, lang), time: fmtDuration(chosen.seconds, lang), arrive: fmtClock(arrive, lang) })];
+    // How much the quickest hour saves against the slowest, when it's worth saying.
+    if (top && pick === top.index && top.spread >= 600) parts.push(t('bestSaves', { time: fmtDuration(top.spread, lang) }));
+    line.textContent = parts.join(' ');
+  }
 }
 
 /* ---------- Parking at the destination ---------- */
@@ -6276,6 +6372,12 @@ function wire() {
     }
   });
   $('plan-arrive-time').addEventListener('input', () => renderPlanArrive(S.routes[S.selected]));
+  $('plan-best').addEventListener('click', () => {
+    S.bestOpen = !S.bestOpen;
+    renderPlanBest(S.routes[S.selected]);
+    if (S.bestOpen) $('plan-best').scrollIntoView({ block: 'start', behavior: 'smooth' });
+  });
+  for (const day of [0, 1, 2]) $(`best-day-${day}`).addEventListener('click', () => { S.bestDay = day; S.bestPick = null; renderPlanBest(S.routes[S.selected]); });
   $('plan-parking').addEventListener('click', () => {
     if (S.parkAt || S.parking?.state !== 'ready') return;
     S.parkingOpen = !S.parkingOpen;

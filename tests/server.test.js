@@ -1274,6 +1274,27 @@ test('traffic: when to leave, to arrive at a time, from how traffic usually is',
   assert.equal(new URL(odd[0].url).searchParams.get('arriveAt'), null);
 });
 
+test('traffic: how long it takes leaving at a later time, from how traffic usually is then', async () => {
+  const later = new Date(Date.now() + 3 * 3600000).toISOString().replace(/\.\d{3}Z$/, 'Z');
+  const calls = tomtom(async () => {
+    const main = await tomtomRoute().json();
+    Object.assign(main.routes[0].summary, { travelTimeInSeconds: 5400, departureTime: later, arrivalTime: '2026-11-09T09:00:00+08:00' });
+    return new Response(JSON.stringify(main), { status: 200 });
+  });
+  const body = await (await askPintu('/traffic', { method: 'POST', body: { points: ROUTE, departAt: later, better: true } })).json();
+  const q = new URL(calls[0].url).searchParams;
+  assert.equal(q.get('departAt'), later);
+  assert.equal(q.get('maxAlternatives'), null);
+  assert.equal(body.travel, 5400);
+  assert.equal(body.leave, later);
+  // A time already gone, or not a time at all, isn't passed on.
+  for (const departAt of ['2020-01-01T08:00:00Z', 'soon&key=x']) {
+    const odd = tomtom(tomtomRoute);
+    await askPintu('/traffic', { method: 'POST', body: { points: ROUTE, departAt } });
+    assert.equal(new URL(odd[0].url).searchParams.get('departAt'), null, departAt);
+  }
+});
+
 test('tiles: traffic colours and incidents come through, kept a minute, key never shown', async () => {
   const store = new Map();
   globalThis.caches = { default: {

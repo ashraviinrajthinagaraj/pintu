@@ -252,6 +252,23 @@
       <label class="plan-main" for="plan-arrive-time"><strong id="plan-arrive-title"></strong><span id="plan-arrive-detail"></span></label>
       <input id="plan-arrive-time" class="time-input" type="time">
     </div>
+    <!-- A long drive: how long it takes leaving at each hour, and which is quickest -->
+    <div id="plan-best-wrap" hidden>
+      <div class="plan-row">
+        <span class="plan-icon" id="plan-best-icon"></span>
+        <button id="plan-best" class="plan-main plan-main-btn" type="button" aria-expanded="false" aria-controls="best-panel"><strong id="plan-best-title"></strong><span id="plan-best-detail"></span></button>
+      </div>
+      <div id="best-panel" class="best-panel" hidden>
+        <div class="segmented best-days" role="radiogroup">
+          <button id="best-day-0" type="button" role="radio"></button>
+          <button id="best-day-1" type="button" role="radio"></button>
+          <button id="best-day-2" type="button" role="radio"></button>
+        </div>
+        <p id="best-status" class="tip" role="status"></p>
+        <ol id="best-chart" class="best-chart"></ol>
+        <p id="best-pick" class="best-pick"></p>
+      </div>
+    </div>
     <button id="plan-convoy" class="plan-row" type="button" hidden>
       <span id="plan-convoy-icon" class="plan-icon"></span>
       <span class="plan-main"><strong id="plan-convoy-title"></strong><span id="plan-convoy-detail"></span></span>

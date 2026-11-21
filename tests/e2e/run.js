@@ -951,6 +951,60 @@ await check('fuel-saving route: the steady road marked with a leaf and how much 
   await ctx.close();
 });
 
+await check('best time to leave: a long drive charts each hour from TomTom, the quickest in green; tomorrow from dawn', async () => {
+  const long = buildTrip(P.a, [
+    { to: [101.7045, 3.15], type: 1, street: 'Jalan Satu', kph: 30 },
+    { to: [102.25, 3.15], type: 8, street: 'Lebuhraya', kph: 100 },
+    { to: [102.25, 3.1535], type: 10, street: 'Jalan Akhir', kph: 30 },
+  ]);
+  const base = 40 * 60;
+  const { ctx, page, log } = await newApp(browser, {
+    ...quiet,
+    scale: 2,
+    routeResponse: () => ({ trip: long }),
+    // Mornings from 6 to 9 are slow; other hours nearly clear.
+    traffic: (sent) => {
+      if (!sent.departAt) return { delay: 60, jams: [], travel: base + 60 };
+      const h = new Date(sent.departAt).getHours();
+      return { delay: 0, jams: [], travel: base + (h >= 6 && h < 10 ? 45 * 60 : 5 * 60), leave: sent.departAt };
+    },
+  });
+  await toPreview(page);
+  await page.waitForSelector('#plan-best-wrap:not([hidden])');
+  assert.equal(await text(page, '#plan-best-title'), 'Bila patut bertolak?');
+  assert.equal(await vis(page, '#best-panel'), false, 'closed until asked: each hour is a TomTom request');
+  assert.equal(log.traffic.filter((x) => x.departAt).length, 0);
+  await page.click('#plan-best');
+  await page.waitForFunction(() => document.querySelectorAll('#best-chart .best-bar:not([disabled])').length === 8);
+  const asked = log.traffic.filter((x) => x.departAt).map((x) => new Date(x.departAt));
+  assert.equal(asked.length, 8);
+  assert.ok(asked.every((d, i) => d.getMinutes() === 0 && d > Date.now() && (i === 0 || d - asked[i - 1] === 3600000)), 'each hour from the next');
+  assert.equal(await page.getAttribute('#best-day-0', 'aria-checked'), 'true');
+  assert.equal(await text(page, '#best-day-0'), 'Hari ini');
+
+  // Tomorrow: every two hours from 6, and 10 o'clock the quickest.
+  await page.click('#best-day-1');
+  await page.waitForFunction(() => document.querySelector('#best-day-1').getAttribute('aria-checked') === 'true' && document.querySelectorAll('#best-chart .best-bar:not([disabled])').length === 8 && document.querySelector('.best-bar.is-best .best-hour')?.textContent.startsWith('10'));
+  const hours = await page.$$eval('.best-hour', (e) => e.map((x) => x.textContent));
+  assert.deepEqual(hours, ['6 PG', '8 PG', '10 PG', '12 PTG', '2 PTG', '4 PTG', '6 PTG', '8 PTG']);
+  const values = await page.$$eval('.best-value', (e) => e.map((x) => x.textContent));
+  assert.deepEqual(values, ['1:25', '1:25', '0:45', '0:45', '0:45', '0:45', '0:45', '0:45']);
+  assert.match(await text(page, '#best-pick'), /^Bertolak 10:00 PG: 45 min, sampai 10:45 PG\. 40 min lebih cepat daripada jam paling sesak\.$/);
+  await noOverflow(page, 'best time');
+  await page.locator('#best-panel').scrollIntoViewIfNeeded();
+  await page.screenshot({ path: `${shots}/98-best-time.png` });
+  // Another hour tapped: what that one would be like.
+  await page.click('.best-bar >> nth=0');
+  assert.match(await text(page, '#best-pick'), /^Bertolak 6:00 PG: 1 j 25 min, sampai 7:25 PG\.$/);
+  assert.equal(await page.getAttribute('.best-bar >> nth=0', 'aria-pressed'), 'true');
+  // Back to today: asked already, so not asked again.
+  const before = log.traffic.length;
+  await page.click('#best-day-1');
+  assert.equal(log.traffic.length, before);
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
 await check('back seat: a reminder on arriving by car, none on a motorbike or with it turned off', async () => {
   const short = buildTrip(P.a, [
     { to: [101.7012, 3.15], type: 1, street: 'Jalan Satu', kph: 40 },

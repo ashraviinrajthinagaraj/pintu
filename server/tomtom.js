@@ -102,8 +102,9 @@ function slowStretches(route) {
 // TomTom follows Pintu's own route point by point, with today's traffic. It can
 // also look for a quicker way to the same place, which must stay on Pintu's
 // route for the first stretch so there's time to take it; or work out when to
-// leave to arrive at a given time, from how traffic usually is then.
-export async function askTraffic(points, key, { better = false, arriveAt = null } = {}, fetchImpl = fetch) {
+// leave to arrive at a given time, or how long it takes leaving at one, from how
+// traffic usually is then.
+export async function askTraffic(points, key, { better = false, arriveAt = null, departAt = null } = {}, fetchImpl = fetch) {
   const query = new URLSearchParams({
     key,
     traffic: 'true',
@@ -113,6 +114,7 @@ export async function askTraffic(points, key, { better = false, arriveAt = null 
     travelMode: 'car',
   });
   if (arriveAt) query.set('arriveAt', arriveAt);
+  else if (departAt) query.set('departAt', departAt);
   else if (better && points.length > 2) {
     query.set('maxAlternatives', '1');
     query.set('alternativeType', 'betterRoute');
@@ -134,12 +136,12 @@ export async function askTraffic(points, key, { better = false, arriveAt = null 
     length: num(sum.lengthInMeters),
     jams,
   };
-  if (arriveAt) {
+  if (arriveAt || departAt) {
     body.leave = sum.departureTime || null;
     body.arrive = sum.arrivalTime || null;
   }
   const alt = json.routes?.[1];
-  if (alt && !arriveAt) {
+  if (alt && !arriveAt && !departAt) {
     const altSum = alt.summary || {};
     const path = (alt.legs || []).flatMap((leg) => leg.points || []).map(pair).filter(Boolean);
     if (path.length >= 2 && Number.isFinite(altSum.travelTimeInSeconds)) {
@@ -612,9 +614,12 @@ export async function tomtomRoute(request, url, origin, env, ctx, reply) {
   if (!points) return reply({ error: 'not a route' }, origin, 400);
   if (url.pathname === '/limits') return done(await askLimits(points, key));
 
-  let arriveAt = null;
-  if (typeof sent.arriveAt === 'string' && /^\d{4}-\d\d-\d\dT\d\d:\d\d(:\d\d)?([+-]\d\d:\d\d|Z)$/.test(sent.arriveAt)) arriveAt = sent.arriveAt;
-  return done(await askTraffic(points, key, { better: !!sent.better, arriveAt }));
+  const time = (v) => (typeof v === 'string' && /^\d{4}-\d\d-\d\dT\d\d:\d\d(:\d\d)?([+-]\d\d:\d\d|Z)$/.test(v) ? v : null);
+  const arriveAt = time(sent.arriveAt);
+  // Leaving later: only a time still to come is any use (TomTom refuses one gone).
+  let departAt = arriveAt ? null : time(sent.departAt);
+  if (departAt && !(Date.parse(departAt) > Date.now() + 60000)) departAt = null;
+  return done(await askTraffic(points, key, { better: !!sent.better, arriveAt, departAt }));
 }
 
 // Opening /traffic?check=1 in a browser says whether traffic works, and nothing more.

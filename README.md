@@ -495,6 +495,18 @@ Choosing one ends the drive there, and the walk to the door picks up from it.
 Pick an arrival time in the plan and Pintu works out when to leave (`js/leaveby.js`), from the
 route's time without live traffic.
 
+## The best time to leave
+
+On a drive of half an hour or more, the plan has **Bila patut bertolak?**. Opened, it charts how
+long the drive takes leaving at each hour (`js/leave-times.js`): today, each of the next eight
+hours; tomorrow and the day after, every two hours from 6 in the morning to 8 at night. The
+times are TomTom's, from how traffic usually is on every road at that hour and day (its
+`departAt`, asked through the server's `/traffic`), so a Friday-evening jam out of KL shows.
+The quickest is green, and a line says when you'd arrive leaving then and how much quicker it
+is than the busiest hour; tapping any other bar says the same for that one. Each bar is one
+TomTom request, so nothing is asked until the row is opened, eight at most per day looked at,
+and each day's answers are kept while the plan is open.
+
 ## Junction views
 
 Before a highway exit, ramp or fork (manoeuvre types 17 to 24), a picture shows the branch to take,

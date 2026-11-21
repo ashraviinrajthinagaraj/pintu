@@ -97,13 +97,14 @@ export class TrafficError extends Error {
 // The arrival time as TomTom takes it: to the second, in UTC.
 export const isoTime = (date) => `${date.toISOString().slice(0, 19)}Z`;
 
-export async function fetchTraffic(route, s, { better = false, arriveAt = null, signal, fetchImpl = fetch, server = CONFIG.server } = {}) {
+export async function fetchTraffic(route, s, { better = false, arriveAt = null, departAt = null, signal, fetchImpl = fetch, server = CONFIG.server } = {}) {
   if (!server) throw new TrafficError('no server', 0);
   if (overCap()) throw new TrafficError('daily limit', 0);
   countUse();
   const ask = { points: tracePoints(route, s) };
   if (better) ask.better = true;
   if (arriveAt) ask.arriveAt = isoTime(arriveAt);
+  else if (departAt) ask.departAt = isoTime(departAt);
   const res = await fetchImpl(`${server}/traffic`, {
     method: 'POST',
     // Plain text, so the page needn't ask the server's permission first.
