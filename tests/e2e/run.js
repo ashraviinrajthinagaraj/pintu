@@ -1069,6 +1069,53 @@ await check('hiking trails: a map button, kept on, and walks may then take mount
   await ctx.close();
 });
 
+await check('saving an area: chosen in a frame on the map, too big said, every piece kept and listed, then deleted', async () => {
+  const { ctx, page, log } = await newApp(browser, { ...quiet, scale: 2, tiles: [] });
+  await page.evaluate(() => { window.__map.sources.openmaptiles.tiles = ['https://tiles.openfreemap.org/planet/20251112_001001_pt/{z}/{x}/{y}.pbf']; });
+  await page.click('#btn-settings');
+  await page.waitForSelector('#settings:not([hidden])');
+  assert.equal(await text(page, '#areas-title'), 'Simpan peta kawasan');
+  assert.equal(await vis(page, '#areas-list'), false, 'nothing saved yet');
+  await page.locator('#area-new').scrollIntoViewIfNeeded();
+  await page.click('#area-new');
+  await page.waitForSelector('#area-frame', { state: 'visible' });
+  assert.equal(await vis(page, '#idle'), false);
+  assert.equal(await text(page, '#area-hint'), 'Alihkan dan zum peta supaya kawasan berada dalam bingkai');
+  // The whole country in the frame: too much.
+  await page.evaluate(() => window.__map.jumpTo({ center: [101.7, 3.15], zoom: 6 }));
+  await page.waitForFunction(() => document.getElementById('area-size').textContent === 'Terlalu besar: zum masuk sedikit');
+  assert.equal(await page.isDisabled('#area-save'), true);
+  // A town: fine.
+  await page.evaluate(() => window.__map.jumpTo({ center: [101.7, 3.15], zoom: 13 }));
+  await page.waitForFunction(() => /^Lebih kurang \d+ MB$/.test(document.getElementById('area-size').textContent));
+  assert.equal(await page.isDisabled('#area-save'), false);
+  await page.screenshot({ path: `${shots}/100-area.png` });
+  await page.click('#area-save');
+  // Back in settings, saving, then saved.
+  await page.waitForSelector('#settings:not([hidden])');
+  await page.waitForFunction(() => /disimpan/.test(document.getElementById('toast')?.textContent || ''), null, { timeout: 20000 });
+  const kept = await page.evaluate(async () => (await (await caches.open('pintu-areas-1')).keys()).map((r) => r.url));
+  assert.ok(kept.length > 10, String(kept.length));
+  assert.ok(kept.every((u) => /^https:\/\/tiles\.openfreemap\.org\/area\/\d+\/\d+\/\d+\.pbf$/.test(u)), 'kept without the date');
+  assert.equal(log.tiles.filter((u) => u.includes('/planet/20251112_001001_pt/')).length, kept.length);
+  const items = await page.$$eval('#areas-list li', (els) => els.map((e) => e.querySelector('.area-main').innerText.replace(/\s+/g, ' ')));
+  assert.equal(items.length, 1);
+  assert.match(items[0], /\d+ MB · \d+ \S+$/);
+  const stored = await page.evaluate(() => JSON.parse(localStorage.getItem('pintu.areas')));
+  assert.equal(stored.length, 1);
+  assert.equal(stored[0].tiles, kept.length);
+  assert.ok(stored[0].box[0] < 101.7 && stored[0].box[2] > 101.7);
+  await page.locator('#areas-list').scrollIntoViewIfNeeded();
+  await page.screenshot({ path: `${shots}/100b-areas.png` });
+  // Deleted: gone from the list and from the phone.
+  await page.click('#areas-list li button >> nth=1');
+  await page.waitForFunction(() => document.querySelectorAll('#areas-list li').length === 0);
+  await page.waitForFunction(async () => (await (await caches.open('pintu-areas-1')).keys()).length === 0);
+  await page.waitForFunction(() => /dipadam$/.test(document.getElementById('toast')?.textContent || ''));
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
 await check('back seat: a reminder on arriving by car, none on a motorbike or with it turned off', async () => {
   const short = buildTrip(P.a, [
     { to: [101.7012, 3.15], type: 1, street: 'Jalan Satu', kph: 40 },

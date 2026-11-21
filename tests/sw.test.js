@@ -28,3 +28,59 @@ test('a notification only ever opens Pintu itself', () => {
   assert.match(sw, /const go = e\.notification\.data\?\.url === '\.\/\?go=car' \? '\.\/\?go=car' : '\.\/\?go=work';/);
   assert.match(sw, /new URL\(go, self\.registration\.scope\)/);
 });
+
+// The service worker itself, run with a pretend browser around it.
+import vm from 'node:vm';
+import { AREAS, areaKey } from '../js/areas.js';
+import { fakeCaches } from './helpers/fake-caches.js';
+
+function runWorker({ online }) {
+  const listeners = {};
+  const caches = fakeCaches();
+  const fetched = [];
+  const self = {
+    addEventListener: (type, fn) => { listeners[type] = fn; },
+    location: { origin: 'https://ashraviinrajthinagaraj.github.io' },
+    clients: { claim: async () => {} },
+    skipWaiting: () => {},
+    registration: {},
+  };
+  const context = vm.createContext({
+    self, caches, Response, Request, URL, console, setTimeout, clearTimeout,
+    location: self.location,
+    fetch: async (r) => {
+      fetched.push(typeof r === 'string' ? r : r.url);
+      if (!online) throw new TypeError('Failed to fetch');
+      return new Response(new Uint8Array([1, 2, 3]), { status: 200 });
+    },
+  });
+  context.addEventListener = self.addEventListener;
+  vm.runInContext(sw, context);
+  const ask = async (url) => {
+    let answer;
+    listeners.fetch({ request: new Request(url), respondWith: (p) => { answer = p; } });
+    return answer;
+  };
+  return { caches, ask, fetched };
+}
+
+test('a saved area is used with no signal, even after OpenFreeMap moves its data date on', async () => {
+  assert.equal(sw.match(/const AREAS = '([^']+)'/)[1], AREAS, 'the same store as js/areas.js');
+  const { caches, ask, fetched } = runWorker({ online: false });
+  const saved = new Response(new Uint8Array([9, 9]), { headers: { 'content-type': 'application/x-protobuf' } });
+  await (await caches.open(AREAS)).put(areaKey({ z: 14, x: 13030, y: 7940 }), saved);
+  const res = await ask('https://tiles.openfreemap.org/planet/20260301_000000_pt/14/13030/7940.pbf');
+  assert.deepEqual([...new Uint8Array(await res.arrayBuffer())], [9, 9]);
+  assert.deepEqual(fetched, [], 'not even tried on the network');
+  // A piece not saved, with no signal: the failure comes through as before.
+  await assert.rejects(ask('https://tiles.openfreemap.org/planet/20260301_000000_pt/14/1/1.pbf'), /Failed to fetch/);
+});
+
+test('a piece of map not saved anywhere is fetched and kept as before', async () => {
+  const { caches, ask, fetched } = runWorker({ online: true });
+  const url = 'https://tiles.openfreemap.org/planet/20260301_000000_pt/14/2/2.pbf';
+  const res = await ask(url);
+  assert.equal(res.status, 200);
+  assert.deepEqual(fetched, [url]);
+  assert.ok(await (await caches.open('pintu-tiles-1')).match(url));
+});

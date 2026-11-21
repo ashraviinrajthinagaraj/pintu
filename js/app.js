@@ -67,6 +67,7 @@ import { loadStates, shapesOf, stretchIn } from './states.js';
 import { arrowFor, turnArrow } from './turn-arrow.js';
 import { fuelFactor, thriftiest } from './eco.js';
 import { barHeights, departures, leaveTimes, MIN_TRIP_S, quickest } from './leave-times.js';
+import { cleanAreas, estimate as areaEstimate, removeArea, saveArea } from './areas.js';
 import { JourneyError, journeyCoords, journeyFeatures, mergeTrips, planTrips, prepareTrips, summaryLegs } from './journeys.js';
 import { LiveTransit, MIN_ZOOM as TRANSIT_MIN_ZOOM, lineFeatures, loadTransit, routeOf, stationFeatures, vehicleFeatures } from './transit.js';
 
@@ -422,6 +423,12 @@ function applyStaticText() {
   $('set-offline-title').textContent = t('setOffline');
   $('offline-text').textContent = t('offlineText');
   $('offline-on-label').textContent = t('offlineOn');
+  $('areas-title').textContent = t('areasTitle');
+  $('areas-text').textContent = t('areasText');
+  $('area-new').textContent = t('areaNew');
+  label($('area-back'), t('back'), UI.back);
+  $('area-hint').textContent = t('areaHint');
+  $('area-save').textContent = t('areaSave');
   label($('btn-traffic'), t('trafficMapBtn'), UI.trafficLight);
   $('faster-yes').textContent = t('fasterYes');
   $('faster-no').textContent = t('fasterNo');
@@ -644,6 +651,7 @@ function renderSegments() {
   const kept = load('mapSaved', null);
   $('offline-last').hidden = !kept;
   if (kept) $('offline-last').textContent = t('offlineLast', { n: kept.tiles, mb: Math.max(1, Math.round(kept.bytes / 1e6)) });
+  renderAreas();
   $('traffic-map-on').checked = S.settings.trafficMap;
   $('traffic-map-on').disabled = !S.settings.traffic;
   $('weather-on').checked = S.settings.weather;
@@ -835,17 +843,18 @@ function onTransitTap({ feed, id }) {
 
 function render() {
   const { view, overlay } = S;
-  $('idle').hidden = view !== 'idle' || IDLE_SHEETS.has(overlay);
+  $('idle').hidden = view !== 'idle' || IDLE_SHEETS.has(overlay) || overlay === 'area-pick';
   $('explore').hidden = overlay !== 'explore';
   $('placecard').hidden = overlay !== 'placecard';
   $('car').hidden = overlay !== 'car';
   mapView?.setCarPin(view === 'idle' ? savedCar() : null);
-  $('hud').hidden = view !== 'idle';
+  $('hud').hidden = view !== 'idle' || overlay === 'area-pick';
   $('scrim').hidden = !(view === 'idle' || view === 'nav');
   $('search').hidden = !((view === 'search' && overlay !== 'pickmap') || overlay === 'stopsearch' || overlay === 'endsearch');
   // The stops panel takes the same space, so there's no need to draw both.
   $('preview').hidden = view !== 'preview' || overlay === 'pickmap' || overlay === 'stops' || overlay === 'camview';
   $('map-pick').hidden = overlay !== 'pickmap';
+  $('area-pick').hidden = overlay !== 'area-pick';
   $('steps').hidden = overlay !== 'steps';
   $('weather').hidden = overlay !== 'weather';
   $('camview').hidden = overlay !== 'camview';
@@ -897,6 +906,7 @@ addEventListener('popstate', (e) => {
   if (was === 'endsearch' || was === 'stopsearch') S.searchFor = null;
   if (was === 'hudmode') leaveFullscreen();
   if (was === 'mall') S.mallCtrl?.abort();
+  if (was === 'area-pick') { clearInterval(S.areaTimer); S.areaTimer = null; }
   if (was === 'sos') S.sosCtrl?.abort();
   if (was === 'explore' && S.overlay !== 'explore') closeExplore();
   if (was === 'placecard' && S.overlay !== 'placecard' && S.view === 'idle') mapView?.setDestination(null);
@@ -931,7 +941,7 @@ function bottomElement() {
   if (IDLE_SHEETS.has(S.overlay)) return $(S.overlay);
   if (S.overlay === 'steps') return $('steps');
   if (S.overlay === 'weather') return $('weather');
-  if (S.overlay === 'pickmap' || S.overlay === 'hudmode') return null;
+  if (S.overlay === 'pickmap' || S.overlay === 'hudmode' || S.overlay === 'area-pick') return null;
   if (S.view === 'preview') return $('preview');
   if (S.view === 'nav') return $('nav-bar');
   if (S.view === 'idle') return savedCar() ? $('car-pill') : $('saved-row');
@@ -1552,6 +1562,131 @@ function driveViaStart() {
   mapView?.clearRoutes();
   renderEnds();
   loadRoutes();
+}
+
+/* ---------- Saving an area's map ---------- */
+
+const savedAreas = () => cleanAreas(load('areas', []));
+const mb = (bytes) => Math.max(1, Math.round(bytes / 1e6));
+
+// The part of the map inside the frame, [west, south, east, north].
+function areaInFrame() {
+  const r = $('area-frame').getBoundingClientRect();
+  return mapView?.boxBetween([[r.left, r.top], [r.right, r.bottom]]) || null;
+}
+
+function renderAreaPick() {
+  const box = areaInFrame();
+  const est = box ? areaEstimate(box) : null;
+  S.areaBox = box;
+  $('area-size').textContent = !est ? '' : est.tooBig ? t('areaTooBig') : t('areaSize', { mb: mb(est.bytes) });
+  $('area-save').disabled = !est || est.tooBig;
+}
+
+function openAreaPick() {
+  openOverlay('area-pick');
+  mapView?.level();
+  const at = S.fix;
+  if (at) mapView?.lookDownAt(at.lng, at.lat);
+  clearInterval(S.areaTimer);
+  // Said again as the map moves under the frame.
+  S.areaTimer = setInterval(renderAreaPick, 400);
+  setTimeout(renderAreaPick, 50);
+}
+
+async function useAreaPick() {
+  renderAreaPick();
+  const box = S.areaBox;
+  if (!box || areaEstimate(box).tooBig) return;
+  clearInterval(S.areaTimer);
+  S.areaTimer = null;
+  history.back();
+  const n = savedAreas().length + 1;
+  const area = { id: String(Date.now()), name: t('areaNameless', { n }), box, tiles: 0, bytes: 0, at: Date.now() };
+  save('areas', [...savedAreas(), area]);
+  // Named after the place in the middle of it, when that can be found.
+  reversePlace((box[0] + box[2]) / 2, (box[1] + box[3]) / 2).then((place) => {
+    const name = place?.name;
+    if (!name) return;
+    save('areas', savedAreas().map((a) => (a.id === area.id ? { ...a, name } : a)));
+    renderAreas();
+  }).catch(() => {});
+  downloadArea(area.id);
+}
+
+async function downloadArea(id) {
+  const area = savedAreas().find((a) => a.id === id);
+  const template = mapView?.tileUrl();
+  if (!area || !template || S.areaJob) return;
+  // Asked once: the phone may then keep these even when it's short of room.
+  navigator.storage?.persist?.().catch(() => {});
+  const ctrl = new AbortController();
+  S.areaJob = { id, done: 0, total: 0, ctrl };
+  toast(t('areaSaving'));
+  renderAreas();
+  try {
+    const got = await saveArea(area.box, template, {
+      signal: ctrl.signal,
+      onProgress: ({ done, total }) => {
+        S.areaJob = { ...S.areaJob, done, total };
+        if (S.overlay === 'settings') renderAreas();
+      },
+    });
+    const partial = got.stopped || got.failed > 0;
+    save('areas', savedAreas().map((a) => (a.id === id ? { ...a, tiles: got.saved, bytes: got.bytes, at: Date.now(), partial } : a)));
+    const name = savedAreas().find((a) => a.id === id)?.name || '';
+    toast(t(partial ? 'areaPartial' : 'areaSaved', { name, mb: mb(got.bytes) }), 6000);
+  } catch {
+    toast(t('areaFailed'));
+  } finally {
+    S.areaJob = null;
+    renderAreas();
+  }
+}
+
+async function forgetArea(id) {
+  const all = savedAreas();
+  const area = all.find((a) => a.id === id);
+  if (!area) return;
+  if (S.areaJob?.id === id) S.areaJob.ctrl.abort();
+  const rest = all.filter((a) => a.id !== id);
+  save('areas', rest);
+  renderAreas();
+  try { await removeArea(area, rest); } catch { /* the store tidies itself in time */ }
+  toast(t('areaRemoved', { name: area.name }));
+}
+
+function renderAreas() {
+  const list = $('areas-list');
+  const areas = savedAreas();
+  list.hidden = !areas.length;
+  $('area-new').disabled = !!S.areaJob;
+  list.replaceChildren(...areas.map((a) => {
+    const li = document.createElement('li');
+    const main = document.createElement('div');
+    main.className = 'area-main';
+    const name = document.createElement('strong');
+    name.textContent = a.name;
+    const detail = document.createElement('span');
+    const job = S.areaJob?.id === a.id ? S.areaJob : null;
+    detail.textContent = job
+      ? t('areaProgress', { pct: job.total ? Math.floor((job.done / job.total) * 100) : 0 })
+      : `${t(a.partial ? 'areaPartialShort' : 'areaKept', { mb: mb(a.bytes) })} · ${new Intl.DateTimeFormat(localeOf(getLang()), { day: 'numeric', month: 'short' }).format(new Date(a.at))}`;
+    main.append(name, detail);
+    const again = document.createElement('button');
+    again.type = 'button';
+    again.className = 'icon-btn';
+    again.disabled = !!S.areaJob;
+    label(again, t('areaRefresh', { name: a.name }), UI.refresh);
+    again.addEventListener('click', () => downloadArea(a.id));
+    const del = document.createElement('button');
+    del.type = 'button';
+    del.className = 'icon-btn';
+    label(del, t('areaRemove', { name: a.name }), UI.trash);
+    del.addEventListener('click', () => forgetArea(a.id));
+    li.append(main, again, del);
+    return li;
+  }));
 }
 
 function openMapPick() {
@@ -6583,6 +6718,9 @@ function wire() {
   });
   $('quick-map').addEventListener('click', openMapPick);
   $('pick-back').addEventListener('click', () => history.back());
+  $('area-new').addEventListener('click', openAreaPick);
+  $('area-back').addEventListener('click', () => history.back());
+  $('area-save').addEventListener('click', useAreaPick);
   $('pick-use').addEventListener('click', useMapPick);
   $('sim-play').addEventListener('click', toggleSimPause);
   $('sim-next').addEventListener('click', simNextTurn);

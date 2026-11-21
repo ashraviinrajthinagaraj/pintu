@@ -846,6 +846,18 @@ export class MapView {
 
   zoom() { return this.map?.getZoom?.() ?? 0; }
 
+  // The map between two points on screen (page coordinates), [west, south, east, north].
+  boxBetween([[x0, y0], [x1, y1]]) {
+    const m = this.map;
+    if (!m?.unproject) return null;
+    const r = m.getContainer?.().getBoundingClientRect?.() || { left: 0, top: 0 };
+    try {
+      const corners = [[x0, y0], [x1, y0], [x0, y1], [x1, y1]].map(([x, y]) => m.unproject([x - r.left, y - r.top]));
+      const lngs = corners.map((c) => c.lng), lats = corners.map((c) => c.lat);
+      return [Math.min(...lngs), Math.min(...lats), Math.max(...lngs), Math.max(...lats)];
+    } catch { return null; }
+  }
+
   // Traffic goes under the route, so the way you're going is always on top.
   _addTrafficLayers(beforeId) {
     const m = this.map;

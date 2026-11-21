@@ -329,6 +329,16 @@
   </div>
 </section>
 
+<!-- Choosing an area of map to keep: whatever is inside the frame -->
+<section id="area-pick" hidden>
+  <div class="area-frame" id="area-frame" aria-hidden="true"></div>
+  <div class="pick-bar">
+    <button id="area-back" class="icon-btn" type="button"></button>
+    <p class="area-say"><strong id="area-hint"></strong><span id="area-size"></span></p>
+    <button id="area-save" class="plate plate-btn plate-small" type="button"></button>
+  </div>
+</section>
+
 <!-- Navigation -->
 <section id="nav" hidden>
   <div id="nav-top" class="nav-top">
@@ -914,6 +924,11 @@
         <span id="offline-on-label"></span>
       </label>
       <p id="offline-last" class="tip" hidden></p>
+      <!-- Whole areas saved for no signal: a kampung, an island, a park -->
+      <h4 id="areas-title" class="sub-title"></h4>
+      <p id="areas-text" class="tip"></p>
+      <ul id="areas-list" class="areas-list"></ul>
+      <button id="area-new" class="outline-btn" type="button"></button>
     </div>
     <div class="setting">
       <h3 id="set-backseat-title"></h3>
