@@ -603,7 +603,8 @@ await check('first trip shows the safety note once, and voice speaks Malay in or
   assert.ok(words[0].startsWith('Terus sejauh'), words[0]);
   assert.ok(words.includes('Belok kanan ke Jalan Tun Razak.'), words.join(' | '));
   assert.ok(words.some((w) => w.startsWith('Dalam') && w.includes('belok kiri ke Jalan Pinang')), words.join(' | '));
-  assert.equal(words.at(-1), 'Anda telah sampai.');
+  // Arrived, and before locking up, the back seat.
+  assert.equal(words.at(-1), 'Anda telah sampai. Jangan lupa semak tempat duduk belakang.');
   assert.equal(new Set(words).size, words.length, 'nothing repeated');
   const first = (await said(page))[0];
   assert.equal(first.voice, 'Malay');
@@ -611,6 +612,7 @@ await check('first trip shows the safety note once, and voice speaks Malay in or
 
   assert.equal(await text(page, '#arrival-title'), 'Dah sampai');
   assert.equal(await text(page, '#arrival-place'), 'Suria KLCC');
+  assert.equal(await text(page, '#arrival-backseat'), 'Semak tempat duduk belakang sebelum mengunci kereta.');
   // How it was driven: steady, no limits known on these streets.
   assert.equal(await text(page, '#arrival-report-title'), 'Markah pemanduan: 100/100');
   assert.equal(await text(page, '#arrival-report-text'), 'Tiada brek atau pecutan mengejut · Had laju tak diketahui · Paling laju 40 km/j');
@@ -913,6 +915,48 @@ await check('dragging the map stops following; recentre brings it back', async (
   await ctx.close();
 });
 
+await check('back seat: a reminder on arriving by car, none on a motorbike or with it turned off', async () => {
+  const short = buildTrip(P.a, [
+    { to: [101.7012, 3.15], type: 1, street: 'Jalan Satu', kph: 40 },
+    { to: [101.7012, 3.1512], type: 15, street: 'Jalan Dua', kph: 40 },
+  ]);
+  const arrive = async (storage, mode) => {
+    const { ctx, page, log } = await newApp(browser, { routeResponse: () => ({ trip: short }), storage: { 'pintu.safetySeen': 'true', ...storage } });
+    await toPreview(page);
+    if (mode) { await page.click(`#mode-${mode}`); await page.waitForSelector('.route-opt'); }
+    await page.click('#start');
+    await page.waitForSelector('#nav-bar');
+    await driveTo(page, short);
+    await page.waitForSelector('#arrival:not([hidden])');
+    await page.waitForTimeout(150);
+    const words = (await said(page)).map((x) => x.text);
+    const card = await vis(page, '#arrival-backseat');
+    const shown = card ? await text(page, '#arrival-backseat') : null;
+    assert.deepEqual(log.errors, []);
+    return { ctx, page, last: words.at(-1), shown };
+  };
+  let r = await arrive({});
+  assert.equal(r.last, 'Anda telah sampai. Jangan lupa semak tempat duduk belakang.');
+  assert.equal(r.shown, 'Semak tempat duduk belakang sebelum mengunci kereta.');
+  assert.equal(await r.page.$$eval('#arrival-backseat svg', (e) => e.length), 1);
+  // On in settings, and can be turned off there.
+  await r.page.click('#arrival-done');
+  await r.page.click('#btn-settings');
+  assert.equal(await r.page.isChecked('#backseat-on'), true);
+  assert.equal(await text(r.page, '#set-backseat-title'), 'Tempat duduk belakang');
+  await r.ctx.close();
+
+  r = await arrive({}, 'moto');
+  assert.equal(r.last, 'Anda telah sampai.', 'no back seat on a motorbike');
+  assert.equal(r.shown, null);
+  await r.ctx.close();
+
+  r = await arrive({ 'pintu.settings': { backSeat: false } });
+  assert.equal(r.last, 'Anda telah sampai.');
+  assert.equal(r.shown, null);
+  await r.ctx.close();
+});
+
 await check('try without driving plays the whole trip and never saves it', async () => {
   const short = buildTrip(P.a, [
     { to: [101.7012, 3.15], type: 1, street: 'Jalan Satu', kph: 40 },
@@ -927,6 +971,7 @@ await check('try without driving plays the whole trip and never saves it', async
   await page.waitForSelector('#arrival:not([hidden])', { timeout: 30000 });
   const words = (await said(page)).map((s) => s.text);
   assert.equal(words.at(-1), 'Anda telah sampai.');
+  assert.equal(await vis(page, '#arrival-backseat'), false, 'nobody in a pretend car');
   await page.click('#arrival-done');
   // You're put back where you really are.
   await page.waitForFunction(([lng, lat]) => {
