@@ -1773,7 +1773,8 @@ await check('my car: enter it, see fuel use and whether the tank is enough', asy
   assert.equal(stored.consumption, 5);
   assert.equal(stored.range, 600);
   assert.equal(stored.level, 50);
-  assert.match(await text(page, '#plan-fuel-title'), /Guna lebih kurang 0\.2 L, RM0\.31/);
+  // A steady 40 through town, no lights known: a little under the car's own figure for 3 km.
+  assert.match(await text(page, '#plan-fuel-title'), /Guna lebih kurang 0\.1 L, RM0\.28/);
   assert.match(await text(page, '#plan-fuel-detail'), /Cukup\. Baki lebih kurang 297 km/);
   await page.locator('#plan-level').evaluate((e) => { e.value = 5; e.dispatchEvent(new Event('input')); });
   assert.match(await text(page, '#plan-fuel-detail'), /Elok isi minyak dahulu|isi minyak/);
