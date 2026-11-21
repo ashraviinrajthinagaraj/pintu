@@ -805,6 +805,25 @@ once; pieces already kept cost nothing. It waits a few seconds so the first dire
 gives up quietly after a run of failures, skips simulated drives and Data Saver, and can be turned
 off in Settings. The offline store keeps up to 4,000 pieces.
 
+### A whole area
+
+For somewhere with no signal that isn't on a planned route (a kampung, an island, a national
+park), **Simpan peta kawasan** in Settings saves the map of a whole area (`js/areas.js`). The map
+is framed with a dashed box: move and zoom until what's wanted is inside, and it says roughly
+how big that is ("Lebih kurang 12 MB"), or that it's too big (over 2,500 pieces, about a state).
+**Simpan** then fetches every piece of the base map inside, from zoom 8 to 14 (closer than that,
+the map draws from the zoom-14 pieces), four at a time, while Pintu carries on as normal; the
+list in Settings shows how far it has got, then each saved area with its size and date, a button
+to fetch it again and one to delete it (pieces another saved area still needs are kept). It's
+named after the place in the middle, as found by Photon.
+
+Saved areas go into a store of their own (`pintu-areas-1`), not trimmed like the 4,000-piece
+route store, and the phone is asked to keep them even when short of room. OpenFreeMap puts the
+date of its data in each piece's address and moves it on every week or so, so pieces are kept
+under an address without the date, and the service worker (`sw.js`) looks there before going
+to the network: a saved area still works months later, though it doesn't change until fetched
+again. Only the map itself is saved; search, routes and traffic still need signal.
+
 ## Losing the route in the city
 
 Among tall buildings and where roads run over and under each other, GPS often puts you beside the
