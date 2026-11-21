@@ -21,7 +21,7 @@ let nextRouteId = 1;
 
 const COSTING = { car: 'auto', motorcycle: 'motorcycle', bicycle: 'bicycle', walk: 'pedestrian' };
 
-function buildBody({ from, to, stops = [], through = [], mode, avoidTolls, heading, alternates, id }) {
+function buildBody({ from, to, stops = [], through = [], mode, avoidTolls, heading, alternates, id, hiking = false }) {
   const start = { lat: from.lat, lon: from.lng, type: 'break' };
   if (heading != null) { start.heading = Math.round(heading); start.heading_tolerance = 45; }
   // Points to pass on the way without stopping, facing the way the road goes,
@@ -43,6 +43,9 @@ function buildBody({ from, to, stops = [], through = [], mode, avoidTolls, headi
   body.elevation_interval = 100;
   // A town bike, kept to quieter roads and paths where it can be, and spared the worst hills.
   if (mode === 'bicycle') body.costing_options = { bicycle: { bicycle_type: 'Hybrid', use_roads: 0.25, use_hills: 0.3 } };
+  // With trails on the map, a walk may take a mountain path (the routing server
+  // keeps to easy ones otherwise): up to "demanding mountain hiking".
+  if (mode === 'walk' && hiking) body.costing_options = { pedestrian: { max_hiking_difficulty: 3 } };
   // Valhalla can't offer alternatives once a route has stops.
   if (alternates && !stops.length && !through.length) body.alternates = alternates;
   if (mode === 'car' && avoidTolls) body.costing_options = { auto: { use_tolls: 0 } };

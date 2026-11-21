@@ -338,6 +338,19 @@ difference: how much longer it takes, how much further it is, and what it saves 
 whose fare is known. With "Avoid tolls" on, it shows the other way round. One tap switches.
 The other way is also drawn on the map, dashed, with its own label.
 
+## Hiking trails
+
+The mountain button on the main map (under the bus one) shows trails: footpaths and tracks,
+which is what most trails up Malaysia's hills are on the map, drawn dashed in brown over the
+base map's faint grey (tracks a little darker), and every peak with a small brown triangle,
+its name and height ("Bukit Broga 400 m"). It's all in the map tiles already on the phone, so
+nothing more is fetched. With trails on, a walk may also take mountain paths: the routing
+server keeps walks to easy paths unless told otherwise, and Pintu then allows up to
+"demanding mountain hiking" (`max_hiking_difficulty` 3), so directions to a peak go up the trail
+rather than stopping at the road. The plan says how much climbing there is. It stays on or off
+as left. Trails are only as good as OpenStreetMap's mapping of them, so take a proper map, water
+and someone who knows the way on anything serious.
+
 ## By bicycle
 
 **Basikal** sits between Motor and Jalan; the five ways of travelling are now pictures with

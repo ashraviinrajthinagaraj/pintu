@@ -1041,6 +1041,34 @@ await check('bicycle: a fifth way to travel, routed for a bike, with the hills s
   await ctx.close();
 });
 
+await check('hiking trails: a map button, kept on, and walks may then take mountain paths', async () => {
+  const { ctx, page, log } = await newApp(browser, quiet);
+  assert.equal(await page.getAttribute('#btn-trails', 'aria-label'), 'Denai mendaki');
+  assert.equal(await page.getAttribute('#btn-trails', 'aria-pressed'), 'false');
+  await page.click('#btn-trails');
+  assert.equal(await page.getAttribute('#btn-trails', 'aria-pressed'), 'true');
+  assert.equal(await text(page, '#toast'), 'Denai dan puncak bukit ditunjukkan. Arah jalan kaki kini boleh ikut denai mendaki.');
+  assert.equal(await page.evaluate(() => window.__map.layout['pintu-trails'] ?? window.__map.getLayer('pintu-trails')?.layout?.visibility), 'visible');
+  assert.equal(await page.evaluate(() => JSON.parse(localStorage.getItem('pintu.settings')).trails), true);
+  await toPreview(page);
+  await page.click('#mode-walk');
+  await page.waitForFunction(() => document.querySelector('.route-opt'));
+  assert.deepEqual(log.fossgis.at(-1).costing_options, { pedestrian: { max_hiking_difficulty: 3 } });
+  // Off: walks keep to easy paths again.
+  await page.click('#preview-back');
+  await page.waitForSelector('#idle:not([hidden])');
+  await page.click('#btn-trails');
+  assert.equal(await text(page, '#toast'), 'Denai disembunyikan');
+  const before = log.fossgis.length;
+  await toPreview(page);
+  await page.waitForFunction(() => document.querySelector('.route-opt'));
+  assert.ok(log.fossgis.length > before);
+  assert.equal(log.fossgis.at(-1).costing, 'pedestrian', 'still walking');
+  assert.equal(log.fossgis.at(-1).costing_options, undefined);
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
 await check('back seat: a reminder on arriving by car, none on a motorbike or with it turned off', async () => {
   const short = buildTrip(P.a, [
     { to: [101.7012, 3.15], type: 1, street: 'Jalan Satu', kph: 40 },

@@ -221,6 +221,25 @@ export function drawTransitGlyph(kind, ratio = 2) {
   return { width: size, height: size, data: ctx.getImageData(0, 0, size, size).data, pixelRatio: ratio };
 }
 export const TRANSIT_VEHICLE_LAYERS = ['pintu-transit-veh', 'pintu-transit-veh-icon', 'pintu-transit-veh-num'];
+
+// A small peak, for the hills with their heights on the trails map.
+export function drawPeak(ratio = 2, night = false) {
+  const w = 14 * ratio, h = 12 * ratio;
+  const canvas = document.createElement('canvas');
+  canvas.width = w;
+  canvas.height = h;
+  const ctx = canvas.getContext('2d');
+  if (!ctx) return null;
+  ctx.scale(ratio, ratio);
+  ctx.beginPath();
+  ctx.moveTo(7, 1.2); ctx.lineTo(13, 11); ctx.lineTo(1, 11); ctx.closePath();
+  ctx.fillStyle = night ? '#F0A35A' : '#9A5B2E';
+  ctx.strokeStyle = night ? '#141A1D' : '#FFFFFF';
+  ctx.lineWidth = 1.4;
+  ctx.fill();
+  ctx.stroke();
+  return { width: w, height: h, data: ctx.getImageData(0, 0, w, h).data, pixelRatio: ratio };
+}
 const TRANSIT_ATTRIBUTION = 'Bas &amp; tren: data.gov.my (CC BY 4.0)';
 
 const reducedMotion = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -287,6 +306,7 @@ export class MapView {
     this.onPuckTap = onPuckTap;
     this.onTransitTap = onTransitTap;
     this.transitOn = false;
+    this.trailsOn = false;
     this.carPin = null;
     this.carKey = '';
     this.map = null;
@@ -455,6 +475,7 @@ export class MapView {
     // On the ground, under the buildings, so a road behind one stays hidden.
     this._addJunctionRoads(m.getLayer('pintu-3d') ? 'pintu-3d' : beforeId, c);
 
+    this._addTrails(beforeId);
     this._addTransitLines(beforeId);
     this._addJourney(beforeId);
 
@@ -715,6 +736,68 @@ export class MapView {
           'circle-pitch-alignment': 'map',
         },
       }, beforeId);
+    }
+  }
+
+  // Footpaths and tracks, which is what most trails up Malaysia's hills are on
+  // the map, drawn brown and dashed over the base map's faint grey; and every
+  // peak with its height. From the base map's own tiles, so nothing more is fetched.
+  _addTrails(beforeId) {
+    const m = this.map;
+    if (!m.getSource('openmaptiles')) return;
+    const visibility = this.trailsOn ? 'visible' : 'none';
+    const night = this.theme === 'night';
+    const trail = ['match', ['get', 'class'], ['path', 'track'], true, false];
+    if (!m.getLayer('pintu-trails-edge')) {
+      m.addLayer({
+        id: 'pintu-trails-edge', type: 'line', source: 'openmaptiles', 'source-layer': 'transportation', minzoom: 11, filter: trail,
+        layout: { 'line-join': 'round', 'line-cap': 'round', visibility },
+        paint: { 'line-color': night ? '#141A1D' : '#FFFFFF', 'line-opacity': 0.7, 'line-width': ['interpolate', ['linear'], ['zoom'], 11, 2.5, 16, 6] },
+      }, beforeId);
+    }
+    if (!m.getLayer('pintu-trails')) {
+      m.addLayer({
+        id: 'pintu-trails', type: 'line', source: 'openmaptiles', 'source-layer': 'transportation', minzoom: 11, filter: trail,
+        layout: { 'line-join': 'round', visibility },
+        paint: {
+          'line-color': ['match', ['get', 'class'], 'track', night ? '#D9A066' : '#9A5B2E', night ? '#F0A35A' : '#C0501F'],
+          'line-width': ['interpolate', ['linear'], ['zoom'], 11, 1.2, 16, 3],
+          'line-dasharray': [2.2, 1.2],
+        },
+      }, beforeId);
+    }
+    if (!m.hasImage?.('pintu-peak')) {
+      try {
+        const img = drawPeak(Math.min(3, Math.max(1, Math.round(window.devicePixelRatio || 2))), night);
+        if (img) m.addImage?.('pintu-peak', { width: img.width, height: img.height, data: img.data }, { pixelRatio: img.pixelRatio });
+      } catch { /* the names alone still show them */ }
+    }
+    if (!m.getLayer('pintu-peaks') && m.getStyle().glyphs) {
+      m.addLayer({
+        id: 'pintu-peaks', type: 'symbol', source: 'openmaptiles', 'source-layer': 'mountain_peak', minzoom: 9,
+        filter: ['has', 'ele'],
+        layout: {
+          visibility,
+          'icon-image': 'pintu-peak',
+          'icon-anchor': 'bottom',
+          'text-field': ['format', ['coalesce', ['get', 'name:latin'], ['get', 'name']], {}, '\n', {}, ['concat', ['to-string', ['round', ['to-number', ['get', 'ele']]]], ' m'], { 'font-scale': 0.85 }],
+          'text-font': ['Noto Sans Bold'],
+          'text-size': 12,
+          'text-anchor': 'top',
+          'text-offset': [0, 0.2],
+          'text-optional': true,
+        },
+        paint: { 'text-color': night ? '#F3E3D0' : '#5A3418', 'text-halo-color': night ? '#141A1D' : '#FFFFFF', 'text-halo-width': 1.5 },
+      }, beforeId);
+    }
+  }
+
+  setTrails(on) {
+    this.trailsOn = !!on;
+    const m = this.map;
+    if (!m) return;
+    for (const id of ['pintu-trails-edge', 'pintu-trails', 'pintu-peaks']) {
+      if (m.getLayer?.(id)) m.setLayoutProperty(id, 'visibility', this.trailsOn ? 'visible' : 'none');
     }
   }
 

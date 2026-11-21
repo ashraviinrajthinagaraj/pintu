@@ -125,7 +125,7 @@ const S = {
   routeError: null,
   mode: load('mode', 'car'),
   avoidTolls: load('avoidTolls', false),
-  settings: { lang: 'ms', theme: 'auto', muted: false, view3d: true, solat: true, simSpeed: 4, voiceLevel: 'full', voiceCharacter: 'standard', speedLimit: true, weather: true, hudMirror: true, hudInk: 'white', speedCameras: true, camerasMap: true, satellite: false, transit: false, backSeat: true, roadWarnings: true, sayLights: false, traffic: true, trafficMap: true, offlineMap: true, keepDrive: true, keepTrips: true, saver: 'auto', name: '', commute: { ...COMMUTE_DEFAULTS }, ...load('settings', {}) },
+  settings: { lang: 'ms', theme: 'auto', muted: false, view3d: true, solat: true, simSpeed: 4, voiceLevel: 'full', voiceCharacter: 'standard', speedLimit: true, weather: true, hudMirror: true, hudInk: 'white', speedCameras: true, camerasMap: true, satellite: false, transit: false, trails: false, backSeat: true, roadWarnings: true, sayLights: false, traffic: true, trafficMap: true, offlineMap: true, keepDrive: true, keepTrips: true, saver: 'auto', name: '', commute: { ...COMMUTE_DEFAULTS }, ...load('settings', {}) },
   vehicles: load('vehicles', {}),
   looks: { ...DEFAULT_LOOKS, ...load('looks', {}) },
   scene: null,
@@ -498,6 +498,7 @@ function applyStaticText() {
   $('look-note').textContent = t('lookNote');
   label($('btn-sat'), t('satBtn'), UI.satellite);
   label($('btn-transit'), t('transitBtn'), UI.bus);
+  label($('btn-trails'), t('trailsBtn'), UI.mountain);
   $('set-theme-title').textContent = t('setTheme');
   $('theme-auto').textContent = t('themeAuto');
   $('theme-day').textContent = t('themeDay');
@@ -527,6 +528,7 @@ function applyStaticText() {
   render3DButtons();
   renderSatButton();
   renderTransitBtn();
+  renderTrailsBtn();
   renderMute();
   renderVoiceStatus();
   renderInstall();
@@ -738,6 +740,24 @@ function toggleTrafficMap() {
 
 // On the main map only: on the way somewhere, they'd be in the way.
 const transitShown = () => !!S.settings.transit && S.view === 'idle';
+
+/* ---------- Hiking trails ---------- */
+
+function renderTrailsBtn() {
+  const b = $('btn-trails');
+  b.classList.toggle('is-on', !!S.settings.trails);
+  b.setAttribute('aria-pressed', String(!!S.settings.trails));
+}
+
+// Paths and tracks drawn as trails, and the peaks with their heights; walks may
+// then go along mountain paths too.
+function toggleTrails() {
+  setSetting('trails', !S.settings.trails);
+  renderTrailsBtn();
+  mapView?.setTrails(S.settings.trails);
+  toast(t(S.settings.trails ? 'trailsOn' : 'trailsOff'), S.settings.trails ? 6000 : undefined);
+  if (S.view === 'preview' && S.mode === 'walk') loadRoutes();
+}
 
 function renderTransitBtn() {
   const b = $('btn-transit');
@@ -1688,7 +1708,7 @@ async function loadRoutes() {
   }
   try {
     const routes = await fetchRoutes({
-      from, to: routeEnd(), stops: S.stops, mode: S.mode, avoidTolls: S.avoidTolls, alternates: 2, signal: ctrl.signal,
+      from, to: routeEnd(), stops: S.stops, mode: S.mode, avoidTolls: S.avoidTolls, alternates: 2, signal: ctrl.signal, hiking: !!S.settings.trails,
     });
     if (ctrl.signal.aborted) return;
     S.routes = routes;
@@ -4623,7 +4643,7 @@ async function considerFaster() {
   try {
     const fix = S.fix;
     const [route] = await fetchRoutes({
-      from: fix, to: routeEnd(), through, mode: S.mode, avoidTolls: S.avoidTolls,
+      from: fix, to: routeEnd(), through, mode: S.mode, avoidTolls: S.avoidTolls, hiking: !!S.settings.trails,
       heading: (fix.speed ?? 0) > 3 ? fix.heading : null,
     });
     if (S.view !== 'nav' || S.traffic !== traffic) return;
@@ -5238,6 +5258,7 @@ async function reroute(fix, { added = false } = {}) {
       to: routeEnd(),
       stops: S.stops,
       mode: S.mode,
+      hiking: !!S.settings.trails,
       avoidTolls: S.avoidTolls,
       heading: moving ? fix.heading : null,
     });
@@ -6669,6 +6690,7 @@ function wire() {
   $('look-map').addEventListener('click', () => setSatellite(false));
   $('look-sat').addEventListener('click', () => setSatellite(true));
   $('btn-transit').addEventListener('click', toggleTransit);
+  $('btn-trails').addEventListener('click', toggleTrails);
   $('btn-sat').addEventListener('click', () => {
     setSatellite(!S.settings.satellite);
     toast(t(S.settings.satellite ? 'satOn' : 'satOff'));
@@ -7731,6 +7753,7 @@ async function startMap() {
     mapView.setCarOn(S.settings.view3d);
     syncTrafficMap();
     syncTransit();
+    mapView.setTrails(!!S.settings.trails);
   } catch {
     $('map-problem-text').textContent = t('mapFailed');
     $('map-problem').hidden = false;

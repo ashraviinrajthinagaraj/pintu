@@ -117,6 +117,13 @@ const STREETS = (() => {
   out.push({ id: id++, line: [[101.7085, 3.1440], [101.7165, 3.1520]], props: { class: 'trunk', brunnel: 'bridge', oneway: 1 } });
   return out;
 })();
+// A trail up a hill at the edge of the demo city, a farm track, and the hill's top.
+const TRAILS = [
+  { id: 990, line: [[101.7210, 3.1455], [101.7228, 3.1470], [101.7236, 3.1492], [101.7251, 3.1510]], props: { class: 'path', subclass: 'path' } },
+  { id: 991, line: [[101.7180, 3.1440], [101.7215, 3.1452]], props: { class: 'track' } },
+];
+const PEAKS = [{ id: 995, lng: 101.7251, lat: 3.1510, props: { name: 'Bukit Demo', ele: 412, class: 'peak' } }];
+
 // A stand-in for photos from above: fields, trees and roofs, the same for the
 // same tile, as a PNG made here (the browser reads it whatever it's called).
 import { deflateSync } from 'node:zlib';
@@ -189,7 +196,11 @@ const tileBytes = ({ z, x, y }) => encodeTile({ z, x, y }, {
     const [tx, ty] = lngLatToTile(p.lng, p.lat, z);
     return Math.floor(tx) === x && Math.floor(ty) === y;
   }),
-  transportation: STREETS,
+  transportation: [...STREETS, ...TRAILS],
+  mountain_peak: PEAKS.filter((p) => {
+    const [tx, ty] = lngLatToTile(p.lng, p.lat, z);
+    return Math.floor(tx) === x && Math.floor(ty) === y;
+  }),
 });
 
 async function open(browser, { styleFor, viewport = { width: 390, height: 844 }, scale = 2, routeResponse, storage, theme = 'day', laneCount = 1, tiles = false, tileLog = [], traffic = null, roadThings = null, satellite = false, transit = null }) {
@@ -756,6 +767,32 @@ await check('a trip by bus and train on the real renderer: valid layers, rides i
     await page.click('#mode-car');
     await page.waitForSelector('.route-opt:not(.journey-opt)');
     assert.equal(await page.evaluate(() => window.__map.queryRenderedFeatures({ layers: ['pintu-journey'] }).length), 0);
+    const bad = (await page.evaluate(() => window.__mapErrors)).filter((e) => !/Failed to fetch|sprite|glyph|404|AJAXError|204|Unexpected end|Could not load/i.test(e));
+    assert.deepEqual(bad, [], theme);
+    assert.deepEqual(errors, [], theme);
+    await ctx.close();
+  }
+});
+
+await check('hiking trails on the real renderer: paths and tracks drawn dashed and brown, the peak with its height, off again', async () => {
+  for (const theme of ['day', 'night']) {
+    const { ctx, page, errors } = await open(browser, { styleFor: realStyle, scale: 2, theme, tiles: true });
+    await page.click('#btn-trails');
+    assert.equal(await page.getAttribute('#btn-trails', 'aria-pressed'), 'true');
+    await page.evaluate(() => window.__map.jumpTo({ center: [101.7225, 3.148], zoom: 15.6 }));
+    for (const id of ['pintu-trails', 'pintu-peaks']) {
+      await page.waitForFunction((i) => window.__map.queryRenderedFeatures({ layers: [i] }).length > 0, id, { timeout: 15000 })
+        .catch(() => assert.fail(`${theme}: ${id} drawn`));
+    }
+    const kinds = await page.evaluate(() => [...new Set(window.__map.queryRenderedFeatures({ layers: ['pintu-trails'] }).map((f) => f.properties.class))].sort());
+    assert.deepEqual(kinds, ['path', 'track'], theme);
+    assert.equal(await page.evaluate(() => window.__map.queryRenderedFeatures({ layers: ['pintu-trails'] }).some((f) => f.properties.class === 'minor')), false, `${theme}: not the streets`);
+    const peak = await page.evaluate(() => window.__map.queryRenderedFeatures({ layers: ['pintu-peaks'] })[0].properties);
+    assert.equal(peak.name, 'Bukit Demo');
+    await settle(page, 600);
+    if (theme === 'day') await page.screenshot({ path: `${shots}/real-trails.png` });
+    await page.click('#btn-trails');
+    assert.equal(await page.evaluate(() => window.__map.getLayoutProperty('pintu-trails', 'visibility')), 'none');
     const bad = (await page.evaluate(() => window.__mapErrors)).filter((e) => !/Failed to fetch|sprite|glyph|404|AJAXError|204|Unexpected end|Could not load/i.test(e));
     assert.deepEqual(bad, [], theme);
     assert.deepEqual(errors, [], theme);
