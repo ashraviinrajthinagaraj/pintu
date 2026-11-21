@@ -1219,7 +1219,7 @@ await check('voice status is honest about what the phone has', async () => {
     await page.click('#btn-settings');
     assert.match(await text(page, '#voice-status'), expected);
     await page.click('#voice-test');
-    await page.waitForTimeout(80);
+    await page.waitForFunction(() => window.__said.length > 0);
     assert.equal((await said(page)).at(-1).voice, sayer);
     await ctx.close();
   }
@@ -2312,7 +2312,7 @@ await check('starting point: chosen on the map, and named once it can be', async
   await toPreview(page);
   await page.click('#from-row');
   await page.click('#quick-map');
-  assert.equal(await vis(page, '.pick-bar'), true);
+  assert.equal(await vis(page, '#map-pick .pick-bar'), true);
   assert.equal(await vis(page, '#preview'), false);
   assert.equal(await vis(page, '#search'), false);
   await page.waitForTimeout(100);
@@ -2326,7 +2326,7 @@ await check('starting point: chosen on the map, and named once it can be', async
   await page.click('#pick-use');
   await page.waitForSelector('#preview:not([hidden])');
   await page.waitForSelector('.route-opt');
-  assert.equal(await vis(page, '.pick-bar'), false);
+  assert.equal(await vis(page, '#map-pick .pick-bar'), false);
   assert.equal(await vis(page, '#search'), false);
   const [lng, lat] = ends(log.fossgis.at(-1))[0];
   assert.ok(Math.abs(lng - 101.72) < 0.0002 && Math.abs(lat - 3.13) < 0.0002, `${lng},${lat}`);
@@ -3510,7 +3510,7 @@ await check('human voice: recordings stay on the phone, through a reload and an 
   await page.waitForFunction(async () => (await (await caches.open('pintu-voice-2')).keys()).length > 0);
   const sw = await readFile(path.join(root, 'sw.js'), 'utf8');
   assert.match(sw, /VOICE = 'pintu-voice-2'/);
-  assert.match(sw, /new Set\(\[SHELL, LIBS, TILES, VOICE\]\)/);
+  assert.match(sw, /new Set\(\[SHELL, LIBS, TILES, VOICE, AREAS\]\)/);
   await page.reload();
   await page.waitForFunction(() => window.__map?.ready);
   const count = asked(log).length;
@@ -4292,7 +4292,7 @@ await check('home and work: set by pointing at the map', async () => {
   await page.evaluate(([lng, lat]) => window.__gps.push(lng, lat, { accuracy: 10 }), P.a);
   await page.click('#saved-work');
   await page.click('#quick-map');
-  await page.waitForSelector('.pick-bar');
+  await page.waitForSelector('#map-pick .pick-bar');
   assert.match(await text(page, '#pick-hint'), /kerja anda/);
   assert.equal(await vis(page, '#search'), false, 'the map, not the search, is in view');
   await page.click('#pick-use');
