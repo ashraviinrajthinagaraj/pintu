@@ -338,6 +338,17 @@ difference: how much longer it takes, how much further it is, and what it saves 
 whose fare is known. With "Avoid tolls" on, it shows the other way round. One tap switches.
 The other way is also drawn on the map, dashed, with its own label.
 
+## By bicycle
+
+**Basikal** sits between Motor and Jalan; the five ways of travelling are now pictures with
+their names under them, so all fit across a phone. A bicycle route is asked of the routing
+server as a town bike (Valhalla's "Hybrid"), kept to quieter roads, paths and lanes where it can
+be and spared the worst hills. The plan says how much climbing and coming down there is ("Naik
+80 m, turun 25 m"), and whether that's a hard ride (30 m or more up for each kilometre), from the
+heights the routing server sends; walks get the same. Riding, guidance is spoken as for a car
+but at a bicycle's speed, and there's nothing about fuel, tolls, parking, speed limits, cameras
+or the back seat. Like walking, it isn't remembered for next time.
+
 ## Choosing a route
 
 - **On the map:** each route has a label beside it with its time and its tolls: the total where

@@ -134,6 +134,7 @@
     <div class="segmented" role="radiogroup" id="mode-group">
       <button id="mode-car" type="button" role="radio"></button>
       <button id="mode-moto" type="button" role="radio"></button>
+      <button id="mode-bike" type="button" role="radio"></button>
       <button id="mode-walk" type="button" role="radio"></button>
       <button id="mode-transit" type="button" role="radio"></button>
     </div>
@@ -246,6 +247,11 @@
       <span id="plan-other-icon" class="plan-icon"></span>
       <div class="plan-main"><strong id="plan-other-title"></strong><span id="plan-other-detail"></span></div>
       <button id="plan-other-go" class="link-btn" type="button"></button>
+    </div>
+    <!-- On a bicycle or on foot: how much climbing there is -->
+    <div id="plan-climb" class="plan-row" hidden>
+      <span class="plan-icon" id="plan-climb-icon"></span>
+      <span class="plan-main"><strong id="plan-climb-title"></strong><span id="plan-climb-detail"></span></span>
     </div>
     <div id="plan-arrive" class="plan-row">
       <span class="plan-icon" id="plan-arrive-icon"></span>

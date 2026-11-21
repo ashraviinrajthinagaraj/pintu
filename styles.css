@@ -1844,3 +1844,9 @@ a { color: inherit; }
 .best-value { font-family: var(--condensed); font-size: 14px; font-weight: 700; font-variant-numeric: tabular-nums; }
 .best-hour { font-size: 12px; color: var(--mute); white-space: nowrap; }
 .best-pick { margin: 0; font-size: 15px; font-weight: 600; }
+
+/* Ways of travelling: five across, each a picture with its name under it. */
+#mode-group { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); width: 100%; }
+#mode-group button { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1px; min-height: 52px; padding: 5px 2px 4px; font-size: 13px; line-height: 1.1; }
+#mode-group button svg { width: 23px; height: 23px; flex: none; }
+#mode-group button span { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }

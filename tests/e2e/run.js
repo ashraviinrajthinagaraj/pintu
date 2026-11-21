@@ -1005,6 +1005,42 @@ await check('best time to leave: a long drive charts each hour from TomTom, the 
   await ctx.close();
 });
 
+await check('bicycle: a fifth way to travel, routed for a bike, with the hills said, and none of the car things', async () => {
+  const ride = buildTrip(P.a, [
+    { to: [101.7012, 3.15], type: 1, street: 'Jalan Satu', kph: 18 },
+    { to: [101.7012, 3.158], type: 15, street: 'Jalan Bukit', kph: 15 },
+  ]);
+  // Up a hill and partly down again.
+  ride.legs[0].elevation = [40, 45, 60, 80, 105, 120, 118, 100, 95];
+  const { ctx, page, log } = await newApp(browser, { ...quiet, scale: 2, routeResponse: () => ({ trip: ride }) });
+  await toPreview(page);
+  // Five ways, each a picture with its name.
+  assert.deepEqual(await page.$$eval('#mode-group button', (els) => els.map((e) => [e.textContent, !!e.querySelector('svg')])), [['Kereta', true], ['Motor', true], ['Basikal', true], ['Jalan', true], ['Transit', true]]);
+  await noOverflow(page, 'five ways');
+  await page.click('#mode-bike');
+  await page.waitForFunction(() => document.getElementById('mode-bike').getAttribute('aria-checked') === 'true' && document.querySelector('.route-opt'));
+  const asked = log.fossgis.at(-1);
+  assert.equal(asked.costing, 'bicycle');
+  assert.equal(asked.costing_options.bicycle.bicycle_type, 'Hybrid');
+  for (const sel of ['#toll-wrap', '#plan-fuel', '#plan-parking-wrap', '#plan-best-wrap']) assert.equal(await vis(page, sel), false, sel);
+  assert.equal(await page.$$eval('.route-opt .tag-cost', (e) => e.filter((x) => /RM/.test(x.textContent)).length), 0, 'no fuel cost');
+  assert.equal(await text(page, '#plan-climb-title'), 'Naik 80 m, turun 25 m');
+  assert.equal(await text(page, '#plan-climb-detail'), 'Banyak mendaki: jalan ini berbukit.');
+  await page.locator('#mode-group').scrollIntoViewIfNeeded();
+  await page.screenshot({ path: `${shots}/99-bicycle.png` });
+  // Riding it: guided, no speed limit or cameras, and no car left behind.
+  await page.click('#start');
+  await page.waitForSelector('#nav-bar');
+  await driveTo(page, ride, { kph: 18 });
+  await page.waitForSelector('#arrival:not([hidden])');
+  assert.equal(await vis(page, '#arrival-backseat'), false);
+  assert.equal(await vis(page, '#arrival-car'), false);
+  assert.equal(await page.evaluate(() => localStorage.getItem('pintu.car')), null);
+  assert.equal(await page.evaluate(() => JSON.parse(localStorage.getItem('pintu.mode') || '"car"')), 'car', 'next time Pintu opens for the car');
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
 await check('back seat: a reminder on arriving by car, none on a motorbike or with it turned off', async () => {
   const short = buildTrip(P.a, [
     { to: [101.7012, 3.15], type: 1, street: 'Jalan Satu', kph: 40 },

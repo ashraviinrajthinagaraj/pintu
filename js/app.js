@@ -226,7 +226,8 @@ function vehicle() { return S.vehicles[S.mode] || null; }
 function pricedVehicle() { return priced(vehicle(), S.fuel); }
 // The vehicle in question, even while you're on foot.
 // On foot, or on buses and trains: the car and its looks still belong to how you drive.
-const onFoot = () => S.mode === 'walk' || S.mode === 'transit';
+// On a bicycle too: no fuel, tolls, parking or speed cameras.
+const onFoot = () => S.mode === 'walk' || S.mode === 'transit' || S.mode === 'bicycle';
 function driveMode() { return onFoot() ? (S.returnMode || load('mode', 'car')) : S.mode; }
 function saveVehicles() { save('vehicles', S.vehicles); }
 
@@ -307,10 +308,15 @@ function applyStaticText() {
   $('search-tip').textContent = t('searchTip');
   $('recents-title').textContent = t('recents');
   $('recents-clear').textContent = t('clear');
-  $('mode-car').textContent = t('car');
-  $('mode-moto').textContent = t('moto');
-  $('mode-walk').textContent = t('walk');
-  $('mode-transit').textContent = t('modeTransit');
+  // Each way of travelling as a picture with its name under it: five fit across a phone.
+  for (const [id, word, icon] of [['mode-car', 'car', 'car'], ['mode-moto', 'moto', 'moto'], ['mode-bike', 'bike', 'bike'], ['mode-walk', 'walk', 'walk'], ['mode-transit', 'modeTransit', 'bus']]) {
+    const b = $(id);
+    b.innerHTML = UI[icon];
+    const name = document.createElement('span');
+    name.textContent = t(word);
+    b.append(name);
+  }
+  $('plan-climb-icon').innerHTML = UI.mountain;
   const whenKind = $('journey-when-kind');
   for (const o of whenKind.options) o.textContent = t({ now: 'journeyNow', leave: 'journeyLeave', arrive: 'journeyArrive' }[o.value]);
   $('journey-earlier').textContent = t('journeyEarlier');
@@ -606,6 +612,7 @@ function renderSegments() {
   const set = (id, on) => $(id).setAttribute('aria-checked', String(on));
   set('mode-car', S.mode === 'car');
   set('mode-moto', S.mode === 'motorcycle');
+  set('mode-bike', S.mode === 'bicycle');
   set('mode-walk', S.mode === 'walk');
   set('mode-transit', S.mode === 'transit');
   set('voice-full', S.settings.voiceLevel === 'full');
@@ -2392,6 +2399,7 @@ function renderPlan() {
   renderPlanToll(route);
   renderPlanTng(route);
   renderPlanOtherWay(route);
+  renderPlanClimb(route);
   renderPlanArrive(route);
   renderPlanBest(route);
   renderPlanConvoy();
@@ -3183,6 +3191,19 @@ function renderPlanArrive(route) {
     $('plan-arrive-detail').textContent = t(usual ? 'leaveByUsual' : 'leaveByDetail', { clock: clock(plan.arrive, plan.tomorrow) });
   }
   $('plan-arrive').classList.toggle('is-late', !!plan?.late);
+}
+
+/* ---------- Hills, on a bicycle or on foot ---------- */
+
+function renderPlanClimb(route) {
+  const climb = route?.climb;
+  const shown = (S.mode === 'bicycle' || S.mode === 'walk') && climb?.up >= 20;
+  $('plan-climb').hidden = !shown;
+  if (!shown) return;
+  $('plan-climb-title').textContent = t('climbTitle', { up: Math.round(climb.up), down: Math.round(climb.down) });
+  // Over 30 m a kilometre, on average, is a hard ride.
+  const steep = climb.up / Math.max(route.distanceKm, 0.5) >= 30;
+  $('plan-climb-detail').textContent = t(steep ? 'climbSteep' : 'climbEasy');
 }
 
 /* ---------- The best time to leave ---------- */
@@ -4043,7 +4064,7 @@ function startGuidance({ simulate }) {
     // The lights are looked for along this one route instead, below.
     S.alongCtrl?.abort();
   }
-  S.guidance = new Guidance(S.route, { walking: onFoot() });
+  S.guidance = new Guidance(S.route, { walking: S.mode === 'walk' });
   S.greeted = false;
   // Driving time carries on into the next trip unless there was a proper rest.
   const before = load('driveTime', null);
@@ -5239,7 +5260,7 @@ async function reroute(fix, { added = false } = {}) {
 // A new route mid-trip: everything that follows the route starts again on it.
 function useRoute(route) {
   S.route = route;
-  S.guidance = new Guidance(route, { walking: onFoot() });
+  S.guidance = new Guidance(route, { walking: S.mode === 'walk' });
   motion.setRoute(route);
   startScene(route);
   S.cameras = placeCameras(route);
@@ -6479,6 +6500,7 @@ function wire() {
   $('preview-back').addEventListener('click', () => history.back());
   $('mode-car').addEventListener('click', () => setMode('car'));
   $('mode-moto').addEventListener('click', () => setMode('motorcycle'));
+  $('mode-bike').addEventListener('click', () => setMode('bicycle'));
   $('mode-walk').addEventListener('click', () => setMode('walk'));
   $('mode-transit').addEventListener('click', () => setMode('transit'));
   $('journey-when-kind').addEventListener('change', setJourneyWhen);
@@ -7680,7 +7702,7 @@ function setMode(mode) {
   S.mode = mode;
   S.returnMode = null;
   // You won't want to open Pintu on foot next time just because you did today.
-  if (mode !== 'walk' && mode !== 'transit') save('mode', mode);
+  if (mode === 'car' || mode === 'motorcycle') save('mode', mode);
   S.carDirty = true;
   renderSegments();
   renderRangePill();

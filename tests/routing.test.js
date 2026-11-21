@@ -147,7 +147,7 @@ test('asks for lane data', async () => {
   assert.equal(body.turn_lanes, true);
 });
 
-test('heights along a drive are asked for, and the climbs kept with the route', async () => {
+test('heights along the way are asked for, and the climbs kept with the route', async () => {
   resetRouting();
   const bodies = [];
   const withHeights = () => {
@@ -161,7 +161,11 @@ test('heights along a drive are asked for, and the climbs kept with the route', 
   assert.equal(bodies[0].elevation_interval, 100);
   assert.deepEqual(r.climb, { up: 50, down: 50 });
   await fetchRoutes({ from, to, mode: 'walk' }, { fetchImpl, providers });
-  assert.equal(bodies[1].elevation_interval, undefined, 'not for a walk');
+  assert.equal(bodies[1].elevation_interval, 100, 'for the hills on a walk too');
+  // A bicycle: kept to quieter roads, spared the worst hills.
+  await fetchRoutes({ from, to, mode: 'bicycle' }, { fetchImpl, providers });
+  assert.equal(bodies[2].costing, 'bicycle');
+  assert.deepEqual(bodies[2].costing_options, { bicycle: { bicycle_type: 'Hybrid', use_roads: 0.25, use_hills: 0.3 } });
   // A server that sends no heights: no climb known, rather than none.
   assert.equal(prepareTrip(cityTrip()).climb, null);
 });
