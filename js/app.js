@@ -123,7 +123,7 @@ const S = {
   routeError: null,
   mode: load('mode', 'car'),
   avoidTolls: load('avoidTolls', false),
-  settings: { lang: 'ms', theme: 'auto', muted: false, view3d: true, solat: true, simSpeed: 4, voiceLevel: 'full', voiceCharacter: 'standard', speedLimit: true, weather: true, hudMirror: true, hudInk: 'white', speedCameras: true, camerasMap: true, satellite: false, transit: false, roadWarnings: true, sayLights: false, traffic: true, trafficMap: true, offlineMap: true, keepDrive: true, keepTrips: true, saver: 'auto', name: '', commute: { ...COMMUTE_DEFAULTS }, ...load('settings', {}) },
+  settings: { lang: 'ms', theme: 'auto', muted: false, view3d: true, solat: true, simSpeed: 4, voiceLevel: 'full', voiceCharacter: 'standard', speedLimit: true, weather: true, hudMirror: true, hudInk: 'white', speedCameras: true, camerasMap: true, satellite: false, transit: false, backSeat: true, roadWarnings: true, sayLights: false, traffic: true, trafficMap: true, offlineMap: true, keepDrive: true, keepTrips: true, saver: 'auto', name: '', commute: { ...COMMUTE_DEFAULTS }, ...load('settings', {}) },
   vehicles: load('vehicles', {}),
   looks: { ...DEFAULT_LOOKS, ...load('looks', {}) },
   scene: null,
@@ -436,6 +436,9 @@ function applyStaticText() {
   $('set-limit-title').textContent = t('setLimit');
   $('limit-text').textContent = t('limitText');
   $('limit-on-label').textContent = t('limitOn');
+  $('set-backseat-title').textContent = t('setBackSeat');
+  $('backseat-text').textContent = t('backSeatText');
+  $('backseat-on-label').textContent = t('backSeatOn');
   $('set-weather-title').textContent = t('setWeather');
   $('weather-text').textContent = t('weatherText');
   $('weather-on-label').textContent = t('weatherOn');
@@ -630,6 +633,7 @@ function renderSegments() {
   $('traffic-map-on').checked = S.settings.trafficMap;
   $('traffic-map-on').disabled = !S.settings.traffic;
   $('weather-on').checked = S.settings.weather;
+  $('backseat-on').checked = S.settings.backSeat;
   for (const l of LANGS) set(`lang-${l}`, S.settings.lang === l);
   $('lang-note').textContent = t('langNote');
   $('lang-note').hidden = !t('langNote');
@@ -4117,7 +4121,9 @@ function say(prompt) {
   if (prompt.kind === 'arrive') {
     const quip = pick(who, 'arrive', lang);
     $('arrival-quip').textContent = plainSpeech(quip);
-    speakText(quip ? `${base} ${quip}` : base, { wait: voice.WAIT_JOKE_MS });
+    // After a real drive, before anyone locks up: the back seat.
+    const back = backSeatDue() ? ` [plain]${t('backSeatSay')}` : '';
+    speakText(`${quip ? `${base} ${quip}` : base}${back}`, { wait: voice.WAIT_JOKE_MS });
     return;
   }
   let text = lineFor(prompt.kind, prompt.index, base);
@@ -5332,6 +5338,10 @@ function arrivalStats() {
   return parts.join(', ');
 }
 
+// Children and pets have been left in locked cars by people who simply forgot
+// they were there; the reminder costs one line at the end of each drive.
+const backSeatDue = () => !!S.settings.backSeat && !onFoot() && S.mode !== 'motorcycle' && !S.sim;
+
 function finishTrip() {
   S.driveLog?.event('arrived');
   const place = S.dest;
@@ -5359,6 +5369,11 @@ function finishTrip() {
     $('arrival-car-note').value = '';
   }
   $('arrival-car').hidden = !drove;
+  const backSeat = $('arrival-backseat');
+  backSeat.hidden = !(drove && S.settings.backSeat && driveMode() !== 'motorcycle');
+  backSeat.replaceChildren();
+  backSeat.insertAdjacentHTML('afterbegin', UI.backSeat);
+  backSeat.append(t('backSeatShow'));
   renderFareAsk(drove ? S.unpriced : []);
   renderLightAsk(drove);
   const work = $('arrival-work');
@@ -6376,6 +6391,7 @@ function wire() {
   $('voice-full').addEventListener('click', () => setVoiceLevel('full'));
   $('voice-turns').addEventListener('click', () => setVoiceLevel('turns'));
   $('limit-on').addEventListener('change', (e) => setSetting('speedLimit', e.target.checked));
+  $('backseat-on').addEventListener('change', (e) => setSetting('backSeat', e.target.checked));
   $('weather-on').addEventListener('change', (e) => {
     setSetting('weather', e.target.checked);
     S.weather = null;

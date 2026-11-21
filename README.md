@@ -485,6 +485,13 @@ Before a highway exit, ramp or fork (manoeuvre types 17 to 24), a picture shows 
 its exit number and signs, and how close it is: from 1.5 km on highways and 500 m elsewhere
 (`js/junction.js`).
 
+## The back seat
+
+Arriving by car, Pintu ends with "Jangan lupa semak tempat duduk belakang" after "Anda telah
+sampai", and the arrival screen says the same beside a seat, so a sleeping child, a pet or a bag
+isn't left behind when the car is locked. Not after a ride on a motorbike, a walk or a pretend
+drive. It's on unless turned off under **Tempat duduk belakang** in settings.
+
 ## Where's my car
 
 When a real drive ends, Pintu remembers where (with an optional note, like a level or pillar),
