@@ -135,6 +135,13 @@ async function newApp(browser, { humanVoices = true, realAudio = false, tiles, h
     if (host === 'images.data.gov.sg') {
       return route.fulfill({ contentType: 'image/png', body: Buffer.from('iVBORw0KGgoAAAANSUhEUgAAABAAAAAJCAIAAAC0SDtlAAAAGklEQVR4nGNk+M+ADzAxEADDRsGoBqMagGEAADwPAREI6MEbAAAAAElFTkSuQmCC', 'base64') });
     }
+    if (host === 'photos.example') {
+      // A street photo: a shopfront with its door, in a colour of its own for each photo.
+      const id = new URL(url).pathname.match(/\/(\w+)-/)?.[1] || 'x';
+      const hue = [...id].reduce((h, c) => h + c.charCodeAt(0) * 37, 0) % 360;
+      const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="768" viewBox="0 0 1024 768"><defs><linearGradient id="s" x2="0" y2="1"><stop offset="0" stop-color="#7fb6e8"/><stop offset="1" stop-color="#d9ecf7"/></linearGradient></defs><rect width="1024" height="768" fill="url(#s)"/><rect x="140" y="170" width="744" height="440" fill="hsl(${hue} 35% 62%)"/><rect x="140" y="170" width="744" height="70" fill="hsl(${hue} 55% 38%)"/><rect x="452" y="380" width="120" height="230" fill="#3b2a20"/><rect x="210" y="300" width="170" height="150" fill="#cfe3ef"/><rect x="644" y="300" width="170" height="150" fill="#cfe3ef"/><rect y="610" width="1024" height="158" fill="#6c7378"/><rect x="0" y="680" width="1024" height="8" fill="#e8e8e8"/></svg>`;
+      return route.fulfill({ contentType: 'image/svg+xml', body: svg, headers: CORS });
+    }
     if (host === 'pintu.test' && new URL(url).pathname === '/traffic') {
       const sent = JSON.parse(route.request().postData() || '{}');
       log.traffic.push(sent);
@@ -328,7 +335,7 @@ async function noOverflow(page, name) {
     for (const el of document.querySelectorAll('body *')) {
       if (el.closest('#map')) continue;
       // Chips in a row that scrolls sideways are meant to run off the edge.
-      if (el.parentElement?.closest('.explore-row')) continue;
+      if (el.parentElement?.closest('.explore-row, .photo-row, .photoview-track')) continue;
       const cs = getComputedStyle(el);
       if (cs.display === 'none' || cs.visibility === 'hidden') continue;
       const r = el.getBoundingClientRect();
@@ -3231,6 +3238,87 @@ await check('malls: links to the map and shops, and a shop search once the serve
   await page.click('#mall-back');
   await page.waitForSelector('#mall', { state: 'hidden' });
   assert.equal(await vis(page, '#preview'), true);
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
+await check('place photos: the card shows street photos with their year, they open large, and the plan has them too', async () => {
+  const now = Date.now();
+  const photo = (id, years, by) => ({ id, small: `https://photos.example/${id}-256.svg`, thumb: `https://photos.example/${id}-1024.svg`, at: now - years * 365.25 * 86400000, lat: P.d[1], lng: P.d[0], pano: false, by });
+  const photos = [photo('pa', 1, 'ali'), photo('pb', 3, ''), photo('pc', 0.1, 'mei')];
+  const appServer = (url) => (url.pathname === '/photos' ? { photos } : null);
+  const { ctx, page, log } = await newApp(browser, { ...quiet, scale: 2, appServer });
+  await page.evaluate(([lng, lat]) => window.__gps.push(lng, lat, { accuracy: 10 }), P.a);
+  await page.click('#where');
+  await page.fill('#search-input', 'klcc');
+  await page.waitForSelector('#search-results .place');
+  await page.locator('#search-results .place').first().click();
+  await page.waitForSelector('#placecard-photos:not([hidden]) .photo-thumb');
+  assert.equal(await page.locator('#placecard-photos .photo-thumb').count(), 3);
+  const year = (y) => String(new Date(now - y * 365.25 * 86400000).getFullYear());
+  assert.deepEqual(await page.locator('#placecard-photos .photo-year').allInnerTexts(), [year(1), year(3), year(0.1)]);
+  assert.equal(await text(page, '#placecard-photos .photo-credit'), 'Gambar jalan dari Mapillary');
+  const asked = log.server.filter((u) => u.includes('/photos')).map((u) => new URL(u));
+  assert.equal(asked.length, 1);
+  assert.equal(asked[0].searchParams.get('lat'), P.d[1].toFixed(5));
+  assert.equal(asked[0].searchParams.get('lng'), P.d[0].toFixed(5));
+  await page.waitForFunction(() => [...document.querySelectorAll('#placecard-photos img')].every((i) => i.complete && i.naturalWidth));
+  await page.screenshot({ path: `${shots}/86-place-photos.png` });
+  await noOverflow(page, 'place photos');
+
+  // Large, from the one tapped; then on to the next.
+  await page.locator('#placecard-photos .photo-thumb').nth(1).click();
+  await page.waitForSelector('#photoview:not([hidden])');
+  await page.waitForFunction(() => document.getElementById('photoview-count').textContent === '2 / 3');
+  assert.match(await text(page, '#photoview-caption'), /^Diambil \S+ \d{4} · CC BY-SA 4\.0$/, 'no name to give');
+  assert.equal(await page.getAttribute('#photoview-link', 'href'), 'https://www.mapillary.com/app/?pKey=pb&focus=photo');
+  assert.equal(await text(page, '#photoview-title'), 'Suria KLCC');
+  await page.click('#photoview-next');
+  await page.waitForFunction(() => document.getElementById('photoview-count').textContent === '3 / 3');
+  assert.match(await text(page, '#photoview-caption'), /^Diambil \S+ \d{4} oleh mei · CC BY-SA 4\.0$/);
+  assert.equal(await page.getAttribute('#photoview-caption a', 'href'), 'https://www.mapillary.com/app/user/mei');
+  assert.equal(await page.locator('#photoview-next').isDisabled(), true);
+  await page.waitForTimeout(400);
+  await page.screenshot({ path: `${shots}/87-photo-view.png` });
+  await page.click('#photoview-back');
+  await page.waitForSelector('#photoview', { state: 'hidden' });
+  assert.equal(await vis(page, '#placecard'), true, 'back to the card');
+  assert.equal(await page.locator('.dest-pin').count(), 1, 'its pin still there');
+
+  // Going there: the plan has a row with the first one, and opens them all.
+  await page.click('#placecard-go');
+  await page.waitForSelector('.route-opt');
+  await page.waitForSelector('#plan-photos:not([hidden])');
+  assert.equal(await text(page, '#plan-photos-title'), 'Gambar tempat ini');
+  assert.equal(await text(page, '#plan-photos-detail'), '3 gambar jalan, untuk kenal pintu masuknya');
+  await page.click('#plan-photos');
+  await page.waitForSelector('#photoview:not([hidden])');
+  await page.waitForFunction(() => document.getElementById('photoview-count').textContent === '1 / 3');
+  assert.match(await text(page, '#photoview-caption'), /oleh ali · CC BY-SA 4\.0$/);
+  await page.click('#photoview-back');
+  await page.waitForSelector('#photoview', { state: 'hidden' });
+  assert.equal(await vis(page, '#preview'), true);
+  assert.equal(log.server.filter((u) => u.includes('/photos')).length, 1, 'asked once for the place');
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
+await check('place photos: none until the server has a Mapillary key, and then not asked again', async () => {
+  const appServer = (url) => (url.pathname === '/photos' ? { __status: 503, __json: { error: 'no key' } } : null);
+  const { ctx, page, log } = await newApp(browser, { ...quiet, appServer });
+  await page.evaluate(([lng, lat]) => window.__gps.push(lng, lat, { accuracy: 10 }), P.a);
+  await page.click('#where');
+  await page.fill('#search-input', 'klcc');
+  await page.waitForSelector('#search-results .place');
+  await page.locator('#search-results .place').first().click();
+  await page.waitForSelector('#placecard:not([hidden])');
+  await page.waitForFunction(() => document.getElementById('placecard-name').textContent);
+  await page.waitForTimeout(300);
+  assert.equal(await vis(page, '#placecard-photos'), false);
+  await page.click('#placecard-go');
+  await page.waitForSelector('.route-opt');
+  assert.equal(await vis(page, '#plan-photos'), false);
+  assert.equal(log.server.filter((u) => u.includes('/photos')).length, 1);
   assert.deepEqual(log.errors, []);
   await ctx.close();
 });

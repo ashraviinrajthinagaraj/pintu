@@ -289,6 +289,12 @@
       </div>
       <ul id="parking-list" class="parking-list" hidden></ul>
     </div>
+    <!-- Street photos of the destination, to know the entrance when you get there -->
+    <button id="plan-photos" class="plan-row" type="button" hidden>
+      <span id="plan-photos-thumbs" class="plan-thumbs" aria-hidden="true"></span>
+      <span class="plan-main"><strong id="plan-photos-title"></strong><span id="plan-photos-detail"></span></span>
+      <span id="plan-photos-chev" class="plan-chev"></span>
+    </button>
     <button id="plan-weather" class="plan-row" type="button" hidden>
       <span id="plan-weather-icon" class="plan-icon"></span>
       <span class="plan-main"><strong id="plan-weather-title"></strong><span id="plan-weather-detail"></span></span>
@@ -475,6 +481,8 @@
     <button id="placecard-back" class="icon-btn" type="button"></button>
     <div class="dest-title"><h2 id="placecard-name"></h2><p id="placecard-detail" class="wrap"></p></div>
   </div>
+  <!-- Street photos of the place, from Mapillary, when there are some -->
+  <div id="placecard-photos" class="photo-strip" hidden></div>
   <button id="placecard-go" class="plate plate-btn sheet-action" type="button"></button>
   <div class="car-links">
     <button id="placecard-share" class="link-btn" type="button"></button>
@@ -651,6 +659,19 @@
   </div>
   <div id="camview-photos" class="cam-photos"></div>
   <p id="camview-credit" class="tip"></p>
+</section>
+
+<!-- Street photos of a place, large, one at a time: swipe for the next -->
+<section id="photoview" class="photoview" hidden aria-labelledby="photoview-title">
+  <div class="photoview-top">
+    <button id="photoview-back" class="icon-btn" type="button"></button>
+    <h2 id="photoview-title"></h2>
+    <button id="photoview-prev" class="icon-btn" type="button"></button>
+    <span id="photoview-count" class="photoview-count" aria-live="polite"></span>
+    <button id="photoview-next" class="icon-btn" type="button"></button>
+  </div>
+  <div id="photoview-track" class="photoview-track" tabindex="0"></div>
+  <p class="photoview-foot"><span id="photoview-caption"></span> <a id="photoview-link" target="_blank" rel="noopener"></a></p>
 </section>
 
 <section id="weather" class="sheet sheet-stops sheet-auto" hidden>
@@ -940,6 +961,15 @@
       </label>
     </div>
     <div class="setting">
+      <h3 id="set-photos-title"></h3>
+      <p id="photos-text" class="tip"></p>
+      <label class="switch switch-block">
+        <input id="photos-on" type="checkbox">
+        <span class="switch-track" aria-hidden="true"></span>
+        <span id="photos-on-label"></span>
+      </label>
+    </div>
+    <div class="setting">
       <h3 id="set-weather-title"></h3>
       <p id="weather-text" class="tip"></p>
       <label class="switch switch-block">
@@ -1026,7 +1056,8 @@
         <a href="https://open-meteo.com/" target="_blank" rel="noopener">weather data by Open-Meteo.com</a>,
         <a href="https://www.tomtom.com/" target="_blank" rel="noopener">traffic, speed limits, addresses and EV charging by TomTom</a>,
         <a href="https://developer.data.gov.my/" target="_blank" rel="noopener">MET Malaysia via data.gov.my</a>,
-        <a href="https://data.gov.my/data-catalogue/fuelprice" target="_blank" rel="noopener">fuel prices from data.gov.my</a>.
+        <a href="https://data.gov.my/data-catalogue/fuelprice" target="_blank" rel="noopener">fuel prices from data.gov.my</a>,
+        <a href="https://www.mapillary.com/" target="_blank" rel="noopener">street photos from Mapillary</a> (CC BY-SA 4.0).
       </p>
       <p id="version" class="tip"></p>
     </div>

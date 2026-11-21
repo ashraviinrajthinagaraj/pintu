@@ -26,6 +26,7 @@ folder as it is.
 | Satellite photos (if chosen) | Maxar's, through [TomTom's Map Display API](https://docs.tomtom.com/map-display-api/documentation/raster/satellite-tile), via Pintu's server | TomTom's key. 200,000 tiles a month free, no card. See Satellite map |
 | Traffic lights, bumps and railway crossings | The [Overpass API](https://wiki.openstreetmap.org/wiki/Overpass_API), asked after the tolls, in small boxes along the routes | Too many to keep with the app. No more than two requests at a time |
 | Singapore crossing photos | [data.gov.sg](https://data.gov.sg/datasets/354/view) traffic images (LTA) | Singapore Open Data Licence; credited under the photos |
+| Street photos of a place | [Mapillary](https://www.mapillary.com/developer), photos people take along the road, asked through Pintu's server | Free key, kept on the server. Photos are CC BY-SA 4.0; each is credited with who took it, the licence and a link to it |
 | Trips by bus and train | [Transitous](https://transitous.org/sources/), a free community journey planner fed with the operators' timetables (Prasarana, KTMB, BAS.MY, Rapid Penang, Singapore's LTA and more) and OpenStreetMap, asked through Pintu's server | For open-source, non-commercial apps; each request names Pintu and links here; no more than 600 searches a day from the server. Credited under the trips |
 | Buses and trains (if shown) | Lines, stations and route names in `data/transit.json`, from the [GTFS timetables](https://developer.data.gov.my/realtime-api/gtfs-static) on data.gov.my, refreshed every Monday (`scripts/transit-data.mjs`); live positions from the [GTFS Realtime feeds](https://developer.data.gov.my/realtime-api/gtfs-realtime), asked for by the phone | Prasarana, KTMB and BAS.MY, CC BY 4.0, credited on the map. 4 requests a minute, so no more than one every 16 s |
 | Solat times | [Waktu Solat API](https://api.waktusolat.app/), from JAKIM e-Solat | Not run by JAKIM. If it's down, Pintu shows no times |
@@ -586,6 +587,21 @@ food, petrol, EV charging and hotels near you, or near the middle of the map wit
 from the map's tiles within 2.5 km, and from Overpass further out when there are fewer than eight
 (`js/nearby.js`).
 
+## Photos of a place
+
+A place's card shows up to four street photos of it, so you know the entrance or the front before you
+get there: people's own photos taken along the road for [Mapillary](https://www.mapillary.com), with
+faces and number plates blurred. Each shows the year it was taken, since an old photo may show a shop
+that has gone. Tap one to see them large and swipe through; each says when it was taken and by whom,
+links to it on Mapillary, and gives the licence (CC BY-SA 4.0). The route plan has a row for them
+too, for places chosen another way.
+
+The server asks Mapillary for photos within about 65 m and picks the best few (`server/photos.js`):
+close to the place, pointing towards it, recent, and never two from the same spot. Mapillary sees
+the place's position, from the server, not who asked; the phone then loads the photos themselves
+from Mapillary's servers. They can be switched off in settings, under Place photos. With no key on
+the server, the card simply has no photos.
+
 ## Rain and floods
 
 - **Rain:** the Open-Meteo forecast at each point along the route, at the time you'd get there.
@@ -685,7 +701,7 @@ shop list for a lot number.
 
 `server/worker.js` runs on Cloudflare Workers (the free plan is plenty). It resolves short map links,
 passes on MET warnings if the browser can't get them directly, passes on this week's pump prices,
-and reads a mall's shop list. It only
+reads a mall's shop list, and asks Mapillary for street photos of a place. It only
 answers this site, and only ever contacts the sites named in the file.
 
 It's live at `https://pintu.ashraviinrajthinagaraj.workers.dev`, set as `server` in `js/config.js`. To
@@ -699,6 +715,15 @@ The TomTom key is a Worker secret called `TOMTOM_API_KEY`: sign up free at
 [my.tomtom.com](https://my.tomtom.com) (no card), and copy "My first API key" from API & SDK Keys.
 Opening `https://pintu.ashraviinrajthinagaraj.workers.dev/traffic?check=1` in a browser says whether
 it works. Without a key, Pintu simply shows no traffic.
+
+### Photos key
+
+Street photos need a free Mapillary key, kept as a Worker secret called `MAPILLARY_TOKEN`. Sign in at
+[mapillary.com/dashboard/developers](https://www.mapillary.com/dashboard/developers), choose Register
+Application, fill in the app's name and this site's address (read access is all it needs), and copy
+its **Client Token** (it starts `MLY|`). Put it in Cloudflare under the Worker's Settings, Variables
+and Secrets, as a Secret. Opening `https://pintu.ashraviinrajthinagaraj.workers.dev/photos?check=1` in a
+browser says whether it works.
 
 ### Human voices
 

@@ -6,6 +6,7 @@
 //   /mall?id=…     the shop list from a mall's own directory
 //   /speak?…       a line spoken by a character's human-sounding voice
 //   /transit?…     trips by bus, train and on foot, from Transitous (see transit.js)
+//   /photos?…      street-level photos of a place, from Mapillary (see photos.js)
 //   /traffic, /tiles/…, /limits, /geocode, /ev   TomTom's traffic, speed limits,
 //                  addresses and electric car charging (see tomtom.js)
 //   /share…, /reports…, /convoy…, /commute…, /push/key   what phones share with each
@@ -29,6 +30,7 @@ import { TOMTOM_POSTS, allowed, tomtomRoute, trafficCheck } from './tomtom.js';
 import { fuelCheck, fuelRoute } from './fuel.js';
 import { allowedStart, followLink } from './links.js';
 import { transitRoute } from './transit.js';
+import { photosCheck, photosRoute } from './photos.js';
 
 // The hub is a Durable Object, which Cloudflare finds by this name.
 export { Hub } from './hub.js';
@@ -39,7 +41,7 @@ const HUB_POSTS = ['/share/start', '/share/update', '/share/end', '/reports/add'
 const HUB_MAX_BODY = 20000;
 const hubOf = (env) => env.HUB.get(env.HUB.idFromName('pintu'));
 
-const SERVER_VERSION = '2026-11-20.1';
+const SERVER_VERSION = '2026-11-21.1';
 
 // The page allowed to use this server.
 const ALLOWED_ORIGINS = ['https://ashraviinrajthinagaraj.github.io'];
@@ -732,6 +734,11 @@ async function handle(request, origin, env, ctx) {
 
   if (url.pathname === '/speak') return speakRoute(url, origin, env, ctx, request);
 
+  if (url.pathname === '/photos') {
+    if (!allowed(request.headers.get('cf-connecting-ip') || 'unknown', 'api')) return reply({ error: 'busy' }, origin, 429, { 'retry-after': '60' });
+    return photosRoute(url, origin, env, reply);
+  }
+
   if (url.pathname === '/transit') {
     if (!allowed(request.headers.get('cf-connecting-ip') || 'unknown', 'transit')) return reply({ error: 'busy' }, origin, 429, { 'retry-after': '60' });
     return transitRoute(url, origin, reply);
@@ -760,6 +767,9 @@ export default {
       return new Response(`Pintu server is running. Version ${SERVER_VERSION}.`, { headers: { 'content-type': 'text/plain; charset=utf-8' } });
     }
     if (url.pathname === '/fuel' && url.searchParams.has('check') && !origin && request.method === 'GET') return fuelCheck();
+    if (url.pathname === '/photos' && url.searchParams.has('check') && !origin && request.method === 'GET') {
+      try { return await photosCheck(env); } catch { return new Response('Photos: could not reach Mapillary.', { status: 502 }); }
+    }
     if (url.pathname === '/link' && url.searchParams.has('check') && !origin && request.method === 'GET') return linkCheck(url.searchParams.get('check'), env, url.searchParams.get('from'));
     if (url.pathname === '/traffic' && url.searchParams.has('check') && !origin && request.method === 'GET') {
       try { return await trafficCheck(env); } catch { return new Response('Traffic: could not reach TomTom.', { status: 502 }); }

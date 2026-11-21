@@ -68,6 +68,7 @@ import { arrowFor, turnArrow } from './turn-arrow.js';
 import { fuelFactor, thriftiest } from './eco.js';
 import { barHeights, departures, leaveTimes, MIN_TRIP_S, quickest } from './leave-times.js';
 import { cleanAreas, estimate as areaEstimate, removeArea, saveArea } from './areas.js';
+import { fetchPhotos, photoKey, photoPage } from './photos.js';
 import { JourneyError, journeyCoords, journeyFeatures, mergeTrips, planTrips, prepareTrips, summaryLegs } from './journeys.js';
 import { LiveTransit, MIN_ZOOM as TRANSIT_MIN_ZOOM, lineFeatures, loadTransit, routeOf, stationFeatures, vehicleFeatures } from './transit.js';
 
@@ -126,7 +127,7 @@ const S = {
   routeError: null,
   mode: load('mode', 'car'),
   avoidTolls: load('avoidTolls', false),
-  settings: { lang: 'ms', theme: 'auto', muted: false, view3d: true, solat: true, simSpeed: 4, voiceLevel: 'full', voiceCharacter: 'standard', speedLimit: true, weather: true, hudMirror: true, hudInk: 'white', speedCameras: true, camerasMap: true, satellite: false, transit: false, trails: false, backSeat: true, roadWarnings: true, sayLights: false, traffic: true, trafficMap: true, offlineMap: true, keepDrive: true, keepTrips: true, saver: 'auto', name: '', commute: { ...COMMUTE_DEFAULTS }, ...load('settings', {}) },
+  settings: { lang: 'ms', theme: 'auto', muted: false, view3d: true, solat: true, simSpeed: 4, voiceLevel: 'full', voiceCharacter: 'standard', speedLimit: true, weather: true, hudMirror: true, hudInk: 'white', speedCameras: true, camerasMap: true, satellite: false, transit: false, trails: false, backSeat: true, photos: true, roadWarnings: true, sayLights: false, traffic: true, trafficMap: true, offlineMap: true, keepDrive: true, keepTrips: true, saver: 'auto', name: '', commute: { ...COMMUTE_DEFAULTS }, ...load('settings', {}) },
   vehicles: load('vehicles', {}),
   looks: { ...DEFAULT_LOOKS, ...load('looks', {}) },
   scene: null,
@@ -196,6 +197,10 @@ const S = {
   roadAsked: new Set(),
   roadAt: 0,
   asking: null,
+  // Street photos of places, by where they are; the ones shown large.
+  photos: new Map(),
+  photoView: null,
+  noPhotoKey: false,
 };
 
 const gps = new Gps(onGpsFix, onGpsError);
@@ -457,6 +462,13 @@ function applyStaticText() {
   $('set-backseat-title').textContent = t('setBackSeat');
   $('backseat-text').textContent = t('backSeatText');
   $('backseat-on-label').textContent = t('backSeatOn');
+  $('set-photos-title').textContent = t('setPhotos');
+  $('photos-text').textContent = t('photosText');
+  $('photos-on-label').textContent = t('photosOn');
+  label($('photoview-back'), t('back'), UI.close);
+  label($('photoview-prev'), t('photoPrev'), UI.back);
+  label($('photoview-next'), t('photoNext'), UI.chevron);
+  $('plan-photos-chev').innerHTML = UI.chevron;
   $('set-weather-title').textContent = t('setWeather');
   $('weather-text').textContent = t('weatherText');
   $('weather-on-label').textContent = t('weatherOn');
@@ -656,6 +668,7 @@ function renderSegments() {
   $('traffic-map-on').disabled = !S.settings.traffic;
   $('weather-on').checked = S.settings.weather;
   $('backseat-on').checked = S.settings.backSeat;
+  $('photos-on').checked = S.settings.photos;
   for (const l of LANGS) set(`lang-${l}`, S.settings.lang === l);
   $('lang-note').textContent = t('langNote');
   $('lang-note').hidden = !t('langNote');
@@ -843,21 +856,22 @@ function onTransitTap({ feed, id }) {
 
 function render() {
   const { view, overlay } = S;
-  $('idle').hidden = view !== 'idle' || IDLE_SHEETS.has(overlay) || overlay === 'area-pick';
+  $('idle').hidden = view !== 'idle' || IDLE_SHEETS.has(overlay) || overlay === 'area-pick' || overlay === 'photoview';
   $('explore').hidden = overlay !== 'explore';
   $('placecard').hidden = overlay !== 'placecard';
   $('car').hidden = overlay !== 'car';
   mapView?.setCarPin(view === 'idle' ? savedCar() : null);
-  $('hud').hidden = view !== 'idle' || overlay === 'area-pick';
+  $('hud').hidden = view !== 'idle' || overlay === 'area-pick' || overlay === 'photoview';
   $('scrim').hidden = !(view === 'idle' || view === 'nav');
   $('search').hidden = !((view === 'search' && overlay !== 'pickmap') || overlay === 'stopsearch' || overlay === 'endsearch');
   // The stops panel takes the same space, so there's no need to draw both.
-  $('preview').hidden = view !== 'preview' || overlay === 'pickmap' || overlay === 'stops' || overlay === 'camview';
+  $('preview').hidden = view !== 'preview' || overlay === 'pickmap' || overlay === 'stops' || overlay === 'camview' || overlay === 'photoview';
   $('map-pick').hidden = overlay !== 'pickmap';
   $('area-pick').hidden = overlay !== 'area-pick';
   $('steps').hidden = overlay !== 'steps';
   $('weather').hidden = overlay !== 'weather';
   $('camview').hidden = overlay !== 'camview';
+  $('photoview').hidden = overlay !== 'photoview';
   $('mall').hidden = overlay !== 'mall';
   $('hudmode').hidden = overlay !== 'hudmode';
   $('nav').hidden = view !== 'nav';
@@ -907,6 +921,7 @@ addEventListener('popstate', (e) => {
   if (was === 'hudmode') leaveFullscreen();
   if (was === 'mall') S.mallCtrl?.abort();
   if (was === 'area-pick') { clearInterval(S.areaTimer); S.areaTimer = null; }
+  if (was === 'photoview' && S.overlay !== 'photoview') S.photoView = null;
   if (was === 'sos') S.sosCtrl?.abort();
   if (was === 'explore' && S.overlay !== 'explore') closeExplore();
   if (was === 'placecard' && S.overlay !== 'placecard' && S.view === 'idle') mapView?.setDestination(null);
@@ -941,7 +956,7 @@ function bottomElement() {
   if (IDLE_SHEETS.has(S.overlay)) return $(S.overlay);
   if (S.overlay === 'steps') return $('steps');
   if (S.overlay === 'weather') return $('weather');
-  if (S.overlay === 'pickmap' || S.overlay === 'hudmode' || S.overlay === 'area-pick') return null;
+  if (S.overlay === 'pickmap' || S.overlay === 'hudmode' || S.overlay === 'area-pick' || S.overlay === 'photoview') return null;
   if (S.view === 'preview') return $('preview');
   if (S.view === 'nav') return $('nav-bar');
   if (S.view === 'idle') return savedCar() ? $('car-pill') : $('saved-row');
@@ -2559,6 +2574,7 @@ function renderPlan() {
   renderPlanBest(route);
   renderPlanConvoy();
   renderPlanParking();
+  renderPlanPhotos();
   renderPlanWeather(route);
   renderPlanMall();
   renderPlanPrayer(route);
@@ -3670,6 +3686,173 @@ function fillPlaceCard(place) {
   const far = S.fix ? haversine([S.fix.lng, S.fix.lat], [place.lng, place.lat]) : null;
   $('placecard-name').textContent = place.name;
   $('placecard-detail').textContent = [place.detail, far != null ? t('placeAway', { distance: fmtDistance(far) }) : ''].filter(Boolean).join(' · ');
+  renderPlacePhotos();
+}
+
+/* ---------- Street photos of a place ---------- */
+
+// Asked of Pintu's server once for each place, and kept for the visit. Nothing is
+// asked without the server, with the setting off, or once the server has said it
+// has no Mapillary key. Gives the photos, or null while they're on the way (then
+// `whenIn` is called) or when there are none.
+function placePhotos(place, whenIn) {
+  if (!place || place.isCar || !CONFIG.server || !S.settings.photos || S.noPhotoKey) return null;
+  if (!Number.isFinite(place.lat) || !Number.isFinite(place.lng)) return null;
+  const key = photoKey(place);
+  const had = S.photos.get(key);
+  if (had && !(had.retryAt && Date.now() > had.retryAt)) return had.list?.length ? had.list : null;
+  const entry = { list: null };
+  S.photos.set(key, entry);
+  // A few dozen places is plenty for a visit.
+  if (S.photos.size > 40) S.photos.delete(S.photos.keys().next().value);
+  fetchPhotos({ server: CONFIG.server, lat: place.lat, lng: place.lng }).then((list) => {
+    entry.list = list;
+    if (list.length) whenIn?.();
+  }).catch((err) => {
+    entry.list = [];
+    if (err?.code === 'nokey') S.noPhotoKey = true;
+    // No signal, or the server busy: asked again a while later.
+    else entry.retryAt = Date.now() + 120000;
+  });
+  return null;
+}
+
+function photoImage(src, alt = '') {
+  const img = document.createElement('img');
+  img.src = src;
+  img.alt = alt;
+  img.decoding = 'async';
+  img.referrerPolicy = 'no-referrer';
+  return img;
+}
+
+const photoYear = (p) => (p.at ? String(new Date(p.at).getFullYear()) : '');
+
+// In the place card: a row of small photos, each with the year it was taken.
+function renderPlacePhotos() {
+  const place = S.tapped;
+  const box = $('placecard-photos');
+  const list = placePhotos(place, () => { if (S.tapped === place) renderPlacePhotos(); });
+  if (!list) {
+    box.hidden = true;
+    box.replaceChildren();
+    delete box.dataset.key;
+    return;
+  }
+  const key = `${photoKey(place)}|${getLang()}`;
+  box.hidden = false;
+  if (box.dataset.key === key) return;
+  box.dataset.key = key;
+  const row = document.createElement('div');
+  row.className = 'photo-row';
+  list.forEach((p, i) => {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'photo-thumb';
+    b.setAttribute('aria-label', t('photoOpen', { n: i + 1, of: list.length }));
+    const img = photoImage(p.small);
+    img.loading = 'lazy';
+    // A photo Mapillary no longer has is left out, and the row with it if it was the only one.
+    img.addEventListener('error', () => {
+      b.remove();
+      if (!row.children.length) box.hidden = true;
+    });
+    const year = document.createElement('span');
+    year.className = 'photo-year';
+    year.textContent = photoYear(p);
+    year.hidden = !year.textContent;
+    b.append(img, year);
+    b.addEventListener('click', () => openPhotos(place, list, i));
+    row.append(b);
+  });
+  const credit = document.createElement('p');
+  credit.className = 'photo-credit';
+  credit.textContent = t('photosCredit');
+  box.replaceChildren(row, credit);
+}
+
+// In the plan: one row, with the first photo, for the destination.
+function renderPlanPhotos() {
+  const place = S.dest;
+  const row = $('plan-photos');
+  const list = S.view === 'preview' ? placePhotos(place, () => { if (S.view === 'preview' && S.dest === place) renderPlanPhotos(); }) : null;
+  row.hidden = !list;
+  if (!list) return;
+  const thumbs = $('plan-photos-thumbs');
+  if (thumbs.dataset.src !== list[0].small) {
+    thumbs.dataset.src = list[0].small;
+    const img = photoImage(list[0].small);
+    img.addEventListener('error', () => { row.hidden = true; });
+    thumbs.replaceChildren(img);
+  }
+  $('plan-photos-title').textContent = t('photosTitle');
+  $('plan-photos-detail').textContent = t(list.length === 1 ? 'photosOne' : 'photosMany', { n: list.length });
+}
+
+// The photos large, one at a time, swiped (or stepped) through.
+function openPhotos(place, list, at = 0) {
+  S.photoView = { place, list, at };
+  openOverlay('photoview');
+  $('photoview-title').textContent = place.name || t('photosTitle');
+  const track = $('photoview-track');
+  track.replaceChildren(...list.map((p) => {
+    const fig = document.createElement('figure');
+    fig.className = 'photoview-slide';
+    fig.append(photoImage(p.thumb, t('photoAlt', { name: place.name || '' })));
+    return fig;
+  }));
+  $('photoview-prev').hidden = $('photoview-next').hidden = list.length < 2;
+  requestAnimationFrame(() => {
+    track.scrollLeft = at * track.clientWidth;
+    photoCaption();
+    track.focus({ preventScroll: true });
+  });
+  photoCaption();
+}
+
+function stepPhoto(by) {
+  const v = S.photoView;
+  if (!v) return;
+  const track = $('photoview-track');
+  const to = Math.max(0, Math.min(v.list.length - 1, v.at + by));
+  track.scrollTo({ left: to * track.clientWidth, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+  v.at = to;
+  photoCaption(false);
+}
+
+// Which photo is in view, when it was taken and by whom, and where it is on Mapillary.
+function photoCaption(fromScroll = true) {
+  const v = S.photoView;
+  if (!v) return;
+  const track = $('photoview-track');
+  if (fromScroll !== false && track.clientWidth) {
+    v.at = Math.max(0, Math.min(v.list.length - 1, Math.round(track.scrollLeft / track.clientWidth)));
+  }
+  const p = v.list[v.at];
+  $('photoview-count').textContent = v.list.length > 1 ? `${v.at + 1} / ${v.list.length}` : '';
+  $('photoview-prev').disabled = v.at === 0;
+  $('photoview-next').disabled = v.at === v.list.length - 1;
+  // Credited as Mapillary asks: who took it (linked to them), the licence, and the photo on Mapillary.
+  const when = p.at ? new Intl.DateTimeFormat(locale(), { month: 'long', year: 'numeric' }).format(new Date(p.at)) : '';
+  const said = when ? (p.by ? 'photoTakenBy' : 'photoTaken') : p.by ? 'photoBy' : null;
+  const cap = $('photoview-caption');
+  cap.replaceChildren();
+  if (said) {
+    const [before, after = ''] = t(said, { when, by: '\u0000' }).split('\u0000');
+    cap.append(before);
+    if (p.by) {
+      const who = document.createElement('a');
+      who.href = `https://www.mapillary.com/app/user/${encodeURIComponent(p.by)}`;
+      who.target = '_blank';
+      who.rel = 'noopener';
+      who.textContent = p.by;
+      cap.append(who, after);
+    }
+  }
+  cap.append(`${said ? ' · ' : ''}CC BY-SA 4.0`);
+  const a = $('photoview-link');
+  a.href = photoPage(p);
+  a.textContent = t('photoMapillary');
 }
 
 // Over the place, in the part of the map the card doesn't cover. The card is
@@ -6687,6 +6870,22 @@ function wire() {
   $('voice-turns').addEventListener('click', () => setVoiceLevel('turns'));
   $('limit-on').addEventListener('change', (e) => setSetting('speedLimit', e.target.checked));
   $('backseat-on').addEventListener('change', (e) => setSetting('backSeat', e.target.checked));
+  $('photos-on').addEventListener('change', (e) => {
+    setSetting('photos', e.target.checked);
+    renderPlacePhotos();
+    renderPlanPhotos();
+  });
+  $('photoview-back').addEventListener('click', () => history.back());
+  $('photoview-prev').addEventListener('click', () => stepPhoto(-1));
+  $('photoview-next').addEventListener('click', () => stepPhoto(1));
+  $('photoview-track').addEventListener('scroll', photoCaption, { passive: true });
+  $('photoview-track').addEventListener('keydown', (e) => {
+    if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') { e.preventDefault(); stepPhoto(e.key === 'ArrowLeft' ? -1 : 1); }
+  });
+  $('plan-photos').addEventListener('click', () => {
+    const list = placePhotos(S.dest);
+    if (list?.length) openPhotos(S.dest, list, 0);
+  });
   $('weather-on').addEventListener('change', (e) => {
     setSetting('weather', e.target.checked);
     S.weather = null;

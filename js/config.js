@@ -1,6 +1,6 @@
 // Everything Pintu depends on outside its own files lives here.
 export const CONFIG = {
-  version: '0.10.27',
+  version: '0.10.28',
 
   maplibre: {
     version: '5.24.0',
