@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Pintu's door, for the notification while it's on the car's screen. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="34"
+    android:viewportHeight="42">
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:fillType="evenOdd"
+        android:pathData="M3,41V17A14,14 0,0 1,31 17V41ZM7,37H27V17A10,10 0,0 0,7 17Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M10,37V18A7,7 0,0 1,24 18V37Z" />
+</vector>
