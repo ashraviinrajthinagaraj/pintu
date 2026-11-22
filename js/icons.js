@@ -137,6 +137,8 @@ export const UI = {
   mountain: line('<path d="m3 19 6.5-11 4 6.5 2-3L21 19Z"/><path d="m7.6 11.2 1.9 1.3 1.9-1.4"/>'),
   // Back the way you came: a path turning round to where it began.
   turnBack: line('<path d="M9 14 4 9l5-5"/><path d="M4 9h10.5a5.5 5.5 0 0 1 0 11H11"/>'),
+  // A school: two children walking, as on the road sign.
+  school: line('<circle cx="8" cy="4.5" r="1.8"/><circle cx="16" cy="6.5" r="1.6"/><path d="m5.5 21 1.5-6-2-1.5L6.5 9h3l2 4"/><path d="m10 21-1.5-6"/><path d="m13 21 1.8-5.5-1.3-2 1.5-3.5h2.5l1.5 4"/><path d="m18.5 21-1-4.5"/>'),
   // A wheelchair, side on.
   wheelchair: line('<circle cx="10" cy="3.8" r="1.8"/><path d="M10 7v6h6l2.5 6"/><path d="M10 10h5"/><path d="M7.5 11a5.5 5.5 0 1 0 7.3 7.6"/>'),
   // A street lamp.

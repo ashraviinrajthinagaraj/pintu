@@ -6666,6 +6666,32 @@ const townThings = () => {
   ] };
 };
 
+await check('school zones: said at a time children are arriving, in yellow; not on a Sunday in Selangor', async () => {
+  const trip = prepareTrip(townTrip());
+  // A school's grounds beside Jalan Ampang, its middle 80 m from the road.
+  const [lng, lat] = along(P.a, P.b, 0.5);
+  const overpass = { elements: [{ type: 'way', id: 71, center: { lat: lat + 80 / 110574, lon: lng }, tags: { amenity: 'school', name: 'SK Jalan Ampang' } }] };
+  const { ctx, page } = await newApp(browser, { ...quiet, scale: 2, routeResponse: () => ({ trip: townTrip() }), overpass });
+  await page.clock.setFixedTime(new Date('2026-11-23T07:20:00+08:00'));   // a Monday
+  await toNav(page);
+  await roll(page, trip, 0, 500, 12);
+  await page.waitForFunction(() => document.getElementById('road-alert').dataset.kind === 'school' && !document.getElementById('road-alert').hidden);
+  assert.match(await page.getAttribute('#road-alert', 'aria-label'), /^Kawasan sekolah dalam \d+ m$/);
+  await page.waitForFunction(() => (window.__said || []).some((x) => /^Kawasan sekolah \d+ meter di hadapan\. Perlahan\.$/.test(x.text)));
+  assert.deepEqual(await page.evaluate(() => window.__map.sources['pintu-signs'].data.features.map((f) => f.properties.k)), [], 'not stood on the road');
+  await page.screenshot({ path: `${shots}/99-school-zone.png` });
+  await ctx.close();
+
+  const sunday = await newApp(browser, { ...quiet, routeResponse: () => ({ trip: townTrip() }), overpass });
+  await sunday.page.clock.setFixedTime(new Date('2026-11-22T07:20:00+08:00'));
+  await toNav(sunday.page);
+  await roll(sunday.page, trip, 0, 500, 12);
+  await sunday.page.waitForTimeout(500);
+  assert.equal(await vis(sunday.page, '#road-alert'), false);
+  assert.ok(!(await said(sunday.page)).some((x) => /sekolah/.test(x.text)));
+  await sunday.ctx.close();
+});
+
 await check('satellite map: a switch on the map and in Settings, kept; and an arrow on the road at the next turn', async () => {
   const { ctx, page, log } = await newApp(browser, { ...quiet, scale: 2, appServer: async () => null, routeResponse: () => ({ trip: cityTrip() }) });
   const satShown = () => page.evaluate(() => window.__map.layout['pintu-sat'] ?? window.__map.getLayer('pintu-sat')?.layout?.visibility);

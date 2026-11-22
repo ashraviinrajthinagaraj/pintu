@@ -215,6 +215,18 @@ stand on the road on the map, upright like the real thing. Pintu knows where a l
 whether it's red: Malaysia's signal timings aren't shared openly. A route found while driving
 asks for its own, and only things someone has mapped are known.
 
+### School zones
+
+The same request asks for schools (`amenity=school`) beside each route, placed by the middle of
+their grounds, within 150 m of the road. While you drive, at the times children are arriving or
+leaving (6:30 to 8 in the morning, 12:30 to 2:30 around midday, when one session ends and the
+other starts, and 5:30 to 7 in the evening), a school ahead shows in yellow and black beside the
+speed, and is said once: "Kawasan sekolah 200 meter di hadapan. Perlahan." On school days only:
+Kedah, Kelantan and Terengganu keep Friday and Saturday as the weekend, and the rest of the
+country, Johor included since 2025, Saturday and Sunday (`js/school.js`, the state you're in
+from `data/states.json`). School holidays aren't known, so a quiet school in the holidays is
+still warned of. It's under the same switch as the bumps and crossings.
+
 ## Ferries
 
 The route planner already takes ferries where there's no road: the car ferry to Langkawi, the

@@ -63,7 +63,8 @@ import { deviceCode, get, isCode, post } from './hub.js';
 import { inApp, nativePlugin } from './native.js';
 import * as voice from './voice.js';
 import { LABEL_BOX, clearOf, clearOfBoxes, labelSize, labelSpots, trafficBar, trafficGradient } from './route-labels.js';
-import { loadStates, shapesOf, stretchIn } from './states.js';
+import { loadStates, shapesOf, stateAt, stretchIn } from './states.js';
+import { schoolTime } from './school.js';
 import { arrowFor, turnArrow } from './turn-arrow.js';
 import { fuelFactor, thriftiest } from './eco.js';
 import { HikeLog, climbLeft, darkness, downSeconds, heightAt, isDark, profileOf, profileShape, profileStats, sunTimes } from './hike.js';
@@ -5581,7 +5582,8 @@ const SIGNS_AHEAD_M = 900;
 const SIGNS_MAX = 10;
 function renderRoadSigns(st) {
   const on = S.view === 'nav' && S.settings.roadWarnings && st.onRoute && !onFoot();
-  const list = on ? (S.features || []).filter((f) => f.along > st.s - 15 && f.along < st.s + SIGNS_AHEAD_M).slice(0, SIGNS_MAX) : [];
+  // Schools aren't stood on the road: they're said, at school times.
+  const list = on ? (S.features || []).filter((f) => f.kind !== 'school' && f.along > st.s - 15 && f.along < st.s + SIGNS_AHEAD_M).slice(0, SIGNS_MAX) : [];
   const key = list.map((f) => f.id).join('|');
   if (key === S.signsKey) return;
   S.signsKey = key;
@@ -5835,7 +5837,7 @@ function renderCamera(st, fix) {
 
 const BUMP_SAY_KMH = 30;      // slower than this, you'll see it in time anyway
 const BUMP_QUIET_M = 150;     // a row of bumps is said once
-const ROAD_ICONS_AHEAD = { light: () => UI.signal, bump: () => UI.bump, rail: () => UI.railCross };
+const ROAD_ICONS_AHEAD = { light: () => UI.signal, bump: () => UI.bump, rail: () => UI.railCross, school: () => UI.school };
 
 // Lights, bumps, crossings and places to rest, for a route the plan didn't ask about.
 function loadFeatures(route) {
@@ -5856,10 +5858,24 @@ function loadFeatures(route) {
     .finally(() => clearTimeout(timer));
 }
 
+// Whether it's a time when children are arriving at or leaving school, in the
+// state you're in (Kedah, Kelantan and Terengganu have Friday and Saturday off).
+function schoolHours(fix) {
+  const now = Date.now();
+  if (!S.statesList && !S.statesAsked) {
+    S.statesAsked = true;
+    loadStates().then((list) => { S.statesList = list; }).catch(() => { S.statesAsked = false; });
+  }
+  if (!S.schoolState || now - S.schoolState.at > 5 * 60000) {
+    S.schoolState = { at: now, name: S.statesList ? stateAt(S.statesList, fix.lng, fix.lat) : null };
+  }
+  return schoolTime(now, S.schoolState.name);
+}
+
 function renderRoadFeature(st, fix) {
   const box = $('road-alert');
   const on = S.settings.roadWarnings && st.onRoute && !onFoot();
-  const near = on ? featureAhead(S.features, st.s, fix.speed ?? 0) : null;
+  const near = on ? featureAhead(S.features, st.s, fix.speed ?? 0, { light: true, bump: true, rail: true, school: schoolHours(fix) }) : null;
   box.hidden = !near;
   if (!near) {
     if (on) renderWildAhead(st, fix);

@@ -1288,6 +1288,8 @@ a { color: inherit; }
 .road-alert[data-kind="elephant"] { background: var(--yellow); color: var(--on-yellow); }
 .plan-wild .plan-icon { color: var(--on-yellow); background: var(--yellow); border-radius: 8px; }
 .road-alert[data-kind="rail"] { background: #fff; color: #C62828; box-shadow: inset 0 0 0 3px #C62828, var(--lift); }
+/* A school zone: yellow and black, as the sign is. */
+.road-alert[data-kind="school"] { background: var(--yellow); color: var(--on-yellow); box-shadow: inset 0 0 0 3px var(--on-yellow), var(--lift); }
 /* Traffic ahead: red for a jam or a closed road, orange for roadworks. */
 .jam-alert {
   display: flex;

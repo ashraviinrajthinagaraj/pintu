@@ -1,13 +1,14 @@
-// Traffic lights, speed bumps and railway crossings on your road, as they are
-// marked in OpenStreetMap. Pintu knows where a light is, not whether it's red:
-// Malaysia's signal timings aren't shared openly.
+// Traffic lights, speed bumps, railway crossings and schools on your road, as
+// they are marked in OpenStreetMap. Pintu knows where a light is, not whether
+// it's red: Malaysia's signal timings aren't shared openly.
 import { clamp } from './geo.js';
 import { placeOnRoute } from './places.js';
 
-export const KINDS = ['light', 'bump', 'rail'];
+export const KINDS = ['light', 'bump', 'rail', 'school'];
 export const NEAR_M = 60;                                   // asked for this wide, then placed exactly
-const OFF_M = { light: 15, bump: 8, rail: 15 };             // how close to your line it must be
-const SAME_M = { light: 70, bump: 20, rail: 60 };           // one junction's lights count once
+// A school is kept by where its grounds' middle is, so it can be further off.
+const OFF_M = { light: 15, bump: 8, rail: 15, school: 150 };  // how close to your line it must be
+const SAME_M = { light: 70, bump: 20, rail: 60, school: 150 }; // one junction's lights count once
 const BEHIND_M = 15;
 export const BUMPS = '^(bump|hump|table|cushion|yes)$';
 
@@ -27,6 +28,7 @@ export function parseFeature(el) {
   if (tags.highway === 'traffic_signals' && tags.traffic_signals !== 'emergency') return { id, lat, lng, kind: 'light' };
   if (tags.traffic_calming && new RegExp(BUMPS).test(tags.traffic_calming)) return { id, lat, lng, kind: 'bump' };
   if (tags.railway === 'level_crossing') return { id, lat, lng, kind: 'rail' };
+  if (tags.amenity === 'school') return { id, lat, lng, kind: 'school', name: tags.name || tags['name:ms'] || '' };
   return null;
 }
 
@@ -53,11 +55,12 @@ export function warnDistance(kind, speed) {
   const v = speed || 0;
   if (kind === 'rail') return clamp(v * 18, 200, 600);
   if (kind === 'bump') return clamp(v * 6, 60, 200);
+  if (kind === 'school') return clamp(v * 12, 150, 400);
   return clamp(v * 10, 120, 350);
 }
 
 // The next one worth showing. `wanted` says which kinds are switched on.
-export function featureAhead(placed, s, speed, wanted = { light: true, bump: true, rail: true }) {
+export function featureAhead(placed, s, speed, wanted = { light: true, bump: true, rail: true, school: false }) {
   for (const feature of placed || []) {
     if (!wanted[feature.kind]) continue;
     const ahead = feature.along - s;
