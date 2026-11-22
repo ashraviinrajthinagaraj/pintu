@@ -1694,6 +1694,29 @@ for (const [name, viewport] of [['small phone', { width: 320, height: 568 }], ['
   });
 }
 
+await check('turned sideways (or shown on a car\'s screen): the map\'s buttons sit on the map, clear of the panel, its clock, its chips and the search', async () => {
+  for (const viewport of [{ width: 859, height: 394 }, { width: 844, height: 390 }, { width: 800, height: 480 }]) {
+    const { ctx, page, log } = await newApp(browser, { ...quiet, viewport, scale: 2 });
+    await page.evaluate(() => { document.getElementById('btn-traffic').hidden = false; document.getElementById('btn-sat').hidden = false; });
+    const clash = await page.evaluate(() => {
+      const shown = (el) => { const r = el.getBoundingClientRect(); return r.width > 0 && r.height > 0 && getComputedStyle(el).visibility !== 'hidden' ? r : null; };
+      const buttons = [...document.querySelectorAll('.float-row .round')].map((b) => [b.id, shown(b)]).filter(([, r]) => r);
+      const panel = ['.hud-clock', '#explore-row', '#saved-row', '.where-row', '#where'].flatMap((sel) => [...document.querySelectorAll(sel)]).map((el) => [el.id || el.className, shown(el)]).filter(([, r]) => r);
+      const out = [];
+      for (const [b, r] of buttons) {
+        if (r.top < 0 || r.bottom > innerHeight || r.left < 0 || r.right > innerWidth) out.push(`${b} off screen`);
+        for (const [p, q] of panel) if (r.left < q.right && r.right > q.left && r.top < q.bottom && r.bottom > q.top) out.push(`${b} over ${p}`);
+      }
+      return { out, n: buttons.length };
+    });
+    assert.equal(clash.n, 8, 'every button there');
+    assert.deepEqual(clash.out, [], `${viewport.width}×${viewport.height}`);
+    await page.screenshot({ path: `${shots}/fit-sideways-${viewport.width}.png` });
+    assert.deepEqual(log.errors, []);
+    await ctx.close();
+  }
+});
+
 await check('long place and road names stay on screen', async () => {
   const long = 'Jalan Tun Dr Ismail Abdul Rahman Persiaran Tuanku Syed Sirajuddin Utama';
   const tr = buildTrip(P.a, [

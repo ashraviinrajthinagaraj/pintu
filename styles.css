@@ -1002,6 +1002,9 @@ a { color: inherit; }
   .toast { bottom: 20px; left: 62%; }
   .hud { right: auto; width: 360px; }
   .maplibregl-ctrl-bottom-right { bottom: 66px !important; }
+  /* The map's own buttons go on the map, top right, clear of the panel on the left:
+     in the panel there's no room for them above the places and the search. */
+  .float-row { position: fixed; top: calc(12px + var(--safe-t)); right: calc(12px + var(--safe-r)); gap: 10px; align-items: flex-start; }
 }
 
 /* Small phones */
