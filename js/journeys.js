@@ -14,6 +14,11 @@ const KINDS = {
   FERRY: 'ferry', AIRPLANE: 'plane', AERIAL_LIFT: 'cable', AREAL_LIFT: 'cable', CABLE_CAR: 'cable',
 };
 export const kindOf = (mode) => KINDS[mode] || 'other';
+// KTM's Komuter lines are filed as trams; they're trains.
+export function rideKind(mode, agency) {
+  const kind = kindOf(mode);
+  return kind === 'tram' && /\bktm|keretapi/i.test(agency || '') ? 'train' : kind;
+}
 
 export const KIND_COLOUR = { walk: '#8A96A3', bus: '#1565C0', train: '#3C5A9F', metro: '#6B7280', tram: '#00897B', ferry: '#0277BD', plane: '#455A64', cable: '#6D4C41', other: '#6B7280' };
 // Singapore's MRT and LRT lines come without their colours.
@@ -22,7 +27,7 @@ const LINE_COLOURS = {
   DT: '#005EC4', TE: '#9D5B25', BP: '#748477', SK: '#748477', PG: '#748477', SE: '#748477', SW: '#748477', PE: '#748477', PW: '#748477',
 };
 
-const colourOf = (hex, kind, name) => {
+export const colourOf = (hex, kind, name) => {
   if (/^[0-9a-f]{6}$/i.test(hex || '')) {
     const [r, g, b] = [0, 2, 4].map((i) => parseInt(hex.slice(i, i + 2), 16));
     // White or nearly: it would vanish on the map and on the page.
@@ -65,9 +70,7 @@ const at = (p) => ({
 });
 
 function legOf(l, ends) {
-  let kind = kindOf(l.mode);
-  // KTM's Komuter lines are filed as trams; they're trains.
-  if (kind === 'tram' && /\bktm|keretapi/i.test(l.agency || '')) kind = 'train';
+  const kind = rideKind(l.mode, l.agency);
   const named = (p, end) => {
     const place = at(p);
     // Where the trip starts and ends are yours, not stops.

@@ -261,6 +261,15 @@ goes by the GPS where there is one, and by the timetable where there isn't: down
 MRT's tunnels the train's times (live, where the operator shares them) say when it has
 left the stop before yours. With a change on the way, it then says what to catch next.
 
+Tapping a station or a bus stop on the map, or finding one by searching, shows its next
+departures, as the boards at the station do: each line in its colour, where it's going,
+the platform where known, and how many minutes until it leaves (live, with a green dot and
+how late, where the operator shares that; struck through when cancelled). The board keeps
+itself up to date while it's open, and when the signal goes it keeps what it had, saying
+from when. Pintu's server finds Transitous's stop where you tapped (one of the same name
+if there are several close by) and asks for its times (`server/departures.js`,
+`/departures`); both are light questions for Transitous, and the stop is kept for a day.
+
 The trips come from [Transitous](https://transitous.org), run by volunteers on the MOTIS
 journey planner with the operators' own timetables: in Malaysia Rapid KL's LRT, MRT,
 monorail, BRT and buses, the MRT feeders, KTM's Komuter, ETS and intercity trains, BAS.MY

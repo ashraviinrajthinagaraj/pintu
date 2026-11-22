@@ -587,6 +587,22 @@ a { color: inherit; }
 .photo-thumb img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .photo-year { position: absolute; left: 6px; bottom: 6px; padding: 1px 7px; border-radius: 6px; background: rgba(14, 20, 22, .78); font-family: var(--condensed); font-weight: 700; font-size: 14px; font-variant-numeric: tabular-nums; color: var(--ink); }
 .photo-credit { margin-top: 6px; font-size: 13px; color: var(--mute); }
+
+/* The next buses and trains from a stop, as its boards show them */
+.deps { margin: 10px 0 0; }
+.deps-title { margin: 0 0 2px; font-size: 15px; font-weight: 700; color: var(--mute); }
+.deps-list { margin: 0; padding: 0; list-style: none; }
+.dep-row { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 10px; min-height: 44px; padding: 5px 0; border-top: 1px solid var(--line); }
+.dep-row:first-child { border-top: 0; }
+.dep-where { display: flex; flex-direction: column; min-width: 0; }
+.dep-toward { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-weight: 600; }
+.dep-where small, .dep-when small { font-size: 13px; color: var(--mute); }
+.dep-when { display: flex; flex-direction: column; align-items: flex-end; white-space: nowrap; }
+.dep-when b { font-family: var(--condensed); font-size: 19px; font-variant-numeric: tabular-nums; }
+.dep-when.is-live b::before { content: ""; display: inline-block; width: 7px; height: 7px; margin: 0 5px 2px 0; border-radius: 50%; background: #4CD38A; vertical-align: middle; }
+.dep-row.is-cancelled .dep-toward { text-decoration: line-through; opacity: .7; }
+.dep-when.is-late, .dep-when small.is-late, .deps-note.is-late { color: var(--red); }
+.deps-note { margin: 4px 0 0; font-size: 13px; color: var(--mute); }
 .plan-thumbs { width: 52px; height: 40px; flex: none; border-radius: 8px; overflow: hidden; background: var(--panel-3); }
 .plan-thumbs img { display: block; width: 100%; height: 100%; object-fit: cover; }
 

@@ -66,6 +66,7 @@ import { LABEL_BOX, clearOf, clearOfBoxes, labelSize, labelSpots, trafficBar, tr
 import { loadStates, shapesOf, stateAt, stretchIn } from './states.js';
 import { schoolTime } from './school.js';
 import { rideState } from './ride.js';
+import { fetchDepartures, isStop, REFRESH_MS as DEPS_REFRESH_MS, SHOWN as DEPS_SHOWN, stillToGo, whenLeaves } from './departures.js';
 import { arrowFor, turnArrow } from './turn-arrow.js';
 import { fuelFactor, thriftiest } from './eco.js';
 import { HikeLog, climbLeft, darkness, downSeconds, heightAt, isDark, profileOf, profileShape, profileStats, sunTimes } from './hike.js';
@@ -1619,6 +1620,7 @@ addEventListener('popstate', (e) => {
   if (was === 'sos') S.sosCtrl?.abort();
   if (was === 'explore' && S.overlay !== 'explore') closeExplore();
   if (was === 'placecard' && S.overlay !== 'placecard' && S.view === 'idle') mapView?.setDestination(null);
+  if (was === 'placecard' && S.overlay !== 'placecard') stopDepartures();
   if (st.view === 'idle' && (S.view === 'preview' || S.view === 'search')) leaveDestination();
   // History can point at a trip that has already ended.
   const stale = (st.view === 'nav' && S.view !== 'nav') || (st.view === 'arrival' && S.view !== 'arrival') || (st.view === 'preview' && !S.dest);
@@ -4495,6 +4497,121 @@ function fillPlaceCard(place) {
   $('placecard-name').textContent = place.name;
   $('placecard-detail').textContent = [place.detail, far != null ? t('placeAway', { distance: fmtDistance(far) }) : ''].filter(Boolean).join(' · ');
   renderPlacePhotos();
+  renderPlaceDepartures();
+}
+
+/* ---------- The next buses and trains from a stop ---------- */
+
+// For a bus stop or a station: its next departures, kept up to date while its
+// card is open. Nothing is asked without the server.
+const depsKey = (p) => (p && Number.isFinite(p.lat) ? `${p.lat.toFixed(5)},${p.lng.toFixed(5)}` : '');
+
+function renderPlaceDepartures() {
+  const place = S.tapped;
+  if (!CONFIG.server || !isStop(place)) {
+    stopDepartures();
+    $('placecard-deps').hidden = true;
+    return;
+  }
+  const key = depsKey(place);
+  if (S.deps?.key === key) {
+    S.deps.place = place;
+  } else {
+    stopDepartures();
+    const d = { key, place, data: null, error: null, at: 0, busy: false, timer: null };
+    S.deps = d;
+    d.timer = setInterval(() => {
+      if (S.deps !== d) return;
+      if (S.overlay !== 'placecard' || depsKey(S.tapped) !== key) { stopDepartures(); return; }
+      if (Date.now() - d.at >= DEPS_REFRESH_MS || (d.error && Date.now() - d.at >= 15000)) loadDepartures(d);
+      else drawDepartures();
+    }, 5000);
+    loadDepartures(d);
+  }
+  drawDepartures();
+}
+
+function stopDepartures() {
+  if (!S.deps) return;
+  clearInterval(S.deps.timer);
+  S.deps = null;
+}
+
+async function loadDepartures(d) {
+  if (d.busy) return;
+  d.busy = true;
+  try {
+    d.data = await fetchDepartures({ server: CONFIG.server, lat: d.place.lat, lng: d.place.lng, name: d.place.name || '', version: CONFIG.version });
+    d.error = null;
+    d.fresh = Date.now();
+  } catch (err) {
+    d.error = err?.code || 'unavailable';
+  }
+  d.busy = false;
+  d.at = Date.now();
+  if (S.deps === d) drawDepartures();
+}
+
+function depWhen(dep, now) {
+  const el = document.createElement('span');
+  el.className = 'dep-when';
+  if (dep.cancelled) {
+    el.classList.add('is-late');
+    el.textContent = t('journeyCancelled');
+    return el;
+  }
+  const [kind, n] = whenLeaves(dep.at, now);
+  const time = document.createElement('b');
+  time.textContent = kind === 'now' ? t('depsNow') : kind === 'min' ? t('depsMin', { n }) : journeyClock(n);
+  el.append(time);
+  if (dep.live) {
+    el.classList.add('is-live');
+    time.setAttribute('aria-label', `${time.textContent}, ${t('depsLive')}`);
+  }
+  if (dep.late != null && dep.late >= 60) {
+    const late = document.createElement('small');
+    late.className = 'is-late';
+    late.textContent = t('journeyLate', { time: fmtDuration(dep.late, getLang()) });
+    el.append(late);
+  }
+  return el;
+}
+
+function drawDepartures() {
+  const d = S.deps;
+  const box = $('placecard-deps');
+  if (!d) { box.hidden = true; return; }
+  // Somewhere Transitous has no stop for: nothing to say.
+  if (d.data && !d.data.stop) { box.hidden = true; return; }
+  box.hidden = false;
+  $('placecard-deps-title').textContent = t('depsTitle');
+  const now = Date.now();
+  const list = d.data ? stillToGo(d.data.list, now).slice(0, DEPS_SHOWN) : [];
+  $('placecard-deps-list').replaceChildren(...list.map((dep) => {
+    const li = document.createElement('li');
+    li.className = 'dep-row';
+    if (dep.cancelled) li.classList.add('is-cancelled');
+    const where = document.createElement('span');
+    where.className = 'dep-where';
+    const to = document.createElement('span');
+    to.className = 'dep-toward';
+    to.textContent = dep.toward ? t('depsToward', { place: dep.toward }) : '';
+    where.append(to);
+    if (dep.track) {
+      const track = document.createElement('small');
+      track.textContent = t('depsTrack', { track: dep.track });
+      where.append(track);
+    }
+    li.append(rideChip(dep), where, depWhen(dep, now));
+    return li;
+  }));
+  const note = $('placecard-deps-note');
+  note.classList.toggle('is-late', !!d.error);
+  if (!d.data && !d.error) note.textContent = t('depsLoading');
+  else if (!d.data) note.textContent = t(d.error === 'offline' ? 'depsOffline' : 'depsFail');
+  else if (d.error) note.textContent = t('depsStale', { time: journeyClock(d.fresh) });
+  else if (!list.length) note.textContent = t('depsNone');
+  else note.textContent = t('depsCredit');
 }
 
 /* ---------- Street photos of a place ---------- */

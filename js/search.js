@@ -10,7 +10,9 @@ export function toPlace(feature) {
   const detail = uniq([p.name ? street : '', p.district || p.locality, p.city, p.state || p.county])
     .filter((x) => x !== name)
     .join(', ');
-  return { name, detail, lng, lat, country: p.countrycode || '' };
+  // What sort of place: a station or a bus stop gets its departures shown.
+  const kind = [p.osm_value, p.osm_key].filter((k) => typeof k === 'string' && k);
+  return { name, detail, lng, lat, country: p.countrycode || '', ...(kind.length ? { kind } : {}) };
 }
 
 export function parseResults(json) {

@@ -18,8 +18,9 @@ import { pointAt } from '../../js/motion.js';
 import { lngLatToTile } from '../../js/tiles.js';
 import { encodeTile } from '../helpers/mvt.js';
 import { feed as feedRT, vehicle as vehicleRT } from '../helpers/gtfs-rt.js';
-import { klTrip, pjTrip, plan as transitPlan } from '../helpers/transitous.js';
+import { klTrip, masjidJamekStops, masjidJamekTimes, pjTrip, plan as transitPlan } from '../helpers/transitous.js';
 import { trimPlan } from '../../server/transit.js';
+import { trimDepartures } from '../../server/departures.js';
 
 const require = createRequire('/opt/npm-tools/node_modules/');
 const { chromium, devices } = require('playwright');
@@ -5102,6 +5103,82 @@ await check('on the train: told where to get off, and when it\'s the next stop, 
   await page.click('#ride-end');
   await page.waitForSelector('#preview:not([hidden])');
   assert.equal(await vis(page, '#ride'), false);
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
+await check('departures: a station shows its next trains and buses, live and late, kept up to date, and a shop shows none', async () => {
+  let down = false;
+  const asked = [];
+  const appServer = (url) => {
+    if (url.pathname !== '/departures') return null;
+    asked.push(url);
+    return down ? null : trimDepartures(masjidJamekTimes('2026-11-23T00:30:00Z'), masjidJamekStops()[0]);
+  };
+  const photonFeatures = [
+    { type: 'Feature', geometry: { type: 'Point', coordinates: [101.6964, 3.1494] }, properties: { name: 'LRT Masjid Jamek', osm_key: 'railway', osm_value: 'station', city: 'Kuala Lumpur', countrycode: 'MY' } },
+    PHOTON.features[0],
+  ];
+  const { ctx, page, log } = await newApp(browser, { ...quiet, scale: 2, appServer, photonFeatures });
+  await page.clock.setFixedTime(new Date('2026-11-23T08:30:00+08:00'));
+  await page.click('#where');
+  await page.fill('#search-input', 'masjid jamek');
+  await page.waitForSelector('#search-results .place');
+  await page.locator('#search-results .place').first().click();
+  await page.waitForSelector('#placecard-deps:not([hidden]) .dep-row');
+  assert.equal(await text(page, '#placecard-deps-title'), 'Bertolak seterusnya');
+  const u = asked[0];
+  assert.equal(u.searchParams.get('lat'), '3.14940');
+  assert.equal(u.searchParams.get('lng'), '101.69640');
+  assert.equal(u.searchParams.get('name'), 'LRT Masjid Jamek');
+  const rows = () => page.$$eval('#placecard-deps .dep-row', (els) => els.map((li) => ({
+    line: li.querySelector('.ride-name')?.textContent || '',
+    toward: li.querySelector('.dep-toward').textContent,
+    small: [...li.querySelectorAll('small')].map((x) => x.textContent),
+    when: li.querySelector('.dep-when b')?.textContent || li.querySelector('.dep-when').textContent,
+    live: li.querySelector('.dep-when').classList.contains('is-live'),
+    cancelled: li.classList.contains('is-cancelled'),
+  })));
+  assert.deepEqual(await rows(), [
+    { line: 'AGL', toward: 'ke Sentul Timur', small: [], when: '4 min', live: false, cancelled: false },
+    { line: 'KJL', toward: 'ke Gombak', small: ['Platform 2', 'Lewat 3 min'], when: '5 min', live: true, cancelled: false },
+    { line: '300', toward: 'ke Hab Pasar Seni', small: [], when: 'Dibatalkan', live: false, cancelled: true },
+    { line: 'KJL', toward: 'ke Putra Heights', small: ['Platform 1'], when: '9 min', live: false, cancelled: false },
+    { line: 'KJL', toward: 'ke Gombak', small: [], when: '9:45 PG', live: false, cancelled: false },
+  ]);
+  assert.equal(await text(page, '#placecard-deps-note'), 'Jadual daripada Transitous');
+  await noOverflow(page, 'departures');
+  await page.screenshot({ path: `${shots}/101-departures.png` });
+
+  // Five minutes on: the Ampang Line's train gone, the Kelana Jaya's leaving now, and asked again.
+  await page.clock.setFixedTime(new Date('2026-11-23T08:35:10+08:00'));
+  for (let i = 0; i < 60 && asked.length < 2; i++) await page.waitForTimeout(200);
+  assert.ok(asked.length >= 2, 'asked again');
+  await page.waitForFunction(() => document.querySelectorAll('#placecard-deps .dep-row').length === 4);
+  assert.equal((await rows())[0].when, 'Sekarang');
+
+  // No server for a while: what was shown stays, with when it's from.
+  down = true;
+  await page.clock.setFixedTime(new Date('2026-11-23T08:36:00+08:00'));
+  await page.waitForFunction(() => /^Tiada isyarat|^Jadual tidak/.test(document.getElementById('placecard-deps-note').textContent), null, { timeout: 12000 });
+  assert.equal(await text(page, '#placecard-deps-note'), 'Tiada isyarat: masa setakat 8:35 PG');
+  assert.equal((await rows()).length, 3, 'the one that left now gone too');
+
+  // A shopping centre: no board, and nothing asked.
+  down = false;
+  const before = asked.length;
+  await page.click('#placecard-back');
+  await page.waitForSelector('#placecard', { state: 'hidden' });
+  // Back to the search it came from.
+  await page.waitForSelector('#search-input:visible');
+  await page.fill('#search-input', 'klcc');
+  await page.waitForSelector('#search-results .place');
+  await page.locator('#search-results .place').nth(1).click();
+  await page.waitForSelector('#placecard:not([hidden])');
+  assert.equal(await text(page, '#placecard-name'), 'Suria KLCC');
+  await page.waitForTimeout(6000);
+  assert.equal(await vis(page, '#placecard-deps'), false);
+  assert.equal(asked.length, before, 'the closed card asks no more either');
   assert.deepEqual(log.errors, []);
   await ctx.close();
 });

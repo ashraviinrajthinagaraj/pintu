@@ -67,3 +67,33 @@ export function plan(itineraries = [klTrip()], extra = {}) {
     ...extra,
   };
 }
+
+// The stops Transitous has about Masjid Jamek, as its map shows them.
+export const masjidJamekStops = () => [
+  { name: 'MASJID JAMEK', stopId: 'rail-kl_KJ13', lat: 3.14940, lon: 101.69640, level: 0 },
+  { name: 'MASJID JAMEK', stopId: 'rail-kl_AG7', lat: 3.14970, lon: 101.69620 },
+  { name: 'KL1234 MASJID JAMEK (JLN TUN PERAK)', stopId: 'bus-kl_KL1234', lat: 3.14880, lon: 101.69580 },
+  { name: 'KL108 MEDAN PASAR', stopId: 'bus-kl_KL108', lat: 3.14720, lon: 101.69690 },
+];
+
+// Its next departures: the Kelana Jaya Line both ways (one live and late), the
+// Ampang Line, and a bus that's been cancelled.
+export function masjidJamekTimes(base = '2026-11-23T00:30:00Z') {
+  const st = (min, extra) => ({
+    place: { name: 'MASJID JAMEK', stopId: 'rail-kl_KJ13', lat: 3.1494, lon: 101.6964, departure: at(base, min + (extra.late || 0)), scheduledDeparture: at(base, min), ...(extra.track ? { track: extra.track } : {}) },
+    mode: extra.mode || 'SUBWAY', realTime: !!extra.live, headsign: extra.headsign || '', tripTo: extra.to ? { name: extra.to } : undefined,
+    agencyName: extra.agency || 'rapidrail', routeColor: extra.colour ?? 'd50032', routeTextColor: 'ffffff', routeShortName: extra.name || 'KJL',
+    tripId: 'x', source: 'rail-kl/stop_times.txt:9', cancelled: !!extra.cancelled, tripCancelled: false,
+  });
+  return {
+    place: { name: 'MASJID JAMEK', stopId: 'rail-kl_KJ13', lat: 3.1494, lon: 101.6964 },
+    stopTimes: [
+      st(9, { to: 'PUTRA HEIGHTS', track: '1' }),
+      st(2, { to: 'GOMBAK', live: true, late: 3, track: '2' }),
+      st(4, { name: 'AGL', colour: 'e57200', to: 'SENTUL TIMUR' }),
+      st(6, { mode: 'BUS', name: '300', colour: '', agency: 'Rapid KL', headsign: 'HAB PASAR SENI', cancelled: true }),
+      st(75, { to: 'GOMBAK' }),
+    ],
+    previousPageCursor: 'EARLIER|1', nextPageCursor: 'LATER|2',
+  };
+}
