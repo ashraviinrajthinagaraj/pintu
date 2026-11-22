@@ -51,6 +51,7 @@ jobs:
       - name: Publish
         env:
           GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
         run: |
           NOTES="UnknownAuto 1.6 by GitMag (https://github.com/GitMag/UnknownAuto, MIT licence), built from its code at $UNKNOWNAUTO_COMMIT. It installs Pintu's own pintu.apk so Android Auto accepts it. Uninstall it once Pintu is installed."
           if ! gh release view unknownauto >/dev/null 2>&1; then
