@@ -999,6 +999,26 @@ that never changes. The key is worked out from it on each build, and the first b
 matching public certificate as `android-app/signing-cert.pem`, so every new app installs over the
 last one without losing saved places or settings.
 
+### Android Auto
+
+The app also puts Pintu on a car's own screen through Android Auto (`android-app/car/`, with
+Google's Android for Cars App Library). The car's screen shows Pintu's map, drawn by Pintu's own
+page in a web view on a display made from the car's screen, with the speed, the limit and the
+warnings in the part the car's cards leave clear. Android Auto's own card shows the next turn
+(with Pintu's arrow), the one after, how far, and when you'll arrive; its buttons are **Cari**
+(search, which Android Auto only lets you type into when parked) and **Tempat** (home, work and
+places gone to lately), then **Henti** and **Senyap** during a trip. A place chosen there is
+driven to straight away, by the best way. A trip already under way on the phone carries on on
+the car's screen. Location comes from the phone's GPS through the app, and the voice is
+Android's, on the car's speakers, with music dipping while it speaks. Android Auto is also told
+the trip, so the next turn shows when another app is on the car's screen. While the car's screen
+has Pintu, the phone's own Pintu says so and keeps quiet (`js/car.js`).
+
+Android Auto only runs a navigation app like this one if it came from the Play Store: its
+"Unknown sources" setting doesn't cover them. A Play Console internal testing release (only to
+you, not reviewed) is the official way; installing the APK so the phone records it as from the
+Play Store is the unofficial one.
+
 ## Limits
 
 - In a browser, guidance stops when the phone locks or another app is on screen, because
