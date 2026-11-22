@@ -2,6 +2,7 @@ package io.github.ashraviinrajthinagaraj.pintu.car;
 
 import android.Manifest;
 import android.app.Presentation;
+import android.content.Context;
 import android.content.pm.PackageManager;
 import android.graphics.Bitmap;
 import android.graphics.BitmapFactory;
@@ -22,7 +23,10 @@ import android.os.SystemClock;
 import android.speech.tts.TextToSpeech;
 import android.speech.tts.UtteranceProgressListener;
 import android.util.Base64;
+import android.view.ContextThemeWrapper;
 import android.view.Surface;
+import android.view.ViewGroup;
+import android.view.ViewParent;
 import android.webkit.JavascriptInterface;
 import android.webkit.WebResourceRequest;
 import android.webkit.WebSettings;
@@ -85,6 +89,7 @@ public final class CarWeb implements SurfaceCallback {
     private JSONObject state = new JSONObject();
     private int width;
     private int height;
+    private int dpi;
     private Rect visible;
     private boolean dark;
 
@@ -137,22 +142,43 @@ public final class CarWeb implements SurfaceCallback {
     public void onSurfaceAvailable(@NonNull SurfaceContainer container) {
         Surface surface = container.getSurface();
         if (surface == null || gone) return;
-        width = container.getWidth();
-        height = container.getHeight();
+        int w = container.getWidth();
+        int h = container.getHeight();
+        int dpi = container.getDpi();
         if (display == null) {
             DisplayManager displays = car.getSystemService(DisplayManager.class);
-            display = displays.createVirtualDisplay("Pintu", width, height, container.getDpi(), surface, 0);
-            presentation = new Presentation(car, display.getDisplay());
-            web = makeWebView(presentation.getContext());
-            presentation.setContentView(web);
-            presentation.show();
+            display = displays.createVirtualDisplay("Pintu", w, h, dpi, surface, 0);
+            // The page lives as long as the time in the car; the window showing it
+            // can come and go with the car's screen.
+            Context onCar = new ContextThemeWrapper(car.createDisplayContext(display.getDisplay()), android.R.style.Theme_DeviceDefault_NoActionBar);
+            web = makeWebView(onCar);
             web.loadUrl(URL);
         } else {
-            display.resize(width, height, container.getDpi());
+            if (w != width || h != height || dpi != this.dpi) display.resize(w, h, dpi);
             display.setSurface(surface);
-            sendArea();
         }
+        width = w;
+        height = h;
+        this.dpi = dpi;
+        show();
+        sendArea();
         keepAwake();
+    }
+
+    // A presentation closes itself when its display changes size: then a new one
+    // shows the same page.
+    private void show() {
+        if (presentation != null && presentation.isShowing()) return;
+        ViewParent parent = web.getParent();
+        if (parent instanceof ViewGroup) ((ViewGroup) parent).removeView(web);
+        try {
+            presentation = new Presentation(car, display.getDisplay());
+            presentation.setContentView(web);
+            presentation.show();
+        } catch (RuntimeException e) {
+            // The car's display went away meanwhile: shown again with the next surface.
+            presentation = null;
+        }
     }
 
     @Override
@@ -194,7 +220,7 @@ public final class CarWeb implements SurfaceCallback {
         }
     }
 
-    private WebView makeWebView(android.content.Context context) {
+    private WebView makeWebView(Context context) {
         WebView v = new WebView(context);
         WebSettings s = v.getSettings();
         s.setJavaScriptEnabled(true);
