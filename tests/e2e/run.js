@@ -1337,6 +1337,62 @@ await check('a hike saved for no signal: the map, the hills and the route kept, 
   await ctx.close();
 });
 
+await check('GPX: a trail from a file followed with no routing server, a bad file said plainly, and a hike written out', async () => {
+  // A trail from KLCC's door up to KLCC, climbing 390 m, as a watch records it.
+  const n = 40;
+  const pts = Array.from({ length: n }, (_, i) => [P.a[0] + ((P.d[0] - P.a[0]) * i) / (n - 1), P.a[1] + ((P.d[1] - P.a[1]) * i) / (n - 1), 100 + i * 10]);
+  const gpx = `<?xml version="1.0"?><gpx version="1.1" creator="Watch"><trk><name>Bukit Tabur</name><trkseg>${pts.map(([x, y, h]) => `<trkpt lat="${y}" lon="${x}"><ele>${h}</ele></trkpt>`).join('')}</trkseg></trk></gpx>`;
+  const m = (dx, dy) => [101.7 + dx / 111320, 3.2 + dy / 110574, 200 + dy / 10];
+  const points = Array.from({ length: 21 }, (_, i) => m(0, i * 20).map((v, k) => (k === 2 ? Math.round(v) : v)));
+  const hike = { start: { lng: points[0][0], lat: points[0][1], at: Date.parse('2026-11-22T08:00:00+08:00') }, points, dist: 400, up: 40, down: 0, top: 240, base: 240, source: 'dem', height: 240 };
+  const { ctx, page, log } = await newApp(browser, { scale: 2, storage: { 'pintu.safetySeen': 'true', 'pintu.settings': { hiking: true }, 'pintu.hike': hike } });
+  await page.evaluate(() => { window.__map.sources.openmaptiles.tiles = ['https://tiles.openfreemap.org/planet/20251112_001001_pt/{z}/{x}/{y}.pbf']; });
+  await page.evaluate(([lng, lat]) => window.__gps.push(lng, lat, { accuracy: 8 }), P.a);
+  await page.click('#where');
+  await page.waitForSelector('#trails-wrap:not([hidden])');
+  assert.equal(await vis(page, '#trails-list'), false, 'none saved yet');
+  assert.equal(await text(page, '#gpx-open'), 'Buka fail GPX');
+  // Not a GPX.
+  await page.setInputFiles('#gpx-file', { name: 'notes.gpx', mimeType: 'application/gpx+xml', buffer: Buffer.from('<html>no</html>') });
+  await page.waitForFunction(() => document.getElementById('toast').textContent.startsWith('Fail ini bukan GPX'));
+  // A real one: straight to the plan, no routing server asked.
+  await page.setInputFiles('#gpx-file', { name: 'tabur.gpx', mimeType: 'application/gpx+xml', buffer: Buffer.from(gpx) });
+  await page.waitForSelector('.route-opt');
+  assert.equal(await text(page, '#dest-name'), 'Bukit Tabur');
+  assert.equal(log.fossgis.length, 0);
+  await page.waitForSelector('#plan-profile:not([hidden])');
+  assert.equal(await text(page, '#plan-profile-title'), 'Naik 390 m, turun 0 m');
+  assert.equal(await text(page, '#plan-offline-title'), 'Simpan untuk tanpa isyarat', 'its map can be saved too');
+  await page.click('#start');
+  if (await page.locator('#safety').isVisible()) await page.click('#safety-ok');
+  await page.waitForSelector('#nav-bar');
+  await page.evaluate(([lng, lat]) => window.__gps.push(lng, lat, { accuracy: 8 }), P.a);
+  await page.waitForSelector('#nav-height:not([hidden])');
+  assert.equal(await text(page, '#nav-height-m'), '100 m');
+  await page.click('#btn-end');
+  await page.click('#btn-end');
+  await page.waitForSelector('#where');
+  // Kept with the saved trails.
+  await page.click('#where');
+  await page.waitForSelector('#trails-list:not([hidden])');
+  assert.match(await text(page, '#trails-list .place'), /^Bukit Tabur.*daripada fail$/s);
+  await page.click('#search-back');
+
+  // The hike so far, written out as a GPX file when ending it.
+  await page.click('#hike-stop');
+  await page.waitForSelector('#hike-ask:not([hidden])');
+  const [download] = await Promise.all([page.waitForEvent('download'), page.click('#hike-gpx')]);
+  assert.equal(download.suggestedFilename(), 'pintu-hike-2026-11-22.gpx');
+  const written = await readFile(await download.path(), 'utf8');
+  assert.match(written, /<name>Pendakian 22 November 2026<\/name>/);
+  // The 21 points it had, and where the GPS has had you since.
+  assert.equal((written.match(/<trkpt /g) || []).length, 22);
+  assert.match(written, /<ele>240<\/ele>/);
+  assert.equal(await vis(page, '#hike-ask'), true, 'still asked whether to end it');
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
 await check('saving an area: chosen in a frame on the map, too big said, every piece kept and listed, then deleted', async () => {
   const { ctx, page, log } = await newApp(browser, { ...quiet, scale: 2, tiles: [] });
   await page.evaluate(() => { window.__map.sources.openmaptiles.tiles = ['https://tiles.openfreemap.org/planet/20251112_001001_pt/{z}/{x}/{y}.pbf']; });

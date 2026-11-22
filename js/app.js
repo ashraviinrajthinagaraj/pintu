@@ -70,6 +70,7 @@ import { HikeLog, climbLeft, darkness, heightAt, profileOf, profileShape, profil
 import { Ground } from './terrain.js';
 import { Compass, easeAngle, pointOf, pointing, turnTo } from './compass.js';
 import { boxAround, cleanTrails, packRoute, unpackRoute } from './trails.js';
+import { buildGpx, parseGpx, routeFromTrack } from './gpx.js';
 import { barHeights, departures, leaveTimes, MIN_TRIP_S, quickest } from './leave-times.js';
 import { cleanAreas, estimate as areaEstimate, removeArea, saveArea } from './areas.js';
 import { fetchPhotos, photoKey, photoPage } from './photos.js';
@@ -550,6 +551,8 @@ function applyStaticText() {
   $('plan-dark-icon').innerHTML = UI.moon;
   $('plan-offline-icon').innerHTML = UI.download;
   $('trails-title').textContent = t('trailsTitle');
+  $('gpx-open').textContent = t('gpxOpen');
+  $('hike-gpx').textContent = t('gpxSave');
   $('set-theme-title').textContent = t('setTheme');
   $('theme-auto').textContent = t('themeAuto');
   $('theme-day').textContent = t('themeDay');
@@ -930,7 +933,9 @@ function renderPlanOffline(route) {
   const shown = hiking() && !!route && !!mapView?.tileUrl();
   row.hidden = !shown;
   if (!shown) return;
-  const trail = route.trailId ? savedTrails().find((tr) => tr.id === route.trailId) : null;
+  const found = route.trailId ? savedTrails().find((tr) => tr.id === route.trailId) : null;
+  // A trail from a file is kept, but its map isn't until asked.
+  const trail = found?.areaId ? found : null;
   const job = trail && S.areaJob?.id === trail.areaId ? S.areaJob : null;
   row.disabled = !!trail;
   row.classList.toggle('is-done', !!trail && !job);
@@ -948,12 +953,14 @@ function renderPlanOffline(route) {
 }
 
 async function downloadHike(route) {
-  if (!route || route.trailId || S.areaJob || !S.dest) return;
+  if (!route || S.areaJob || !S.dest) return;
+  const had = route.trailId ? savedTrails().find((tr) => tr.id === route.trailId) : null;
+  if (had?.areaId) return;
   const box = boxAround(route.coords);
   if (areaEstimate(box).tooBig) { toast(t('areaTooBig')); return; }
   const stamp = Date.now();
   const [lng, lat] = route.coords[0];
-  const trail = {
+  const trail = had ? { ...had, areaId: `a${stamp}` } : {
     id: `t${stamp}`,
     at: stamp,
     to: { name: S.dest.name, lat: S.dest.lat, lng: S.dest.lng },
@@ -962,7 +969,7 @@ async function downloadHike(route) {
     areaId: `a${stamp}`,
     source: 'saved',
   };
-  save('trails', cleanTrails([trail, ...savedTrails()]));
+  save('trails', cleanTrails([trail, ...savedTrails().filter((tr) => tr.id !== trail.id)]));
   save('areas', [...savedAreas(), { id: trail.areaId, name: S.dest.name, box, tiles: 0, bytes: 0, at: stamp, terrain: true, trailId: trail.id }]);
   route.trailId = trail.id;
   // Under way before the row is drawn again, so it says so.
@@ -977,7 +984,9 @@ function trailButton(trail) {
   const km = (route.distanceKm || 0) * 1000;
   const parts = [fmtDistance(km)];
   if (route.climb?.up >= 20) parts.push(t('trailUp', { up: metres(route.climb.up) }));
-  parts.push(t('trailSavedOn', { date: new Intl.DateTimeFormat(localeOf(getLang()), { day: 'numeric', month: 'short' }).format(new Date(trail.at)) }));
+  parts.push(trail.source === 'gpx' && !trail.areaId
+    ? t('trailFromFile')
+    : t('trailSavedOn', { date: new Intl.DateTimeFormat(localeOf(getLang()), { day: 'numeric', month: 'short' }).format(new Date(trail.at)) }));
   return placeButton({ name: trail.to.name, detail: parts.join(' · ') }, () => openTrail(trail));
 }
 
@@ -995,6 +1004,42 @@ function openTrail(trail) {
   S.fixedRoute = route;
   pushHistory('preview');
   openPreview({ name: trail.to.name, detail: '', lat: trail.to.lat, lng: trail.to.lng, country: '' });
+}
+
+// A trail from a GPX file (a friend's, or from a trail site), to follow. Kept
+// with the saved trails; its map can then be saved for no signal like any hike.
+async function importGpx(file) {
+  $('gpx-file').value = '';
+  if (!file) return;
+  let parsed = null;
+  try { parsed = parseGpx(await file.text()); } catch { /* unreadable */ }
+  const route = parsed && routeFromTrack(parsed);
+  if (!route) { toast(t('gpxBad'), 6000); return; }
+  const [x0, y0] = route.coords[0], [x1, y1] = route.coords.at(-1);
+  const trail = {
+    id: `g${Date.now()}`,
+    at: Date.now(),
+    to: { name: parsed.name || file.name.replace(/\.gpx$/i, '') || t('gpxTrailName'), lat: y1, lng: x1 },
+    from: { name: t('hikeTrailhead'), lat: y0, lng: x0 },
+    route: packRoute(route),
+    areaId: null,
+    source: 'gpx',
+  };
+  save('trails', cleanTrails([trail, ...savedTrails()]));
+  $('search-input').blur();
+  show('idle');
+  openTrail(trail);
+}
+
+// The hike so far as a GPX file, with the heights along it.
+function exportHike() {
+  const log = S.hike;
+  if (!log?.points?.length) return;
+  const at = log.start?.at || Date.now();
+  const day = new Date(at);
+  const name = t('gpxName', { date: new Intl.DateTimeFormat(localeOf(getLang()), { day: 'numeric', month: 'long', year: 'numeric' }).format(day) });
+  const stamp = `${day.getFullYear()}-${String(day.getMonth() + 1).padStart(2, '0')}-${String(day.getDate()).padStart(2, '0')}`;
+  saveFile(`pintu-hike-${stamp}.gpx`, buildGpx({ name, at, points: log.points }), 'application/gpx+xml');
 }
 
 // The kept route, if it still fits: the same ends, on foot, with no stops added.
@@ -1721,8 +1766,10 @@ function renderSearch(results) {
   const recents = load('recents', []);
   $('recents-wrap').hidden = !empty || !recents.length;
   $('recents').replaceChildren(...recents.map((p) => placeButton(p, pick)));
-  const trails = empty && hiking() && pick === chooseFromSearch ? savedTrails() : [];
-  $('trails-wrap').hidden = !trails.length;
+  const trailsShown = empty && hiking() && pick === chooseFromSearch;
+  const trails = trailsShown ? savedTrails() : [];
+  $('trails-wrap').hidden = !trailsShown;
+  $('trails-list').hidden = !trails.length;
   $('trails-list').replaceChildren(...trails.map(trailButton));
   const choosingSpot = S.searchFor === 'start' || savingPlace();
   $('search-tip').hidden = !empty || choosingSpot;
@@ -7470,6 +7517,9 @@ function wire() {
   $('pointback-close').addEventListener('click', () => history.back());
   $('pointback-route').addEventListener('click', pointBackRoute);
   $('plan-offline').addEventListener('click', () => downloadHike(S.routes[S.selected]));
+  $('gpx-open').addEventListener('click', () => $('gpx-file').click());
+  $('gpx-file').addEventListener('change', (e) => importGpx(e.target.files?.[0]));
+  $('hike-gpx').addEventListener('click', exportHike);
   $('pointback-track').addEventListener('click', () => { if (S.point) { S.point.mode = 'track'; renderPointBack(); } });
   $('pointback-straight').addEventListener('click', () => { if (S.point) { S.point.mode = 'straight'; renderPointBack(); } });
   $('hike-stop').addEventListener('click', toggleHiking);
@@ -8372,8 +8422,14 @@ function downloadWork() {
   const head = ['csvDate', 'csvTime', 'csvFrom', 'csvTo', 'csvKm', 'csvFuel', 'csvClaim'].map((k) => t(k));
   const csv = workCsv(list, load('workRate', null), head);
   const name = `pintu-${S.month.year}-${String(S.month.month + 1).padStart(2, '0')}.csv`;
-  if (inApp()) { shareLink('', csv, name); return; }
-  const url = URL.createObjectURL(new Blob([csv], { type: 'text/csv;charset=utf-8' }));
+  saveFile(name, csv, 'text/csv;charset=utf-8');
+}
+
+// A file for the phone to keep: downloaded in a browser; in the Android app,
+// whose web view can't download, handed to the share sheet.
+function saveFile(name, text, type) {
+  if (inApp()) { shareLink('', text, name); return; }
+  const url = URL.createObjectURL(new Blob([text], { type }));
   const a = document.createElement('a');
   a.href = url;
   a.download = name;

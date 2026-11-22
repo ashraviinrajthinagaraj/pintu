@@ -72,6 +72,7 @@
   <div id="hike-ask" class="resume" role="alert" hidden>
     <p id="hike-ask-text"></p>
     <div class="resume-actions">
+      <button id="hike-gpx" class="link-btn" type="button"></button>
       <button id="hike-ask-no" class="link-btn" type="button"></button>
       <button id="hike-ask-yes" class="plate plate-btn plate-small" type="button"></button>
     </div>
@@ -125,7 +126,9 @@
     <div id="trails-wrap" hidden>
       <div class="list-head">
         <h2 id="trails-title"></h2>
+        <button id="gpx-open" class="link-btn" type="button"></button>
       </div>
+      <input id="gpx-file" type="file" accept=".gpx,application/gpx+xml,application/xml,text/xml" hidden>
       <ul id="trails-list" class="place-list"></ul>
     </div>
     <div id="recents-wrap" hidden>

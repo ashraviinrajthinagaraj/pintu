@@ -150,7 +150,8 @@ export class HikeLog {
   constructor(saved = null) {
     const s = saved && typeof saved === 'object' ? saved : {};
     this.start = s.start && Number.isFinite(s.start.lng) && Number.isFinite(s.start.lat) ? { lng: s.start.lng, lat: s.start.lat, at: Number(s.start.at) || Date.now() } : null;
-    this.points = Array.isArray(s.points) ? s.points.filter((p) => Array.isArray(p) && p.length === 2 && p.every(Number.isFinite)) : [];
+    // Each point [lng, lat], with the height there when it was known.
+    this.points = Array.isArray(s.points) ? s.points.filter((p) => Array.isArray(p) && (p.length === 2 || p.length === 3) && p.every(Number.isFinite)) : [];
     this.dist = Number(s.dist) || 0;
     this.up = Number(s.up) || 0;
     this.down = Number(s.down) || 0;
@@ -175,7 +176,7 @@ export class HikeLog {
     const last = this.points.at(-1);
     const moved = last ? haversine(last, here) : Infinity;
     if (last && moved < MIN_STEP_M) return changed;
-    this.points.push(here);
+    this.points.push(height && Number.isFinite(height.m) ? [...here, Math.round(height.m)] : here);
     if (last) this.dist += moved;
     if (this.points.length > MAX_POINTS) this.points = this.points.filter((p, i, a) => i % 2 === 0 || i === a.length - 1);
     // Up and down only as you go, so standing still doesn't climb, and a change

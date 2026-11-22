@@ -381,6 +381,13 @@ hiking, and it stays that way, through reloads, until you end it.
   the routing server: from where you are if that's within 300 m of the trailhead, or from the
   trailhead. It's listed with the saved areas in Settings, and deleting it there takes its route
   and its map together.
+- **GPX files**, the way hikers pass trails around (`js/gpx.js`). **Open a GPX file**, by Saved
+  trails in the search, reads a track (its segments joined; or a planned route; or, failing both,
+  the waypoints in order), with its heights where the file has them, and follows it as it is: one
+  stretch from start to finish, timed by its slope like any hike, kept with the saved trails, and
+  its map savable for no signal. A long recording is thinned to 5,000 points. Ending a hike offers
+  **Save GPX**: the way you've come, with the heights along it, as a file (in the Android app, to
+  the share sheet).
 
 The car's things are put away while hiking: no food and fuel chips, no home and work buttons, and
 the mode buttons in the plan give way to a line saying routes follow trails. Trails are only as
