@@ -35,6 +35,15 @@ export const FARES_PER_DAY = 60;              // one phone, in a day
 export const FARES_KEEP_MS = 400 * 86400e3;
 export const FARES_SHOWN = 20;                // the newest, per plaza
 const PLAZA = /^(node|way)\/\d{1,12}$/;
+// A hike shared with someone at home: they see where you were last, and are
+// told if you're not back by the time you gave.
+export const HIKE_MAX_MS = 48 * 3600e3;         // a hike's link lasts at most this long
+export const HIKE_KEEP_MS = 24 * 3600e3;        // and stays readable this long after it ends
+export const HIKE_TRACK_MAX = 1500;             // points of the way you've come, the newest kept
+export const HIKE_POINTS_PER_CALL = 500;
+export const HIKE_WATCHERS_MAX = 5;
+export const HIKE_AGAIN_MS = 3600e3;            // a second word, an hour after the first
+export const HIKES_PER_RUN = 20;
 export const MARK_KINDS = ['light', 'bump', 'camera'];
 export const MARKS_PER_DAY = 40;
 export const MARKS_KEEP_MS = 730 * 86400e3;
@@ -59,6 +68,8 @@ CREATE INDEX IF NOT EXISTS fares_plaza ON fares (plaza, at);
 CREATE TABLE IF NOT EXISTS marks (id INTEGER PRIMARY KEY AUTOINCREMENT, kind TEXT, action TEXT, lng REAL, lat REAL, heading REAL, ref TEXT, at INTEGER, device TEXT);
 CREATE INDEX IF NOT EXISTS marks_at ON marks (lat, lng);
 CREATE TABLE IF NOT EXISTS reminders (id TEXT PRIMARY KEY, key TEXT, endpoint TEXT UNIQUE, at INTEGER, until INTEGER, lang TEXT, sent INTEGER, message TEXT, message_at INTEGER);
+CREATE TABLE IF NOT EXISTS hikes (id TEXT PRIMARY KEY, key TEXT, name TEXT, pos TEXT, track TEXT, back_by INTEGER, started INTEGER, updated INTEGER, ended INTEGER, alerted INTEGER);
+CREATE TABLE IF NOT EXISTS hike_watchers (hike TEXT, endpoint TEXT, lang TEXT, message TEXT, message_at INTEGER, PRIMARY KEY (hike, endpoint));
 `;
 
 /* ---------- Checking what phones send ---------- */
@@ -90,6 +101,12 @@ export function cleanDest(d) {
   const at = cleanPoint(d);
   return at ? { name: text(d.name, 80), ...at } : null;
 }
+
+// Points of the way you've come, as [lng, lat], only so many at a time.
+const cleanTrack = (pts) => (Array.isArray(pts) ? pts.slice(-HIKE_POINTS_PER_CALL) : [])
+  .map((p) => (Array.isArray(p) ? cleanPoint({ lng: p[0], lat: p[1] }) : null))
+  .filter(Boolean)
+  .map((p) => [p.lng, p.lat]);
 
 const cleanEta = (v, now) => (finite(v, now - 3600e3, now + 2 * 86400e3) == null ? null : Math.round(v));
 const cleanRemaining = (v) => { const n = finite(v, 0, 5e6); return n == null ? null : Math.round(n); };
@@ -204,6 +221,56 @@ export function parkingMessage(until, now, lang = 'ms') {
   return { title: w.title, body: left >= 1 ? w.body(left, clock(until, l)) : w.over(clock(until, l)), url: './?go=car', tag: 'parking' };
 }
 
+const HIKE = {
+  ms: {
+    someone: 'Seseorang',
+    late: (n) => `${n} belum balik dari mendaki`,
+    lateBody: (by, seen) => `Dijangka balik sebelum ${by}. Kali terakhir dilihat ${seen}. Buka untuk lokasi terakhirnya.`,
+    still: (n) => `${n} masih belum balik`,
+    stillBody: () => 'Sudah lewat sejam. Jika tidak dapat dihubungi, telefon 999 dan beri lokasi terakhirnya.',
+    back: (n) => `${n} sudah balik`,
+    backBody: (at) => `Pendakian ditamatkan pada ${at}.`,
+  },
+  en: {
+    someone: 'Someone',
+    late: (n) => `${n} isn't back from their hike`,
+    lateBody: (by, seen) => `Expected back by ${by}. Last seen at ${seen}. Open for their last known spot.`,
+    still: (n) => `${n} still isn't back`,
+    stillBody: () => "It's an hour past. If you can't reach them, call 999 and give their last known spot.",
+    back: (n) => `${n} is back`,
+    backBody: (at) => `They ended the hike at ${at}.`,
+  },
+  zh: {
+    someone: '有人',
+    late: (n) => `${n} 登山还没回来`,
+    lateBody: (by, seen) => `预计 ${by} 前回来。最后一次出现在 ${seen}。打开查看最后位置。`,
+    still: (n) => `${n} 仍未回来`,
+    stillBody: () => '已经超过一小时。如果联系不上，请拨打 999 并提供最后位置。',
+    back: (n) => `${n} 已经回来了`,
+    backBody: (at) => `已在 ${at} 结束登山。`,
+  },
+  ta: {
+    someone: 'ஒருவர்',
+    late: (n) => `${n} மலையேற்றத்திலிருந்து இன்னும் திரும்பவில்லை`,
+    lateBody: (by, seen) => `${by}-க்குள் திரும்புவதாக இருந்தது. கடைசியாக ${seen}-க்குத் தெரிந்தது. கடைசி இருப்பிடத்தைக் காணத் திறக்கவும்.`,
+    still: (n) => `${n} இன்னும் திரும்பவில்லை`,
+    stillBody: () => 'ஒரு மணி நேரம் கடந்துவிட்டது. தொடர்பு கொள்ள முடியாவிட்டால், 999-ஐ அழைத்து கடைசி இருப்பிடத்தைச் சொல்லுங்கள்.',
+    back: (n) => `${n} திரும்பிவிட்டார்`,
+    backBody: (at) => `${at}-க்கு மலையேற்றத்தை முடித்தார்.`,
+  },
+};
+
+// What someone watching a hike is told: late, still late an hour on, or back.
+export function hikeMessage(kind, { id, name, backBy, seen, now }, lang = 'ms') {
+  const l = HIKE[lang] ? lang : 'ms';
+  const w = HIKE[l];
+  const who = name || w.someone;
+  const url = `./?hike=${id}`;
+  if (kind === 'back') return { title: w.back(who), body: w.backBody(clock(now, l)), url, tag: 'hike' };
+  if (kind === 'still') return { title: w.still(who), body: w.stillBody(), url, tag: 'hike' };
+  return { title: w.late(who), body: w.lateBody(clock(backBy, l), clock(seen, l)), url, tag: 'hike' };
+}
+
 // What to say, from TomTom's live and usual times for the trip.
 export function commuteMessage({ travel, usual }, now, lang = 'ms') {
   const w = MORNING[lang] || MORNING.ms;
@@ -305,6 +372,11 @@ export class Hub {
       case '/marks/add': return this.markAdd(body);
       case '/marks': return this.markList(q.get('bbox'));
       case '/remind/off': return this.remindOff(body);
+      case '/hike/start': return this.hikeStart(body);
+      case '/hike/update': return this.hikeUpdate(body);
+      case '/hike/end': return this.hikeEnd(body);
+      case '/hike/watch': return this.hikeWatch(body);
+      case '/hike': return this.hikeGet(q.get('id'));
       case '/cron': return json(await this.cron());
       case '/follow': return this.follow(q.get('u'));
       default: return nope('not found', 404);
@@ -374,6 +446,92 @@ export class Hub {
       name: s.name, dest: JSON.parse(s.dest), pos: JSON.parse(s.pos), eta: s.eta, remaining: s.remaining,
       at: s.updated, now, ended: !!s.ended || quiet || now - s.started > SHARE_MS, arrived: !!s.arrived,
     });
+  }
+
+  /* ----- A hike, shared with someone at home ----- */
+
+  hikeStart(b) {
+    const now = this.now();
+    const pos = cleanPos(b?.pos);
+    const backBy = finite(b?.backBy, now + 5 * 60e3, now + HIKE_MAX_MS);
+    if (!pos || backBy == null) return nope('not a hike');
+    const id = randomId(10), key = randomId(22);
+    this.run('INSERT INTO hikes (id, key, name, pos, track, back_by, started, updated, ended, alerted) VALUES (?, ?, ?, ?, ?, ?, ?, ?, 0, 0)',
+      id, key, text(b.name, 30), JSON.stringify(pos), JSON.stringify(cleanTrack(b.points)), Math.round(backBy), now, now);
+    return json({ id, key });
+  }
+
+  ownHike(b) {
+    if (!isId(b?.id, 10) || !isId(b?.key, 22)) return null;
+    const h = this.row('SELECT * FROM hikes WHERE id = ?', b.id);
+    return h && h.key === b.key ? h : null;
+  }
+
+  hikeUpdate(b) {
+    const h = this.ownHike(b);
+    if (!h) return nope('no such hike', 404);
+    const now = this.now();
+    if (h.ended || now - h.started > HIKE_MAX_MS) return nope('ended', 410);
+    const pos = b.pos ? cleanPos(b.pos) : null;
+    const track = [...JSON.parse(h.track || '[]'), ...cleanTrack(b.points)].slice(-HIKE_TRACK_MAX);
+    // A later time to be back by is a fresh start for the warnings.
+    const backBy = b.backBy == null ? null : finite(b.backBy, now + 5 * 60e3, h.started + HIKE_MAX_MS);
+    if (b.backBy != null && backBy == null) return nope('not a time');
+    this.run('UPDATE hikes SET pos = COALESCE(?, pos), track = ?, updated = ?, back_by = COALESCE(?, back_by), alerted = ? WHERE id = ?',
+      pos ? JSON.stringify(pos) : null, JSON.stringify(track), pos ? now : h.updated, backBy == null ? null : Math.round(backBy),
+      backBy != null && backBy > h.back_by ? 0 : h.alerted, h.id);
+    return json({ ok: true });
+  }
+
+  async hikeEnd(b) {
+    const h = this.ownHike(b);
+    if (!h) return nope('no such hike', 404);
+    if (h.ended) return json({ ok: true });
+    const now = this.now();
+    this.run('UPDATE hikes SET ended = ? WHERE id = ?', now, h.id);
+    // Whoever was told to watch is told it's over.
+    await this.tellWatchers({ ...h, ended: now }, 'back', now);
+    return json({ ok: true });
+  }
+
+  hikeGet(id) {
+    if (!isId(id, 10)) return nope('no such hike', 404);
+    const h = this.row('SELECT * FROM hikes WHERE id = ?', id);
+    const now = this.now();
+    if (!h || now - h.started > HIKE_MAX_MS + HIKE_KEEP_MS || (h.ended && now - h.ended > HIKE_KEEP_MS)) return nope('ended', 404);
+    const watchers = this.row('SELECT COUNT(*) AS n FROM hike_watchers WHERE hike = ?', id)?.n || 0;
+    return json({
+      name: h.name, pos: JSON.parse(h.pos), track: JSON.parse(h.track || '[]'), backBy: h.back_by, at: h.updated, started: h.started,
+      now, ended: h.ended || null, overdue: !h.ended && now > h.back_by, watchers,
+    });
+  }
+
+  hikeWatch(b) {
+    if (!isId(b?.id, 10)) return nope('no such hike', 404);
+    const h = this.row('SELECT * FROM hikes WHERE id = ?', b.id);
+    if (!h || h.ended) return nope('ended', 404);
+    const sub = cleanSubscription(b?.sub);
+    if (!sub) return nope('notifications not supported here');
+    const lang = MORNING_LANGS.includes(b.lang) ? b.lang : 'ms';
+    const had = this.row('SELECT 1 AS x FROM hike_watchers WHERE hike = ? AND endpoint = ?', h.id, sub.endpoint);
+    const count = this.row('SELECT COUNT(*) AS n FROM hike_watchers WHERE hike = ?', h.id)?.n || 0;
+    if (!had && count >= HIKE_WATCHERS_MAX) return nope('too many', 429);
+    this.run(`INSERT INTO hike_watchers (hike, endpoint, lang, message, message_at) VALUES (?, ?, ?, NULL, 0)
+      ON CONFLICT(hike, endpoint) DO UPDATE SET lang = excluded.lang`, h.id, sub.endpoint, lang);
+    return json({ ok: true, backBy: h.back_by });
+  }
+
+  // Each watcher's phone is woken, and asks what to show.
+  async tellWatchers(h, kind, now) {
+    let sent = 0;
+    for (const w of this.rows('SELECT * FROM hike_watchers WHERE hike = ?', h.id)) {
+      const message = hikeMessage(kind, { id: h.id, name: h.name, backBy: h.back_by, seen: h.updated, now }, w.lang);
+      this.run('UPDATE hike_watchers SET message = ?, message_at = ? WHERE hike = ? AND endpoint = ?', JSON.stringify(message), now, h.id, w.endpoint);
+      const res = await this.wake(w.endpoint, now, 6 * 3600);
+      if (res && (res.status === 404 || res.status === 410)) this.run('DELETE FROM hike_watchers WHERE hike = ? AND endpoint = ?', h.id, w.endpoint);
+      else if (res?.ok) sent++;
+    }
+    return sent;
   }
 
   /* ----- Road reports ----- */
@@ -557,6 +715,7 @@ export class Hub {
     const found = [
       this.row('SELECT message, message_at FROM commuters WHERE endpoint = ?', sub.endpoint),
       this.row('SELECT message, message_at FROM reminders WHERE endpoint = ?', sub.endpoint),
+      this.row('SELECT message, message_at FROM hike_watchers WHERE endpoint = ? ORDER BY message_at DESC LIMIT 1', sub.endpoint),
     ].filter((r) => r?.message && this.now() - r.message_at <= MESSAGE_MS).sort((a, b) => b.message_at - a.message_at);
     if (!found.length) return nope('nothing', 404);
     return json(JSON.parse(found[0].message));
@@ -714,6 +873,8 @@ export class Hub {
     this.run('DELETE FROM reminders WHERE until < ?', now - 3600e3);
     this.run('DELETE FROM fares WHERE at < ?', now - FARES_KEEP_MS);
     this.run('DELETE FROM marks WHERE at < ?', now - MARKS_KEEP_MS);
+    this.run('DELETE FROM hikes WHERE started < ? OR (ended > 0 AND ended < ?)', now - HIKE_MAX_MS - HIKE_KEEP_MS, now - HIKE_KEEP_MS);
+    this.run('DELETE FROM hike_watchers WHERE hike NOT IN (SELECT id FROM hikes)');
     const due = this.rows('SELECT * FROM commuters').filter((c) => commuteDue(c, now)).slice(0, COMMUTE_PER_RUN);
     let sent = 0;
     for (const c of due) {
@@ -728,6 +889,13 @@ export class Hub {
       if (res && (res.status === 404 || res.status === 410)) this.run('DELETE FROM reminders WHERE id = ?', r.id);
       else if (res?.ok) sent++;
     }
-    return { due: due.length + reminders.length, sent };
+    // Hikes not ended by the time given: watchers told, then again an hour on.
+    const late = this.rows('SELECT * FROM hikes WHERE ended = 0 AND ((alerted = 0 AND back_by <= ?) OR (alerted = 1 AND back_by <= ?)) ORDER BY back_by LIMIT ?',
+      now, now - HIKE_AGAIN_MS, HIKES_PER_RUN);
+    for (const h of late) {
+      this.run('UPDATE hikes SET alerted = ? WHERE id = ?', h.alerted + 1, h.id);
+      sent += await this.tellWatchers(h, h.alerted === 0 ? 'late' : 'still', now);
+    }
+    return { due: due.length + reminders.length + late.length, sent };
   }
 }

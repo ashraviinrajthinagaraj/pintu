@@ -311,6 +311,7 @@ export class MapView {
     this.transitOn = false;
     this.trailsOn = false;
     this.hikeOn = false;    // hiking: trails, peaks, shaded hills and the way you've come
+    this.trackShown = false; // someone else's hike, followed: their way, without the rest
     this.carPin = null;
     this.carKey = '';
     this.map = null;
@@ -842,7 +843,7 @@ export class MapView {
   _addHikeTrack(beforeId) {
     const m = this.map;
     if (!m.getSource('pintu-hike')) m.addSource('pintu-hike', { type: 'geojson', data: this.data.hike });
-    const visibility = this.hikeOn ? 'visible' : 'none';
+    const visibility = this.hikeOn || this.trackShown ? 'visible' : 'none';
     const line = ['==', ['geometry-type'], 'LineString'];
     const look = { 'line-cap': 'round', 'line-join': 'round', visibility };
     const width = (a, b) => ['interpolate', ['linear'], ['zoom'], 12, a, 17, b];
@@ -878,8 +879,21 @@ export class MapView {
     this.setTrails(this.hikeOn);
     const m = this.map;
     if (!m) return;
-    for (const id of ['pintu-hillshade', 'pintu-hike-edge', 'pintu-hike', 'pintu-hike-start']) {
-      if (m.getLayer?.(id)) m.setLayoutProperty(id, 'visibility', this.hikeOn ? 'visible' : 'none');
+    if (m.getLayer?.('pintu-hillshade')) m.setLayoutProperty('pintu-hillshade', 'visibility', this.hikeOn ? 'visible' : 'none');
+    this._showTrack();
+  }
+
+  // Someone's hike, followed from home: the way they've come, on any map.
+  setTrackShown(on) {
+    this.trackShown = !!on;
+    this._showTrack();
+  }
+
+  _showTrack() {
+    const m = this.map;
+    if (!m) return;
+    for (const id of ['pintu-hike-edge', 'pintu-hike', 'pintu-hike-start']) {
+      if (m.getLayer?.(id)) m.setLayoutProperty(id, 'visibility', this.hikeOn || this.trackShown ? 'visible' : 'none');
     }
   }
 

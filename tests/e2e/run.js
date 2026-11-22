@@ -43,7 +43,7 @@ const ORIGIN = `http://127.0.0.1:${server.address().port}/`;
 
 const stub = await readFile(path.join(root, 'tests/e2e/stub-maplibre.js'), 'utf8');
 const CORS = { 'access-control-allow-origin': '*', 'access-control-allow-headers': '*', 'access-control-allow-methods': '*' };
-const HUB_PATHS = /^\/(share|reports|convoy|commute|push|remind|fares|marks)(\/|$)/;
+const HUB_PATHS = /^\/(share|reports|convoy|commute|push|remind|fares|marks|hike)(\/|$)/;
 
 // The real hub from server/hub.js, on an in-memory database, as a stand-in server.
 function standInHub({ now = () => Date.now(), env = {}, fetchImpl } = {}) {
@@ -6038,6 +6038,76 @@ const FAKE_PUSH = (permission = 'granted') => `(() => {
   window.Notification = { permission: 'default', requestPermission: async () => '${permission}' };
 })()`;
 const HOME_WORK = { home: { name: 'Rumah', detail: '', lng: P.a[0], lat: P.a[1], country: 'my' }, work: { name: 'Pejabat', detail: '', lng: P.d[0], lat: P.d[1], country: 'my' } };
+
+await check('a hike shared with someone at home: a time asked, a link sent, followed, told when late, and when back', async () => {
+  let shift = 0;
+  const pushed = [];
+  const hub = standInHub({ now: () => Date.now() + shift, fetchImpl: async (url) => { pushed.push(String(url)); return new Response(null, { status: 201 }); } });
+  const a = await newApp(browser, { scale: 2, hub, init: SHARE_SHEET, storage: { 'pintu.safetySeen': 'true', 'pintu.settings': { hiking: true, name: 'Ash' } } });
+  await a.page.evaluate(([lng, lat]) => window.__gps.push(lng, lat, { accuracy: 8 }), P.a);
+  await a.page.waitForSelector('#hike-tell:not([hidden])');
+  assert.equal(await text(a.page, '#hike-tell'), 'Beritahu seseorang bila saya patut balik');
+  await a.page.click('#hike-tell');
+  await a.page.waitForSelector('#hike-tell-card:not([hidden])');
+  assert.match(await a.page.inputValue('#hike-backby'), /^\d\d:\d\d$/, 'a time offered');
+  // Too soon is said; two hours on will do.
+  const hhmm = (ms) => a.page.evaluate((m) => { const d = new Date(Date.now() + m); return `${String(d.getHours()).padStart(2, '0')}:${String(d.getMinutes()).padStart(2, '0')}`; }, ms);
+  await a.page.fill('#hike-backby', await hhmm(5 * 60e3));
+  await a.page.click('#hike-tell-yes');
+  assert.equal(await text(a.page, '#toast'), 'Pilih masa sekurang-kurangnya 15 minit dari sekarang.');
+  await a.page.fill('#hike-backby', await hhmm(2 * 3600e3));
+  await a.page.click('#hike-tell-yes');
+  await a.page.waitForFunction(() => window.__shared.length === 1);
+  const shared = (await a.page.evaluate(() => window.__shared))[0];
+  assert.match(shared.url, /\?hike=[a-z2-9]{10}$/);
+  assert.match(shared.text, /^Saya mendaki\. Jika saya belum balik sebelum \d+:\d\d \w+, pautan ini tunjuk di mana saya kali terakhir:$/);
+  await a.page.waitForSelector('#hike-shared:not([hidden])');
+  assert.match(await text(a.page, '#hike-shared-text'), /^Dikongsi: balik sebelum /);
+  assert.equal(await vis(a.page, '#hike-tell'), false);
+  const start = a.log.hub.find((x) => x.path === '/hike/start');
+  assert.equal(start.body.name, 'Ash');
+  assert.ok(Math.abs(start.body.backBy - (Date.now() + 2 * 3600e3)) < 120e3);
+  await a.page.screenshot({ path: `${shots}/95-hike-shared.png` });
+
+  // At home, the link: where Ash was last seen, and when Ash should be back.
+  const id = shared.url.split('=')[1];
+  const b = await newApp(browser, { ...quiet, scale: 2, hub, init: FAKE_PUSH(), url: `${ORIGIN}?hike=${id}` });
+  await b.page.waitForFunction(() => document.getElementById('hw-title').textContent === 'Ash sedang mendaki');
+  assert.match(await text(b.page, '#hw-status'), /^Dijangka balik sebelum \d+:\d\d \w+$/);
+  assert.match(await text(b.page, '#hw-seen'), /^Kali terakhir dilihat /);
+  assert.equal(await vis(b.page, '#hw-call'), false);
+  assert.equal(await b.page.locator('.friend .friend-name').innerText(), 'Ash');
+  await b.page.click('#hw-notify');
+  await b.page.waitForSelector('#hw-notified:not([hidden])');
+  assert.match(await text(b.page, '#hw-notified'), /^Anda akan diberitahu jika dia belum balik sebelum /);
+  assert.equal(await vis(b.page, '#hw-notify'), false);
+  await b.page.screenshot({ path: `${shots}/96-hike-watch.png` });
+
+  // Three hours on, Ash hasn't ended the hike: the phone at home is woken, and the link says so.
+  shift = 3 * 3600e3;
+  await hub.fetch(new Request('https://hub/cron'));
+  assert.deepEqual(pushed, ['https://fcm.googleapis.com/fcm/send/test-phone']);
+  const msg = await (await hub.fetch(new Request('https://hub/commute/message', { method: 'POST', body: JSON.stringify({ endpoint: pushed[0] }) }))).json();
+  assert.equal(msg.title, 'Ash belum balik dari mendaki');
+  assert.equal(msg.url, `./?hike=${id}`);
+  await b.page.goto(`${ORIGIN}?hike=${id}`);
+  await b.page.waitForFunction(() => document.getElementById('hw-title').textContent === 'Ash belum balik');
+  assert.match(await text(b.page, '#hw-status'), /^Lewat 1 j( \d+ min)? daripada masa balik, /);
+  assert.equal(await vis(b.page, '#hw-call'), true);
+  assert.equal(await b.page.getAttribute('#hw-call', 'href'), 'tel:999');
+  await b.page.screenshot({ path: `${shots}/97-hike-late.png` });
+
+  // Ash ends the hike: told at home.
+  await a.page.click('#hike-stop');
+  await until(() => a.log.hub.some((x) => x.path === '/hike/end'), 5000, 'the end');
+  await until(() => pushed.length === 2, 5000, 'word that Ash is back');
+  await b.page.goto(`${ORIGIN}?hike=${id}`);
+  await b.page.waitForFunction(() => document.getElementById('hw-title').textContent === 'Ash sudah balik');
+  assert.match(await text(b.page, '#hw-status'), /^Pendakian ditamatkan pada /);
+  assert.deepEqual([...a.log.errors, ...b.log.errors], []);
+  await b.ctx.close();
+  await a.ctx.close();
+});
 
 await check('morning alert: needs home and work, then switched on, changed, tried and switched off', async () => {
   const pushed = [];

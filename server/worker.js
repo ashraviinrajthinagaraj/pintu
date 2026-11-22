@@ -9,9 +9,9 @@
 //   /photos?…      street-level photos of a place, from Mapillary (see photos.js)
 //   /traffic, /tiles/…, /limits, /geocode, /ev   TomTom's traffic, speed limits,
 //                  addresses and electric car charging (see tomtom.js)
-//   /share…, /reports…, /convoy…, /commute…, /push/key   what phones share with each
-//                  other for a few hours: live trips, road reports, convoys and
-//                  morning alerts (see hub.js)
+//   /share…, /reports…, /convoy…, /commute…, /hike…, /push/key   what phones share
+//                  with each other for a few hours: live trips, road reports, convoys,
+//                  morning alerts, and hikes shared with someone at home (see hub.js)
 //
 // It runs on Cloudflare Workers and keeps no records. It only ever answers
 // Pintu's own page, and only ever contacts the sites listed here, so it can't be
@@ -35,13 +35,14 @@ import { photosCheck, photosRoute } from './photos.js';
 // The hub is a Durable Object, which Cloudflare finds by this name.
 export { Hub } from './hub.js';
 
-const HUB_GETS = ['/share', '/reports', '/convoy', '/push/key', '/fares', '/marks'];
+const HUB_GETS = ['/share', '/reports', '/convoy', '/push/key', '/fares', '/marks', '/hike'];
 const HUB_POSTS = ['/share/start', '/share/update', '/share/end', '/reports/add', '/reports/vote', '/convoy/start', '/convoy/join',
-  '/convoy/update', '/convoy/leave', '/commute/set', '/commute/off', '/commute/test', '/commute/message', '/remind/set', '/remind/off', '/fares/add', '/marks/add'];
+  '/convoy/update', '/convoy/leave', '/commute/set', '/commute/off', '/commute/test', '/commute/message', '/remind/set', '/remind/off', '/fares/add', '/marks/add',
+  '/hike/start', '/hike/update', '/hike/end', '/hike/watch'];
 const HUB_MAX_BODY = 20000;
 const hubOf = (env) => env.HUB.get(env.HUB.idFromName('pintu'));
 
-const SERVER_VERSION = '2026-11-21.1';
+const SERVER_VERSION = '2026-11-22.1';
 
 // The page allowed to use this server.
 const ALLOWED_ORIGINS = ['https://ashraviinrajthinagaraj.github.io'];

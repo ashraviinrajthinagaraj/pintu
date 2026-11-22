@@ -432,3 +432,77 @@ test('map fixes: a missing light or a gone camera, kept once, read back by area,
   for (let i = 0; i < 40; i++) await call('/marks/add', { device, kind: 'bump', action: 'add', lng: 101 + i * 0.01, lat: 3 });
   assert.equal((await call('/marks/add', { device, kind: 'bump', action: 'add', lng: 102, lat: 3.5 })).status, 429);
 });
+
+test('a hike shared with someone at home: followed, warned when late, again an hour on, and told when back', async () => {
+  const { call, pushes, tick, now } = hub();
+  const backBy = now() + 3 * 3600e3;
+  const start = await call('/hike/start', { name: 'Ash', pos: { lng: 101.78, lat: 3.21 }, backBy, points: [[101.78, 3.21], [101.781, 3.211]] });
+  assert.equal(start.status, 200);
+  const { id, key } = start.body;
+  assert.equal((await call('/hike/start', { pos: { lng: 101.78, lat: 3.21 }, backBy: now() + 60e3 })).status, 400, 'too soon to be a hike');
+  // Someone at home asks to be told.
+  const sub = { endpoint: 'https://fcm.googleapis.com/fcm/send/watcher-1' };
+  assert.equal((await call('/hike/watch', { id, sub, lang: 'en' })).status, 200);
+  assert.equal((await call('/hike/watch', { id, sub: { endpoint: 'https://evil.example/x' } })).status, 400);
+  // Walking on, with signal now and then.
+  tick(30 * 60e3);
+  assert.equal((await call('/hike/update', { id, key, pos: { lng: 101.79, lat: 3.22 }, points: [[101.785, 3.215], [101.79, 3.22], ['x', 1]] })).status, 200);
+  assert.equal((await call('/hike/update', { id, key: 'x'.repeat(22), pos: { lng: 1, lat: 1 } })).status, 404, 'only the hiker');
+  let seen = (await call(`/hike?id=${id}`)).body;
+  assert.equal(seen.name, 'Ash');
+  assert.deepEqual(seen.pos.lng, 101.79);
+  assert.equal(seen.track.length, 4);
+  assert.equal(seen.overdue, false);
+  assert.equal(seen.watchers, 1);
+  // Not back by the time given: the watcher is woken, and reads why.
+  tick(3 * 3600e3);
+  await call('/cron');
+  assert.equal(pushes.length, 1);
+  assert.equal(pushes[0].url, sub.endpoint);
+  const msg = (await call('/commute/message', sub)).body;
+  assert.equal(msg.title, "Ash isn't back from their hike");
+  assert.match(msg.body, /^Expected back by 11:00 am\. Last seen at 8:30 am\./);
+  assert.equal(msg.url, `./?hike=${id}`);
+  assert.equal((await call(`/hike?id=${id}`)).body.overdue, true);
+  await call('/cron');
+  assert.equal(pushes.length, 1, 'once');
+  // An hour on, again.
+  tick(3600e3);
+  await call('/cron');
+  assert.equal(pushes.length, 2);
+  assert.equal((await call('/commute/message', sub)).body.title, "Ash still isn't back");
+  // Back safe: the hike is ended, and the watcher told.
+  assert.equal((await call('/hike/end', { id, key })).status, 200);
+  assert.equal(pushes.length, 3);
+  assert.equal((await call('/commute/message', sub)).body.title, 'Ash is back');
+  seen = (await call(`/hike?id=${id}`)).body;
+  assert.ok(seen.ended);
+  assert.equal(seen.overdue, false);
+  assert.equal((await call('/hike/update', { id, key, pos: { lng: 1, lat: 1 } })).status, 410);
+  // A day later, gone.
+  tick(25 * 3600e3);
+  await call('/cron');
+  assert.equal((await call(`/hike?id=${id}`)).status, 404);
+});
+
+test('a hike: a later time to be back by starts the warnings afresh, and the track keeps only the newest points', async () => {
+  const { call, pushes, tick, now } = hub();
+  const { id, key } = (await call('/hike/start', { pos: { lng: 101.78, lat: 3.21 }, backBy: now() + 3600e3 })).body;
+  await call('/hike/watch', { id, sub: { endpoint: 'https://fcm.googleapis.com/fcm/send/w' } });
+  tick(3600e3 + 1);
+  await call('/cron');
+  assert.equal(pushes.length, 1);
+  // "I'll be another two hours": no more warnings until then.
+  await call('/hike/update', { id, key, backBy: now() + 2 * 3600e3 });
+  tick(3600e3);
+  await call('/cron');
+  assert.equal(pushes.length, 1);
+  tick(3600e3);
+  await call('/cron');
+  assert.equal(pushes.length, 2);
+  const lots = Array.from({ length: 500 }, (_, i) => [101 + i * 1e-4, 3]);
+  for (let k = 0; k < 4; k++) await call('/hike/update', { id, key, points: lots });
+  assert.equal((await call(`/hike?id=${id}`)).body.track.length, 1500);
+  // Someone with no name is "Someone".
+  assert.equal((await call('/commute/message', { endpoint: 'https://fcm.googleapis.com/fcm/send/w' })).body.title, 'Seseorang belum balik dari mendaki');
+});

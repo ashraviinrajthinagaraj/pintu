@@ -1959,3 +1959,12 @@ a { color: inherit; }
 .plan-storm.is-danger .plan-main strong { color: #FF8A80; }
 .hike-storm { display: flex; align-items: center; gap: 6px; margin: -2px 0 10px; font-size: 14px; font-weight: 600; color: var(--yellow); }
 .hike-storm svg { width: 18px; height: 18px; flex: none; }
+.hike-tell { display: block; margin: -2px 0 10px; font-size: 15px; }
+.hike-shared { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; margin: -2px 0 10px; font-size: 14px; font-weight: 600; color: var(--mute); }
+.hike-shared span { flex: 1 1 100%; }
+.hike-shared .link-btn { font-size: 14px; }
+.hike-shared.is-late span { color: #FF8A80; }
+.hike-backby { width: 100%; margin: 4px 0 12px; font-family: var(--condensed); font-size: 22px; font-weight: 700; }
+.hw-status { font-weight: 600; }
+.hw-status.is-late { color: #FF8A80; font-weight: 700; }
+.hw-call { color: #FF8A80; font-weight: 700; }

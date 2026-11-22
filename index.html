@@ -77,6 +77,15 @@
       <button id="hike-ask-yes" class="plate plate-btn plate-small" type="button"></button>
     </div>
   </div>
+  <div id="hike-tell-card" class="resume" hidden>
+    <p id="hike-tell-text"></p>
+    <label id="hike-backby-label" class="field-label" for="hike-backby"></label>
+    <input id="hike-backby" class="text-input hike-backby" type="time" step="900">
+    <div class="resume-actions">
+      <button id="hike-tell-no" class="link-btn" type="button"></button>
+      <button id="hike-tell-yes" class="plate plate-btn plate-small" type="button"></button>
+    </div>
+  </div>
   <div id="hike-panel" class="hike-panel" hidden>
     <dl class="hike-stats">
       <div><dt id="hike-up-label"></dt><dd id="hike-up"></dd></div>
@@ -84,6 +93,8 @@
       <div><dt id="hike-dist-label"></dt><dd id="hike-dist"></dd></div>
       <div><dt id="hike-time-label"></dt><dd id="hike-time"></dd></div>
     </dl>
+    <p id="hike-shared" class="hike-shared" role="status" hidden><span id="hike-shared-text"></span><button id="hike-shared-change" class="link-btn" type="button"></button><button id="hike-shared-again" class="link-btn" type="button"></button></p>
+    <button id="hike-tell" class="link-btn hike-tell" type="button"></button>
     <p id="hike-storm" class="hike-storm" role="status" hidden><span id="hike-storm-icon"></span><span id="hike-storm-text"></span></p>
     <div class="hike-actions">
       <button id="hike-back" class="saved-btn hike-btn" type="button"><span id="hike-back-icon" class="saved-icon"></span><span id="hike-back-label"></span></button>
@@ -1196,6 +1207,22 @@
   <p id="watch-eta" class="watch-eta"></p>
   <p id="watch-at" class="tip"></p>
   <button id="watch-go" class="plate plate-btn sheet-action" type="button" hidden></button>
+</section>
+
+<!-- Someone's hike, shared with you: where they were last, and whether they're back -->
+<section id="hikewatch" class="sheet sheet-auto" hidden>
+  <div class="sheet-grip" aria-hidden="true"></div>
+  <div class="sheet-head">
+    <button id="hw-back" class="icon-btn" type="button"></button>
+    <div class="dest-title"><h2 id="hw-title"></h2><p id="hw-status" class="hw-status"></p></div>
+  </div>
+  <p id="hw-seen" class="tip"></p>
+  <button id="hw-notify" class="plate plate-btn sheet-action" type="button" hidden></button>
+  <p id="hw-notified" class="tip" hidden></p>
+  <div class="car-links">
+    <a id="hw-call" class="link-btn hw-call" href="tel:999" hidden></a>
+    <button id="hw-go" class="link-btn" type="button" hidden></button>
+  </div>
 </section>
 
 <!-- The month in trips -->

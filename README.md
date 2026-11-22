@@ -381,6 +381,18 @@ hiking, and it stays that way, through reloads, until you end it.
   the routing server: from where you are if that's within 300 m of the trailhead, or from the
   trailhead. It's listed with the saved areas in Settings, and deleting it there takes its route
   and its map together.
+- **Tell someone when I should be back**, in the hike's panel: pick the time you'll be back by
+  (half an hour before sunset is offered, or four hours on if that's sooner), and a link goes
+  through the share sheet to someone you trust (`js/hikeshare.js`, `/hike…` in `server/hub.js`).
+  Opening it shows your name, where you were last seen (sent once a minute whenever the phone has
+  signal, with the way you've come since), and the time you'll be back by. **Tell me if they're
+  not back** lets their phone be woken: if the hike isn't ended by that time, the server's
+  five-minute schedule sends a notification ("isn't back from their hike", with when you were last
+  seen), again an hour later ("call 999 and give their last known spot"), and "is back" once you
+  end it. Their page then shows how late it is, a button to call 999, and directions to your last
+  known spot. The time can be changed while hiking, which starts the warnings afresh. Your name,
+  last position and track stay on the server until a day after the hike ends (two days at most).
+  Notifications need a browser that allows them; on an iPhone, Pintu on the home screen.
 - **Thunderstorms**: Malaysia's hills often have one by mid-afternoon, and a summit is the worst
   place to be in one. The plan asks Open-Meteo for the forecast where the hike goes highest
   (`js/storm.js`), finds the first hour in the next twelve with a storm forecast at 30% or more,

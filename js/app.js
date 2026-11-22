@@ -58,7 +58,7 @@ import { cleanRate, workCsv, workTotals, workTrips } from './worklog.js';
 import { frameDue, saverOn, watchBattery } from './battery.js';
 import { REPORT_KINDS, REPORTS_EVERY_MS, fetchReports, justPassed, reportAhead, reportBox, reportsOnRoute, sendReport as sendRoadReport, voteReport } from './road-reports.js';
 import { Convoy, TripShare, convoyOrder, watchTrip } from './together.js';
-import { COMMUTE_DEFAULTS, DAY_ORDER, CommuteError, commuteOff, commuteOn, commuteTest } from './commute.js';
+import { COMMUTE_DEFAULTS, DAY_ORDER, CommuteError, canNotify, commuteOff, commuteOn, commuteTest, pushSubscription } from './commute.js';
 import { deviceCode, get, isCode, post } from './hub.js';
 import { inApp, nativePlugin } from './native.js';
 import * as voice from './voice.js';
@@ -66,8 +66,9 @@ import { LABEL_BOX, clearOf, clearOfBoxes, labelSize, labelSpots, trafficBar, tr
 import { loadStates, shapesOf, stretchIn } from './states.js';
 import { arrowFor, turnArrow } from './turn-arrow.js';
 import { fuelFactor, thriftiest } from './eco.js';
-import { HikeLog, climbLeft, darkness, downSeconds, heightAt, profileOf, profileShape, profileStats } from './hike.js';
+import { HikeLog, climbLeft, darkness, downSeconds, heightAt, profileOf, profileShape, profileStats, sunTimes } from './hike.js';
 import { fetchStorm, stormAdvice } from './storm.js';
+import { HikeShare, backByFrom, followHike, suggestBackBy, watchHike } from './hikeshare.js';
 import { Ground } from './terrain.js';
 import { Compass, easeAngle, pointOf, pointing, turnTo } from './compass.js';
 import { boxAround, cleanTrails, packRoute, unpackRoute } from './trails.js';
@@ -556,6 +557,16 @@ function applyStaticText() {
   $('trails-title').textContent = t('trailsTitle');
   $('gpx-open').textContent = t('gpxOpen');
   $('hike-gpx').textContent = t('gpxSave');
+  $('hike-tell').textContent = t('hikeTell');
+  $('hike-tell-text').textContent = t('hikeTellText');
+  $('hike-backby-label').textContent = t('hikeBackBy');
+  $('hike-tell-no').textContent = t('hikeTellNo');
+  $('hike-shared-again').textContent = t('hikeShareAgain');
+  $('hike-shared-change').textContent = t('hikeShareChange');
+  label($('hw-back'), t('back'), UI.close);
+  $('hw-notify').textContent = t('hwNotify');
+  $('hw-call').textContent = t('hwCall');
+  $('hw-go').textContent = t('hwGo');
   $('set-theme-title').textContent = t('setTheme');
   $('theme-auto').textContent = t('themeAuto');
   $('theme-day').textContent = t('themeDay');
@@ -764,7 +775,7 @@ function applyTheme() {
 /* ---------- Views ---------- */
 
 // Sheets that open over the main screen, in place of its buttons.
-const IDLE_SHEETS = new Set(['explore', 'placecard', 'car', 'watch', 'sos']);
+const IDLE_SHEETS = new Set(['explore', 'placecard', 'car', 'watch', 'hikewatch', 'sos']);
 
 function show(view) {
   S.view = view;
@@ -852,6 +863,9 @@ function startHiking() {
 function stopHiking() {
   const log = S.hike;
   $('hike-ask').hidden = true;
+  $('hike-tell-card').hidden = true;
+  S.hikeShare?.end();
+  S.hikeShare = null;
   setSetting('hiking', false);
   S.mode = S.hikeReturnMode || load('mode', 'car');
   S.hikeReturnMode = null;
@@ -891,7 +905,9 @@ async function noteHike(fix) {
   if (!hiking() || !S.hike) return;
   if (height) S.hikeHeight = height;
   checkHereStorm(fix);
-  if (S.hike.add(fix, height)) {
+  const moved = S.hike.add(fix, height);
+  S.hikeShare?.update({ fix, points: S.hike.points });
+  if (moved) {
     // Not stored at every step: often enough not to lose much.
     if (Date.now() - (S.hikeSavedAt || 0) > 15000) { S.hikeSavedAt = Date.now(); saveHike(); }
     showHikeTrack();
@@ -924,9 +940,153 @@ function renderHiking() {
   $('hike-dist').textContent = fmtDistance(log.dist);
   $('hike-time').textContent = log.start ? fmtDuration(log.seconds(), getLang()) : '–';
   $('hike-back').disabled = !log.start;
+  const share = S.hikeShare;
+  $('hike-tell').hidden = !!share || !togetherReady();
+  $('hike-shared').hidden = !share;
+  if (share) {
+    const late = Date.now() > share.backBy;
+    const time = fmtClock(new Date(share.backBy), getLang());
+    $('hike-shared-text').textContent = t(late ? 'hikeSharedLate' : 'hikeShared', { time });
+    $('hike-shared').classList.toggle('is-late', late);
+  }
   const storm = S.stormHere && S.stormHere > Date.now() - 3600000 ? S.stormHere : null;
   $('hike-storm').hidden = !storm;
   if (storm) $('hike-storm-text').textContent = t('hikeStorm', { storm: fmtClock(new Date(Math.max(storm, Date.now())), getLang()) });
+}
+
+/* ---------- A hike shared with someone at home ---------- */
+
+// Someone you trust gets a link with where you were last seen and the time
+// you'll be back by; if you're not, the server tells them (js/hikeshare.js).
+function openHikeTell() {
+  const now = Date.now();
+  const share = S.hikeShare;
+  const sun = S.fix ? sunTimes(now, S.fix.lat, S.fix.lng) : null;
+  const at = new Date(share ? share.backBy : suggestBackBy(now, sun?.set));
+  $('hike-backby').value = `${String(at.getHours()).padStart(2, '0')}:${String(at.getMinutes()).padStart(2, '0')}`;
+  $('hike-tell-yes').textContent = t(share ? 'hikeTellSave' : 'hikeTellYes');
+  $('hike-tell-card').hidden = false;
+}
+
+async function confirmHikeTell() {
+  const now = Date.now();
+  const backBy = backByFrom($('hike-backby').value, now);
+  if (!backBy || backBy < now + 15 * 60e3) { toast(t('hikeBackByBad'), 5000); return; }
+  const time = fmtClock(new Date(backBy), getLang());
+  if (S.hikeShare) {
+    const ok = await S.hikeShare.update({ fix: S.fix, points: S.hike?.points || [], backBy, force: true });
+    if (!ok) { toast(t('hikeShareFailed'), 6000); return; }
+    $('hike-tell-card').hidden = true;
+    toast(t('hikeBackByMoved', { time }));
+    renderHiking();
+    return;
+  }
+  if (!S.fix) { toast(t('roadNoFix')); return; }
+  try {
+    S.hikeShare = await new HikeShare().start({ name: S.settings.name, fix: S.fix, backBy, points: S.hike?.points || [] });
+  } catch {
+    toast(t('hikeShareFailed'), 6000);
+    return;
+  }
+  $('hike-tell-card').hidden = true;
+  renderHiking();
+  sendHikeLink(S.hikeShare);
+}
+
+const sendHikeLink = (share) => shareLink(share.link, t('hikeShareText', { time: fmtClock(new Date(share.backBy), getLang()) }), t('hikeShareTitle'));
+
+// Following someone's hike: where they were last seen, the way they came, and
+// whether they're back; and, if this phone allows, a word if they're not.
+function openHikeWatch(id) {
+  S.hikeWatch = { id, data: null, failures: 0, gone: false, fitted: false, timer: null };
+  openOverlay('hikewatch');
+  renderHikeWatch();
+  pollHikeWatch();
+}
+
+async function pollHikeWatch() {
+  const w = S.hikeWatch;
+  if (!w) return;
+  clearTimeout(w.timer);
+  try {
+    w.data = await watchHike(w.id);
+    w.failures = 0;
+  } catch (e) {
+    if (e?.status === 404) w.gone = true;
+    else w.failures++;
+  }
+  if (S.hikeWatch !== w) return;
+  renderHikeWatch();
+  if (!w.gone && !w.data?.ended) w.timer = setTimeout(pollHikeWatch, 30000);
+}
+
+function renderHikeWatch() {
+  const w = S.hikeWatch;
+  if (!w) return;
+  const d = w.data;
+  const lang = getLang();
+  const name = d?.name || t('watchSomeone');
+  const clock = (ms) => fmtClock(new Date(ms), lang);
+  const late = !!d?.overdue;
+  $('hw-title').textContent = w.gone ? t('hwGone') : t(d?.ended ? 'hwTitleBack' : late ? 'hwTitleLate' : 'hwTitle', { name });
+  let status = '';
+  if (d?.ended) status = t('hwEnded', { time: clock(d.ended) });
+  else if (late) status = t('hwLate', { late: fmtDuration((d.now - d.backBy) / 1000, lang), time: clock(d.backBy) });
+  else if (d) status = t('hwBackBy', { time: clock(d.backBy) });
+  $('hw-status').textContent = status;
+  $('hw-status').classList.toggle('is-late', late);
+  $('hw-seen').textContent = w.failures ? t('watchFailed') : d && !d.ended ? t('hwSeen', { time: clock(d.at), ago: d.now - d.at < 60000 ? t('watchNow') : t('hwAgo', { time: fmtDuration((d.now - d.at) / 1000, lang) }) }) : '';
+  const followed = load('hikesFollowed', []).includes(w.id);
+  $('hw-notify').hidden = !d || !!d.ended || followed || !canNotify();
+  $('hw-notified').hidden = !d || !!d.ended || !followed;
+  if (d) $('hw-notified').textContent = t('hwNotified', { time: clock(d.backBy) });
+  $('hw-call').hidden = !late;
+  $('hw-go').hidden = !d?.pos || !!d.ended;
+  if (!d || !mapView) return;
+  mapView.setTrackShown(true);
+  const track = Array.isArray(d.track) ? d.track : [];
+  mapView.setHikeTrack(track, track[0] ? { lng: track[0][0], lat: track[0][1] } : null);
+  mapView.setFriends(d.pos && !d.ended ? [{ id: 'hike', name, pos: d.pos, color: FRIEND_COLORS[1] }] : []);
+  if (!w.fitted && d.pos) {
+    w.fitted = true;
+    const pts = [[d.pos.lng, d.pos.lat], ...track];
+    mapView.fit([pts], { top: 120, bottom: $('hikewatch').offsetHeight + 40, left: 50, right: 50 });
+  }
+}
+
+async function notifyHikeWatch() {
+  const w = S.hikeWatch;
+  if (!w?.data) return;
+  try {
+    if (!canNotify()) throw new Error('unsupported');
+    const allowed = Notification.permission === 'granted' ? 'granted' : await Notification.requestPermission();
+    if (allowed !== 'granted') throw new Error('denied');
+    const reg = await navigator.serviceWorker.ready;
+    const sub = await pushSubscription(reg);
+    await followHike(w.id, sub, getLang());
+    save('hikesFollowed', [w.id, ...load('hikesFollowed', []).filter((x) => x !== w.id)].slice(0, 20));
+  } catch {
+    toast(t('hwNotifyFailed'), 7000);
+  }
+  renderHikeWatch();
+}
+
+function goToHiker() {
+  const d = S.hikeWatch?.data;
+  if (!d?.pos) return;
+  const place = { name: t('hwPlace', { name: d.name || t('watchSomeone') }), detail: '', lng: d.pos.lng, lat: d.pos.lat, country: '' };
+  S.afterBack = () => goTo(place, { remember: false });
+  history.back();
+}
+
+function closeHikeWatch() {
+  if (!S.hikeWatch) return;
+  clearTimeout(S.hikeWatch.timer);
+  S.hikeWatch = null;
+  mapView?.setTrackShown(false);
+  if (!hiking()) mapView?.setHikeTrack([], null);
+  else showHikeTrack();
+  mapView?.setFriends(convoyFriends());
 }
 
 /* ---------- Hikes kept for no signal ---------- */
@@ -1399,6 +1559,7 @@ function render() {
   $('convoy-join').hidden = overlay !== 'convoyjoin';
   $('name-sheet').hidden = overlay !== 'name';
   $('watch').hidden = overlay !== 'watch';
+  $('hikewatch').hidden = overlay !== 'hikewatch';
   $('stops').hidden = overlay !== 'stops';
   renderHiking();
   renderMapExtras();
@@ -1427,6 +1588,7 @@ addEventListener('popstate', (e) => {
   S.overlay = st.overlay || null;
   cancelEar();
   if (was === 'watch' && S.overlay !== 'watch') closeWatch();
+  if (was === 'hikewatch' && S.overlay !== 'hikewatch') closeHikeWatch();
   if (was === 'convoyjoin') S.joining = null;
   if (was === 'name' && S.overlay !== 'name' && !S.afterBack) S.afterName = null;
   if (was === 'vehicle' && S.overlay !== 'vehicle') vehicleUI.close();
@@ -1462,7 +1624,7 @@ addEventListener('animationend', (e) => { if (e.target?.classList?.contains('she
 function observeBottom() {
   if (bottomObserver) {
     bottomObserver.disconnect();
-    for (const id of ['preview', 'nav-bar', 'where', 'saved-row', 'car-pill', 'stops', 'steps', 'weather', 'explore', 'placecard', 'car', 'watch']) bottomObserver.observe($(id));
+    for (const id of ['preview', 'nav-bar', 'where', 'saved-row', 'car-pill', 'stops', 'steps', 'weather', 'explore', 'placecard', 'car', 'watch', 'hikewatch', 'hike-panel']) bottomObserver.observe($(id));
   }
   updateBottomInset();
 }
@@ -1934,6 +2096,12 @@ function openIncoming() {
   // Someone's live trip, or an invitation to drive together.
   const watch = q.get('watch');
   const convoy = q.get('convoy');
+  const hike = q.get('hike');
+  if (isCode(hike, 10)) {
+    history.replaceState(history.state, '', location.pathname);
+    if (togetherReady()) openHikeWatch(hike);
+    return;
+  }
   if (isCode(watch, 10) || isCode(convoy, 10)) {
     history.replaceState(history.state, '', location.pathname);
     if (!togetherReady()) return;
@@ -7573,6 +7741,14 @@ function wire() {
   $('gpx-open').addEventListener('click', () => $('gpx-file').click());
   $('gpx-file').addEventListener('change', (e) => importGpx(e.target.files?.[0]));
   $('hike-gpx').addEventListener('click', exportHike);
+  $('hike-tell').addEventListener('click', () => ensureName(() => openHikeTell()));
+  $('hike-shared-change').addEventListener('click', openHikeTell);
+  $('hike-shared-again').addEventListener('click', () => S.hikeShare && sendHikeLink(S.hikeShare));
+  $('hike-tell-no').addEventListener('click', () => { $('hike-tell-card').hidden = true; });
+  $('hike-tell-yes').addEventListener('click', confirmHikeTell);
+  $('hw-back').addEventListener('click', () => history.back());
+  $('hw-notify').addEventListener('click', notifyHikeWatch);
+  $('hw-go').addEventListener('click', goToHiker);
   $('pointback-track').addEventListener('click', () => { if (S.point) { S.point.mode = 'track'; renderPointBack(); } });
   $('pointback-straight').addEventListener('click', () => { if (S.point) { S.point.mode = 'straight'; renderPointBack(); } });
   $('hike-stop').addEventListener('click', toggleHiking);
@@ -8681,6 +8857,7 @@ async function main() {
     S.hikeReturnMode = load('mode', 'car');
     S.mode = 'walk';
     S.hike = new HikeLog(load('hike', null));
+    S.hikeShare = HikeShare.resume();
   }
   applyStaticText();
   renderSegments();

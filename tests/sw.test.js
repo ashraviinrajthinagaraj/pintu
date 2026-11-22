@@ -23,10 +23,31 @@ test('notifications ask the same server the app uses', () => {
   assert.equal(sw.match(/const SERVER = '([^']+)'/)[1], CONFIG.server);
 });
 
-test('a notification only ever opens Pintu itself', () => {
-  // Work or the car, on Pintu's own page: never an address that came with the message.
-  assert.match(sw, /const go = e\.notification\.data\?\.url === '\.\/\?go=car' \? '\.\/\?go=car' : '\.\/\?go=work';/);
-  assert.match(sw, /new URL\(go, self\.registration\.scope\)/);
+test('a notification only ever opens Pintu itself: work, the car, or a hike someone shared', async () => {
+  const listeners = {};
+  const opened = [];
+  const self = {
+    addEventListener: (type, fn) => { listeners[type] = fn; },
+    location: { origin: 'https://ashraviinrajthinagaraj.github.io' },
+    clients: { claim: async () => {}, matchAll: async () => [], openWindow: async (u) => { opened.push(u); } },
+    skipWaiting: () => {},
+    registration: { scope: 'https://ashraviinrajthinagaraj.github.io/pintu/' },
+  };
+  const context = vm.createContext({ self, caches: {}, Response, Request, URL, console, setTimeout, clearTimeout, location: self.location, fetch: async () => new Response('') });
+  context.addEventListener = self.addEventListener;
+  vm.runInContext(sw, context);
+  const click = async (url) => {
+    let done;
+    listeners.notificationclick({ notification: { data: { url }, close() {} }, waitUntil: (p) => { done = p; } });
+    await done;
+    return opened.at(-1);
+  };
+  assert.equal(await click('./?go=car'), 'https://ashraviinrajthinagaraj.github.io/pintu/?go=car');
+  assert.equal(await click('./?hike=abcdefghjk'), 'https://ashraviinrajthinagaraj.github.io/pintu/?hike=abcdefghjk');
+  // Anything else that came with the message: work, on Pintu's own page.
+  for (const bad of ['https://evil.example/', './?hike=abc', './?hike=abcdefghjk&x=1', '//evil.example/?hike=abcdefghjk']) {
+    assert.equal(await click(bad), 'https://ashraviinrajthinagaraj.github.io/pintu/?go=work', bad);
+  }
 });
 
 // The service worker itself, run with a pretend browser around it.
