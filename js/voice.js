@@ -3,12 +3,13 @@
 //
 // A direction must never be lost or late, so a recording only gets a moment to
 // arrive. If it isn't here in time, the phone speaks straight away.
-import { nativePlugin } from './native.js';
+import { carBridge, nativePlugin } from './native.js';
 import { CONFIG } from './config.js';
 import { decodeAudio } from './audio.js';
 import { plainSpeech } from './delivery.js';
 
-const synth = () => (typeof speechSynthesis !== 'undefined' ? speechSynthesis : null);
+// On a car's screen the app's voice speaks, through the car's speakers.
+const synth = () => (typeof speechSynthesis !== 'undefined' && !carBridge() ? speechSynthesis : null);
 
 export const WAIT_TURN_MS = 700;      // the moment of a turn
 export const WAIT_NORMAL_MS = 2500;   // an instruction with time to spare

@@ -6402,6 +6402,139 @@ await check('a phone with no Chinese voice still says it in Chinese, and asks fo
   await ctx.close();
 });
 
+/* ---------- 0.10.40: on a car's screen, through Android Auto ---------- */
+
+// The Android app's car part, played by the test: what it's told, and the
+// test's GPS reaching the page the way the car part sends it.
+const FAKE_CAR = () => {
+  const car = { calls: [], states: [], icons: {}, spoken: [], locate: null, places: null, results: null };
+  window.__car = car;
+  window.PintuCarNative = {
+    ready() { car.calls.push('ready'); },
+    state(json) { car.states.push(JSON.parse(json)); },
+    icon(key, png) { car.icons[key] = png; },
+    places(json) { car.places = JSON.parse(json); },
+    results(json) { car.results = JSON.parse(json); },
+    speak(id, text, lang) { car.spoken.push({ text, lang }); setTimeout(() => window.pintuCar('spoken', JSON.stringify({ id })), 30); },
+    hush() { car.calls.push('hush'); },
+    locate(on) { car.locate = on; },
+  };
+  const gps = window.__gps;
+  const push = gps.push;
+  gps.push = (lng, lat, o = {}) => {
+    push(lng, lat, o);
+    window.pintuCar?.('fix', JSON.stringify({ longitude: lng, latitude: lat, accuracy: o.accuracy ?? 8, speed: o.speed ?? null, bearing: o.heading ?? null, time: o.time ?? Date.now() }));
+  };
+};
+// The phone's own Android app, as far as this needs.
+const IN_APP_CAR = () => {
+  window.Capacitor = { isNativePlatform: () => true, isPluginAvailable: () => false, Plugins: {} };
+};
+const carState = (page) => page.evaluate(() => window.__car.states.at(-1));
+const toCar = (page, kind, data = {}) => page.evaluate(([k, d]) => window.pintuCar(k, JSON.stringify(d)), [kind, data]);
+
+await check('Android Auto: the map alone on the car screen; turns, distance and arrival on its cards; places and search from there; the voice through the car', async () => {
+  const trip = prepareTrip(cityTrip());
+  const home = { home: { name: 'Suria KLCC', detail: 'Kuala Lumpur', lng: 101.7123, lat: 3.1579, country: 'MY' } };
+  const { ctx, page, log } = await newApp(browser, { ...quiet, scale: 2, viewport: { width: 800, height: 480 }, init: FAKE_CAR, storage: { 'pintu.safetySeen': 'true', 'pintu.saved': home } });
+  await page.waitForFunction(() => document.documentElement.classList.contains('is-car'));
+  assert.deepEqual(await page.evaluate(() => window.__car.calls), ['ready']);
+  assert.equal(await page.evaluate(() => window.__car.locate), true, 'location from the car part from the start');
+  for (const id of ['#idle', '#hud', '#where']) assert.equal(await vis(page, id), false, id);
+  assert.equal(await vis(page, '#map'), true);
+  assert.equal((await carState(page)).mode, 'idle');
+
+  // The car's cards cover the left of its screen; it's dark outside.
+  await toCar(page, 'area', { left: 560, top: 0, right: 1600, bottom: 960, width: 1600, height: 960 });
+  assert.equal(await page.evaluate(() => getComputedStyle(document.documentElement).getPropertyValue('--car-left').trim()), '280px');
+  await toCar(page, 'dark', { on: true });
+  assert.equal(await page.evaluate(() => document.documentElement.dataset.theme), 'night');
+  await page.evaluate(([lng, lat]) => window.__gps.push(lng, lat, { accuracy: 10 }), P.a);
+
+  // Home and places gone to, for the car's list; a search, for when parked.
+  await toCar(page, 'places');
+  await page.waitForFunction(() => window.__car.places);
+  const places = await page.evaluate(() => window.__car.places);
+  assert.deepEqual(places.map(({ id, kind, name, detail }) => ({ id, kind, name, detail })), [{ id: 'home', kind: 'home', name: 'Rumah', detail: 'Suria KLCC' }]);
+  assert.match(places[0].far, /km$/);
+  await toCar(page, 'search', { q: 'klcc' });
+  await page.waitForFunction(() => window.__car.results?.length);
+  assert.equal((await page.evaluate(() => window.__car.results))[0].name, 'Suria KLCC');
+
+  // Home, chosen on the car's screen: found and under way, no button on the phone.
+  await toCar(page, 'go', { id: 'home' });
+  await page.waitForFunction(() => window.__car.states.some((s) => s.mode === 'routing'));
+  await page.waitForFunction(() => window.__car.states.at(-1).mode === 'nav');
+  await roll(page, trip, 0, 60);
+  await page.waitForFunction(() => window.__car.states.at(-1).step?.cue === 'Jalan Tun Razak');
+  const st = await carState(page);
+  assert.equal(st.dest, 'Suria KLCC');
+  assert.equal(st.step.kind, 'right');
+  assert.equal(st.step.icon, 't10');
+  assert.equal(st.step.dist.unit, st.step.dist.m >= 975 ? 'km' : 'm');
+  assert.ok(st.step.dist.m > 0 && st.step.dist.m < trip.maneuvers[1].beginDist, JSON.stringify(st.step.dist));
+  assert.ok(st.far.m > st.step.dist.m);
+  assert.ok(st.arrive > Date.now() && st.arrive % 60000 === 0, 'arrival to the minute');
+  assert.equal(st.muted, false);
+  await page.waitForFunction(() => window.__car.icons.t10);
+  assert.match(await page.evaluate(() => window.__car.icons.t10), /^data:image\/png;base64,/);
+  // The voice through the car part, never the page's own as well.
+  await page.waitForFunction(() => window.__car.spoken.length > 0);
+  assert.equal((await page.evaluate(() => window.__car.spoken))[0].lang, 'ms-MY');
+  assert.deepEqual(await said(page), []);
+  // On the car's screen: the speed, low in the part the cards leave clear.
+  assert.equal(await vis(page, '#sign'), false);
+  assert.equal(await vis(page, '#nav-bar'), false);
+  const left = await page.evaluate(() => document.querySelector('.nav-left').getBoundingClientRect().left);
+  assert.ok(left >= 280, `speed and warnings clear of the cards: ${left}`);
+  await page.screenshot({ path: `${shots}/102-car-screen.png` });
+
+  // Quiet, then stopped, from the car's buttons.
+  await toCar(page, 'mute');
+  await page.waitForFunction(() => window.__car.states.at(-1).muted === true);
+  await toCar(page, 'stop');
+  await page.waitForFunction(() => window.__car.states.at(-1).mode === 'idle');
+  assert.equal(await vis(page, '#nav'), false);
+  assert.equal(await page.evaluate(() => Number(localStorage.getItem('pintu.carScreen')) > 0), true, 'the phone can tell the car has Pintu');
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
+await check('Android Auto: a trip already under way carries on on the car screen; one that can\'t be found is said on the card', async () => {
+  const dest = { name: 'Suria KLCC', lng: 101.7123, lat: 3.1579 };
+  const trip = { dest, stops: [], mode: 'car', avoidTolls: false, at: Date.now() };
+  const { ctx, page, log } = await newApp(browser, { ...quiet, viewport: { width: 800, height: 480 }, init: FAKE_CAR, storage: { 'pintu.safetySeen': 'true', 'pintu.trip': trip } });
+  await page.evaluate(([lng, lat]) => window.__gps.push(lng, lat, { accuracy: 10 }), P.a);
+  await page.waitForFunction(() => window.__car.states.at(-1)?.mode === 'nav');
+  assert.equal(await vis(page, '#resume'), false, 'no question to tap');
+  assert.equal((await carState(page)).dest, 'Suria KLCC');
+  await ctx.close();
+
+  const none = await newApp(browser, { ...quiet, viewport: { width: 800, height: 480 }, init: FAKE_CAR });
+  await none.page.route(/valhalla1/, (r) => r.fulfill({ status: 400, json: { error_code: 442, error: 'No path could be found' }, headers: CORS }));
+  await none.page.evaluate(([lng, lat]) => window.__gps.push(lng, lat, { accuracy: 10 }), P.a);
+  await toCar(none.page, 'search', { q: 'klcc' });
+  await none.page.waitForFunction(() => window.__car.results?.length);
+  await toCar(none.page, 'go', { id: 's0' });
+  await none.page.waitForFunction(() => window.__car.states.at(-1).mode === 'error');
+  assert.ok((await carState(none.page)).error.length > 5);
+  await toCar(none.page, 'stop');
+  await none.page.waitForFunction(() => window.__car.states.at(-1).mode === 'idle');
+  assert.deepEqual(log.errors, []);
+  await none.ctx.close();
+});
+
+await check('in the Android app, while the car screen has Pintu: the phone says so and keeps quiet, then comes back', async () => {
+  const { ctx, page, log } = await newApp(browser, { ...quiet, init: IN_APP_CAR, storage: { 'pintu.safetySeen': 'true', 'pintu.carScreen': String(Date.now()) } });
+  await page.waitForSelector('#car-elsewhere:not([hidden])');
+  assert.equal(await text(page, '#car-elsewhere-title'), 'Pintu di skrin kereta');
+  await page.screenshot({ path: `${shots}/103-car-elsewhere.png` });
+  await page.evaluate(() => localStorage.setItem('pintu.carScreen', '0'));
+  await page.waitForSelector('#car-elsewhere', { state: 'hidden', timeout: 8000 });
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
 /* ---------- 0.9.7: inside the Android app ---------- */
 
 // The Android app's parts, played by the test, on a phone with no speechSynthesis.

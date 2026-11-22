@@ -1,84 +1,98 @@
+// Pintu on a car's screen: what goes on the car's cards, and the app's location
+// and voice standing in for the phone's.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { BODIES, FLOATS_PER_VERTEX, buildVehicle, hexToRgb } from '../js/car-mesh.js';
-import { headingMatrix, multiply } from '../js/car-gl.js';
+import { carActive, carDistance, carSeenAt, carStep, CAR_GONE_MS, maneuverKind, sendState, forgetState, startCar } from '../js/car.js';
+import { nativePlugin } from '../js/native.js';
 
-const read = (data) => {
-  const out = [];
-  for (let i = 0; i < data.length; i += FLOATS_PER_VERTEX) {
-    out.push({ p: [data[i], data[i + 1], data[i + 2]], n: [data[i + 3], data[i + 4], data[i + 5]], c: [data[i + 6], data[i + 7], data[i + 8]], glow: data[i + 9], gloss: data[i + 10] });
-  }
-  return out;
-};
-
-for (const body of BODIES) {
-  test(`${body}: sound geometry of a sensible size`, () => {
-    const { data, length, width } = buildVehicle(body, '#C8202B');
-    assert.equal(data.length % (FLOATS_PER_VERTEX * 3), 0, 'whole triangles');
-    assert.ok(data.length / FLOATS_PER_VERTEX < 20000, `${data.length / FLOATS_PER_VERTEX} vertices`);
-    const verts = read(data);
-    let minY = 9, maxY = -9, minZ = 9, maxZ = -9, maxX = 0;
-    for (const v of verts) {
-      for (const x of [...v.p, ...v.n, ...v.c]) assert.ok(Number.isFinite(x));
-      assert.ok(Math.abs(Math.hypot(...v.n) - 1) < 0.01, 'unit normal');
-      minY = Math.min(minY, v.p[1]); maxY = Math.max(maxY, v.p[1]);
-      minZ = Math.min(minZ, v.p[2]); maxZ = Math.max(maxZ, v.p[2]);
-      maxX = Math.max(maxX, Math.abs(v.p[0]));
-    }
-    assert.ok(minY >= -0.1 && Math.abs(maxY - length) < 0.25, `length ${minY}..${maxY} of ${length}`);
-    assert.ok(minZ >= -0.02 && minZ < 0.1, `sits on the ground: ${minZ}`);
-    assert.ok(maxZ > 1 && maxZ < 2.1, `height ${maxZ}`);
-    assert.ok(maxX <= width / 2 + 0.25, `width ${maxX} of ${width}`);
+test("Valhalla's turns as Android Auto's, roundabouts clockwise as in Malaysia", () => {
+  const kinds = Object.fromEntries([1, 4, 8, 9, 10, 11, 12, 13, 14, 15, 16, 18, 19, 20, 21, 23, 24, 25, 26, 27, 28, 37, 38, 99].map((type) => [type, maneuverKind({ type })]));
+  assert.deepEqual(kinds, {
+    1: 'depart', 4: 'destination', 8: 'straight', 9: 'slight-right', 10: 'right', 11: 'sharp-right', 12: 'uturn-right', 13: 'uturn-left',
+    14: 'sharp-left', 15: 'left', 16: 'slight-left', 18: 'ramp-right', 19: 'ramp-left', 20: 'exit-right', 21: 'exit-left',
+    23: 'keep-right', 24: 'keep-left', 25: 'merge', 26: 'roundabout', 27: 'roundabout-exit', 28: 'ferry', 37: 'merge-right', 38: 'merge-left', 99: 'unknown',
   });
+  assert.equal(maneuverKind(null), 'unknown');
+});
 
-  test(`${body}: shows the chosen colour, with lamps and windows`, () => {
-    const verts = read(buildVehicle(body, '#C8202B').data);
-    const paint = hexToRgb('#C8202B');
-    const close = (a, b) => a.every((x, i) => Math.abs(x - b[i]) < 0.001);
-    assert.ok(verts.filter((v) => close(v.c, paint)).length > 20, 'painted');
-    assert.ok(verts.some((v) => v.glow > 0.5), 'lamps');
-    assert.ok(verts.some((v) => Math.abs(v.gloss - 0.55) < 0.001), 'glass');
-    const other = read(buildVehicle(body, '#1C4FA8').data);
-    assert.ok(other.filter((v) => close(v.c, hexToRgb('#1C4FA8'))).length > 20);
+test('distances on the card rounded as on Pintu\'s own sign', () => {
+  assert.deepEqual(carDistance(37), { m: 37, value: 40, unit: 'm' });
+  assert.deepEqual(carDistance(268), { m: 268, value: 250, unit: 'm' });
+  assert.deepEqual(carDistance(1449), { m: 1449, value: 1.4, unit: 'km' });
+  assert.deepEqual(carDistance(23600), { m: 23600, value: 24, unit: 'km' });
+  assert.deepEqual(carDistance(-5), { m: -5, value: 10, unit: 'm' });
+});
+
+test("the card's words: the road first, else where the exit goes, else what to do", () => {
+  const exit = { type: 20 };
+  assert.deepEqual(carStep(exit, { action: 'Keluar ke kiri', road: '', ref: '', toward: 'Seremban' }, 't20'), {
+    kind: 'exit-right', exit: 0, cue: 'Seremban', action: 'Keluar ke kiri', road: '', toward: 'Seremban', icon: 't20',
   });
-}
+  assert.equal(carStep({ type: 15 }, { action: 'Belok kiri', road: 'Jalan Ampang', ref: 'FT2', toward: '' }, 't15').cue, 'Jalan Ampang');
+  assert.equal(carStep({ type: 15 }, { action: 'Belok kiri', road: '', ref: 'FT2', toward: '' }, 't15').cue, 'FT2');
+  assert.equal(carStep({ type: 15 }, { action: 'Belok kiri', road: '', ref: '', toward: '' }, 't15').cue, 'Belok kiri');
+  assert.equal(carStep({ type: 26, roundabout_exit_count: 3 }, { action: 'Di bulatan, ambil susur keluar ketiga', road: '', ref: '', toward: '' }, 't26-3').exit, 3);
+});
 
-test('normals point outward on a car', () => {
-  const { data, length } = buildVehicle('sedan', '#FFFFFF');
-  const verts = read(data);
-  const mid = [0, length / 2, 0.75];
-  let out = 0, total = 0;
-  for (const v of verts) {
-    const d = [v.p[0] - mid[0], v.p[1] - mid[1], v.p[2] - mid[2]];
-    if (d[0] * v.n[0] + d[1] * v.n[1] + d[2] * v.n[2] > 0) out++;
-    total++;
+test("the car's screen counts as there while it's been heard from lately", () => {
+  const now = Date.parse('2026-11-22T10:00:00Z');
+  assert.equal(carActive(now - 3000, now), true);
+  assert.equal(carActive(now - CAR_GONE_MS - 1, now), false);
+  assert.equal(carActive(0, now), false);
+  assert.equal(carActive(now + 3600e3, now), false, 'a clock far ahead is ignored');
+  assert.equal(carSeenAt('nonsense'), 0);
+  assert.equal(carSeenAt(1234), 1234);
+});
+
+test('on the car screen: location and voice from the app, the state sent once per change, and commands passed on', async () => {
+  const calls = [];
+  globalThis.PintuCarNative = new Proxy({}, { get: (_, name) => (...args) => calls.push([name, ...args]) });
+  const heard = [];
+  try {
+    assert.ok(startCar((kind, data) => heard.push([kind, data])));
+    assert.deepEqual(calls.shift(), ['ready']);
+
+    // Location, shaped like the Android app's plugin.
+    const gps = nativePlugin('BackgroundGeolocation');
+    const fixes = [];
+    const id = await gps.addWatcher({}, (loc, err) => fixes.push(loc || err));
+    assert.deepEqual(calls.shift(), ['locate', true]);
+    globalThis.pintuCar('fix', JSON.stringify({ latitude: 3.15, longitude: 101.7, speed: 12, bearing: 90, time: 5 }));
+    globalThis.pintuCar('fixError', { code: 'NOT_AUTHORIZED' });
+    assert.deepEqual(fixes, [{ latitude: 3.15, longitude: 101.7, speed: 12, bearing: 90, time: 5 }, { code: 'NOT_AUTHORIZED' }]);
+    await gps.removeWatcher({ id });
+    assert.deepEqual(calls.shift(), ['locate', false]);
+
+    // The voice: done when the app says it's been said.
+    const tts = nativePlugin('TextToSpeech');
+    let done = false;
+    const p = tts.speak({ text: 'Belok kiri', lang: 'ms-MY', rate: 1.05, pitch: 0.9 }).then(() => { done = true; });
+    const [name, sid, text, lang, rate, pitch] = calls.shift();
+    assert.deepEqual([name, text, lang, rate, pitch], ['speak', 'Belok kiri', 'ms-MY', 1.05, 0.9]);
+    await new Promise((r) => setTimeout(r, 5));
+    assert.equal(done, false);
+    globalThis.pintuCar('spoken', { id: sid });
+    await p;
+    assert.equal(done, true);
+    await tts.stop();
+    assert.deepEqual(calls.shift(), ['hush']);
+    assert.equal(nativePlugin('Share'), null, 'nothing else from the app here');
+
+    // The cards: only when something's changed.
+    forgetState();
+    assert.equal(sendState({ mode: 'idle' }), true);
+    assert.equal(sendState({ mode: 'idle' }), false);
+    assert.equal(sendState({ mode: 'nav', dest: 'KLCC' }), true);
+    assert.deepEqual(calls.splice(0), [['state', '{"mode":"idle"}'], ['state', '{"mode":"nav","dest":"KLCC"}']]);
+
+    // Anything else is for the app.
+    globalThis.pintuCar('go', '{"id":"home"}');
+    globalThis.pintuCar('stop');
+    globalThis.pintuCar('area', 'not json');
+    assert.deepEqual(heard, [['go', { id: 'home' }], ['stop', {}], ['area', {}]]);
+  } finally {
+    delete globalThis.PintuCarNative;
+    delete globalThis.pintuCar;
   }
-  assert.ok(out / total > 0.9, `${out} of ${total}`);
-});
-
-test('body shapes really differ', () => {
-  const height = (body) => Math.max(...read(buildVehicle(body, '#FFFFFF').data).map((v) => v.p[2]));
-  assert.ok(height('suv') > height('sedan') + 0.15);
-  assert.ok(buildVehicle('pickup', '#FFFFFF').length > buildVehicle('hatchback', '#FFFFFF').length + 1);
-});
-
-test('unknown shapes fall back to a hatchback', () => {
-  assert.equal(buildVehicle('spaceship', '#FFFFFF').length, buildVehicle('hatchback', '#FFFFFF').length);
-});
-
-test('colours convert from web hex', () => {
-  const [r, g, b] = hexToRgb('#FF0080');
-  assert.equal(r, 1);
-  assert.equal(g, 0);
-  assert.ok(b > 0.2 && b < 0.3);
-});
-
-test('matrix helpers', () => {
-  const id = new Float32Array([1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]);
-  const t = new Float32Array([1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 2, 3, 4, 1]);
-  assert.deepEqual([...multiply(id, t)], [...t]);
-  const east = headingMatrix(90);
-  // Facing east, the car's front (local y) points east, and its right points south.
-  assert.ok(Math.abs(east[3] - 1) < 1e-6 && Math.abs(east[4]) < 1e-6);
-  assert.ok(Math.abs(east[0]) < 1e-6 && Math.abs(east[1] + 1) < 1e-6);
+  assert.equal(startCar(() => {}), false, 'not on a car screen: nothing');
 });

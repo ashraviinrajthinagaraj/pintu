@@ -66,6 +66,7 @@ import { LABEL_BOX, clearOf, clearOfBoxes, labelSize, labelSpots, trafficBar, tr
 import { loadStates, shapesOf, stateAt, stretchIn } from './states.js';
 import { schoolTime } from './school.js';
 import { rideState } from './ride.js';
+import { carActive, carDistance as distanceOnCard, carSeenAt, carStep, HEARTBEAT_MS as CAR_BEAT_MS, onCarScreen, sendIcon, sendPlaces, sendResults, sendState, startCar } from './car.js';
 import { fetchDepartures, isStop, REFRESH_MS as DEPS_REFRESH_MS, SHOWN as DEPS_SHOWN, stillToGo, whenLeaves } from './departures.js';
 import { arrowFor, turnArrow } from './turn-arrow.js';
 import { fuelFactor, thriftiest } from './eco.js';
@@ -626,6 +627,7 @@ function label(btn, text, icon) {
 }
 
 function renderMute() {
+  renderCar();
   const m = S.settings.muted;
   label($('btn-mute'), t(m ? 'unmute' : 'mute'), m ? UI.soundOff : UI.sound);
   $('btn-mute').classList.toggle('is-off', m);
@@ -775,6 +777,8 @@ function toast(text, ms = 3500, { top = false } = {}) {
 /* ---------- Theme ---------- */
 
 function currentTheme() {
+  // On a car's screen, light or dark as the car has it.
+  if (S.carTheme) return S.carTheme;
   if (S.settings.theme !== 'auto') return S.settings.theme;
   const d = new Date();
   const h = d.getHours() + d.getMinutes() / 60;
@@ -1673,6 +1677,10 @@ function updateBottomInset() {
 }
 
 function mapPadding() {
+  if (S.carInsets) {
+    const c = S.carInsets;
+    return { top: c.top + 30, bottom: c.bottom + 30, left: c.left + 30, right: c.right + 30 };
+  }
   const landscape = matchMedia(LANDSCAPE).matches;
   const pad = { top: 70, bottom: 40, left: 40, right: 40 };
   if (S.view === 'preview') {
@@ -1687,6 +1695,12 @@ function mapPadding() {
 
 function followPadding(inset, landscape) {
   const h = innerHeight;
+  // On a car's screen: low in the part the car's cards leave clear, the road ahead above.
+  if (S.carInsets) {
+    const c = S.carInsets;
+    const clear = Math.max(0, h - c.top - c.bottom);
+    return { top: c.top + clear * 0.42, bottom: c.bottom, left: c.left, right: c.right };
+  }
   if (landscape) return { top: h * 0.3, bottom: 0, left: Math.min(innerWidth * 0.5, 390), right: 0 };
   // Puts you in the lower part of the screen with the road ahead in view.
   return { top: h * 0.46, bottom: inset, left: 0, right: 0 };
@@ -1787,6 +1801,7 @@ function frame(now) {
   let camMoved = false;
   if (S.view === 'nav') camMoved = navFrame({ ...pose, lng, lat, heading }, now, dt, changed, !!scene);
   if (changed || camMoved || S.carDirty) updateCar(lng, lat, heading);
+  if (now - (S.carSentAt || 0) > 500) { S.carSentAt = now; renderCar(); }
 }
 
 function updateCar(lng, lat, heading) {
@@ -5408,7 +5423,7 @@ function startGuidance({ simulate }) {
   $('report-alert').hidden = true;
   loadRoadReports();
   // In the Android app, location carries on with the screen off for the whole drive.
-  if (!simulate && inApp()) gps.useBackground(nativePlugin('BackgroundGeolocation'), t('bgMessage'));
+  if (!simulate && (inApp() || onCarScreen())) gps.useBackground(nativePlugin('BackgroundGeolocation'), t('bgMessage'));
   // A trip shared before Pintu was closed carries on when the trip does.
   if (!simulate && S.pendingShare) S.share = S.pendingShare;
   S.pendingShare = null;
@@ -5472,6 +5487,7 @@ function onNavFix(fix, takenAt) {
 
   renderSign(st);
   renderEta(st);
+  renderCar();
   renderRoadNow(st);
   renderSpeed(fix, st);
   renderNavHeight(st);
@@ -6667,7 +6683,8 @@ function keepTripSummary() {
 // The trip's over one way or another: put everything back.
 function stopGuidance() {
   keepTripSummary();
-  gps.useBackground(null);
+  // On a car's screen, location always comes from the app.
+  gps.useBackground(onCarScreen() ? nativePlugin('BackgroundGeolocation') : null, t('bgMessage'));
   S.crawl = null;
   S.drive = null;
   S.roadCtrl?.abort();
@@ -6803,6 +6820,8 @@ function finishTrip() {
   S.overlay = null;
   show('arrival');
   $('arrival-done').focus();
+  // Nothing to tap on a car's screen: back to the map after a while.
+  if (onCarScreen()) setTimeout(() => { if (S.view === 'arrival') $('arrival-done').click(); }, 12000);
 }
 
 function endTrip() {
@@ -7579,6 +7598,188 @@ function resumeTrip() {
   S.parkAt = trip.parkAt || null;
   pushHistory('preview');
   openPreview(trip.dest, { keepParking: true });
+}
+
+/* ---------- On a car's screen (Android Auto) ---------- */
+
+// The Android app shows this page on the car's screen: the map, with the speed
+// and warnings, while the car's own cards show the next turn and the arrival.
+// Places are chosen on the car's screen, from its lists. See car.js.
+function beginCarScreen() {
+  document.documentElement.classList.add('is-car');
+  if (onFoot()) S.mode = S.returnMode || (load('mode', 'car') === 'motorcycle' ? 'motorcycle' : 'car');
+  startCar(onCarCommand);
+  gps.useBackground(nativePlugin('BackgroundGeolocation'), t('bgMessage'));
+  S.wantCenter = true;
+  gps.start();
+  // A trip under way carries on.
+  $('resume').hidden = true;
+  if (S.resumeTrip) resumeTrip();
+  // While the car's screen has Pintu, the phone's own Pintu stays quiet.
+  const beat = () => save('carScreen', Date.now());
+  beat();
+  setInterval(beat, CAR_BEAT_MS);
+  addEventListener('pagehide', () => remove('carScreen'));
+  renderCar();
+}
+
+// On the phone, while the car's screen has Pintu: a word saying so, and no
+// second voice. Back to normal once the car's screen has gone.
+function watchCarScreen() {
+  const check = () => {
+    const on = carActive(carSeenAt(load('carScreen', 0)));
+    if (on === !!S.carElsewhere) return;
+    S.carElsewhere = on;
+    $('car-elsewhere-title').textContent = t('carElsewhere');
+    $('car-elsewhere-text').textContent = t('carElsewhereText');
+    $('car-elsewhere').hidden = !on;
+    voice.setMuted(on || !!S.settings.muted);
+  };
+  check();
+  setInterval(check, 3000);
+}
+
+function onCarCommand(kind, data) {
+  if (kind === 'area') { carArea(data); return; }
+  if (kind === 'dark') {
+    S.carTheme = data.on ? 'night' : 'day';
+    applyTheme();
+    S.carDirty = true;
+    return;
+  }
+  if (kind === 'places') { sendPlaces(carPlaces()); return; }
+  if (kind === 'search') { carSearch(String(data.q || '').trim().slice(0, 100)); return; }
+  if (kind === 'go') { carGo(String(data.id || '')); return; }
+  if (kind === 'mute') {
+    const muted = typeof data.on === 'boolean' ? data.on : !S.settings.muted;
+    setSetting('muted', muted);
+    voice.setMuted(muted);
+    renderMute();
+    return;
+  }
+  if (kind === 'stop') {
+    S.startWhenRouted = false;
+    if (S.view === 'nav') endTrip();
+    else if (S.view === 'preview') {
+      leaveDestination();
+      replaceHistory('idle');
+      show('idle');
+    } else if (S.view === 'arrival') $('arrival-done').click();
+    renderCar();
+    return;
+  }
+  if (kind === 'done' && S.view === 'arrival') $('arrival-done').click();
+}
+
+// The part of the car's screen its cards leave clear, sent in the screen's own
+// pixels: as the page's, for the map and for where the speed goes.
+function carArea(a) {
+  const w = Number(a.width), h = Number(a.height);
+  if (!(w > 0 && h > 0)) return;
+  const k = innerWidth / w;
+  const c = {
+    left: Math.max(0, a.left * k),
+    top: Math.max(0, a.top * k),
+    right: Math.max(0, (w - a.right) * k),
+    bottom: Math.max(0, (h - a.bottom) * k),
+  };
+  S.carInsets = c;
+  const root = document.documentElement.style;
+  for (const [side, v] of Object.entries(c)) root.setProperty(`--car-${side}`, `${Math.round(v)}px`);
+  S.poseStale = true;
+}
+
+// Home, work and the places gone to lately, for the car's list.
+function carPlaces() {
+  const out = [];
+  S.carPicks = new Map();
+  const saved = savedPlaces();
+  for (const kind of SAVED_KINDS) {
+    const p = saved[kind];
+    if (!p) continue;
+    S.carPicks.set(kind, { ...p, name: p.name || t(kind) });
+    out.push({ id: kind, kind, name: t(kind), detail: p.name || '', far: carFar(p) });
+  }
+  load('recents', []).slice(0, 8).forEach((p, i) => {
+    const id = `r${i}`;
+    S.carPicks.set(id, p);
+    out.push({ id, kind: 'recent', name: p.name, detail: p.detail || '', far: carFar(p) });
+  });
+  return out;
+}
+
+const carFar = (p) => (S.fix && Number.isFinite(p?.lat) ? fmtDistance(haversine([S.fix.lng, S.fix.lat], [p.lng, p.lat])) : '');
+
+// A search typed on the car's screen (when parked), answered in its list.
+async function carSearch(q) {
+  S.carSearchCtrl?.abort();
+  const ctrl = new AbortController();
+  S.carSearchCtrl = ctrl;
+  if (!q) { sendResults([]); return; }
+  const near = S.fix;
+  let list = [];
+  try {
+    const named = searchPlaces(q, { near, signal: ctrl.signal }).catch(() => []);
+    const addresses = CONFIG.server && q.length >= 4 && !parseCoordinates(q)
+      ? searchAddresses(q, near, { signal: ctrl.signal }).catch(() => [])
+      : Promise.resolve([]);
+    const [a, b] = await Promise.all([named, addresses]);
+    list = mergeResults(a, b, q).slice(0, 8);
+  } catch { list = []; }
+  if (ctrl.signal.aborted) return;
+  S.carFound = list;
+  sendResults(list.map((p, i) => ({ id: `s${i}`, kind: 'found', name: p.name, detail: p.detail || '', far: carFar(p) })));
+}
+
+// Off to a place chosen on the car's screen, straight away, by the best way.
+function carGo(id) {
+  const place = S.carPicks?.get(id) || (/^s\d+$/.test(id) ? S.carFound?.[Number(id.slice(1))] : null);
+  if (!place) return;
+  if (S.view === 'nav') endTrip();
+  if (onFoot()) S.mode = S.returnMode || 'car';
+  voice.unlockVoice();
+  if (!place.unnamed && id.startsWith('s')) addRecent(place);
+  S.stops = [];
+  S.start = null;
+  S.startWhenRouted = true;
+  pushHistory('preview');
+  openPreview({ ...place });
+  renderCar();
+}
+
+// What the car's cards show: the next turn and the one after, how far, and
+// when you'll arrive; or that the way is being found; or that you've arrived.
+function renderCar() {
+  if (!onCarScreen()) return;
+  const lang = getLang();
+  const state = { mode: 'idle', lang, muted: !!S.settings.muted };
+  if (S.view === 'nav' && S.route && S.lastState) {
+    const st = S.lastState;
+    state.mode = 'nav';
+    state.dest = S.dest?.name || '';
+    if (st.next) state.step = { ...carStep(st.next, describe(st.next, lang), carIcon(st.next)), dist: distanceOnCard(st.distanceToNext) };
+    if (st.then) state.then = carStep(st.then, describe(st.then, lang), carIcon(st.then));
+    const left = timeLeft(st);
+    state.arrive = Math.round((Date.now() + left * 1000) / 60000) * 60000;
+    state.left = Math.max(60, Math.round(left / 60) * 60);
+    state.far = distanceOnCard(st.remainingDistance);
+  } else if (S.view === 'preview' && S.dest) {
+    state.dest = S.dest.name || '';
+    if (S.routeState === 'error') {
+      state.mode = 'error';
+      state.error = t(S.routeError || 'errOffline');
+    } else state.mode = 'routing';
+  } else if (S.view === 'arrival') {
+    state.mode = 'arrived';
+    state.dest = $('arrival-place').textContent;
+  }
+  sendState(state);
+}
+
+function carIcon(m) {
+  const key = m.type === 26 ? `t26-${m.roundabout_exit_count || 0}` : `t${m.type}`;
+  sendIcon(key, turnIcon(m));
+  return key;
 }
 
 /* ---------- Wiring ---------- */
@@ -9106,7 +9307,9 @@ async function main() {
   replaceHistory('idle');
   show('idle');
   offerResume();
-  startGpsIfAllowed();
+  if (onCarScreen()) beginCarScreen();
+  else startGpsIfAllowed();
+  if (inApp()) watchCarScreen();
   // Mid-hike, where you are matters from the start.
   if (hiking()) gps.start();
   // A trip shared before Pintu was closed: kept for the trip if it's picked up again.

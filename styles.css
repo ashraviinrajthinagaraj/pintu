@@ -1995,3 +1995,32 @@ a { color: inherit; }
 .ride-detail { font-size: 16px; color: var(--mute); margin-top: 2px; }
 .ride.is-now { background: var(--yellow); color: var(--on-yellow); }
 .ride.is-now .ride-detail { color: var(--on-yellow); }
+
+/* ---------- On a car's screen (Android Auto) ----------
+   The car's own cards show the turn and the arrival time, and its buttons do the
+   rest: here only the map, with the speed, the limit and the warnings, in the
+   part of the screen the cards leave clear. */
+html.is-car body > :not(#map):not(#nav):not(#toast) { display: none !important; }
+html.is-car #nav > :not(.nav-left) { display: none !important; }
+html.is-car .nav-left,
+html.is-car body .nav-left {
+  top: auto;
+  right: auto;
+  left: calc(var(--car-left, 0px) + 14px);
+  bottom: calc(var(--car-bottom, 0px) + 14px);
+  align-items: flex-start;
+}
+html.is-car .toast { bottom: calc(var(--car-bottom, 0px) + 14px); left: calc(var(--car-left, 0px) + 14px); right: calc(var(--car-right, 0px) + 14px); }
+html.is-car .maplibregl-ctrl-bottom-right { right: var(--car-right, 0px); bottom: var(--car-bottom, 0px); }
+html.is-car .maplibregl-ctrl-bottom-left { left: var(--car-left, 0px); bottom: var(--car-bottom, 0px); }
+
+/* On the phone while the car's screen has Pintu */
+.car-elsewhere {
+  position: fixed; inset: 0; z-index: 60;
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px;
+  padding: 24px calc(24px + var(--safe-r)) 24px calc(24px + var(--safe-l));
+  background: var(--bg); color: var(--ink); text-align: center;
+}
+.car-elsewhere[hidden] { display: none; }
+.car-elsewhere strong { font-size: 24px; }
+.car-elsewhere span { max-width: 30ch; color: var(--mute); }

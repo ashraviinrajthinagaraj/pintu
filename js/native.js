@@ -6,7 +6,14 @@ const cap = () => globalThis.Capacitor || null;
 
 export const inApp = () => !!cap()?.isNativePlatform?.();
 
+// On a car's screen (Android Auto), the app's car part gives location and the
+// voice instead, through its own bridge (see car.js).
+export const carBridge = () => globalThis.PintuCarNative || null;
+const carPlugins = {};
+export function setCarPlugin(name, plugin) { carPlugins[name] = plugin; }
+
 export function nativePlugin(name) {
+  if (carBridge()) return carPlugins[name] || null;
   const c = cap();
   if (!c?.isNativePlatform?.()) return null;
   if (c.isPluginAvailable && !c.isPluginAvailable(name)) return null;
