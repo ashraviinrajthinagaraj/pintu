@@ -1970,3 +1970,12 @@ a { color: inherit; }
 .hw-status { font-weight: 600; }
 .hw-status.is-late { color: #FF8A80; font-weight: 700; }
 .hw-call { color: #FF8A80; font-weight: 700; }
+
+/* On a bus or a train: where to get off, kept at the foot of the map; yellow
+   when it's the next stop. */
+.ride { position: fixed; left: var(--safe-l); right: var(--safe-r); bottom: 0; z-index: 6; background: var(--panel); border-top: 1px solid var(--line); border-radius: 20px 20px 0 0; padding: 12px 18px calc(16px + var(--safe-b)); box-shadow: 0 -10px 34px rgba(4, 10, 12, .5); }
+.ride-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 6px; }
+.ride-title { font-family: var(--condensed); font-size: 28px; font-weight: 800; line-height: 1.15; }
+.ride-detail { font-size: 16px; color: var(--mute); margin-top: 2px; }
+.ride.is-now { background: var(--yellow); color: var(--on-yellow); }
+.ride.is-now .ride-detail { color: var(--on-yellow); }

@@ -5071,6 +5071,41 @@ await check('public transport: nothing found, and a server too busy, each said p
   await ctx.close();
 });
 
+await check('on the train: told where to get off, and when it\'s the next stop, by the timetable underground', async () => {
+  const answer = trimPlan(transitPlan([klTrip('2026-11-23T00:32:00Z')]));   // the LRT at 8:33, KLCC at 8:46
+  const { ctx, page, log } = await newApp(browser, { ...quiet, scale: 2, appServer: (url) => (url.pathname === '/transit' ? answer : null) });
+  await page.clock.setFixedTime(new Date('2026-11-23T08:30:00+08:00'));
+  await toPreview(page);
+  await page.click('#mode-transit');
+  await page.waitForSelector('.journey-opt');
+  await page.click('.journey-opt');
+  await page.waitForSelector('#journey-ride:not([hidden])');
+  assert.equal(await text(page, '#journey-ride'), 'Ingatkan saya bila hendak turun');
+  await page.click('#journey-ride');
+  await page.waitForSelector('#ride:not([hidden])');
+  assert.match(await text(page, '#ride-title'), /^Naik KJL di /);
+  assert.match(await text(page, '#ride-detail'), /^8:33 PG, ke arah /);
+  assert.equal(await vis(page, '#preview'), false);
+  // On board, past Pasar Seni.
+  await page.clock.setFixedTime(new Date('2026-11-23T08:37:00+08:00'));
+  await page.waitForFunction(() => document.getElementById('ride-title').textContent === 'Turun di KLCC', null, { timeout: 10000 });
+  assert.equal(await text(page, '#ride-detail'), '4 hentian lagi, lebih kurang 8:46 PG');
+  // Past Kampung Baru, in the tunnel: KLCC is next.
+  await page.clock.setFixedTime(new Date('2026-11-23T08:43:30+08:00'));
+  await page.waitForFunction(() => document.getElementById('ride').classList.contains('is-now'), null, { timeout: 10000 });
+  assert.equal(await text(page, '#ride-title'), 'Turun di hentian seterusnya: KLCC');
+  await page.waitForFunction(() => (window.__said || []).some((x) => x.text === 'Bersedia untuk turun. Hentian seterusnya, KLCC.'));
+  await page.screenshot({ path: `${shots}/100-ride-get-off.png` });
+  // Said once only.
+  await page.waitForTimeout(5500);
+  assert.equal((await said(page)).filter((x) => /Bersedia untuk turun/.test(x.text)).length, 1);
+  await page.click('#ride-end');
+  await page.waitForSelector('#preview:not([hidden])');
+  assert.equal(await vis(page, '#ride'), false);
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
 await check('walking: no steps in a wheelchair, by foot and by bus; lit streets after dark, each said in the plan', async () => {
   const asked = [];
   const answer = trimPlan(transitPlan([klTrip(new Date(Date.now() + 300000).toISOString())]));

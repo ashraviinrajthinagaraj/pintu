@@ -210,6 +210,8 @@
       <button id="journey-back" class="link-btn journey-back" type="button"></button>
       <p id="journey-head" class="journey-head"></p>
       <ol id="journey-steps" class="journey-steps"></ol>
+      <button id="journey-ride" class="plate plate-btn sheet-action" type="button"></button>
+      <p id="journey-ride-note" class="tip"></p>
     </div>
     <p class="journey-credit"><span id="journey-credit-text"></span> <a href="https://transitous.org/sources/" target="_blank" rel="noopener">Transitous</a></p>
   </div>
@@ -733,6 +735,16 @@
   </div>
   <div id="camview-photos" class="cam-photos"></div>
   <p id="camview-credit" class="tip"></p>
+</section>
+
+<!-- On a bus or a train: where to get off, and a word when it's next -->
+<section id="ride" class="ride" hidden aria-live="polite">
+  <div class="ride-head">
+    <span id="ride-chip" class="ride-line"></span>
+    <button id="ride-end" class="end-btn" type="button"></button>
+  </div>
+  <p id="ride-title" class="ride-title"></p>
+  <p id="ride-detail" class="ride-detail"></p>
 </section>
 
 <!-- Pointing the way back: an arrow by the compass, and how far -->

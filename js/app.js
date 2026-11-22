@@ -65,6 +65,7 @@ import * as voice from './voice.js';
 import { LABEL_BOX, clearOf, clearOfBoxes, labelSize, labelSpots, trafficBar, trafficGradient } from './route-labels.js';
 import { loadStates, shapesOf, stateAt, stretchIn } from './states.js';
 import { schoolTime } from './school.js';
+import { rideState } from './ride.js';
 import { arrowFor, turnArrow } from './turn-arrow.js';
 import { fuelFactor, thriftiest } from './eco.js';
 import { HikeLog, climbLeft, darkness, downSeconds, heightAt, isDark, profileOf, profileShape, profileStats, sunTimes } from './hike.js';
@@ -575,6 +576,9 @@ function applyStaticText() {
   $('hw-notify').textContent = t('hwNotify');
   $('hw-call').textContent = t('hwCall');
   $('hw-go').textContent = t('hwGo');
+  $('journey-ride').textContent = t('rideStart');
+  $('journey-ride-note').textContent = t('rideNote');
+  $('ride-end').textContent = t('rideEnd');
   $('set-theme-title').textContent = t('setTheme');
   $('theme-auto').textContent = t('themeAuto');
   $('theme-day').textContent = t('themeDay');
@@ -1548,7 +1552,7 @@ function render() {
   $('scrim').hidden = !(view === 'idle' || view === 'nav');
   $('search').hidden = !((view === 'search' && overlay !== 'pickmap') || overlay === 'stopsearch' || overlay === 'endsearch');
   // The stops panel takes the same space, so there's no need to draw both.
-  $('preview').hidden = view !== 'preview' || overlay === 'pickmap' || overlay === 'stops' || overlay === 'camview' || overlay === 'photoview';
+  $('preview').hidden = view !== 'preview' || overlay === 'pickmap' || overlay === 'stops' || overlay === 'camview' || overlay === 'photoview' || overlay === 'ride';
   $('map-pick').hidden = overlay !== 'pickmap';
   $('area-pick').hidden = overlay !== 'area-pick';
   $('steps').hidden = overlay !== 'steps';
@@ -1556,6 +1560,7 @@ function render() {
   $('camview').hidden = overlay !== 'camview';
   $('photoview').hidden = overlay !== 'photoview';
   $('pointback').hidden = overlay !== 'pointback';
+  $('ride').hidden = overlay !== 'ride';
   $('mall').hidden = overlay !== 'mall';
   $('hudmode').hidden = overlay !== 'hudmode';
   $('nav').hidden = view !== 'nav';
@@ -1610,6 +1615,7 @@ addEventListener('popstate', (e) => {
   if (was === 'area-pick') { clearInterval(S.areaTimer); S.areaTimer = null; }
   if (was === 'photoview' && S.overlay !== 'photoview') S.photoView = null;
   if (was === 'pointback' && S.overlay !== 'pointback') closePointBack();
+  if (was === 'ride' && S.overlay !== 'ride') endRide();
   if (was === 'sos') S.sosCtrl?.abort();
   if (was === 'explore' && S.overlay !== 'explore') closeExplore();
   if (was === 'placecard' && S.overlay !== 'placecard' && S.view === 'idle') mapView?.setDestination(null);
@@ -1644,6 +1650,7 @@ function bottomElement() {
   if (IDLE_SHEETS.has(S.overlay)) return $(S.overlay);
   if (S.overlay === 'steps') return $('steps');
   if (S.overlay === 'weather') return $('weather');
+  if (S.overlay === 'ride') return $('ride');
   if (S.overlay === 'pickmap' || S.overlay === 'hudmode' || S.overlay === 'area-pick' || S.overlay === 'photoview' || S.overlay === 'pointback') return null;
   if (S.view === 'preview') return $('preview');
   if (S.view === 'nav') return $('nav-bar');
@@ -1721,6 +1728,7 @@ function receiveFix(fix) {
   if (S.view === 'idle' && !hiking()) { refreshSavedEtas(); renderCarPill(); }
   if (hiking() && !S.sim) noteHike(fix);
   if (S.overlay === 'pointback') renderPointBack();
+  if (S.overlay === 'ride') renderRide();
   flushFixWaiters(fix);
 }
 
@@ -2597,6 +2605,65 @@ async function loadRoutes() {
   }
 }
 
+/* ---------- On the bus or the train: when to get off ---------- */
+
+// The trip chosen, followed: by the GPS where there is one, by the timetable
+// in the tunnels where there isn't. A buzz and a word when your stop is next.
+function startRide() {
+  const trip = S.journey?.trips[S.journey.pick];
+  if (!trip) return;
+  voice.unlockVoice();
+  S.ride = { trip, done: new Set(), said: new Set(), timer: null };
+  gps.start();
+  S.wantCenter = true;
+  openOverlay('ride');
+  acquireWake();
+  S.ride.timer = setInterval(renderRide, 5000);
+  renderRide();
+}
+
+function endRide() {
+  if (!S.ride) return;
+  clearInterval(S.ride.timer);
+  S.ride = null;
+  if (S.view !== 'nav') releaseWake();
+}
+
+function renderRide() {
+  const r = S.ride;
+  if (!r || S.overlay !== 'ride') return;
+  const now = Date.now();
+  const st = rideState(r.trip, now, S.fix, r.done);
+  const clock = (ms) => fmtClock(new Date(ms), getLang());
+  const box = $('ride');
+  box.classList.toggle('is-now', st.phase === 'getoff');
+  const chip = $('ride-chip');
+  chip.replaceChildren(...(st.leg ? [rideChip(st.leg)] : []));
+  if (st.phase === 'done') {
+    $('ride-title').textContent = t('rideDone', { dest: routeEnd()?.name || '' });
+    $('ride-detail').textContent = '';
+    return;
+  }
+  const leg = st.leg;
+  const stop = leg.to.name || '';
+  if (st.phase === 'waiting') {
+    $('ride-title').textContent = t('rideWait', { name: leg.name || t(`journeyKind_${leg.kind}`), stop: leg.from.name || '' });
+    $('ride-detail').textContent = t('rideWaitDetail', { clock: clock(leg.start), toward: leg.toward || stop });
+  } else if (st.phase === 'riding') {
+    $('ride-title').textContent = t('rideOn', { stop });
+    $('ride-detail').textContent = st.stopsLeft > 1 ? t('rideOnDetail', { n: st.stopsLeft, clock: clock(leg.end) }) : t('rideOnDetailOne', { clock: clock(leg.end) });
+  } else {
+    $('ride-title').textContent = t('rideGetOff', { stop });
+    $('ride-detail').textContent = st.next ? t('rideThen', { name: st.next.name || t(`journeyKind_${st.next.kind}`) }) : clock(leg.end);
+    // Once for each ride: a buzz, and a word.
+    if (!r.said.has(st.index)) {
+      r.said.add(st.index);
+      try { navigator.vibrate?.([400, 150, 400, 150, 700]); } catch { /* no buzz */ }
+      speakText(t('rideSay', { stop }));
+    }
+  }
+}
+
 /* ---------- By bus, train and on foot ---------- */
 
 // When to go: now, leaving at a time, or arriving by one.
@@ -2896,6 +2963,8 @@ function renderJourney() {
     const changes = trip.transfers ? t('journeyChanges', { n: trip.transfers }) : t('journeyChangesNone');
     $('journey-head').textContent = `${journeyClock(trip.start)} – ${journeyClock(trip.end)} · ${fmtDuration(trip.seconds, getLang())} · ${changes}`;
     $('journey-steps').replaceChildren(...journeySteps(trip));
+    $('journey-ride').hidden = !trip.legs.some((l) => l.kind !== 'walk');
+    $('journey-ride-note').hidden = $('journey-ride').hidden;
   }
 }
 
@@ -7307,7 +7376,7 @@ function onEndTap() {
 /* ---------- Keeping the screen on ---------- */
 
 async function acquireWake() {
-  if (S.view !== 'nav') return;
+  if (S.view !== 'nav' && S.overlay !== 'ride') return;
   const awake = nativePlugin('KeepAwake');
   if (awake) {
     S.wake = { release: () => Promise.resolve(awake.allowSleep()).catch(() => {}) };
@@ -7802,6 +7871,8 @@ function wire() {
   $('hw-back').addEventListener('click', () => history.back());
   $('hw-notify').addEventListener('click', notifyHikeWatch);
   $('hw-go').addEventListener('click', goToHiker);
+  $('journey-ride').addEventListener('click', startRide);
+  $('ride-end').addEventListener('click', () => history.back());
   $('pointback-track').addEventListener('click', () => { if (S.point) { S.point.mode = 'track'; renderPointBack(); } });
   $('pointback-straight').addEventListener('click', () => { if (S.point) { S.point.mode = 'straight'; renderPointBack(); } });
   $('hike-stop').addEventListener('click', toggleHiking);

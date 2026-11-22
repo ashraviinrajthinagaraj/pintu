@@ -253,6 +253,14 @@ the last walk to the door. **Lebih awal** and **Lebih lewat** add earlier and la
 and the time can be **Bertolak pada** (leaving at) or **Tiba sebelum** (arriving by) a time
 and day instead of now. Stops added for driving aren't part of these trips, which says so.
 
+**Ingatkan saya bila hendak turun** (remind me when to get off) under the steps keeps the
+screen on through the ride. It says which bus or train to catch and when, then, once on,
+where to get off and how many stops are left. When yours is the next stop, the card turns
+yellow, the phone buzzes and says "Bersedia untuk turun" with the stop's name, once. It
+goes by the GPS where there is one, and by the timetable where there isn't: down in the
+MRT's tunnels the train's times (live, where the operator shares them) say when it has
+left the stop before yours. With a change on the way, it then says what to catch next.
+
 The trips come from [Transitous](https://transitous.org), run by volunteers on the MOTIS
 journey planner with the operators' own timetables: in Malaysia Rapid KL's LRT, MRT,
 monorail, BRT and buses, the MRT feeders, KTM's Komuter, ETS and intercity trains, BAS.MY
