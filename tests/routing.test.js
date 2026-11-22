@@ -188,6 +188,14 @@ test('hiking: onto trails, hills welcome, heights every 30 m, and timed by the s
   assert.equal(hike.heights.length, 12);
   assert.equal(hike.hiking, true);
   assert.ok(hike.time > flat.time, `${hike.time} s up a steep hill, against ${flat.time} s on the flat`);
+  // On foot otherwise: a wheelchair's route, and lit streets after dark; not both with hiking.
+  await fetchRoutes({ from, to, mode: 'walk', wheelchair: true, lit: true }, { fetchImpl, providers });
+  assert.deepEqual(bodies[2].costing_options, { pedestrian: { type: 'wheelchair', use_lit: 1 } });
+  const [lit] = await fetchRoutes({ from, to, mode: 'walk', lit: true }, { fetchImpl, providers });
+  assert.deepEqual(bodies[3].costing_options, { pedestrian: { use_lit: 1 } });
+  assert.equal(lit.lit, true);
+  assert.equal(lit.wheelchair, false);
+  bodies.splice(2, 2);
   // Only on foot: a car with the setting on isn't sent up a trail.
   await fetchRoutes({ from, to, mode: 'car', hiking: true }, { fetchImpl, providers });
   assert.equal(bodies[2].costing_options, undefined);

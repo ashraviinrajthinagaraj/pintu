@@ -20,6 +20,8 @@ test('only a sensible question is passed on, with walking paths and a fair walk 
   assert.equal(u.searchParams.get('maxPreTransitTime'), '1200');
   assert.equal(u.searchParams.get('maxPostTransitTime'), '1200');
   assert.equal(u.searchParams.has('time'), false, 'now, unless a time is given');
+  assert.equal(u.searchParams.has('pedestrianProfile'), false);
+  assert.equal(planUrl(q({ from: '3.1,101.6', to: '3.2,101.7', wheel: '1' })).searchParams.get('pedestrianProfile'), 'WHEELCHAIR', 'in a wheelchair');
   assert.equal(u.searchParams.has('arriveBy'), false);
 
   const later = planUrl(q({ from: '3.1,101.6', to: '1.28,103.86', time: new Date(Date.now() + 3600000).toISOString(), arriveBy: '1', cursor: 'LATER|1795136520', lang: 'xx' }));

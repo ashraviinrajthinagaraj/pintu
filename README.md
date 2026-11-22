@@ -415,6 +415,20 @@ the mode buttons in the plan give way to a line saying routes follow trails. Tra
 good as OpenStreetMap's mapping of them, so take a proper map, water and someone who knows the way
 on anything serious.
 
+## Walking, at night and in a wheelchair
+
+Settings → Berjalan kaki has two switches for walking routes (not hikes):
+
+- **Keep to lit streets at night** (on by default): from sunset to sunrise where you start, worked
+  out on the phone, the routing server is asked to prefer streets with lighting (`use_lit`), even
+  if it's a little further. The plan says so. It's only as good as the map's knowledge of which
+  streets are lit.
+- **I use a wheelchair**: walks avoid steps and go at a wheelchair's pace (the routing server's
+  wheelchair walking, `type: wheelchair`), and trips by bus and train ask Transitous for
+  step-free walking and only stops and trips known to take a wheelchair
+  (`pedestrianProfile=WHEELCHAIR`). The plan says so, and that kerbs and ramps may not be on the
+  map.
+
 ## By bicycle
 
 **Basikal** sits between Motor and Jalan; the five ways of travelling are now pictures with

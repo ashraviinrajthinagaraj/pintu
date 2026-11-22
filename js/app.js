@@ -66,7 +66,7 @@ import { LABEL_BOX, clearOf, clearOfBoxes, labelSize, labelSpots, trafficBar, tr
 import { loadStates, shapesOf, stretchIn } from './states.js';
 import { arrowFor, turnArrow } from './turn-arrow.js';
 import { fuelFactor, thriftiest } from './eco.js';
-import { HikeLog, climbLeft, darkness, downSeconds, heightAt, profileOf, profileShape, profileStats, sunTimes } from './hike.js';
+import { HikeLog, climbLeft, darkness, downSeconds, heightAt, isDark, profileOf, profileShape, profileStats, sunTimes } from './hike.js';
 import { fetchStorm, stormAdvice } from './storm.js';
 import { HikeShare, backByFrom, followHike, suggestBackBy, watchHike } from './hikeshare.js';
 import { Ground } from './terrain.js';
@@ -134,7 +134,7 @@ const S = {
   routeError: null,
   mode: load('mode', 'car'),
   avoidTolls: load('avoidTolls', false),
-  settings: { lang: 'ms', theme: 'auto', muted: false, view3d: true, solat: true, simSpeed: 4, voiceLevel: 'full', voiceCharacter: 'standard', speedLimit: true, weather: true, hudMirror: true, hudInk: 'white', speedCameras: true, camerasMap: true, satellite: false, transit: false, hiking: false, backSeat: true, photos: true, roadWarnings: true, sayLights: false, traffic: true, trafficMap: true, offlineMap: true, keepDrive: true, keepTrips: true, saver: 'auto', name: '', commute: { ...COMMUTE_DEFAULTS }, ...load('settings', {}) },
+  settings: { lang: 'ms', theme: 'auto', muted: false, view3d: true, solat: true, simSpeed: 4, voiceLevel: 'full', voiceCharacter: 'standard', speedLimit: true, weather: true, hudMirror: true, hudInk: 'white', speedCameras: true, camerasMap: true, satellite: false, transit: false, hiking: false, backSeat: true, photos: true, litAtNight: true, wheelchair: false, roadWarnings: true, sayLights: false, traffic: true, trafficMap: true, offlineMap: true, keepDrive: true, keepTrips: true, saver: 'auto', name: '', commute: { ...COMMUTE_DEFAULTS }, ...load('settings', {}) },
   vehicles: load('vehicles', {}),
   looks: { ...DEFAULT_LOOKS, ...load('looks', {}) },
   scene: null,
@@ -482,6 +482,13 @@ function applyStaticText() {
   $('backseat-text').textContent = t('backSeatText');
   $('backseat-on-label').textContent = t('backSeatOn');
   $('set-photos-title').textContent = t('setPhotos');
+  $('set-walking-title').textContent = t('setWalking');
+  $('lit-text').textContent = t('litText');
+  $('lit-on-label').textContent = t('litOn');
+  $('wheelchair-text').textContent = t('wheelchairText');
+  $('wheelchair-on-label').textContent = t('wheelchairOn');
+  $('plan-lit-icon').innerHTML = UI.lamp;
+  $('plan-wheel-icon').innerHTML = UI.wheelchair;
   $('photos-text').textContent = t('photosText');
   $('photos-on-label').textContent = t('photosOn');
   label($('photoview-back'), t('back'), UI.close);
@@ -718,6 +725,8 @@ function renderSegments() {
   $('weather-on').checked = S.settings.weather;
   $('backseat-on').checked = S.settings.backSeat;
   $('photos-on').checked = S.settings.photos;
+  $('lit-on').checked = S.settings.litAtNight !== false;
+  $('wheelchair-on').checked = !!S.settings.wheelchair;
   for (const l of LANGS) set(`lang-${l}`, S.settings.lang === l);
   $('lang-note').textContent = t('langNote');
   $('lang-note').hidden = !t('langNote');
@@ -2556,7 +2565,7 @@ async function loadRoutes() {
   try {
     const fixed = fixedRouteFor(from);
     const routes = fixed ? [fixed] : await fetchRoutes({
-      from, to: routeEnd(), stops: S.stops, mode: S.mode, avoidTolls: S.avoidTolls, alternates: 2, signal: ctrl.signal, hiking: hiking(),
+      from, to: routeEnd(), stops: S.stops, mode: S.mode, avoidTolls: S.avoidTolls, alternates: 2, signal: ctrl.signal, hiking: hiking(), ...walkOptions(from),
     });
     if (ctrl.signal.aborted) return;
     S.routes = routes;
@@ -2622,7 +2631,7 @@ async function loadJourneys(from, ctrl, { cursor = null, dir = null } = {}) {
   try {
     const json = await planTrips({
       server: CONFIG.server, from, to, when: when.kind === 'now' ? null : when.at, arriveBy: when.kind === 'arrive',
-      cursor, lang: getLang(), version: CONFIG.version, signal: ctrl.signal,
+      cursor, lang: getLang(), version: CONFIG.version, signal: ctrl.signal, wheelchair: !!S.settings.wheelchair,
     });
     if (ctrl.signal.aborted) return;
     const got = prepareTrips(json, journeyEnds());
@@ -3268,6 +3277,7 @@ function renderPlan() {
   renderPlanTng(route);
   renderPlanOtherWay(route);
   renderPlanClimb(route);
+  renderPlanWalk(route);
   renderPlanProfile(route);
   renderPlanDark(route);
   renderPlanStorm(route);
@@ -4078,6 +4088,30 @@ function renderPlanClimb(route) {
   // Over 30 m a kilometre, on average, is a hard ride.
   const steep = climb.up / Math.max(route.distanceKm, 0.5) >= 30;
   $('plan-climb-detail').textContent = t(steep ? 'climbSteep' : 'climbEasy');
+}
+
+/* ---------- Walking: lit streets at night, and in a wheelchair ---------- */
+
+// On foot (not hiking): no steps for a wheelchair, and lit streets after dark.
+function walkOptions(from) {
+  if (S.mode !== 'walk' || hiking()) return {};
+  return {
+    wheelchair: !!S.settings.wheelchair,
+    lit: S.settings.litAtNight !== false && !!from && isDark(Date.now(), from.lat, from.lng),
+  };
+}
+
+function renderPlanWalk(route) {
+  $('plan-lit').hidden = !route?.lit;
+  if (route?.lit) {
+    $('plan-lit-title').textContent = t('planLit');
+    $('plan-lit-detail').textContent = t('planLitDetail');
+  }
+  $('plan-wheel').hidden = !route?.wheelchair;
+  if (route?.wheelchair) {
+    $('plan-wheel-title').textContent = t('planWheel');
+    $('plan-wheel-detail').textContent = t('planWheelDetail');
+  }
 }
 
 /* ---------- The best time to leave ---------- */
@@ -5666,7 +5700,7 @@ async function considerFaster() {
   try {
     const fix = S.fix;
     const [route] = await fetchRoutes({
-      from: fix, to: routeEnd(), through, mode: S.mode, avoidTolls: S.avoidTolls, hiking: hiking(),
+      from: fix, to: routeEnd(), through, mode: S.mode, avoidTolls: S.avoidTolls, hiking: hiking(), ...walkOptions(fix),
       heading: (fix.speed ?? 0) > 3 ? fix.heading : null,
     });
     if (S.view !== 'nav' || S.traffic !== traffic) return;
@@ -6282,6 +6316,7 @@ async function reroute(fix, { added = false } = {}) {
       stops: S.stops,
       mode: S.mode,
       hiking: hiking(),
+      ...walkOptions(fix),
       avoidTolls: S.avoidTolls,
       heading: moving ? fix.heading : null,
     });
@@ -7575,6 +7610,8 @@ function wire() {
   $('voice-turns').addEventListener('click', () => setVoiceLevel('turns'));
   $('limit-on').addEventListener('change', (e) => setSetting('speedLimit', e.target.checked));
   $('backseat-on').addEventListener('change', (e) => setSetting('backSeat', e.target.checked));
+  $('lit-on').addEventListener('change', (e) => setSetting('litAtNight', e.target.checked));
+  $('wheelchair-on').addEventListener('change', (e) => setSetting('wheelchair', e.target.checked));
   $('photos-on').addEventListener('change', (e) => {
     setSetting('photos', e.target.checked);
     renderPlacePhotos();

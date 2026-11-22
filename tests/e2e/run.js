@@ -5071,6 +5071,50 @@ await check('public transport: nothing found, and a server too busy, each said p
   await ctx.close();
 });
 
+await check('walking: no steps in a wheelchair, by foot and by bus; lit streets after dark, each said in the plan', async () => {
+  const asked = [];
+  const answer = trimPlan(transitPlan([klTrip(new Date(Date.now() + 300000).toISOString())]));
+  const { ctx, page, log } = await newApp(browser, {
+    scale: 2, storage: { 'pintu.safetySeen': 'true', 'pintu.settings': { wheelchair: true } },
+    appServer: (url) => { if (url.pathname === '/transit') { asked.push(url); return answer; } return null; },
+  });
+  await page.clock.setFixedTime(new Date('2026-11-22T12:00:00+08:00'));
+  await toPreview(page);
+  assert.equal(log.fossgis.at(-1).costing, 'auto', 'a car has no use for it');
+  assert.equal(log.fossgis.at(-1).costing_options, undefined);
+  await page.click('#mode-walk');
+  await page.waitForFunction(() => document.querySelector('.route-opt'));
+  await page.waitForSelector('#plan-wheel:not([hidden])');
+  assert.deepEqual(log.fossgis.at(-1).costing_options, { pedestrian: { type: 'wheelchair' } }, 'midday: no need for lights');
+  assert.equal(await text(page, '#plan-wheel-title'), 'Laluan untuk kerusi roda');
+  assert.equal(await vis(page, '#plan-lit'), false);
+  // By bus and train: stops and trips that take a wheelchair.
+  await page.click('#mode-transit');
+  await page.waitForSelector('.journey-opt');
+  assert.equal(asked.at(-1).searchParams.get('wheel'), '1');
+  // After dark, on foot again: lit streets too.
+  await page.clock.setFixedTime(new Date('2026-11-22T21:00:00+08:00'));
+  await page.click('#mode-walk');
+  await page.waitForSelector('#plan-lit:not([hidden])');
+  assert.deepEqual(log.fossgis.at(-1).costing_options, { pedestrian: { type: 'wheelchair', use_lit: 1 } });
+  assert.equal(await text(page, '#plan-lit-title'), 'Sudah gelap: ikut jalan berlampu');
+  await page.screenshot({ path: `${shots}/98-walk-night.png` });
+  // Settings: both can be turned off.
+  await page.click('#preview-back');
+  await page.click('#btn-settings');
+  await page.locator('#lit-on').scrollIntoViewIfNeeded();
+  assert.equal(await text(page, '#set-walking-title'), 'Berjalan kaki');
+  assert.equal(await page.isChecked('#lit-on'), true);
+  assert.equal(await page.isChecked('#wheelchair-on'), true);
+  await page.click('#lit-on + .switch-track');
+  await page.click('#wheelchair-on + .switch-track');
+  const kept = await page.evaluate(() => JSON.parse(localStorage.getItem('pintu.settings')));
+  assert.equal(kept.litAtNight, false);
+  assert.equal(kept.wheelchair, false);
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
 /* ---------- Buses and trains ---------- */
 
 await check('buses and trains: the lines in their colours, live buses where the map is, and a tapped one says its route', async () => {

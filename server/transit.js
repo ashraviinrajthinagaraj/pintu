@@ -46,6 +46,8 @@ export function planUrl(params) {
   }
   const lang = params.get('lang');
   if (LANGS.includes(lang)) u.searchParams.set('language', lang);
+  // In a wheelchair: step-free walking, and only stops and trips known to take one.
+  if (params.get('wheel') === '1') u.searchParams.set('pedestrianProfile', 'WHEELCHAIR');
   // Walking paths between stops, and up to 20 minutes' walk at either end.
   u.searchParams.set('detailedTransfers', 'true');
   u.searchParams.set('maxPreTransitTime', '1200');

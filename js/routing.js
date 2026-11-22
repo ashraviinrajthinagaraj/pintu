@@ -24,7 +24,7 @@ export const takeRouteId = () => nextRouteId++;
 
 const COSTING = { car: 'auto', motorcycle: 'motorcycle', bicycle: 'bicycle', walk: 'pedestrian' };
 
-function buildBody({ from, to, stops = [], through = [], mode, avoidTolls, heading, alternates, id, hiking = false }) {
+function buildBody({ from, to, stops = [], through = [], mode, avoidTolls, heading, alternates, id, hiking = false, wheelchair = false, lit = false }) {
   const start = { lat: from.lat, lon: from.lng, type: 'break' };
   if (heading != null) { start.heading = Math.round(heading); start.heading_tolerance = 45; }
   // Points to pass on the way without stopping, facing the way the road goes,
@@ -52,6 +52,9 @@ function buildBody({ from, to, stops = [], through = [], mode, avoidTolls, headi
   if (mode === 'walk' && hiking) {
     body.costing_options = { pedestrian: { max_hiking_difficulty: 4, use_hills: 1 } };
     body.elevation_interval = 30;
+  } else if (mode === 'walk' && (wheelchair || lit)) {
+    // In a wheelchair: no steps, and a wheelchair's pace. After dark: lit streets where there are some.
+    body.costing_options = { pedestrian: { ...(wheelchair ? { type: 'wheelchair' } : {}), ...(lit ? { use_lit: 1 } : {}) } };
   }
   // Valhalla can't offer alternatives once a route has stops.
   if (alternates && !stops.length && !through.length) body.alternates = alternates;
@@ -119,6 +122,7 @@ export async function fetchRoutes(opts, { fetchImpl = (...a) => fetch(...a), pro
       if (!routes.length) { lastError = new RouteError('no_route'); continue; }
       for (const r of routes) r.provider = provider.name;
       if (opts.mode === 'walk' && opts.hiking) routes.forEach(retimeForHiking);
+      else if (opts.mode === 'walk') for (const r of routes) { r.lit = !!opts.lit; r.wheelchair = !!opts.wheelchair; }
       return routes;
     }
     // Not set up for this site. Don't ask again until the app next opens.

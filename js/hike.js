@@ -129,6 +129,12 @@ export function sunTimes(at, lat, lng) {
   return { rise: toMs(transit - w / 360), set: toMs(transit + w / 360), noon: toMs(transit) };
 }
 
+// Whether it's dark at a place now: before sunrise or after sunset.
+export function isDark(now, lat, lng) {
+  const sun = sunTimes(now, lat, lng);
+  return !!sun && (now < sun.rise || now > sun.set);
+}
+
 // Whether a hike starting now ends in the dark: 'dark' (it already is),
 // 'after' (you'd get there after sunset), 'close' (within half an hour of it),
 // or null.

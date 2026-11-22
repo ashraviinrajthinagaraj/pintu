@@ -147,7 +147,7 @@ export class JourneyError extends Error {
 }
 
 // Asks the server for trips from `from` to `to` (each { lat, lng }).
-export async function planTrips({ server, from, to, when = null, arriveBy = false, cursor = null, lang = 'ms', version = '', fetchImpl = (...a) => fetch(...a), signal } = {}) {
+export async function planTrips({ server, from, to, when = null, arriveBy = false, cursor = null, lang = 'ms', version = '', wheelchair = false, fetchImpl = (...a) => fetch(...a), signal } = {}) {
   if (!server) throw new JourneyError('unavailable');
   const u = new URL(`${server}/transit`);
   u.searchParams.set('from', `${from.lat.toFixed(6)},${from.lng.toFixed(6)}`);
@@ -155,6 +155,7 @@ export async function planTrips({ server, from, to, when = null, arriveBy = fals
   if (when) u.searchParams.set('time', new Date(when).toISOString());
   if (when && arriveBy) u.searchParams.set('arriveBy', '1');
   if (cursor) u.searchParams.set('cursor', cursor);
+  if (wheelchair) u.searchParams.set('wheel', '1');
   u.searchParams.set('lang', lang);
   if (version) u.searchParams.set('v', version);
   let res;
