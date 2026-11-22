@@ -1,0 +1,61 @@
+# Builds UnknownAuto (https://github.com/GitMag/UnknownAuto, MIT licence, © 2026 GitMag)
+# from its own code, at the version that was read through before use, and puts it on the
+# "unknownauto" release at
+# https://github.com/ashraviinrajthinagaraj/pintu/releases/download/unknownauto/unknownauto.apk
+#
+# Android Auto only runs a navigation app that Android records as installed from the
+# Play Store. UnknownAuto installs Pintu's own APK with that record, through Shizuku, so
+# Pintu can show on the car's screen. Built here so it isn't anyone else's download.
+# Run by hand, from the Actions tab.
+name: UnknownAuto
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+env:
+  # The version read: change only after reading what changed.
+  UNKNOWNAUTO_COMMIT: 537fe4cc1c5b9309d20916f2a77b55385edd3f8c
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Its code, at the version read
+        run: |
+          git clone https://github.com/GitMag/UnknownAuto.git ua
+          cd ua
+          git checkout --detach "$UNKNOWNAUTO_COMMIT"
+          test "$(git rev-parse HEAD)" = "$UNKNOWNAUTO_COMMIT"
+          git log -1 --format='%H %ad %s'
+
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: 21
+
+      - name: Build
+        working-directory: ua
+        run: |
+          # Its build wants these from the Android SDK the runner has.
+          if [ ! -d "$ANDROID_HOME/build-tools/35.0.0" ] || [ ! -d "$ANDROID_HOME/platforms/android-35" ]; then
+            yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "build-tools;35.0.0" "platforms;android-35" > /dev/null
+          fi
+          sh build.sh
+          "$ANDROID_HOME/build-tools/35.0.0/aapt2" dump permissions unknownauto.apk
+          sha256sum unknownauto.apk
+
+      - name: Publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          NOTES="UnknownAuto 1.6 by GitMag (https://github.com/GitMag/UnknownAuto, MIT licence), built from its code at $UNKNOWNAUTO_COMMIT. It installs Pintu's own pintu.apk so Android Auto accepts it. Uninstall it once Pintu is installed."
+          if ! gh release view unknownauto >/dev/null 2>&1; then
+            gh release create unknownauto --title "UnknownAuto, built for Pintu" --notes "$NOTES" --latest=false
+          fi
+          gh release upload unknownauto ua/unknownauto.apk ua/LICENSE --clobber
+          gh release edit unknownauto --notes "$NOTES"
+          echo "::notice title=Built::https://github.com/${{ github.repository }}/releases/download/unknownauto/unknownauto.apk"
