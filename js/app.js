@@ -69,6 +69,7 @@ import { fuelFactor, thriftiest } from './eco.js';
 import { HikeLog, climbLeft, darkness, heightAt, profileOf, profileShape, profileStats } from './hike.js';
 import { Ground } from './terrain.js';
 import { Compass, easeAngle, pointOf, pointing, turnTo } from './compass.js';
+import { boxAround, cleanTrails, packRoute, unpackRoute } from './trails.js';
 import { barHeights, departures, leaveTimes, MIN_TRIP_S, quickest } from './leave-times.js';
 import { cleanAreas, estimate as areaEstimate, removeArea, saveArea } from './areas.js';
 import { fetchPhotos, photoKey, photoPage } from './photos.js';
@@ -547,6 +548,8 @@ function applyStaticText() {
   $('hike-banner-icon').innerHTML = UI.mountain;
   $('hike-banner-text').textContent = t('hikeBanner');
   $('plan-dark-icon').innerHTML = UI.moon;
+  $('plan-offline-icon').innerHTML = UI.download;
+  $('trails-title').textContent = t('trailsTitle');
   $('set-theme-title').textContent = t('setTheme');
   $('theme-auto').textContent = t('themeAuto');
   $('theme-day').textContent = t('themeDay');
@@ -914,6 +917,96 @@ function renderHiking() {
   $('hike-dist').textContent = fmtDistance(log.dist);
   $('hike-time').textContent = log.start ? fmtDuration(log.seconds(), getLang()) : '–';
   $('hike-back').disabled = !log.start;
+}
+
+/* ---------- Hikes kept for no signal ---------- */
+
+// A hike planned where there's signal, kept with the map, the shape of the
+// hills and the route itself, so it opens and guides on the trail with none.
+const savedTrails = () => cleanTrails(load('trails', []));
+
+function renderPlanOffline(route) {
+  const row = $('plan-offline');
+  const shown = hiking() && !!route && !!mapView?.tileUrl();
+  row.hidden = !shown;
+  if (!shown) return;
+  const trail = route.trailId ? savedTrails().find((tr) => tr.id === route.trailId) : null;
+  const job = trail && S.areaJob?.id === trail.areaId ? S.areaJob : null;
+  row.disabled = !!trail;
+  row.classList.toggle('is-done', !!trail && !job);
+  if (job) {
+    $('plan-offline-title').textContent = t('hikeSaving');
+    $('plan-offline-detail').textContent = t('areaProgress', { pct: job.total ? Math.floor((job.done / job.total) * 100) : 0 });
+  } else if (trail) {
+    const area = savedAreas().find((a) => a.id === trail.areaId);
+    $('plan-offline-title').textContent = t('hikeSavedTitle');
+    $('plan-offline-detail').textContent = area?.partial ? t('areaPartialShort', { mb: mb(area.bytes) }) : t('hikeSavedDetail');
+  } else {
+    $('plan-offline-title').textContent = t('hikeSave');
+    $('plan-offline-detail').textContent = t('hikeSaveDetail', { mb: mb(areaEstimate(boxAround(route.coords), { terrain: true }).bytes) });
+  }
+}
+
+async function downloadHike(route) {
+  if (!route || route.trailId || S.areaJob || !S.dest) return;
+  const box = boxAround(route.coords);
+  if (areaEstimate(box).tooBig) { toast(t('areaTooBig')); return; }
+  const stamp = Date.now();
+  const [lng, lat] = route.coords[0];
+  const trail = {
+    id: `t${stamp}`,
+    at: stamp,
+    to: { name: S.dest.name, lat: S.dest.lat, lng: S.dest.lng },
+    from: { name: S.start?.name || t('hikeTrailhead'), lat, lng },
+    route: packRoute(route),
+    areaId: `a${stamp}`,
+    source: 'saved',
+  };
+  save('trails', cleanTrails([trail, ...savedTrails()]));
+  save('areas', [...savedAreas(), { id: trail.areaId, name: S.dest.name, box, tiles: 0, bytes: 0, at: stamp, terrain: true, trailId: trail.id }]);
+  route.trailId = trail.id;
+  // Under way before the row is drawn again, so it says so.
+  const job = downloadArea(trail.areaId);
+  renderPlanOffline(route);
+  await job;
+  if (S.view === 'preview') renderPlanOffline(S.routes[S.selected]);
+}
+
+function trailButton(trail) {
+  const route = trail.route;
+  const km = (route.distanceKm || 0) * 1000;
+  const parts = [fmtDistance(km)];
+  if (route.climb?.up >= 20) parts.push(t('trailUp', { up: metres(route.climb.up) }));
+  parts.push(t('trailSavedOn', { date: new Intl.DateTimeFormat(localeOf(getLang()), { day: 'numeric', month: 'short' }).format(new Date(trail.at)) }));
+  return placeButton({ name: trail.to.name, detail: parts.join(' · ') }, () => openTrail(trail));
+}
+
+// A kept trail opens as it was planned, with no routing server needed: from
+// where you are if that's the trailhead, or from the trailhead itself.
+function openTrail(trail) {
+  const route = unpackRoute(trail.route);
+  if (!route) return;
+  route.trailId = trail.id;
+  gps.start();
+  voice.unlockVoice();
+  S.stops = [];
+  const near = S.fix && haversine([S.fix.lng, S.fix.lat], route.coords[0]) <= 300;
+  S.start = near ? null : { ...trail.from };
+  S.fixedRoute = route;
+  pushHistory('preview');
+  openPreview({ name: trail.to.name, detail: '', lat: trail.to.lat, lng: trail.to.lng, country: '' });
+}
+
+// The kept route, if it still fits: the same ends, on foot, with no stops added.
+function fixedRouteFor(from) {
+  const r = S.fixedRoute;
+  if (!r) return null;
+  const to = routeEnd();
+  const fits = S.mode === 'walk' && !S.stops.length && !S.parkAt
+    && haversine([from.lng, from.lat], r.coords[0]) <= 300
+    && haversine([to.lng, to.lat], r.coords.at(-1)) <= 100;
+  if (!fits) S.fixedRoute = null;
+  return fits ? r : null;
 }
 
 /* ---------- Pointing the way back ---------- */
@@ -1628,6 +1721,9 @@ function renderSearch(results) {
   const recents = load('recents', []);
   $('recents-wrap').hidden = !empty || !recents.length;
   $('recents').replaceChildren(...recents.map((p) => placeButton(p, pick)));
+  const trails = empty && hiking() && pick === chooseFromSearch ? savedTrails() : [];
+  $('trails-wrap').hidden = !trails.length;
+  $('trails-list').replaceChildren(...trails.map(trailButton));
   const choosingSpot = S.searchFor === 'start' || savingPlace();
   $('search-tip').hidden = !empty || choosingSpot;
   // Just back from looking on Google Maps: the link is likely on the clipboard.
@@ -1880,7 +1976,8 @@ function renderActions() {
   // Going there first needs to know where you are.
   $('try-sim').hidden = !ready || (away && !S.fix);
   $('route-note').textContent = t(away ? 'startElsewhere' : 'routeNote');
-  $('route-note').hidden = !ready;
+  // Traffic is nothing to someone on foot.
+  $('route-note').hidden = !ready || (!away && onFoot());
 }
 
 function swapEnds() {
@@ -1971,9 +2068,11 @@ async function downloadArea(id) {
   try {
     const got = await saveArea(area.box, template, {
       signal: ctrl.signal,
+      terrain: !!area.terrain,
       onProgress: ({ done, total }) => {
         S.areaJob = { ...S.areaJob, done, total };
         if (S.overlay === 'settings') renderAreas();
+        if (S.view === 'preview') renderPlanOffline(S.routes[S.selected]);
       },
     });
     const partial = got.stopped || got.failed > 0;
@@ -1995,6 +2094,8 @@ async function forgetArea(id) {
   if (S.areaJob?.id === id) S.areaJob.ctrl.abort();
   const rest = all.filter((a) => a.id !== id);
   save('areas', rest);
+  // A saved hike's route goes with its map.
+  if (area.trailId) save('trails', savedTrails().filter((tr) => tr.id !== area.trailId));
   renderAreas();
   try { await removeArea(area, rest); } catch { /* the store tidies itself in time */ }
   toast(t('areaRemoved', { name: area.name }));
@@ -2186,7 +2287,8 @@ async function loadRoutes() {
     return;
   }
   try {
-    const routes = await fetchRoutes({
+    const fixed = fixedRouteFor(from);
+    const routes = fixed ? [fixed] : await fetchRoutes({
       from, to: routeEnd(), stops: S.stops, mode: S.mode, avoidTolls: S.avoidTolls, alternates: 2, signal: ctrl.signal, hiking: hiking(),
     });
     if (ctrl.signal.aborted) return;
@@ -2901,6 +3003,7 @@ function renderPlan() {
   renderPlanClimb(route);
   renderPlanProfile(route);
   renderPlanDark(route);
+  renderPlanOffline(route);
   renderPlanArrive(route);
   renderPlanBest(route);
   renderPlanConvoy();
@@ -3986,6 +4089,7 @@ function goTo(place, { remember = true } = {}) {
   if (remember) addRecent(place);
   S.stops = [];
   S.start = null;
+  S.fixedRoute = null;
   pushHistory('preview');
   openPreview(place);
 }
@@ -7365,6 +7469,7 @@ function wire() {
   $('car-point').addEventListener('click', () => openPointBack('car'));
   $('pointback-close').addEventListener('click', () => history.back());
   $('pointback-route').addEventListener('click', pointBackRoute);
+  $('plan-offline').addEventListener('click', () => downloadHike(S.routes[S.selected]));
   $('pointback-track').addEventListener('click', () => { if (S.point) { S.point.mode = 'track'; renderPointBack(); } });
   $('pointback-straight').addEventListener('click', () => { if (S.point) { S.point.mode = 'straight'; renderPointBack(); } });
   $('hike-stop').addEventListener('click', toggleHiking);

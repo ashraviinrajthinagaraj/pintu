@@ -374,6 +374,13 @@ hiking, and it stays that way, through reloads, until you end it.
   already, with the times (worked out on the phone for that place and day).
 - **On the way**, the height and how much climbing is left sit at the bottom left, and the climb is
   drawn above the trip line with where you are on it.
+- **Save for no signal**, in the plan, keeps a hike for the trail, where there's often no signal:
+  the map and the shaded hills for a box 1.2 km around the route (terrain tiles as well as map
+  pieces, `saveArea(..., { terrain: true })`), and the route itself, packed small (`js/trails.js`).
+  It's then under **Saved trails** in the search while hiking, and opens as planned without asking
+  the routing server: from where you are if that's within 300 m of the trailhead, or from the
+  trailhead. It's listed with the saved areas in Settings, and deleting it there takes its route
+  and its map together.
 
 The car's things are put away while hiking: no food and fuel chips, no home and work buttons, and
 the mode buttons in the plan give way to a line saying routes follow trails. Trails are only as

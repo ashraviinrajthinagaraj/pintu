@@ -137,6 +137,8 @@ export const UI = {
   mountain: line('<path d="m3 19 6.5-11 4 6.5 2-3L21 19Z"/><path d="m7.6 11.2 1.9 1.3 1.9-1.4"/>'),
   // Back the way you came: a path turning round to where it began.
   turnBack: line('<path d="M9 14 4 9l5-5"/><path d="M4 9h10.5a5.5 5.5 0 0 1 0 11H11"/>'),
+  // Kept on the phone: an arrow down into a tray.
+  download: line('<path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 19h14"/>'),
   // The end of a hike: a flag planted.
   flag: line('<path d="M5 21V4"/><path d="M5 4h11l-2 4 2 4H5"/>'),
   // Darkness coming: the moon.

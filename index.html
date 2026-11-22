@@ -121,6 +121,13 @@
       <span id="search-google-icon"></span>
       <span class="google-text"><strong id="search-google-label"></strong><span id="search-google-hint"></span></span>
     </a>
+    <!-- Hiking: trails kept on the phone, which open with no signal -->
+    <div id="trails-wrap" hidden>
+      <div class="list-head">
+        <h2 id="trails-title"></h2>
+      </div>
+      <ul id="trails-list" class="place-list"></ul>
+    </div>
     <div id="recents-wrap" hidden>
       <div class="list-head">
         <h2 id="recents-title"></h2>
@@ -282,6 +289,10 @@
       <span class="plan-main"><strong id="plan-profile-title"></strong><span id="plan-profile-detail"></span></span>
       <div id="plan-profile-chart" class="profile-chart" aria-hidden="true"></div>
     </div>
+    <button id="plan-offline" class="plan-row" type="button" hidden>
+      <span class="plan-icon" id="plan-offline-icon"></span>
+      <span class="plan-main"><strong id="plan-offline-title"></strong><span id="plan-offline-detail"></span></span>
+    </button>
     <div id="plan-climb" class="plan-row" hidden>
       <span class="plan-icon" id="plan-climb-icon"></span>
       <span class="plan-main"><strong id="plan-climb-title"></strong><span id="plan-climb-detail"></span></span>

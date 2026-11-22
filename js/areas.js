@@ -9,12 +9,14 @@
 // every week or so. So saved pieces are kept under an address without the date
 // (`areaKey`), and the service worker looks them up the same way.
 import { lngLatToTile, tileAddress } from './tiles.js';
+import { DEM_MAX_Z, DEM_TILES } from './terrain.js';
 
 export const AREAS = 'pintu-areas-1';     // the same name as in sw.js
 export const MIN_Z = 8;
 export const MAX_Z = 14;
 export const MAX_TILES = 2500;            // about a state, or 80 MB or so
 export const AVG_BYTES = 32000;           // a piece of map, on average, for the estimate
+export const DEM_BYTES = 90000;           // a terrain tile, on average: hills are bigger than the sea
 const AT_ONCE = 4;
 
 // The pieces covering a box [west, south, east, north], wide views first.
@@ -31,10 +33,15 @@ export function areaTiles(box, { minZ = MIN_Z, maxZ = MAX_Z } = {}) {
   return out;
 }
 
+// For hiking, the heights of the ground too, for the shaded hills and how high
+// you are: tiles kept under their own addresses, which never change.
+export const demTiles = (box) => areaTiles(box, { minZ: MIN_Z, maxZ: DEM_MAX_Z });
+
 // How many pieces, roughly how big, and whether it's more than can be kept.
-export function estimate(box) {
+export function estimate(box, { terrain = false } = {}) {
   const tiles = areaTiles(box).length;
-  return { tiles, bytes: tiles * AVG_BYTES, tooBig: tiles > MAX_TILES };
+  const dem = terrain ? demTiles(box).length : 0;
+  return { tiles, bytes: tiles * AVG_BYTES + dem * DEM_BYTES, tooBig: tiles > MAX_TILES };
 }
 
 // Where a saved piece is kept: its address without OpenFreeMap's data date.
@@ -49,21 +56,25 @@ const openStore = (caches) => caches.open(AREAS);
 
 // Fetches every piece of the area and keeps it, a few at a time. `onProgress`
 // hears how far it has got. Gives up after a run of failures (no signal).
-export async function saveArea(box, template, { caches = globalThis.caches, fetchImpl = (...a) => fetch(...a), signal, onProgress } = {}) {
+export async function saveArea(box, template, { caches = globalThis.caches, fetchImpl = (...a) => fetch(...a), signal, onProgress, terrain = false } = {}) {
   if (!template || !caches) throw new Error('nowhere to keep it');
-  const tiles = areaTiles(box);
-  if (tiles.length > MAX_TILES) throw new Error('too big');
+  const map = areaTiles(box);
+  if (map.length > MAX_TILES) throw new Error('too big');
+  const tiles = [
+    ...map.map((tile) => ({ url: tileAddress(template, tile), key: areaKey(tile) })),
+    ...(terrain ? demTiles(box).map((tile) => ({ url: tileAddress(DEM_TILES, tile), key: tileAddress(DEM_TILES, tile) })) : []),
+  ];
   const store = await openStore(caches);
   let i = 0, done = 0, bytes = 0, failedInRow = 0, failed = 0;
   const next = async () => {
     while (i < tiles.length && !signal?.aborted && failedInRow < 10) {
       const tile = tiles[i++];
       try {
-        const res = await fetchImpl(tileAddress(template, tile), { signal });
+        const res = await fetchImpl(tile.url, { signal });
         // Empty sea comes back with nothing in it, which is an answer too.
         if (!res.ok && res.status !== 204) throw new Error(String(res.status));
         const body = await res.arrayBuffer();
-        await store.put(areaKey(tile), new Response(body, { headers: { 'content-type': res.headers.get('content-type') || 'application/x-protobuf' } }));
+        await store.put(tile.key, new Response(body, { headers: { 'content-type': res.headers.get('content-type') || 'application/x-protobuf' } }));
         bytes += body.byteLength;
         failedInRow = 0;
       } catch {
@@ -82,11 +93,14 @@ export async function saveArea(box, template, { caches = globalThis.caches, fetc
 // Forgets an area's pieces, except those another saved area still needs.
 export async function removeArea(area, others = [], { caches = globalThis.caches } = {}) {
   if (!caches) return 0;
-  const keep = new Set(others.flatMap((o) => areaTiles(o.box)).map(areaKey));
+  const keys = (a) => [
+    ...areaTiles(a.box).map(areaKey),
+    ...(a.terrain ? demTiles(a.box).map((tile) => tileAddress(DEM_TILES, tile)) : []),
+  ];
+  const keep = new Set(others.flatMap(keys));
   const store = await openStore(caches);
   let removed = 0;
-  for (const tile of areaTiles(area.box)) {
-    const key = areaKey(tile);
+  for (const key of keys(area)) {
     if (keep.has(key)) continue;
     if (await store.delete(key)) removed++;
   }
@@ -105,5 +119,7 @@ export function cleanAreas(list) {
       bytes: Math.max(0, Number(a.bytes) || 0),
       at: Number(a.at) || 0,
       ...(a.partial ? { partial: true } : {}),
+      ...(a.terrain ? { terrain: true } : {}),
+      ...(a.trailId ? { trailId: String(a.trailId) } : {}),
     }));
 }

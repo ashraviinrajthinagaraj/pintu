@@ -1924,6 +1924,7 @@ a { color: inherit; }
 .profile-line { fill: none; stroke: var(--trail); stroke-width: 2; stroke-linejoin: round; }
 .profile-here { fill: #fff; stroke: var(--walked); stroke-width: 3; }
 .profile-labels { position: absolute; inset: 0 auto 0 4px; display: flex; flex-direction: column; justify-content: space-between; pointer-events: none; font-family: var(--condensed); font-size: 13px; font-weight: 600; color: var(--mute); font-variant-numeric: tabular-nums; }
+.profile-labels span { align-self: flex-start; padding: 0 4px; border-radius: 4px; background: color-mix(in srgb, var(--panel) 75%, transparent); }
 .nav-profile { height: 40px; margin: 2px 0 8px; }
 .nav-profile .profile-labels { display: none; }
 .height-box { background: var(--panel); border-radius: 12px; padding: 6px 10px; box-shadow: var(--lift); display: flex; flex-direction: column; font-variant-numeric: tabular-nums; }
@@ -1951,3 +1952,5 @@ a { color: inherit; }
 .pointback-far span { font-size: 16px; color: var(--mute); font-weight: 600; }
 .pointback-note { min-height: 2.6em; max-width: 34ch; text-align: center; font-size: 16px; color: var(--ink); }
 .pointback-route { width: min(100%, 360px); margin-top: auto; }
+.plan-row.is-done .plan-icon { background: #1E4D36; color: #7BE0A8; }
+.plan-row:disabled { opacity: 1; cursor: default; }

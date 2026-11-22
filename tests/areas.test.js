@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { areaKey, areaTiles, AREAS, cleanAreas, estimate, keyForUrl, MAX_TILES, removeArea, saveArea } from '../js/areas.js';
+import { areaKey, areaTiles, AREAS, cleanAreas, DEM_BYTES, demTiles, estimate, keyForUrl, MAX_TILES, removeArea, saveArea } from '../js/areas.js';
 import { fakeCaches } from './helpers/fake-caches.js';
 
 // About 6 km by 5 km around Kuala Lumpur's centre, and the whole of Selangor and more.
@@ -75,6 +75,25 @@ test('forgetting an area keeps the pieces another saved area shares', async () =
   const removed = await removeArea({ box: KL }, [{ box: next }], { caches });
   assert.equal(removed, areaTiles(KL).length - shared.length);
   for (const t of shared) assert.ok(await store.match(areaKey(t)), 'still there for the other area');
+});
+
+test('a hike\'s area keeps the ground\'s heights too, and forgets them with it', async () => {
+  const caches = fakeCaches();
+  const asked = [];
+  const fetchImpl = async (url) => { asked.push(url); return new Response(new Uint8Array(10), { headers: { 'content-type': url.endsWith('.png') ? 'image/png' : 'application/x-protobuf' } }); };
+  const hill = [101.78, 3.20, 101.80, 3.22];
+  const plain = estimate(hill), withHills = estimate(hill, { terrain: true });
+  assert.equal(withHills.tiles, plain.tiles);
+  assert.equal(withHills.bytes - plain.bytes, demTiles(hill).length * DEM_BYTES);
+  const got = await saveArea(hill, TEMPLATE, { caches, fetchImpl, terrain: true });
+  const dem = asked.filter((u) => u.startsWith('https://s3.amazonaws.com/elevation-tiles-prod/terrarium/'));
+  assert.equal(dem.length, demTiles(hill).length);
+  assert.ok(demTiles(hill).every((t) => t.z <= 13), 'no finer than the terrain goes');
+  assert.equal(got.tiles, areaTiles(hill).length + dem.length);
+  const store = await caches.open(AREAS);
+  assert.ok(await store.match(dem[0]), 'kept under its own address');
+  assert.equal(await removeArea({ box: hill, terrain: true }, [], { caches }), got.tiles);
+  assert.equal(await store.match(dem[0]), undefined);
 });
 
 test('the list of saved areas, tidied', () => {

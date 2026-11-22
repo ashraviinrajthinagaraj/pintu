@@ -19,6 +19,8 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 export function resetRouting() { skipped.clear(); lastCall.clear(); }
 
 let nextRouteId = 1;
+// A fresh id for a route made elsewhere (a saved trail, a file), unlike any here.
+export const takeRouteId = () => nextRouteId++;
 
 const COSTING = { car: 'auto', motorcycle: 'motorcycle', bicycle: 'bicycle', walk: 'pedestrian' };
 

@@ -1272,6 +1272,71 @@ await check('pointing back: an arrow by the compass, back along your track or st
   await ctx.close();
 });
 
+await check('a hike saved for no signal: the map, the hills and the route kept, opened again with no routing server, and deleted with its map', async () => {
+  // Up from KLCC's door to KLCC itself, as a hill: so the saved route ends where the place is.
+  const up = () => {
+    const trip = buildTrip(P.a, [{ to: P.d, type: 1, street: 'Denai Bukit', kph: 5 }]);
+    const n = Math.round(trip.summary.length * 1000 / 30) + 1;
+    trip.legs[0].elevation = Array.from({ length: n }, (_, i) => 120 + (i / (n - 1)) * 300);
+    return trip;
+  };
+  const { ctx, page, log } = await newApp(browser, {
+    scale: 2, tiles: [], terrain: RISING, routeResponse: () => ({ trip: up() }),
+    storage: { 'pintu.safetySeen': 'true', 'pintu.settings': { hiking: true } },
+  });
+  await page.evaluate(() => { window.__map.sources.openmaptiles.tiles = ['https://tiles.openfreemap.org/planet/20251112_001001_pt/{z}/{x}/{y}.pbf']; });
+  await toPreview(page);
+  await page.waitForSelector('#plan-offline:not([hidden])');
+  assert.equal(await text(page, '#plan-offline-title'), 'Simpan untuk tanpa isyarat');
+  assert.match(await text(page, '#plan-offline-detail'), /^Peta, bentuk bukit dan laluan ini, lebih kurang \d+ MB$/);
+  await page.click('#plan-offline');
+  await page.waitForFunction(() => document.getElementById('plan-offline-title').textContent === 'Disimpan untuk tanpa isyarat', null, { timeout: 60000 });
+  assert.equal(await text(page, '#plan-offline-detail'), 'Buka dari carian, walaupun tiada isyarat');
+  const kept = await page.evaluate(async () => (await (await caches.open('pintu-areas-1')).keys()).map((r) => r.url));
+  assert.ok(kept.some((u) => u.includes('/terrarium/13/')), 'the hills');
+  assert.ok(kept.some((u) => u.includes('tiles.openfreemap.org/area/14/')), 'the map');
+  const areas = await page.evaluate(() => JSON.parse(localStorage.getItem('pintu.areas')));
+  assert.equal(areas.length, 1);
+  assert.equal(areas[0].terrain, true);
+  assert.equal(await page.evaluate(() => JSON.parse(localStorage.getItem('pintu.trails')).length), 1);
+  await page.screenshot({ path: `${shots}/93-hike-saved.png` });
+
+  // Later: opened from the search, with no call to the routing server.
+  await page.click('#preview-back');
+  await page.waitForSelector('#idle:not([hidden])');
+  const asked = log.fossgis.length;
+  await page.click('#where');
+  await page.waitForSelector('#trails-wrap:not([hidden])');
+  assert.equal(await text(page, '#trails-title'), 'Denai disimpan');
+  assert.match(await text(page, '#trails-list .place'), /^Suria KLCC.*naik 300 m · disimpan \d+ \w+/s);
+  await page.click('#trails-list .place');
+  await page.waitForSelector('.route-opt');
+  assert.equal(log.fossgis.length, asked, 'the kept route, not a new one');
+  assert.equal(await text(page, '#plan-offline-title'), 'Disimpan untuk tanpa isyarat');
+  await page.waitForSelector('#plan-profile:not([hidden])');
+  assert.equal(await text(page, '#plan-profile-title'), 'Naik 300 m, turun 0 m');
+  // And guides.
+  await page.click('#start');
+  if (await page.locator('#safety').isVisible()) await page.click('#safety-ok');
+  await page.waitForSelector('#nav-bar');
+  await page.click('#btn-end');
+  await page.click('#btn-end');
+  await page.waitForSelector('#where');
+
+  // Deleting it in settings takes the route and the map with it.
+  await page.goto(page.url());
+  await page.click('#btn-settings');
+  await page.waitForSelector('#settings:not([hidden])');
+  await page.locator('#areas-list').scrollIntoViewIfNeeded();
+  assert.match(await text(page, '#areas-list li'), /Suria KLCC/);
+  await page.click('#areas-list li button >> nth=1');
+  await page.waitForFunction(() => document.querySelectorAll('#areas-list li').length === 0);
+  assert.equal(await page.evaluate(() => JSON.parse(localStorage.getItem('pintu.trails')).length), 0);
+  await page.waitForFunction(async () => (await (await caches.open('pintu-areas-1')).keys()).length === 0);
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
 await check('saving an area: chosen in a frame on the map, too big said, every piece kept and listed, then deleted', async () => {
   const { ctx, page, log } = await newApp(browser, { ...quiet, scale: 2, tiles: [] });
   await page.evaluate(() => { window.__map.sources.openmaptiles.tiles = ['https://tiles.openfreemap.org/planet/20251112_001001_pt/{z}/{x}/{y}.pbf']; });

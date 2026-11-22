@@ -76,6 +76,17 @@ test('a saved area is used with no signal, even after OpenFreeMap moves its data
   await assert.rejects(ask('https://tiles.openfreemap.org/planet/20260301_000000_pt/14/1/1.pbf'), /Failed to fetch/);
 });
 
+test('the ground\'s height for a saved hike is used with no signal', async () => {
+  const { caches, ask, fetched } = runWorker({ online: false });
+  const url = 'https://s3.amazonaws.com/elevation-tiles-prod/terrarium/13/6410/4024.png';
+  await (await caches.open(AREAS)).put(url, new Response(new Uint8Array([7]), { headers: { 'content-type': 'image/png' } }));
+  const res = await ask(url);
+  assert.deepEqual([...new Uint8Array(await res.arrayBuffer())], [7]);
+  assert.deepEqual(fetched, []);
+  // Not saved: the network, as ever.
+  await assert.rejects(ask('https://s3.amazonaws.com/elevation-tiles-prod/terrarium/13/1/1.png'), /Failed to fetch/);
+});
+
 test('a piece of map not saved anywhere is fetched and kept as before', async () => {
   const { caches, ask, fetched } = runWorker({ online: true });
   const url = 'https://tiles.openfreemap.org/planet/20260301_000000_pt/14/2/2.pbf';
