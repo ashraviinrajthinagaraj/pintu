@@ -37,14 +37,15 @@ import { photosCheck, photosRoute } from './photos.js';
 // The hub is a Durable Object, which Cloudflare finds by this name.
 export { Hub } from './hub.js';
 
-const HUB_GETS = ['/share', '/reports', '/convoy', '/push/key', '/fares', '/marks', '/hike'];
-const HUB_POSTS = ['/share/start', '/share/update', '/share/end', '/reports/add', '/reports/vote', '/convoy/start', '/convoy/join',
+const HUB_GETS = ['/share', '/reports', '/convoy', '/push/key', '/fares', '/marks', '/hike', '/move'];
+const HUB_POSTS = ['/move/put', '/share/start', '/share/update', '/share/end', '/reports/add', '/reports/vote', '/convoy/start', '/convoy/join',
   '/convoy/update', '/convoy/leave', '/commute/set', '/commute/off', '/commute/test', '/commute/message', '/remind/set', '/remind/off', '/fares/add', '/marks/add',
   '/hike/start', '/hike/update', '/hike/end', '/hike/watch'];
 const HUB_MAX_BODY = 20000;
+const MOVE_MAX_BODY = 520000;     // a phone's things, moving to another phone
 const hubOf = (env) => env.HUB.get(env.HUB.idFromName('pintu'));
 
-const SERVER_VERSION = '2026-11-22.2';
+const SERVER_VERSION = '2026-11-22.3';
 
 // The page allowed to use this server.
 const ALLOWED_ORIGINS = ['https://ashraviinrajthinagaraj.github.io'];
@@ -699,7 +700,7 @@ async function hubRoute(request, url, origin, env) {
   let body;
   if (posting) {
     body = await request.text();
-    if (body.length > HUB_MAX_BODY) return reply({ error: 'too long' }, origin, 413);
+    if (body.length > (url.pathname === '/move/put' ? MOVE_MAX_BODY : HUB_MAX_BODY)) return reply({ error: 'too long' }, origin, 413);
   }
   const res = await hubOf(env).fetch(new Request(`https://hub${url.pathname}${url.search}`, { method: request.method, body }));
   return new Response(res.body, {

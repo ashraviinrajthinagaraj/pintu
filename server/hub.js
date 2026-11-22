@@ -44,6 +44,12 @@ export const HIKE_POINTS_PER_CALL = 500;
 export const HIKE_WATCHERS_MAX = 5;
 export const HIKE_AGAIN_MS = 3600e3;            // a second word, an hour after the first
 export const HIKES_PER_RUN = 20;
+// A phone's things on the way to another phone, locked there with a code the hub never sees.
+export const MOVE_KEEP_MS = 7 * 86400e3;
+export const MOVE_MAX = 500000;
+export const MOVES_MAX = 500;                  // waiting at once, from everyone
+const MOVE_ID = /^[0-9a-f]{32}$/;
+const MOVE_DATA = /^[A-Za-z0-9+/]+={0,2}$/;
 export const MARK_KINDS = ['light', 'bump', 'camera'];
 export const MARKS_PER_DAY = 40;
 export const MARKS_KEEP_MS = 730 * 86400e3;
@@ -69,6 +75,7 @@ CREATE TABLE IF NOT EXISTS marks (id INTEGER PRIMARY KEY AUTOINCREMENT, kind TEX
 CREATE INDEX IF NOT EXISTS marks_at ON marks (lat, lng);
 CREATE TABLE IF NOT EXISTS reminders (id TEXT PRIMARY KEY, key TEXT, endpoint TEXT UNIQUE, at INTEGER, until INTEGER, lang TEXT, sent INTEGER, message TEXT, message_at INTEGER);
 CREATE TABLE IF NOT EXISTS hikes (id TEXT PRIMARY KEY, key TEXT, name TEXT, pos TEXT, track TEXT, back_by INTEGER, started INTEGER, updated INTEGER, ended INTEGER, alerted INTEGER);
+CREATE TABLE IF NOT EXISTS moves (id TEXT PRIMARY KEY, data TEXT, made INTEGER);
 CREATE TABLE IF NOT EXISTS hike_watchers (hike TEXT, endpoint TEXT, lang TEXT, message TEXT, message_at INTEGER, PRIMARY KEY (hike, endpoint));
 `;
 
@@ -377,6 +384,8 @@ export class Hub {
       case '/hike/end': return this.hikeEnd(body);
       case '/hike/watch': return this.hikeWatch(body);
       case '/hike': return this.hikeGet(q.get('id'));
+      case '/move/put': return this.movePut(body);
+      case '/move': return this.moveGet(q.get('id'));
       case '/cron': return json(await this.cron());
       case '/follow': return this.follow(q.get('u'));
       default: return nope('not found', 404);
@@ -394,6 +403,27 @@ export class Hub {
     } catch (err) {
       return json({ error: err.message, trail }, 502);
     }
+  }
+
+  /* ----- Moving to another phone ----- */
+
+  // Kept as it came: locked on the phone, found by a fingerprint of its code.
+  movePut(b) {
+    const id = b?.id, data = b?.data;
+    if (typeof id !== 'string' || !MOVE_ID.test(id)) return nope('not a move');
+    if (typeof data !== 'string' || data.length < 40 || data.length > MOVE_MAX || !MOVE_DATA.test(data)) return nope('not a move');
+    const now = this.now();
+    this.run('DELETE FROM moves WHERE made < ?', now - MOVE_KEEP_MS);
+    if ((this.row('SELECT COUNT(*) AS n FROM moves')?.n || 0) >= MOVES_MAX) return nope('busy', 503);
+    if (this.row('SELECT id FROM moves WHERE id = ?', id)) return nope('taken', 409);
+    this.run('INSERT INTO moves (id, data, made) VALUES (?, ?, ?)', id, data, now);
+    return json({ until: now + MOVE_KEEP_MS });
+  }
+
+  moveGet(id) {
+    if (typeof id !== 'string' || !MOVE_ID.test(id)) return nope('not a move');
+    const m = this.row('SELECT data, made FROM moves WHERE id = ? AND made >= ?', id, this.now() - MOVE_KEEP_MS);
+    return m ? json({ data: m.data, made: m.made }) : nope('not found', 404);
   }
 
   /* ----- A live trip, shared with a link ----- */
@@ -875,6 +905,7 @@ export class Hub {
     this.run('DELETE FROM marks WHERE at < ?', now - MARKS_KEEP_MS);
     this.run('DELETE FROM hikes WHERE started < ? OR (ended > 0 AND ended < ?)', now - HIKE_MAX_MS - HIKE_KEEP_MS, now - HIKE_KEEP_MS);
     this.run('DELETE FROM hike_watchers WHERE hike NOT IN (SELECT id FROM hikes)');
+    this.run('DELETE FROM moves WHERE made < ?', now - MOVE_KEEP_MS);
     const due = this.rows('SELECT * FROM commuters').filter((c) => commuteDue(c, now)).slice(0, COMMUTE_PER_RUN);
     let sent = 0;
     for (const c of due) {

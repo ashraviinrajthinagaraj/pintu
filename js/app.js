@@ -66,6 +66,7 @@ import { LABEL_BOX, clearOf, clearOfBoxes, labelSize, labelSpots, trafficBar, tr
 import { loadStates, shapesOf, stateAt, stretchIn } from './states.js';
 import { schoolTime } from './school.js';
 import { rideState } from './ride.js';
+import { makeMove, MoveError, readCode, showCode, takeMove } from './move.js';
 import { carActive, carDistance as distanceOnCard, carSeenAt, carStep, HEARTBEAT_MS as CAR_BEAT_MS, onCarScreen, sendIcon, sendPlaces, sendResults, sendState, startCar } from './car.js';
 import { fetchDepartures, isStop, REFRESH_MS as DEPS_REFRESH_MS, SHOWN as DEPS_SHOWN, stillToGo, whenLeaves } from './departures.js';
 import { arrowFor, turnArrow } from './turn-arrow.js';
@@ -589,6 +590,13 @@ function applyStaticText() {
   $('solat-text').textContent = t('solatText');
   $('solat-on-label').textContent = t('solatOn');
   $('set-install-title').textContent = t('setInstall');
+  $('set-move-title').textContent = t('setMove');
+  $('move-text').textContent = t('moveText');
+  $('move-make').textContent = t('moveMake');
+  $('move-copy').textContent = t('moveCopy');
+  $('move-enter-label').textContent = t('moveEnter');
+  $('move-take').textContent = t('moveTake');
+  $('set-move').hidden = !CONFIG.server;
   $('app-link').textContent = t('appBtn');
   $('app-note').textContent = t('appNote');
   $('install-btn').textContent = t('installBtn');
@@ -7600,6 +7608,48 @@ function resumeTrip() {
   openPreview(trip.dest, { keepParking: true });
 }
 
+/* ---------- Moving to another phone ---------- */
+
+// Everything this phone remembers, locked with a code made here; the code
+// opens it in Pintu on another phone, or in the Play Store's Pintu. See move.js.
+const moveWords = (err) => ({ tooBig: 'moveTooBig', notFound: 'moveNotFound', wrongCode: 'moveWrong' }[err instanceof MoveError ? err.code : ''] || 'moveOffline');
+
+async function makeMoveCode() {
+  const btn = $('move-make');
+  btn.disabled = true;
+  $('move-status').textContent = t('moveMaking');
+  try {
+    const { code, until } = await makeMove();
+    $('move-code').textContent = showCode(code);
+    $('move-code-note').textContent = t('moveCodeNote', { date: new Date(until).toLocaleDateString(localeOf(getLang()), { day: 'numeric', month: 'long' }) });
+    $('move-code-box').hidden = false;
+    $('move-status').textContent = '';
+  } catch (err) {
+    $('move-status').textContent = t(moveWords(err));
+  }
+  btn.disabled = false;
+}
+
+async function takeMoveCode() {
+  const code = readCode($('move-enter').value);
+  if (!code) {
+    $('move-status').textContent = t('moveBadCode');
+    return;
+  }
+  const btn = $('move-take');
+  btn.disabled = true;
+  $('move-status').textContent = t('moveTaking');
+  try {
+    const { count } = await takeMove(code);
+    $('move-status').textContent = t('moveDone', { n: count });
+    // Everything just put here is read afresh.
+    setTimeout(() => location.reload(), 900);
+  } catch (err) {
+    $('move-status').textContent = t(moveWords(err));
+    btn.disabled = false;
+  }
+}
+
 /* ---------- On a car's screen (Android Auto) ---------- */
 
 // The Android app shows this page on the car's screen: the map, with the speed
@@ -8126,6 +8176,16 @@ function wire() {
     $('nav-strip').dataset.key = '';
   });
   $('refill-no').addEventListener('click', () => { $('refill').hidden = true; });
+
+  $('move-make').addEventListener('click', makeMoveCode);
+  $('move-take').addEventListener('click', takeMoveCode);
+  $('move-enter').addEventListener('keydown', (e) => { if (e.key === 'Enter') takeMoveCode(); });
+  $('move-copy').addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText($('move-code').textContent);
+      $('move-copy').textContent = t('moveCopied');
+    } catch { /* it can be written down instead */ }
+  });
 
   $('arrival-done').addEventListener('click', () => {
     if (S.simPlan) { backToPlan(); return; }

@@ -1147,6 +1147,22 @@
       <a id="app-link" class="outline-btn app-link" href="https://github.com/ashraviinrajthinagaraj/pintu/releases/download/android/pintu.apk" hidden></a>
       <p id="app-note" class="tip" hidden></p>
     </div>
+    <!-- Everything this phone remembers, to another phone, with a code -->
+    <div id="set-move" class="setting" hidden>
+      <h3 id="set-move-title"></h3>
+      <p id="move-text" class="tip"></p>
+      <button id="move-make" class="outline-btn" type="button"></button>
+      <div id="move-code-box" class="move-code-box" hidden>
+        <div class="move-code-row"><strong id="move-code" class="move-code"></strong><button id="move-copy" class="link-btn" type="button"></button></div>
+        <p id="move-code-note" class="tip"></p>
+      </div>
+      <label id="move-enter-label" class="field-label field-gap" for="move-enter"></label>
+      <div class="move-row">
+        <input id="move-enter" class="text-input move-enter" type="text" maxlength="24" autocomplete="off" autocapitalize="characters" spellcheck="false" enterkeyhint="go" placeholder="ABCD-EFGH-JKMN">
+        <button id="move-take" class="outline-btn" type="button"></button>
+      </div>
+      <p id="move-status" class="tip" role="status"></p>
+    </div>
     <div class="setting">
       <h3 id="set-report-title"></h3>
       <p id="report-text" class="tip"></p>

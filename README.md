@@ -1015,9 +1015,23 @@ the trip, so the next turn shows when another app is on the car's screen. While 
 has Pintu, the phone's own Pintu says so and keeps quiet (`js/car.js`).
 
 Android Auto only runs a navigation app like this one if it came from the Play Store: its
-"Unknown sources" setting doesn't cover them. A Play Console internal testing release (only to
-you, not reviewed) is the official way; installing the APK so the phone records it as from the
-Play Store is the unofficial one.
+"Unknown sources" setting doesn't cover them. So the workflow also builds the same app as a
+bundle, [pintu.aab](https://github.com/ashraviinrajthinagaraj/pintu/releases/download/android/pintu.aab),
+signed with the same key, for a Play Console internal testing release: only to the testers
+named there, and not reviewed. Google Play signs what it hands out with a key of its own, so the
+Play Store's Pintu can't install over the one from here: **Pindah ke telefon baru** (below) brings
+everything across.
+
+## Moving to a new phone
+
+Settings, **Pindah ke telefon baru**: **Buat kod pindah** locks everything Pintu keeps on the
+phone (saved places, settings, vehicles, places gone to, trips, saved hikes, and so on) with a
+12-letter code made there, and leaves the locked copy with the hub for 7 days (`js/move.js`).
+On the new phone, or in the Play Store's Pintu, entering the code under **Ada kod?** brings it
+all in. The hub only ever sees the locked copy and a fingerprint of the code to find it by, never
+the code, so it can't open it. What belongs to the old phone alone stays there: its morning and
+parking alerts, a trip or hike being shared right now, and maps saved for no signal (save those
+again on the new phone).
 
 ## Limits
 

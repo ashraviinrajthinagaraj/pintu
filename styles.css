@@ -2027,3 +2027,11 @@ html.is-car .maplibregl-ctrl-bottom-left { left: var(--car-left, 0px); bottom: v
 .car-elsewhere[hidden] { display: none; }
 .car-elsewhere strong { font-size: 24px; }
 .car-elsewhere span { max-width: 30ch; color: var(--mute); }
+
+/* Moving to another phone: the code, big enough to copy down */
+.move-code-box { margin-top: 12px; padding: 12px 14px; border-radius: 11px; background: var(--panel-2); }
+.move-code-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.move-code { font-family: var(--condensed); font-size: 28px; letter-spacing: .06em; font-variant-numeric: tabular-nums; user-select: all; }
+.move-row { display: flex; gap: 10px; align-items: center; }
+.move-row .text-input { flex: 1; min-width: 0; text-transform: uppercase; letter-spacing: .05em; }
+.move-row .outline-btn { margin-top: 0; flex: none; }

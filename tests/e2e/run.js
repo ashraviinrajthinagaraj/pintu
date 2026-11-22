@@ -44,7 +44,7 @@ const ORIGIN = `http://127.0.0.1:${server.address().port}/`;
 
 const stub = await readFile(path.join(root, 'tests/e2e/stub-maplibre.js'), 'utf8');
 const CORS = { 'access-control-allow-origin': '*', 'access-control-allow-headers': '*', 'access-control-allow-methods': '*' };
-const HUB_PATHS = /^\/(share|reports|convoy|commute|push|remind|fares|marks|hike)(\/|$)/;
+const HUB_PATHS = /^\/(share|reports|convoy|commute|push|remind|fares|marks|hike|move)(\/|$)/;
 
 // The real hub from server/hub.js, on an in-memory database, as a stand-in server.
 function standInHub({ now = () => Date.now(), env = {}, fetchImpl } = {}) {
@@ -6023,6 +6023,46 @@ const until = async (fn, ms = 25000, what = 'condition') => {
   }
   throw new Error(`timed out waiting for ${what}`);
 };
+
+await check('moving to a new phone: a code on the old one brings saved places and settings to the new one, and nothing readable reaches the server', async () => {
+  const hub = standInHub();
+  const home = { home: { name: 'Taman Melati', detail: 'Kuala Lumpur', lng: 101.72, lat: 3.22, country: 'MY' } };
+  const a = await newApp(browser, { ...quiet, scale: 2, hub, storage: { 'pintu.safetySeen': 'true', 'pintu.saved': home, 'pintu.settings': { voiceLevel: 'turns', speedCameras: false } } });
+  await a.page.click('#btn-settings');
+  await a.page.locator('#set-move').scrollIntoViewIfNeeded();
+  assert.equal(await text(a.page, '#set-move-title'), 'Pindah ke telefon baru');
+  await a.page.click('#move-make');
+  await a.page.waitForSelector('#move-code-box:not([hidden])');
+  const code = await text(a.page, '#move-code');
+  assert.match(code, /^[A-Z2-9]{4}-[A-Z2-9]{4}-[A-Z2-9]{4}$/);
+  assert.match(await text(a.page, '#move-code-note'), /sebelum \d+ \S+/);
+  const sent = a.log.hub.find((h) => h.path === '/move/put');
+  assert.ok(sent);
+  assert.equal(JSON.stringify(sent.body).includes('Taman Melati'), false, 'locked before it leaves');
+  assert.equal(JSON.stringify(sent.body).includes(code.replaceAll('-', '').toLowerCase()), false, 'the code stays on the phone');
+  await noOverflow(a.page, 'move code');
+  await a.page.screenshot({ path: `${shots}/104-move-code.png` });
+  await a.ctx.close();
+
+  const b = await newApp(browser, { ...quiet, hub });
+  await b.page.click('#btn-settings');
+  await b.page.locator('#set-move').scrollIntoViewIfNeeded();
+  await b.page.fill('#move-enter', 'abcd');
+  await b.page.click('#move-take');
+  assert.equal(await text(b.page, '#move-status'), 'Kod ialah 12 huruf dan nombor, contohnya ABCD-EFGH-JKMN.');
+  await b.page.fill('#move-enter', 'ABCD EFGH JKMN');
+  await b.page.click('#move-take');
+  await b.page.waitForFunction(() => /^Tiada apa-apa/.test(document.getElementById('move-status').textContent));
+  await b.page.fill('#move-enter', code.toLowerCase().replaceAll('-', ' '));
+  await b.page.click('#move-take');
+  await b.page.waitForFunction(() => /^Siap: \d+ perkara/.test(document.getElementById('move-status').textContent));
+  await b.page.waitForSelector('#saved-row', { timeout: 10000 });
+  await b.page.waitForFunction(() => document.getElementById('settings').hidden);
+  assert.deepEqual(await b.page.evaluate(() => JSON.parse(localStorage.getItem('pintu.saved')).home.name), 'Taman Melati');
+  assert.equal(await b.page.evaluate(() => JSON.parse(localStorage.getItem('pintu.settings')).voiceLevel), 'turns');
+  assert.deepEqual(b.log.errors, []);
+  await b.ctx.close();
+});
 
 await check('share my trip: asks your name once, sends a link, and others follow it until you arrive', async () => {
   const hub = standInHub();
