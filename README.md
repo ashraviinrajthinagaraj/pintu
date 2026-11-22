@@ -381,6 +381,15 @@ hiking, and it stays that way, through reloads, until you end it.
   the routing server: from where you are if that's within 300 m of the trailhead, or from the
   trailhead. It's listed with the saved areas in Settings, and deleting it there takes its route
   and its map together.
+- **Thunderstorms**: Malaysia's hills often have one by mid-afternoon, and a summit is the worst
+  place to be in one. The plan asks Open-Meteo for the forecast where the hike goes highest
+  (`js/storm.js`), finds the first hour in the next twelve with a storm forecast at 30% or more,
+  and says what it means for a hike starting now, timed by the slope both ways and keeping a
+  quarter of an hour to spare: don't go up (it comes before you'd get there), turn back by a time
+  even if you're not there yet (no time for both ways), start down by a time (not much to spare at
+  the top), or that you should be down before it. While hiking, the next storm where you are, if
+  one is due in the next six hours, shows above the hike's buttons. No forecast means nothing
+  said, never a clear sky.
 - **GPX files**, the way hikers pass trails around (`js/gpx.js`). **Open a GPX file**, by Saved
   trails in the search, reads a track (its segments joined; or a planned route; or, failing both,
   the waypoints in order), with its heights where the file has them, and follows it as it is: one

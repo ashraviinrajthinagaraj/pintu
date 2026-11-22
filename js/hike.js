@@ -60,6 +60,12 @@ export function retimeForHiking(route) {
   return route;
 }
 
+// Seconds to come back the same way: the same slopes, the other way up.
+export function downSeconds(profile) {
+  if (!profile) return null;
+  return hikeSeconds({ ...profile, heights: [...profile.heights].reverse() }, 0, profile.length);
+}
+
 // Up, down, and the highest and lowest points.
 export function profileStats(profile) {
   const { up, down } = climbOf(profile.heights);

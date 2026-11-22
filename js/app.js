@@ -66,7 +66,8 @@ import { LABEL_BOX, clearOf, clearOfBoxes, labelSize, labelSpots, trafficBar, tr
 import { loadStates, shapesOf, stretchIn } from './states.js';
 import { arrowFor, turnArrow } from './turn-arrow.js';
 import { fuelFactor, thriftiest } from './eco.js';
-import { HikeLog, climbLeft, darkness, heightAt, profileOf, profileShape, profileStats } from './hike.js';
+import { HikeLog, climbLeft, darkness, downSeconds, heightAt, profileOf, profileShape, profileStats } from './hike.js';
+import { fetchStorm, stormAdvice } from './storm.js';
 import { Ground } from './terrain.js';
 import { Compass, easeAngle, pointOf, pointing, turnTo } from './compass.js';
 import { boxAround, cleanTrails, packRoute, unpackRoute } from './trails.js';
@@ -549,6 +550,8 @@ function applyStaticText() {
   $('hike-banner-icon').innerHTML = UI.mountain;
   $('hike-banner-text').textContent = t('hikeBanner');
   $('plan-dark-icon').innerHTML = UI.moon;
+  $('plan-storm-icon').innerHTML = UI.storm;
+  $('hike-storm-icon').innerHTML = UI.storm;
   $('plan-offline-icon').innerHTML = UI.download;
   $('trails-title').textContent = t('trailsTitle');
   $('gpx-open').textContent = t('gpxOpen');
@@ -887,6 +890,7 @@ async function noteHike(fix) {
   const height = await heightHere(fix);
   if (!hiking() || !S.hike) return;
   if (height) S.hikeHeight = height;
+  checkHereStorm(fix);
   if (S.hike.add(fix, height)) {
     // Not stored at every step: often enough not to lose much.
     if (Date.now() - (S.hikeSavedAt || 0) > 15000) { S.hikeSavedAt = Date.now(); saveHike(); }
@@ -920,6 +924,9 @@ function renderHiking() {
   $('hike-dist').textContent = fmtDistance(log.dist);
   $('hike-time').textContent = log.start ? fmtDuration(log.seconds(), getLang()) : '–';
   $('hike-back').disabled = !log.start;
+  const storm = S.stormHere && S.stormHere > Date.now() - 3600000 ? S.stormHere : null;
+  $('hike-storm').hidden = !storm;
+  if (storm) $('hike-storm-text').textContent = t('hikeStorm', { storm: fmtClock(new Date(Math.max(storm, Date.now())), getLang()) });
 }
 
 /* ---------- Hikes kept for no signal ---------- */
@@ -1168,6 +1175,51 @@ function renderPlanDark(route) {
   const key = { dark: 'darkNow', after: 'darkAfter', close: 'darkClose' }[dark.kind];
   $('plan-dark-title').textContent = t(key);
   $('plan-dark-detail').textContent = t(`${key}Detail`, { sunset: clock(dark.sun.set), sunrise: clock(dark.sun.rise), arrive: dark.end ? clock(dark.end) : '' });
+}
+
+// Thunderstorms: when the next is due where the hike goes highest, and so
+// whether to go up at all, or when to start down.
+function renderPlanStorm(route) {
+  const row = $('plan-storm');
+  if (!hiking() || !route) { row.hidden = true; return; }
+  const had = S.storm?.routeId === route.id ? S.storm : null;
+  if (!had) {
+    S.storm = { routeId: route.id, state: 'loading' };
+    row.hidden = true;
+    const profile = profileOf(route);
+    const top = profile ? pointAt(route, profileStats(profile).topAt) : route.coords.at(-1);
+    fetchStorm(top[1], top[0]).then((stormAt) => {
+      if (S.storm?.routeId !== route.id) return;
+      S.storm = { routeId: route.id, state: 'ready', stormAt };
+      if (S.view === 'preview' && S.routes[S.selected]?.id === route.id) renderPlanStorm(route);
+    }).catch(() => {
+      // No forecast: nothing said, rather than a clear sky.
+      if (S.storm?.routeId === route.id) S.storm = { routeId: route.id, state: 'error' };
+    });
+    return;
+  }
+  const profile = profileOf(route);
+  const advice = had.state === 'ready'
+    ? stormAdvice({ now: Date.now(), stormAt: had.stormAt, up: withTraffic(route), down: downSeconds(profile) ?? route.time })
+    : null;
+  row.hidden = !advice;
+  if (!advice) return;
+  const clock = (ms) => fmtClock(new Date(ms), getLang());
+  const key = { before: 'stormBefore', turn: 'stormTurn', down: 'stormDown', after: 'stormAfter' }[advice.kind];
+  const words = { storm: clock(advice.stormAt), leave: advice.leaveBy ? clock(advice.leaveBy) : '' };
+  $('plan-storm-title').textContent = t(key, words);
+  $('plan-storm-detail').textContent = t(`${key}Detail`, words);
+  row.classList.toggle('is-danger', advice.kind !== 'after');
+}
+
+// While hiking, the next storm where you are, looked up now and then.
+function checkHereStorm(fix) {
+  if (!hiking() || !fix || Date.now() - (S.stormHereAt || 0) < 10 * 60000) return;
+  S.stormHereAt = Date.now();
+  fetchStorm(fix.lat, fix.lng).then((stormAt) => {
+    S.stormHere = stormAt && stormAt - Date.now() < 6 * 3600000 ? stormAt : null;
+    renderHiking();
+  }).catch(() => { /* nothing said */ });
 }
 
 // A profile as a small picture: the ground under the line shaded, the top
@@ -3050,6 +3102,7 @@ function renderPlan() {
   renderPlanClimb(route);
   renderPlanProfile(route);
   renderPlanDark(route);
+  renderPlanStorm(route);
   renderPlanOffline(route);
   renderPlanArrive(route);
   renderPlanBest(route);

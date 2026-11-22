@@ -1181,6 +1181,8 @@ await check('hiking mode: carries on after a reload, finds the way back to the s
 
   // The way back: to where the hike began, on foot along trails.
   await page.click('#hike-back');
+  await page.waitForSelector('#pointback:not([hidden])');
+  await page.click('#pointback-route');
   await page.waitForSelector('.route-opt');
   assert.equal(await text(page, '#dest-name'), 'Permulaan pendakian');
   const to = log.fossgis.at(-1).locations.at(-1);
@@ -1389,6 +1391,33 @@ await check('GPX: a trail from a file followed with no routing server, a bad fil
   assert.equal((written.match(/<trkpt /g) || []).length, 22);
   assert.match(written, /<ele>240<\/ele>/);
   assert.equal(await vis(page, '#hike-ask'), true, 'still asked whether to end it');
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
+await check('storms and hikes: when to start down, said in the plan, and the next storm where you are', async () => {
+  // A storm forecast from 1 pm, likely; now it's noon.
+  const midnight = Date.parse('2026-11-22T00:00:00+08:00') / 1000;
+  const storm = { hourly: { time: Array.from({ length: 48 }, (_, h) => midnight + h * 3600), weather_code: Array.from({ length: 48 }, (_, h) => (h >= 13 && h <= 15 ? 95 : 2)), precipitation_probability: Array.from({ length: 48 }, (_, h) => (h >= 13 && h <= 15 ? 80 : 10)) } };
+  const forecast = (url) => (url.includes('weather_code%2Cprecipitation_probability') ? storm : []);
+  const { ctx, page, log } = await newApp(browser, { scale: 2, forecast, routeResponse: () => ({ trip: hillTrip() }), storage: { 'pintu.safetySeen': 'true', 'pintu.settings': { hiking: true } } });
+  await page.clock.setFixedTime(new Date('2026-11-22T12:00:00+08:00'));
+  await page.evaluate(([lng, lat]) => window.__gps.push(lng, lat, { accuracy: 8 }), P.a);
+  await page.waitForSelector('#hike-storm:not([hidden])');
+  assert.equal(await text(page, '#hike-storm-text'), 'Ribut petir dijangka di sini dari 1:00 PTG');
+  // About 40 minutes up and half an hour down, with the storm at 1: no time for both.
+  // Turn round halfway to the storm, less a margin: by 12:22.
+  await page.click('#where');
+  await page.fill('#search-input', 'klcc');
+  await page.waitForSelector('#search-results .place');
+  await pickPlace(page);
+  await page.waitForSelector('#plan-storm:not([hidden])');
+  assert.equal(await text(page, '#plan-storm-title'), 'Patah balik sebelum 12:22 PTG');
+  assert.equal(await text(page, '#plan-storm-detail'), 'Ribut petir dijangka dari 1:00 PTG, sebelum sempat naik dan turun. Patah balik sebelum 12:22 PTG, walaupun belum sampai.');
+  // Asked where the hike goes highest, not along the whole way.
+  const asked = new URL(log.forecast.filter((u) => u.includes('weather_code%2Cprecipitation')).at(-1));
+  assert.ok(!asked.searchParams.get('latitude').includes(','), 'one place');
+  await page.screenshot({ path: `${shots}/94-hike-storm.png` });
   assert.deepEqual(log.errors, []);
   await ctx.close();
 });
