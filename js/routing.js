@@ -4,6 +4,7 @@ import { cumulative, decodePolyline, encodePolyline } from './geo.js';
 import { roadNames } from './instructions.js';
 import { climbOf } from './eco.js';
 import { retimeForHiking } from './hike.js';
+import { CALM_PENALTY } from './calm.js';
 
 const MIN_GAP_MS = 1200;   // the public routing servers ask for about one call a second
 const TIMEOUT_MS = 15000;
@@ -24,7 +25,7 @@ export const takeRouteId = () => nextRouteId++;
 
 const COSTING = { car: 'auto', motorcycle: 'motorcycle', bicycle: 'bicycle', walk: 'pedestrian' };
 
-function buildBody({ from, to, stops = [], through = [], mode, avoidTolls, heading, alternates, id, hiking = false, wheelchair = false, lit = false }) {
+function buildBody({ from, to, stops = [], through = [], mode, avoidTolls, heading, alternates, id, hiking = false, wheelchair = false, lit = false, calm = false }) {
   const start = { lat: from.lat, lon: from.lng, type: 'break' };
   if (heading != null) { start.heading = Math.round(heading); start.heading_tolerance = 45; }
   // Points to pass on the way without stopping, facing the way the road goes,
@@ -59,6 +60,11 @@ function buildBody({ from, to, stops = [], through = [], mode, avoidTolls, headi
   // Valhalla can't offer alternatives once a route has stops.
   if (alternates && !stops.length && !through.length) body.alternates = alternates;
   if (mode === 'car' && avoidTolls) body.costing_options = { auto: { use_tolls: 0 } };
+  // A new driver: fewer changes of road, so fewer turns (see calm.js).
+  if (calm && (mode === 'car' || mode === 'motorcycle')) {
+    const costing = COSTING[mode];
+    body.costing_options = { ...body.costing_options, [costing]: { ...body.costing_options?.[costing], maneuver_penalty: CALM_PENALTY } };
+  }
   // Valhalla hands this back untouched: a label for which question this was.
   if (id) body.id = id;
   return body;

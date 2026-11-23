@@ -196,8 +196,43 @@ const SAY = {
   },
 };
 
+// For a new driver, a word after the direction at the moments that need one
+// (see calm.js). Malaysia drives on the left: right turns cross the traffic.
+const TIPS = {
+  ms: {
+    laneRight: 'Masuk ke lorong kanan awal-awal.', laneLeft: 'Masuk ke lorong kiri awal-awal.',
+    giveWay: 'Beri laluan kepada kenderaan dari kanan.', oncoming: 'Awas kenderaan dari depan.',
+    mirror: 'Semak cermin dan titik buta.',
+  },
+  en: {
+    laneRight: 'Move into the right lane early.', laneLeft: 'Move into the left lane early.',
+    giveWay: 'Give way to traffic from the right.', oncoming: 'Watch for oncoming traffic.',
+    mirror: 'Check your mirror and blind spot.',
+  },
+  zh: {
+    laneRight: '请提早换到右边车道。', laneLeft: '请提早换到左边车道。',
+    giveWay: '请让右边来的车先行。', oncoming: '注意对面来车。',
+    mirror: '请看后视镜和盲点。',
+  },
+  ta: {
+    laneRight: 'முன்கூட்டியே வலது வழித்தடத்திற்கு மாறுங்கள்.', laneLeft: 'முன்கூட்டியே இடது வழித்தடத்திற்கு மாறுங்கள்.',
+    giveWay: 'வலதுபுறத்திலிருந்து வரும் வாகனங்களுக்கு வழிவிடுங்கள்.', oncoming: 'எதிரே வரும் வாகனங்களைக் கவனியுங்கள்.',
+    mirror: 'கண்ணாடியையும் பார்வை மறைவுப் பகுதியையும் பாருங்கள்.',
+  },
+};
+
 // Turns a prompt from Guidance into the sentence to say.
 export function speech(prompt, maneuvers, lang) {
+  const text = direction(prompt, maneuvers, lang);
+  if (!text || !prompt.tip) return text;
+  const m = maneuvers[prompt.index];
+  // Lanes mapped at the junction say which one, better than "early" can.
+  if ((prompt.tip === 'laneRight' || prompt.tip === 'laneLeft') && laneAdvice(m?.lanes, lang)) return text;
+  const tip = (TIPS[lang] || TIPS.en)[prompt.tip];
+  return tip ? `${text} ${tip}` : text;
+}
+
+function direction(prompt, maneuvers, lang) {
   const w = SAY[lang] || SAY.en;
   const m = maneuvers[prompt.index];
   const far = (d) => sayDistance(d, lang);

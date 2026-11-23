@@ -474,6 +474,8 @@ a { color: inherit; }
 .tag-clear { background: var(--green); color: #fff; }
 .tag-best { background: var(--panel); color: var(--ink); box-shadow: inset 0 0 0 2px var(--green); }
 .tag-cost { background: var(--panel-3); color: var(--ink); }
+/* New-driver mode: the calmest route on offer. */
+.tag-calm { background: var(--panel); color: var(--ink); box-shadow: inset 0 0 0 2px #7FB2F0; }
 
 /* The trip at a glance: where you are, and what's coming */
 .strip { position: relative; height: 22px; }

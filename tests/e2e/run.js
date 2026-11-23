@@ -3342,6 +3342,61 @@ await check('halal only: food marked halal first, then likely halal, none marked
   await ctx.close();
 });
 
+await check('new driver: the calmest route chosen first, right turns counted, directions sooner and again with a word on what to watch', async () => {
+  // The same streets two ways: the quickest turns right and makes a U-turn; the other,
+  // a few minutes slower, only turns left.
+  const quick = buildTrip(P.a, [
+    { to: P.b, type: 1, street: 'Jalan Ampang', kph: 48 },
+    { to: P.c, type: 10, street: 'Jalan Tun Razak', kph: 55 },
+    { to: P.d, type: 12, street: ['FT2', 'Jalan Pinang'], kph: 48 },
+  ]);
+  const calm = buildTrip(P.a, [
+    { to: P.b, type: 1, street: 'Jalan Ampang', kph: 40 },
+    { to: P.c, type: 15, street: 'Jalan Raja Chulan', kph: 45 },
+    { to: P.d, type: 15, street: 'Jalan Pinang', kph: 40 },
+  ]);
+  const { ctx, page, log } = await newApp(browser, {
+    scale: 2,
+    storage: { 'pintu.safetySeen': 'true', 'pintu.settings': { newDriver: true } },
+    routeResponse: (b) => ({ trip: quick, alternates: b.alternates ? [{ trip: calm }] : [] }),
+  });
+  await toPreview(page);
+  // The routing server is asked for fewer changes of road.
+  assert.equal(log.fossgis[0].costing_options.auto.maneuver_penalty, 30);
+  const opts = page.locator('.route-opt');
+  assert.equal(await opts.count(), 2);
+  assert.equal(await opts.nth(1).getAttribute('aria-checked'), 'true', 'the calmer one is chosen');
+  assert.match(await opts.nth(1).textContent(), /Lebih tenang/);
+  assert.match(await opts.nth(1).textContent(), /Tiada belok kanan/);
+  assert.match(await opts.nth(0).textContent(), /1 belok kanan, 1 pusingan U/);
+  assert.match(await opts.nth(0).textContent(), /Paling cepat/);
+  assert.doesNotMatch(await opts.nth(0).textContent(), /Lebih tenang/);
+  await noOverflow(page, 'new driver routes');
+  await page.screenshot({ path: `${shots}/107-new-driver.png` });
+
+  // Driving the quicker one anyway: the right turn told at 500 m, again at 200 m, then a word at the turn.
+  await opts.nth(0).click();
+  await page.click('#start');
+  await page.waitForSelector('#nav-bar');
+  await driveTo(page, quick, { to: 1200 });
+  await page.waitForTimeout(150);
+  const words = (await said(page)).map((s) => s.text);
+  assert.ok(words.some((w) => /^Dalam 500 meter, belok kanan ke Jalan Tun Razak\. Masuk ke lorong kanan awal-awal\.$/.test(w)), words.join(' | '));
+  assert.ok(words.some((w) => /^Dalam 200 meter, belok kanan ke Jalan Tun Razak\. Masuk ke lorong kanan awal-awal\.$/.test(w)), words.join(' | '));
+  assert.ok(words.includes('Belok kanan ke Jalan Tun Razak. Awas kenderaan dari depan.'), words.join(' | '));
+  await page.click('#btn-end');
+  await page.click('#btn-end');
+  await page.waitForSelector('#btn-settings', { state: 'visible' });
+
+  // Turned off in settings: the quickest is chosen and nothing is counted.
+  await page.click('#btn-settings');
+  assert.equal(await text(page, '#set-newdriver-title'), 'Pemandu baru');
+  assert.equal(await page.isChecked('#newdriver-on'), true);
+  await page.locator('#newdriver-on').evaluate((e) => e.click());
+  assert.equal(JSON.parse(await page.evaluate(() => localStorage.getItem('pintu.settings'))).newDriver, false);
+  await ctx.close();
+});
+
 await check('HUD: big, black, flipped for the windscreen, and easy to leave', async () => {
   const trip = prepareTrip(cityTrip());
   for (const viewport of [{ width: 390, height: 664 }, { width: 844, height: 390 }, { width: 320, height: 568 }]) {

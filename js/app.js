@@ -73,6 +73,7 @@ import { carActive, carDistance as distanceOnCard, carSeenAt, carStep, HEARTBEAT
 import { fetchDepartures, isStop, REFRESH_MS as DEPS_REFRESH_MS, SHOWN as DEPS_SHOWN, stillToGo, whenLeaves } from './departures.js';
 import { arrowFor, turnArrow } from './turn-arrow.js';
 import { fuelFactor, thriftiest } from './eco.js';
+import { calmest } from './calm.js';
 import { HikeLog, climbLeft, darkness, downSeconds, heightAt, isDark, profileOf, profileShape, profileStats, sunTimes } from './hike.js';
 import { fetchStorm, stormAdvice } from './storm.js';
 import { HikeShare, backByFrom, followHike, suggestBackBy, watchHike } from './hikeshare.js';
@@ -141,7 +142,7 @@ const S = {
   routeError: null,
   mode: load('mode', 'car'),
   avoidTolls: load('avoidTolls', false),
-  settings: { lang: 'ms', theme: 'auto', muted: false, view3d: true, solat: true, simSpeed: 4, voiceLevel: 'full', voiceCharacter: 'standard', speedLimit: true, weather: true, radarMap: false, halal: false, hudMirror: true, hudInk: 'white', speedCameras: true, camerasMap: true, satellite: false, transit: false, hiking: false, backSeat: true, photos: true, litAtNight: true, wheelchair: false, roadWarnings: true, sayLights: false, traffic: true, trafficMap: true, offlineMap: true, keepDrive: true, keepTrips: true, saver: 'auto', name: '', commute: { ...COMMUTE_DEFAULTS }, ...load('settings', {}) },
+  settings: { lang: 'ms', theme: 'auto', muted: false, view3d: true, solat: true, simSpeed: 4, voiceLevel: 'full', voiceCharacter: 'standard', speedLimit: true, newDriver: false, weather: true, radarMap: false, halal: false, hudMirror: true, hudInk: 'white', speedCameras: true, camerasMap: true, satellite: false, transit: false, hiking: false, backSeat: true, photos: true, litAtNight: true, wheelchair: false, roadWarnings: true, sayLights: false, traffic: true, trafficMap: true, offlineMap: true, keepDrive: true, keepTrips: true, saver: 'auto', name: '', commute: { ...COMMUTE_DEFAULTS }, ...load('settings', {}) },
   vehicles: load('vehicles', {}),
   looks: { ...DEFAULT_LOOKS, ...load('looks', {}) },
   scene: null,
@@ -254,6 +255,8 @@ function pricedVehicle() { return priced(vehicle(), S.fuel); }
 // On a bicycle too: no fuel, tolls, parking or speed cameras.
 const onFoot = () => S.mode === 'walk' || S.mode === 'transit' || S.mode === 'bicycle';
 function driveMode() { return onFoot() ? (S.returnMode || load('mode', 'car')) : S.mode; }
+// New-driver mode, in a car or on a motorbike: calmer routes, directions sooner. See calm.js.
+const newDriver = () => !!S.settings.newDriver && (S.mode === 'car' || S.mode === 'motorcycle');
 function saveVehicles() { save('vehicles', S.vehicles); }
 
 /* ---------- Words and icons ---------- */
@@ -482,6 +485,9 @@ function applyStaticText() {
   $('plan-toll-chev').innerHTML = UI.chevron;
   label($('plan-parking-clear'), t('parkingRemove'), UI.close);
   renderSaved();
+  $('set-newdriver-title').textContent = t('setNewDriver');
+  $('newdriver-text').textContent = t('newDriverText');
+  $('newdriver-on-label').textContent = t('newDriverOn');
   $('set-limit-title').textContent = t('setLimit');
   $('limit-text').textContent = t('limitText');
   $('limit-on-label').textContent = t('limitOn');
@@ -716,6 +722,7 @@ function renderSegments() {
   set('voice-full', S.settings.voiceLevel === 'full');
   set('voice-turns', S.settings.voiceLevel === 'turns');
   $('limit-on').checked = S.settings.speedLimit;
+  $('newdriver-on').checked = !!S.settings.newDriver;
   $('camera-on').checked = S.settings.speedCameras;
   renderTngSetting();
   renderBudiSetting();
@@ -2608,27 +2615,28 @@ async function loadRoutes() {
   try {
     const fixed = fixedRouteFor(from);
     const routes = fixed ? [fixed] : await fetchRoutes({
-      from, to: routeEnd(), stops: S.stops, mode: S.mode, avoidTolls: S.avoidTolls, alternates: 2, signal: ctrl.signal, hiking: hiking(), ...walkOptions(from),
+      from, to: routeEnd(), stops: S.stops, mode: S.mode, avoidTolls: S.avoidTolls, alternates: 2, signal: ctrl.signal, hiking: hiking(), ...walkOptions(from), calm: newDriver(),
     });
     if (ctrl.signal.aborted) return;
     S.routes = routes;
-    S.selected = 0;
+    // A new driver starts on the calmest, when it's clearly calmer and not much slower.
+    S.selected = newDriver() ? calmest(routes)?.index ?? 0 : 0;
     S.routePicked = false;
     save('lastProvider', routes[0]?.provider || '');
     S.routeState = 'ready';
-    stopsAlong(routes[0]);
+    stopsAlong(routes[S.selected]);
     renderRoutes();
     loadRouteTraffic(routes);
     checkStopOrder();
     checkCrossings(routes);
     if (S.startWhenRouted) {
       S.startWhenRouted = false;
-      S.route = routes[0];
+      S.route = routes[S.selected];
       startGuidance({ simulate: false });
       return;
     }
     S.previewMoved = false;
-    mapView?.revealRoute(routes, 0);
+    mapView?.revealRoute(routes, S.selected);
     mapView?.fit(routes.map((r) => r.coords), mapPadding());
   } catch (err) {
     if (ctrl.signal.aborted || err.code === 'cancelled') return;
@@ -3028,9 +3036,10 @@ function loadRouteTraffic(routes) {
   });
   Promise.all(routes.map(each)).then(() => {
     if (ctrl.signal.aborted || S.routes !== routes || S.view !== 'preview') return;
-    // Unless you've already picked one, the quickest right now is chosen for you.
-    const best = fastestNow(routes);
-    if (!S.routePicked && best !== S.selected && withTraffic(routes[S.selected]) - withTraffic(routes[best]) >= 120) {
+    // Unless you've already picked one, the quickest right now is chosen for you;
+    // for a new driver, the calmest that isn't much slower in this traffic.
+    const best = newDriver() ? calmest(routes, withTraffic).index : fastestNow(routes);
+    if (!S.routePicked && best !== S.selected && (newDriver() || withTraffic(routes[S.selected]) - withTraffic(routes[best]) >= 120)) {
       S.selected = best;
       mapView?.showRoutes(routes, best);
     }
@@ -3072,6 +3081,7 @@ function renderRoutes() {
   list.setAttribute('role', 'radiogroup');
   const pv = onFoot() ? null : pricedVehicle();
   const eco = onFoot() ? null : thriftiest(S.routes.map(withLights), vehicle(), driveMode(), withTraffic);
+  const calm = newDriver() ? calmest(S.routes, withTraffic) : null;
   list.replaceChildren(...S.routes.map((r, i) => {
     const li = document.createElement('li');
     const btn = document.createElement('button');
@@ -3127,6 +3137,11 @@ function renderRoutes() {
     if (S.routes.length > 1 && i === fastestNow(S.routes)) {
       tags.append(tag(t(S.routes.every((x) => x.traffic) ? 'fastestNow' : 'fastest'), 'tag-best'));
     }
+    // New to driving: the turns across the traffic on each, and the calmest.
+    if (calm) {
+      if (!calm.quickest && i === calm.index) tags.append(tag(t('calmer'), 'tag-calm'));
+      tags.append(tag(hardTag(calm.hard[i]), 'tag-cost'));
+    }
     btn.append(tags);
     btn.addEventListener('click', () => selectRoute(i));
     li.append(btn);
@@ -3142,6 +3157,14 @@ function renderRoutes() {
   renderJourney();
   renderMapExtras();
   updateBottomInset();
+}
+
+function hardTag({ right, uturn }) {
+  if (!right && !uturn) return t('hardNone');
+  const parts = [];
+  if (right) parts.push(right === 1 ? t('hardRightOne') : t('hardRight', { n: right }));
+  if (uturn) parts.push(uturn === 1 ? t('hardUturnOne') : t('hardUturn', { n: uturn }));
+  return parts.join(', ');
 }
 
 function tag(text, kind = '') {
@@ -3663,7 +3686,7 @@ function loadOtherWay() {
   const finish = (next) => { if (S.otherWay?.key === key) S.otherWay = next; };
   // Only the free route servers: a comparison isn't worth TomTom's allowance.
   const providers = routeProviders().filter((p) => !p.plain);
-  fetchRoutes({ from: S.routeFrom, to: routeEnd(), stops: S.stops, mode: S.mode, avoidTolls: wantFree, alternates: 0, id: 'pintu-compare', signal: ctrl.signal }, { providers })
+  fetchRoutes({ from: S.routeFrom, to: routeEnd(), stops: S.stops, mode: S.mode, avoidTolls: wantFree, alternates: 0, id: 'pintu-compare', signal: ctrl.signal, calm: newDriver() }, { providers })
     .then(async ([route]) => {
       if (!route) throw new Error('no route');
       let tolls = null;
@@ -3733,7 +3756,7 @@ async function checkCrossings(routes) {
       if (!route) {
         const got = await fetchRoutes({
           from: S.routeFrom, to: routeEnd(), stops: S.stops, through: [throughFor(item.c, found.intoSg)],
-          mode: S.mode, avoidTolls: S.avoidTolls, alternates: 0, id: 'pintu-crossing', signal: ctrl.signal,
+          mode: S.mode, avoidTolls: S.avoidTolls, alternates: 0, id: 'pintu-crossing', signal: ctrl.signal, calm: newDriver(),
         });
         route = got[0];
         if (crossingOf(route)?.crossing.id !== item.c.id) route = null;
@@ -5419,7 +5442,7 @@ function startGuidance({ simulate }) {
     // The lights are looked for along this one route instead, below.
     S.alongCtrl?.abort();
   }
-  S.guidance = new Guidance(S.route, { walking: S.mode === 'walk' });
+  S.guidance = new Guidance(S.route, { walking: S.mode === 'walk', newDriver: newDriver() });
   S.greeted = false;
   // Driving time carries on into the next trip unless there was a proper rest.
   const before = load('driveTime', null);
@@ -5981,7 +6004,7 @@ async function considerFaster() {
   try {
     const fix = S.fix;
     const [route] = await fetchRoutes({
-      from: fix, to: routeEnd(), through, mode: S.mode, avoidTolls: S.avoidTolls, hiking: hiking(), ...walkOptions(fix),
+      from: fix, to: routeEnd(), through, mode: S.mode, avoidTolls: S.avoidTolls, hiking: hiking(), ...walkOptions(fix), calm: newDriver(),
       heading: (fix.speed ?? 0) > 3 ? fix.heading : null,
     });
     if (S.view !== 'nav' || S.traffic !== traffic) return;
@@ -6613,6 +6636,7 @@ async function reroute(fix, { added = false } = {}) {
       hiking: hiking(),
       ...walkOptions(fix),
       avoidTolls: S.avoidTolls,
+      calm: newDriver(),
       heading: moving ? fix.heading : null,
     });
     if (S.view !== 'nav') return;
@@ -6634,7 +6658,7 @@ async function reroute(fix, { added = false } = {}) {
 // A new route mid-trip: everything that follows the route starts again on it.
 function useRoute(route) {
   S.route = route;
-  S.guidance = new Guidance(route, { walking: S.mode === 'walk' });
+  S.guidance = new Guidance(route, { walking: S.mode === 'walk', newDriver: newDriver() });
   motion.setRoute(route);
   startScene(route);
   S.cameras = placeCameras(route);
@@ -8258,6 +8282,11 @@ function wire() {
   $('voice-full').addEventListener('click', () => setVoiceLevel('full'));
   $('voice-turns').addEventListener('click', () => setVoiceLevel('turns'));
   $('limit-on').addEventListener('change', (e) => setSetting('speedLimit', e.target.checked));
+  $('newdriver-on').addEventListener('change', (e) => {
+    setSetting('newDriver', e.target.checked);
+    if (S.guidance) S.guidance.newDriver = e.target.checked && S.mode !== 'walk';
+    if (S.view === 'preview' && S.routes.length) loadRoutes();
+  });
   $('backseat-on').addEventListener('change', (e) => setSetting('backSeat', e.target.checked));
   $('lit-on').addEventListener('change', (e) => setSetting('litAtNight', e.target.checked));
   $('wheelchair-on').addEventListener('change', (e) => setSetting('wheelchair', e.target.checked));

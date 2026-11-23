@@ -488,6 +488,26 @@ A full toll price, like "RM27.10" from Juru to Sungai Besi, needs every plaza's 
 highways with one fixed car fare are in the app (see Tolls); the rest fill in as Pintu's drivers
 say what they paid.
 
+## New driver
+
+For a P licence, or anyone who'd rather not be rushed: **Pemandu baru** in settings, for a car or a
+motorbike (`js/calm.js`).
+
+- **Calmer routes.** Malaysia drives on the left, so a right turn crosses the oncoming traffic and
+  a U-turn crosses it and comes back. Each route counts them, and merges onto faster roads,
+  roundabouts and other turns, into a score. The routing server is asked to charge 30 seconds for
+  each change of road instead of its usual 5, so its routes stay on one road for longer. Of the
+  routes on offer, the calmest is chosen first and marked **Lebih tenang** when it's clearly calmer
+  than the quickest and not much slower (no more than a quarter longer, nor 12 minutes). Each route
+  says its right turns and U-turns ("1 belok kanan, 1 pusingan U", or "Tiada belok kanan").
+- **Directions sooner, and again.** Each turn is told further out (500 m in town, 1 km on main
+  roads, 2.5 km on highways), told again nearer (200 m, 400 m, 1 km), and the last word comes early
+  enough to check the mirror and change lane calmly.
+- **What to watch for.** Before a right turn or U-turn, "Masuk ke lorong kanan awal-awal" (unless
+  the lanes are mapped, when Pintu says which); at it, "Awas kenderaan dari depan". Before a
+  roundabout, "Beri laluan kepada kenderaan dari kanan". Joining a fast road, "Semak cermin dan
+  titik buta".
+
 ## Using less fuel
 
 Of the routes on offer, the one that uses clearly least petrol (or charge, in an electric car)

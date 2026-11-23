@@ -2,6 +2,7 @@
 // along it, what comes next, what to say and when you've left the route.
 // It has no idea the browser exists, so all of it can be tested without one.
 import { angleDiff, bearing, clamp, haversine, projectOnSegment } from './geo.js';
+import { tipFor } from './calm.js';
 
 const BACK_SLACK = 25;      // metres progress may slip back from GPS jitter
 const DEST_RADIUS = 25;     // metres from the destination that count as arrived
@@ -14,19 +15,27 @@ const DRIFT_M = 120;
 const DRIFT_SECONDS = 15;
 const DRIFT_ANGLE = 25;
 
-export function promptDistances(speed, walking = false) {
+export function promptDistances(speed, walking = false, newDriver = false) {
   if (walking) return { far: 60, now: 20 };
   const v = Math.max(speed || 0, 8);
+  // New to it: told sooner, told again on the way (`mid`), and the last word
+  // early enough to check the mirror and change lane calmly.
+  if (newDriver) {
+    if (v >= 22) return { far: 2500, mid: 1000, now: v * 11 };
+    if (v >= 14) return { far: 1000, mid: 400, now: v * 8 };
+    return { far: 500, mid: 200, now: Math.max(60, v * 7) };
+  }
   if (v >= 22) return { far: 2000, now: v * 9 };   // from about 80 km/h
   if (v >= 14) return { far: 700, now: v * 6 };    // from about 50 km/h
   return { far: 300, now: Math.max(40, v * 5) };
 }
 
 export class Guidance {
-  constructor(route, { walking = false } = {}) {
+  constructor(route, { walking = false, newDriver = false } = {}) {
     this.route = route;
     // On foot, GPS wanders more among buildings and the turns come closer together.
     this.walking = walking;
+    this.newDriver = !walking && newDriver;
     this.destRadius = walking ? 15 : DEST_RADIUS;
     this.offSeconds = walking ? 20 : OFF_SECONDS;
     this.s = 0;
@@ -110,14 +119,15 @@ export class Guidance {
   // fetched can be ready in time. A plan, not a promise: speed changes the wording.
   upcoming(speed, count = 2) {
     const { maneuvers } = this.route;
-    const { far } = promptDistances(speed, this.walking);
+    const { far, mid } = promptDistances(speed, this.walking, this.newDriver);
     const first = this.lastState?.nextIndex ?? 0;
     const out = [];
     for (let i = first; i < Math.min(first + count, maneuvers.length); i++) {
-      if (maneuvers[i].beginDist - this.s >= far) out.push({ kind: 'far', index: i, distance: far });
+      if (maneuvers[i].beginDist - this.s >= far) out.push(this._tip({ kind: 'far', index: i, distance: far }));
+      if (mid && maneuvers[i].beginDist - this.s >= mid) out.push(this._tip({ kind: 'far', index: i, distance: mid, again: true }));
       const now = { kind: 'now', index: i, distance: 0 };
       if (!maneuvers[i].isStop && maneuvers[i + 1] && maneuvers[i + 1].beginDist - maneuvers[i].beginDist < 150) now.thenIndex = i + 1;
-      out.push(now);
+      out.push(this._tip(now));
     }
     return out;
   }
@@ -126,7 +136,14 @@ export class Guidance {
   repeat() {
     const st = this.lastState;
     if (!st || st.arrived) return null;
-    return { kind: 'repeat', index: st.nextIndex, distance: st.distanceToNext };
+    return this._tip({ kind: 'repeat', index: st.nextIndex, distance: st.distanceToNext });
+  }
+
+  // For a new driver, what to do at this one: a word said after the direction.
+  _tip(prompt) {
+    if (!this.newDriver) return prompt;
+    const tip = tipFor(prompt.kind, this.route.maneuvers[prompt.index]);
+    return tip ? { ...prompt, tip } : prompt;
   }
 
   _nearest(p, fix, from, to, within = Infinity) {
@@ -250,14 +267,15 @@ export class Guidance {
     if (st.stopReached != null) out.push({ kind: 'stop', index: st.stopReached });
     const i = st.nextIndex;
     const d = st.distanceToNext;
-    const { far, now } = promptDistances(speed, this.walking);
+    const { far, mid, now } = promptDistances(speed, this.walking, this.newDriver);
 
     if (!this.started) {
       this.started = true;
       this.lastNext = i;
       if (d <= far) this.spoken.add(`${i}:far`);
+      if (mid && d <= mid) this.spoken.add(`${i}:mid`);
       if (d <= now) this.spoken.add(`${i}:now`);
-      out.push({ kind: 'intro', index: i, distance: d });
+      out.push(this._tip({ kind: 'intro', index: i, distance: d }));
       return out;
     }
 
@@ -268,15 +286,22 @@ export class Guidance {
       if (!this.spoken.has(`${i}:now`)) {
         this.spoken.add(`${i}:now`);
         this.spoken.add(`${i}:far`);
+        this.spoken.add(`${i}:mid`);
         const prompt = { kind: 'now', index: i, distance: d };
         const m = this.route.maneuvers;
         if (!m[i].isStop && m[i + 1] && m[i + 1].beginDist - m[i].beginDist < 150) prompt.thenIndex = i + 1;
-        out.push(prompt);
+        out.push(this._tip(prompt));
       }
     } else if (d <= far) {
       if (!this.spoken.has(`${i}:far`) && d > now * 1.5) {
         this.spoken.add(`${i}:far`);
-        out.push({ kind: 'far', index: i, distance: d });
+        // Already as close as the second telling: once is enough.
+        if (mid && d <= mid * 1.25) this.spoken.add(`${i}:mid`);
+        out.push(this._tip({ kind: 'far', index: i, distance: d }));
+      } else if (mid && d <= mid && !this.spoken.has(`${i}:mid`) && d > now * 1.5) {
+        // Told once already; told again, nearer.
+        this.spoken.add(`${i}:mid`);
+        out.push(this._tip({ kind: 'far', index: i, distance: d, again: true }));
       }
     } else if (changed && d > 2000) {
       out.push({ kind: 'continue', index: i, distance: d });
