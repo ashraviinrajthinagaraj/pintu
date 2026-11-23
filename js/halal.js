@@ -1,0 +1,42 @@
+// Halal food. Pintu can't certify anything: JAKIM's logo at the shop is what
+// counts. What it can do is sort what OpenStreetMap says about each place:
+//   'yes'    marked halal there (diet:halal, or "halal" in its name);
+//   'likely' a chain whose Malaysian outlets are certified, or Malay, mamak,
+//            Arab or other Muslim cooking, not marked either way;
+//   'no'     marked not halal, or plainly serving pork or alcohol;
+//   null     nothing known.
+// With the filter on, 'no' is left out, 'yes' and 'likely' come first, and
+// places with nothing known wait behind a button.
+
+// Chains whose outlets in Malaysia are halal-certified, by their own word.
+const CHAINS = /\b(mcdonald'?s|kfc|marrybrown|pizza hut|domino'?s|subway|texas chicken|a&w|burger king|secret recipe|sushi king|starbucks|tealive|zus coffee|oldtown|old town white coffee|nando'?s|dunkin|baskin|krispy kreme|pelita|nasi kandar line clear|richiamo|chatime|the chicken rice shop|kenny rogers|wendy'?s|carl'?s jr|popeyes|shihlin|absolute thai|mr\.? dakgalbi|stuff'?d|myburgerlab|kopitiam pak li)\b/i;
+const MUSLIM_COOKING = new Set(['malay', 'malaysian_malay', 'indian_muslim', 'mamak', 'nasi_kandar', 'arab', 'arabic', 'middle_eastern', 'lebanese', 'turkish', 'persian', 'iranian', 'pakistani', 'afghan', 'indonesian', 'yemeni', 'mandi', 'kebab', 'syrian', 'egyptian', 'moroccan', 'bangladeshi', 'acehnese', 'padang']);
+const MUSLIM_NAME = /\b(nasi kandar|mamak|nasi arab|mandi|kebab|shawarma|syawarma|halal)\b/i;
+const NOT_HALAL_NAME = /\b(pork|babi|bak ?kut ?teh|bah ?kut ?teh|char ?siu|char ?siew|siu ?yuk|siew ?yoke|chu ?yuk|lechon|bacon|beer|brew(ery|house|pub)|wine bar|pub|tavern)\b|豬|猪|肉骨茶|叉烧|烧肉/i;
+const NOT_HALAL_COOKING = /(^|;)\s*(pork|bak_kut_teh|char_siu|roast_pork|barbecue_pork)\s*(;|$)/i;
+
+export function halalOf({ name = '', brand = '', tags = {} } = {}) {
+  const said = String(tags['diet:halal'] || tags.halal || '').toLowerCase();
+  if (said === 'yes' || said === 'only') return 'yes';
+  if (said === 'no') return 'no';
+  const words = `${name} ${brand}`;
+  if (NOT_HALAL_NAME.test(words) || NOT_HALAL_COOKING.test(tags.cuisine || '') || ['bar', 'pub', 'biergarten'].includes(tags.amenity) || tags['drink:beer'] === 'yes' || tags['diet:pork'] === 'yes') return 'no';
+  if (/\bhalal\b/i.test(words)) return 'yes';
+  if (CHAINS.test(words)) return 'likely';
+  const cooking = String(tags.cuisine || '').toLowerCase().split(/[;,]/).map((c) => c.trim());
+  if (cooking.some((c) => MUSLIM_COOKING.has(c)) || MUSLIM_NAME.test(words)) return 'likely';
+  return null;
+}
+
+const ORDER = { yes: 0, likely: 1 };
+
+// With the filter on: what to show (halal first, then likely, each in the order
+// it came, the nearest first), and how many are left unknown.
+export function halalFirst(places) {
+  const shown = places.filter((p) => p.halal === 'yes' || p.halal === 'likely')
+    .map((p, i) => [p, i])
+    .sort(([a, i], [b, j]) => ORDER[a.halal] - ORDER[b.halal] || i - j)
+    .map(([p]) => p);
+  const unknown = places.filter((p) => p.halal == null);
+  return { shown, unknown };
+}

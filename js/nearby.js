@@ -6,6 +6,7 @@ import { within } from './net.js';
 import { tilesAround } from './parking.js';
 import { overpass } from './places.js';
 import { readPlaces, tileAddress } from './tiles.js';
+import { halalOf } from './halal.js';
 
 const FOOD = new Set(['restaurant', 'fast_food', 'food_court', 'cafe']);
 const SIGHTS = new Set(['attraction', 'museum', 'viewpoint', 'theme_park', 'zoo', 'aquarium', 'gallery', 'monument', 'memorial', 'castle', 'ruins', 'fort']);
@@ -57,6 +58,7 @@ export function parseNearby(json) {
       kind: tags.tourism || tags.amenity || '',
       lng,
       lat,
+      ...(FOOD.has(tags.amenity) ? { halal: halalOf({ name: tags.name || '', brand: tags.brand || '', tags }) } : {}),
     });
   }
   return out;
@@ -72,6 +74,8 @@ export function rankNearby(places, center, radius) {
   for (const p of near) {
     const twin = out.find((q) => haversine([q.lng, q.lat], [p.lng, p.lat]) < (p.name && p.name === q.name ? 120 : 30));
     if (!twin) out.push(p);
+    // What one source knew about halal food, the other may not have.
+    else if (twin.halal == null && p.halal != null) twin.halal = p.halal;
     if (out.length === MAX_SHOWN) break;
   }
   return out;
@@ -91,7 +95,7 @@ async function fromTiles(center, category, { signal, fetchImpl, tileUrl }) {
         return r.arrayBuffer();
       });
       for (const p of readPlaces(buffer, tile)) {
-        if (cat.tile(p)) found.push({ id: p.id, name: p.name, kind: p.subclass || p.class, lng: p.lng, lat: p.lat });
+        if (cat.tile(p)) found.push({ id: p.id, name: p.name, kind: p.subclass || p.class, lng: p.lng, lat: p.lat, ...(category === 'food' ? { halal: halalOf({ name: p.name }) } : {}) });
       }
       read++;
     } catch { /* the rest may still answer */ }
@@ -104,14 +108,16 @@ export async function findNearby(center, category, {
   fetchImpl = (...a) => fetch(...a),
   tileUrl = CONFIG.poiTiles,
   servers = CONFIG.overpass,
+  tags = false,     // what OpenStreetMap says about each place is wanted (halal food), not only where
 } = {}) {
   const { radius } = NEARBY[category];
   const tiles = await fromTiles(center, category, { signal, fetchImpl, tileUrl });
   let ranked = rankNearby(tiles.found, center, radius);
-  if (ranked.length >= ENOUGH) return ranked;
+  if (ranked.length >= ENOUGH && !tags) return ranked;
   // Too few close by, or the tiles couldn't be read: OpenStreetMap, further out.
   const json = await overpass(nearbyQuery(category, center), { signal, fetchImpl, servers }).catch(() => null);
-  if (json) ranked = rankNearby([...tiles.found, ...parseNearby(json)], center, radius);
+  // OpenStreetMap's first: it says more about each place than the tiles do.
+  if (json) ranked = rankNearby([...parseNearby(json), ...tiles.found], center, radius);
   else if (!tiles.ok) throw new Error('nothing answered');
   return ranked;
 }

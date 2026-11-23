@@ -2042,3 +2042,14 @@ html.is-car .maplibregl-ctrl-bottom-left { left: var(--car-left, 0px); bottom: v
 .pill-rain.is-heavy { background: #B26A00; }
 .weather-radar { margin: 0 0 10px; color: var(--ink); font-weight: 600; }
 .weather-radar-map { margin-bottom: 8px; }
+
+/* Halal food: the switch over a list of food places, and each place's mark */
+.halal-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; margin: 2px 0 8px; }
+.halal-bar[hidden] { display: none; }
+.halal-btn { min-height: 40px; padding: 6px 14px; border-radius: 20px; border: 1.5px solid var(--line); background: transparent; color: var(--ink); font-weight: 700; }
+.halal-btn[aria-pressed="true"] { background: #1F7A4C; border-color: #1F7A4C; color: #fff; }
+.halal-note { flex: 1 1 200px; color: var(--mute); font-size: 13px; }
+.halal-mark { align-self: flex-start; justify-self: start; width: fit-content; margin-top: 4px; padding: 1px 8px; border-radius: 8px; font-size: 13px; font-weight: 700; }
+.halal-mark.is-yes { background: #1F7A4C; color: #fff; }
+.halal-mark.is-likely { background: var(--panel-2); color: var(--ink); }
+.halal-more { margin: 6px 0; }

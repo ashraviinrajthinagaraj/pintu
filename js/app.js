@@ -67,6 +67,7 @@ import { loadStates, shapesOf, stateAt, stretchIn } from './states.js';
 import { schoolTime } from './school.js';
 import { rideState } from './ride.js';
 import { makeMove, MoveError, readCode, showCode, takeMove } from './move.js';
+import { halalFirst } from './halal.js';
 import { fetchFrame, RADAR_CREDIT, RADAR_EVERY_MS, RadarReader, radarTiles, rainOnRoute } from './radar.js';
 import { carActive, carDistance as distanceOnCard, carSeenAt, carStep, HEARTBEAT_MS as CAR_BEAT_MS, onCarScreen, sendIcon, sendPlaces, sendResults, sendState, startCar } from './car.js';
 import { fetchDepartures, isStop, REFRESH_MS as DEPS_REFRESH_MS, SHOWN as DEPS_SHOWN, stillToGo, whenLeaves } from './departures.js';
@@ -140,7 +141,7 @@ const S = {
   routeError: null,
   mode: load('mode', 'car'),
   avoidTolls: load('avoidTolls', false),
-  settings: { lang: 'ms', theme: 'auto', muted: false, view3d: true, solat: true, simSpeed: 4, voiceLevel: 'full', voiceCharacter: 'standard', speedLimit: true, weather: true, radarMap: false, hudMirror: true, hudInk: 'white', speedCameras: true, camerasMap: true, satellite: false, transit: false, hiking: false, backSeat: true, photos: true, litAtNight: true, wheelchair: false, roadWarnings: true, sayLights: false, traffic: true, trafficMap: true, offlineMap: true, keepDrive: true, keepTrips: true, saver: 'auto', name: '', commute: { ...COMMUTE_DEFAULTS }, ...load('settings', {}) },
+  settings: { lang: 'ms', theme: 'auto', muted: false, view3d: true, solat: true, simSpeed: 4, voiceLevel: 'full', voiceCharacter: 'standard', speedLimit: true, weather: true, radarMap: false, halal: false, hudMirror: true, hudInk: 'white', speedCameras: true, camerasMap: true, satellite: false, transit: false, hiking: false, backSeat: true, photos: true, litAtNight: true, wheelchair: false, roadWarnings: true, sayLights: false, traffic: true, trafficMap: true, offlineMap: true, keepDrive: true, keepTrips: true, saver: 'auto', name: '', commute: { ...COMMUTE_DEFAULTS }, ...load('settings', {}) },
   vehicles: load('vehicles', {}),
   looks: { ...DEFAULT_LOOKS, ...load('looks', {}) },
   scene: null,
@@ -4886,13 +4887,15 @@ async function loadNearby() {
   const home = CONFIG.home.center;
   const center = S.fix ? { lng: S.fix.lng, lat: S.fix.lat } : mapView?.center() || { lng: home[0], lat: home[1] };
   $('explore-where').textContent = t(S.fix ? 'nearYou' : 'nearMap');
+  S.halalMore = false;
+  renderHalalBar('explore', category);
   const status = $('explore-status');
   status.classList.remove('is-error');
   status.textContent = t('nearbySearching');
   $('explore-list').replaceChildren();
   mapView?.setPins([], pickNearby);
   try {
-    const found = await findNearby(center, category, { signal: ctrl.signal, tileUrl: mapView?.tileUrl() });
+    const found = await findNearby(center, category, { signal: ctrl.signal, tileUrl: mapView?.tileUrl(), tags: category === 'food' && S.settings.halal });
     if (ctrl.signal.aborted) return;
     S.nearby = found.map((p) => ({ ...p, name: p.name || t(`unnamed_${category}`), category, label: p.name || t(`unnamed_${category}`) }));
     renderNearby(center);
@@ -4913,7 +4916,8 @@ async function loadNearby() {
 
 function renderNearby(center) {
   const lang = getLang();
-  $('explore-list').replaceChildren(...S.nearby.map((p) => {
+  const list = halalFilter(S.nearby, S.exploreCat);
+  $('explore-list').replaceChildren(...list.shown.map((p) => {
     const li = document.createElement('li');
     const btn = document.createElement('button');
     btn.type = 'button';
@@ -4923,15 +4927,67 @@ function renderNearby(center) {
     const span = document.createElement('span');
     span.textContent = [fmtDistance(p.distance), kindLabel(p.kind, lang)].filter(Boolean).join(' · ');
     btn.append(strong, span);
+    halalMark(btn, p, list.on);
     btn.addEventListener('click', () => pickNearby(p));
     li.append(btn);
     return li;
-  }));
-  mapView?.setPins(S.nearby, pickNearby);
-  if (S.nearby.length) {
+  }), ...halalMoreRow(list, () => renderNearby(center)));
+  mapView?.setPins(list.shown, pickNearby);
+  if (list.shown.length) {
     const pad = { top: 120, bottom: $('explore').offsetHeight + 30, left: 40, right: 40 };
-    mapView?.fit([[[center.lng, center.lat], ...S.nearby.slice(0, 12).map((p) => [p.lng, p.lat])]], pad);
+    mapView?.fit([[[center.lng, center.lat], ...list.shown.slice(0, 12).map((p) => [p.lng, p.lat])]], pad);
   }
+  if (list.on && !list.shown.length && !list.unknown) $('explore-status').textContent = t('halalNone');
+}
+
+/* ---------- Halal food ---------- */
+
+// With "Halal only" on, food places marked halal come first, then those likely
+// halal; those marked not halal go; the rest wait behind a button. See halal.js.
+function halalFilter(places, category) {
+  const on = category === 'food' && S.settings.halal;
+  if (!on) return { on, shown: places, unknown: 0 };
+  const { shown, unknown } = halalFirst(places);
+  return { on, shown: S.halalMore ? [...shown, ...unknown] : shown, unknown: S.halalMore ? 0 : unknown.length };
+}
+
+function halalMark(btn, p, on) {
+  if (!on || !p.halal) return;
+  const mark = document.createElement('span');
+  mark.className = `halal-mark is-${p.halal}`;
+  mark.textContent = t(p.halal === 'yes' ? 'halalYes' : 'halalLikely');
+  btn.append(mark);
+}
+
+function halalMoreRow(list, again) {
+  if (!list.unknown) return [];
+  const li = document.createElement('li');
+  const more = document.createElement('button');
+  more.type = 'button';
+  more.className = 'link-btn halal-more';
+  more.textContent = t('halalMore', { n: list.unknown });
+  more.addEventListener('click', () => {
+    S.halalMore = true;
+    again();
+  });
+  li.append(more);
+  return [li];
+}
+
+// The switch over a list of food places.
+function renderHalalBar(where, category) {
+  const bar = $(`${where}-halal`);
+  bar.hidden = category !== 'food';
+  const btn = $(`${where}-halal-btn`);
+  btn.textContent = t('halalOnly');
+  btn.setAttribute('aria-pressed', String(!!S.settings.halal));
+  bar.querySelector('.halal-note').textContent = S.settings.halal ? t('halalNote') : '';
+}
+
+function toggleHalal(reload) {
+  setSetting('halal', !S.settings.halal);
+  S.halalMore = false;
+  reload();
 }
 
 function pickNearby(p) {
@@ -5220,6 +5276,8 @@ async function loadStops() {
   const fromS = tripFromS();
   S.stopResults = [];
   S.stopsShown = '';
+  S.halalMore = false;
+  renderHalalBar('stops', S.stopCat);
   $('stops-list').replaceChildren();
   mapView?.setPins([], pickStop);
   const status = $('stops-status');
@@ -5232,6 +5290,7 @@ async function loadStops() {
   try {
     const found = await findAlongRoute(route, S.stopCat, fromS, {
       signal: ctrl.signal,
+      tags: S.stopCat === 'food' && S.settings.halal,
       tileUrl: mapView?.tileUrl(),
       // Worth showing straight away, while the rest of the road is still being read.
       onProgress: (list) => {
@@ -5258,12 +5317,13 @@ async function loadStops() {
 }
 
 function renderStopResults(route, fromS) {
-  const shown = S.stopResults.map((p) => p.id).join();
+  const list = halalFilter(S.stopResults, S.stopCat);
+  const shown = `${list.shown.map((p) => `${p.id}:${p.halal || ''}`).join()}|${list.unknown}`;
   if (shown === S.stopsShown) return;
   S.stopsShown = shown;
   const v = vehicle();
   const left = v && (S.stopCat === 'fuel' || S.stopCat === 'ev') ? rangeLeft(v, S.drivenKm) : null;
-  $('stops-list').replaceChildren(...S.stopResults.map((p) => {
+  $('stops-list').replaceChildren(...list.shown.map((p) => {
     const clock = fmtClock(new Date(Date.now() + timeBetween(route, fromS, p.along) * 1000), getLang());
     const li = document.createElement('li');
     const btn = document.createElement('button');
@@ -5282,11 +5342,12 @@ function renderStopResults(route, fromS) {
       far.textContent = t('stopFar');
       btn.append(far);
     }
+    halalMark(btn, p, list.on);
     btn.addEventListener('click', () => pickStop(p));
     li.append(btn);
     return li;
-  }));
-  mapView?.setPins(S.stopResults.map((p) => ({ ...p, label: p.name })), pickStop);
+  }), ...halalMoreRow(list, () => { S.stopsShown = ''; renderStopResults(route, fromS); }));
+  mapView?.setPins(list.shown.map((p) => ({ ...p, label: p.name })), pickStop);
 }
 
 function closeStopsPanel() {
@@ -8326,6 +8387,8 @@ function wire() {
   });
   $('refill-no').addEventListener('click', () => { $('refill').hidden = true; });
 
+  $('explore-halal-btn').addEventListener('click', () => toggleHalal(loadNearby));
+  $('stops-halal-btn').addEventListener('click', () => toggleHalal(loadStops));
   $('move-make').addEventListener('click', makeMoveCode);
   $('move-take').addEventListener('click', takeMoveCode);
   $('move-enter').addEventListener('keydown', (e) => { if (e.key === 'Enter') takeMoveCode(); });

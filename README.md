@@ -693,6 +693,22 @@ food, petrol, EV charging and hotels near you, or near the middle of the map wit
 from the map's tiles within 2.5 km, and from Overpass further out when there are fewer than eight
 (`js/nearby.js`).
 
+### Halal only
+
+Food nearby, and food along the route, have a "Halal only" button, remembered once pressed. Pintu
+can't certify anything (JAKIM's logo at the shop is what counts), so it sorts what OpenStreetMap
+says about each place (`js/halal.js`):
+
+- **Halal**: marked `diet:halal=yes` or `only`, or "halal" in its name.
+- **Likely halal**: a chain whose Malaysian outlets are certified (McDonald's, KFC, Marrybrown,
+  Secret Recipe, Tealive and others), or Malay, mamak, nasi kandar, Arab or other Muslim cooking.
+- **Not halal**, never shown with the button on: marked `diet:halal=no`, pork in the name or
+  cuisine (babi, bak kut teh, char siu, their Chinese characters), a bar or pub, or beer served.
+- Nothing known: behind a "show the rest" row at the bottom, as many places aren't tagged.
+
+With the button on, Pintu asks Overpass for the halal tags as well as the map's tiles, since the
+tiles don't carry them.
+
 ## Photos of a place
 
 A place's card shows up to four street photos of it, so you know the entrance or the front before you

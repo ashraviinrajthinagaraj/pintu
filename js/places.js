@@ -5,6 +5,7 @@ import { CONFIG } from './config.js';
 import { bearing, haversine, projectOnSegment } from './geo.js';
 import { cancelled, within } from './net.js';
 import { readPlaces, tileAddress, tilesAlongRoute } from './tiles.js';
+import { halalOf } from './halal.js';
 
 const MUSLIM_NAME = /masjid|surau|musolla|musalla|musala|mosque|madrasah|مسجد|\bal[- ]/i;
 const REST_NAME = /\br\s?&\s?r\b|\brnr\b|kawasan rehat|hentian rehat|rehat dan rawat|hentian sebelah|rest area/i;
@@ -86,6 +87,7 @@ export function parseElements(json, category) {
       brand: tags.brand || '',
       lat,
       lng,
+      ...(category === 'food' ? { halal: halalOf({ name: tags.name || '', brand: tags.brand || '', tags }) } : {}),
     });
   }
   return out;
@@ -135,6 +137,8 @@ function rankInto(ranked, route, place, fromS) {
   // The same place is sometimes mapped twice, once as a point and once as a building.
   const dup = ranked.find((q) => q.name === place.name && haversine([q.lng, q.lat], [place.lng, place.lat]) < 120);
   if (!dup) ranked.push({ ...place, ...where });
+  // What one source knew about halal food, the other may not have.
+  else if (dup.halal == null && place.halal != null) dup.halal = place.halal;
 }
 
 export function rankAlongRoute(route, places, fromS) {
@@ -192,7 +196,7 @@ async function fromTiles(route, category, fromS, { signal, fetchImpl, tileUrl, w
       if (seen.has(p.id) || !cat.tile(p)) continue;
       seen.add(p.id);
       const where = placeOnRoute(route, p, fromS);
-      if (where) places.push({ id: p.id, category, name: p.name, brand: '', lat: p.lat, lng: p.lng, off: where.off });
+      if (where) places.push({ id: p.id, category, name: p.name, brand: '', lat: p.lat, lng: p.lng, off: where.off, ...(category === 'food' ? { halal: halalOf({ name: p.name }) } : {}) });
     }
     return places.sort((a, b) => a.off - b.off).slice(0, MAX_PER_TILE).map(({ off, ...p }) => p);
   };
@@ -343,9 +347,10 @@ export async function findAlongRoute(route, category, fromS, {
   servers = CONFIG.overpass,
   tileUrl = CONFIG.poiTiles,
   waits = WAITS,
+  tags = false,     // what OpenStreetMap says about each place is wanted (halal food), not only where
 } = {}) {
   // Moving a few km along the same route doesn't need a fresh search.
-  const key = `${route.id}:${category}`;
+  const key = `${route.id}:${category}${tags ? ':tags' : ''}`;
   const hit = cache.get(key);
   if (hit && Date.now() - hit.at < CACHE_MS) return rankAlongRoute(route, hit.places, fromS);
 
@@ -371,7 +376,7 @@ export async function findAlongRoute(route, category, fromS, {
     }
   };
 
-  const { partial } = CATEGORIES[category];
+  const partial = CATEGORIES[category].partial || tags;
   const opts = { signal: ctrl.signal, fetchImpl, servers, tileUrl, waits };
   const moreFromServers = async () => {
     const found = (await fromOverpass(route, category, fromS, opts)) ?? (await fromPhoton(route, category, fromS, opts));

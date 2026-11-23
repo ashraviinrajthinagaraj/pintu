@@ -3306,6 +3306,42 @@ await check('rain radar: rain falling now on the road ahead beats the forecast, 
   await car.ctx.close();
 });
 
+await check('halal only: food marked halal first, then likely halal, none marked not halal, the rest behind a button, kept on', async () => {
+  const food = (id, name, tags = {}, d = 0) => ({ type: 'node', id, lat: 3.1500 + d, lon: 101.7000 + d, tags: { amenity: 'restaurant', name, ...tags } });
+  const overpass = { elements: [
+    food(11, 'Kedai Kopi Lim', {}, 0.0005),
+    food(12, 'Bak Kut Teh Ah Ming', {}, 0.001),
+    food(13, "McDonald's Ampang", { amenity: 'fast_food', brand: "McDonald's" }, 0.0015),
+    food(14, 'Warung Pak Abu', { cuisine: 'malay' }, 0.002),
+    food(15, 'Restoran Seri Melayu', { 'diet:halal': 'yes' }, 0.0025),
+  ] };
+  const { ctx, page, log } = await newApp(browser, { ...quiet, scale: 2, overpass });
+  await page.click('#btn-locate');
+  await page.evaluate(([lng, lat]) => window.__gps.push(lng, lat, { accuracy: 10 }), P.a);
+  await page.click('.explore-chip[data-cat="food"]');
+  await page.waitForSelector('#explore-list .place');
+  const names = () => page.$$eval('#explore-list .place', (els) => els.map((b) => [b.querySelector('strong').textContent, b.querySelector('.halal-mark')?.textContent || '']));
+  assert.equal((await names()).length, 5);
+  assert.equal(await vis(page, '#explore-halal'), true);
+  assert.equal(await text(page, '#explore-halal-btn'), 'Halal sahaja');
+  await page.click('#explore-halal-btn');
+  await page.waitForFunction(() => document.querySelector('#explore-list .halal-mark'));
+  assert.deepEqual(await names(), [['Restoran Seri Melayu', 'Halal'], ["McDonald's Ampang", 'Mungkin halal'], ['Warung Pak Abu', 'Mungkin halal']]);
+  assert.equal(await text(page, '#explore-halal .halal-note'), 'Daripada OpenStreetMap dan nama kedai. Semak logo halal JAKIM di kedai.');
+  assert.equal(await text(page, '.halal-more'), 'Tunjuk 1 lagi yang belum pasti');
+  await page.screenshot({ path: `${shots}/106-halal.png` });
+  await page.click('.halal-more');
+  assert.deepEqual((await names()).map(([n]) => n), ['Restoran Seri Melayu', "McDonald's Ampang", 'Warung Pak Abu', 'Kedai Kopi Lim']);
+  assert.ok(log.overpass.some((q) => /restaurant\|fast_food/.test(decodeURIComponent(q))), 'OpenStreetMap asked, for what it says about each place');
+  assert.equal(await page.evaluate(() => JSON.parse(localStorage.getItem('pintu.settings')).halal), true, 'kept on');
+  // Not for petrol.
+  await page.click('#explore-cats .cat:nth-child(3)');
+  await page.waitForTimeout(300);
+  assert.equal(await vis(page, '#explore-halal'), false);
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
 await check('HUD: big, black, flipped for the windscreen, and easy to leave', async () => {
   const trip = prepareTrip(cityTrip());
   for (const viewport of [{ width: 390, height: 664 }, { width: 844, height: 390 }, { width: 320, height: 568 }]) {
