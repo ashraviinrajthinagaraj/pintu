@@ -1014,13 +1014,15 @@ Android's, on the car's speakers, with music dipping while it speaks. Android Au
 the trip, so the next turn shows when another app is on the car's screen. While the car's screen
 has Pintu, the phone's own Pintu says so and keeps quiet (`js/car.js`).
 
-Android Auto only runs a navigation app like this one if it came from the Play Store: its
-"Unknown sources" setting doesn't cover them. So the workflow also builds the same app as a
-bundle, [pintu.aab](https://github.com/ashraviinrajthinagaraj/pintu/releases/download/android/pintu.aab),
-signed with the same key, for a Play Console internal testing release: only to the testers
-named there, and not reviewed. Google Play signs what it hands out with a key of its own, so the
-Play Store's Pintu can't install over the one from here: **Pindah ke telefon baru** (below) brings
-everything across.
+Android Auto only runs a navigation app like this one if Android records it as installed from
+the Play Store: its "Unknown sources" setting doesn't cover them. Pintu isn't on the Play Store,
+so pintu.apk is installed with [UnknownAuto](https://github.com/GitMag/UnknownAuto) (MIT
+licence), which has Android's own installer put it in with that record, through
+[Shizuku](https://shizuku.rikka.app/). The copy used is built here from UnknownAuto's own code,
+at the version read through before use (`.github/workflows/unknownauto.yml`, run by hand; it
+puts unknownauto.apk on the "unknownauto" release). Once Pintu is in, UnknownAuto can go. A new
+pintu.apk installed the ordinary way loses the record, so when the Android app itself changes, it
+goes in through UnknownAuto again; changes to the page need nothing.
 
 ## Moving to a new phone
 
