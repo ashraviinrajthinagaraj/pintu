@@ -2055,3 +2055,96 @@ html.is-car .maplibregl-ctrl-bottom-left { left: var(--car-left, 0px); bottom: v
 .halal-mark.is-yes { background: #1F7A4C; color: #fff; }
 .halal-mark.is-likely { background: var(--panel-2); color: var(--ink); }
 .halal-more { margin: 6px 0; }
+
+/* ---------- The year with Pintu: a road sign at a time ---------- */
+.year-btns { display: flex; flex-direction: column; gap: 10px; margin: 10px 0 6px; }
+.year-btn { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; width: 100%; padding: 16px 20px 15px; text-align: left; }
+.year-btn strong { font-family: var(--condensed); font-size: 27px; font-weight: 800; line-height: 1.05; }
+.year-btn span { font-family: var(--condensed); font-size: 18px; font-weight: 600; opacity: .9; }
+.wrapped {
+  position: fixed;
+  inset: 0;
+  z-index: 30;
+  background: var(--bg);
+  display: flex;
+  flex-direction: column;
+  padding: calc(14px + var(--safe-t)) calc(14px + var(--safe-r)) calc(16px + var(--safe-b)) calc(14px + var(--safe-l));
+}
+.wrapped-bars { display: flex; gap: 4px; height: 4px; margin: 8px 56px 0 2px; }
+.wrapped-bars span { flex: 1; border-radius: 2px; background: rgba(255, 255, 255, .18); }
+.wrapped-bars span.done, .wrapped-bars span.now { background: var(--yellow); }
+.wrapped-close { position: absolute; top: calc(2px + var(--safe-t)); right: calc(6px + var(--safe-r)); z-index: 3; }
+.wrapped-stage { position: relative; flex: 1; min-height: 0; display: flex; align-items: center; justify-content: center; margin-top: 18px; }
+.wrapped-card { position: relative; z-index: 2; width: 100%; max-width: 480px; max-height: 100%; display: flex; pointer-events: none; }
+.wrapped-card button { pointer-events: auto; }
+.wrapped-card.is-new .wr-plate { animation: wr-in .32s cubic-bezier(.2, .8, .2, 1); }
+@keyframes wr-in { from { opacity: 0; transform: translateY(14px) scale(.985); } }
+@media (prefers-reduced-motion: reduce) { .wrapped-card.is-new .wr-plate { animation: none; } }
+.wrapped-tap { position: absolute; top: 0; bottom: 0; z-index: 1; }
+.wrapped-tap-prev { left: 0; width: 30%; }
+.wrapped-tap-next { right: 0; width: 70%; }
+.wrapped-tap:focus-visible { outline: none; }
+/* The signs are what's tapped: a keyboard's focus shows on the sign. */
+.wrapped-stage:has(.wrapped-tap:focus-visible) .wr-plate { outline: 3px solid var(--yellow); outline-offset: 4px; }
+.wr-plate { width: 100%; max-height: 100%; overflow: hidden; display: flex; flex-direction: column; gap: 6px; padding: 30px 28px 28px; border-radius: 22px; }
+.wr-plate::after { inset: 6px; border-width: 3px; border-radius: 17px; }
+.wr-small { font-family: var(--condensed); font-size: 22px; font-weight: 700; opacity: .92; }
+.wr-year { font-family: var(--condensed); font-size: clamp(84px, min(34vw, 22vh), 168px); font-weight: 800; line-height: .88; letter-spacing: -.02em; font-variant-numeric: tabular-nums; }
+.wr-big { display: flex; flex-wrap: wrap; align-items: baseline; gap: 10px; font-family: var(--condensed); font-size: clamp(64px, min(24vw, 15vh), 124px); font-weight: 800; line-height: .95; font-variant-numeric: tabular-nums; }
+.wr-big small { font-size: .36em; font-weight: 700; }
+.wr-word { font-family: var(--condensed); font-size: clamp(56px, min(18vw, 12vh), 96px); font-weight: 800; line-height: 1; overflow-wrap: anywhere; }
+.wr-mid { font-family: var(--condensed); font-size: 34px; font-weight: 800; line-height: 1.05; margin-top: 4px; }
+.wr-sub { font-family: var(--condensed); font-size: 24px; font-weight: 600; line-height: 1.2; }
+.wr-line { font-size: 18px; line-height: 1.35; margin-top: 8px; }
+.wr-faint { font-size: 16px; opacity: .82; margin-top: 2px; }
+.wr-foot { font-size: 15px; opacity: .82; margin-top: 18px; }
+.wr-head, .wr-body { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.wr-is-intro { min-height: min(64vh, 560px); }
+.wr-is-intro .wr-head { flex: 1; }
+.wr-is-intro .wr-year { margin-top: auto; }
+.wr-is-intro .wr-foot { margin-top: 0; padding-top: 24px; }
+.wr-months { display: flex; align-items: flex-end; gap: 5px; height: 64px; margin: 18px 0 2px; }
+.wr-months span { flex: 1; height: var(--h); min-height: 2px; background: #fff; border-radius: 3px 3px 0 0; }
+.wr-map { width: 100%; height: auto; max-height: 44vh; margin: 8px 0 4px; }
+.wr-map path { fill: rgba(255, 255, 255, .12); stroke: rgba(255, 255, 255, .5); stroke-width: 1.6; stroke-linejoin: round; }
+.wr-map path.lit { fill: #fff; stroke: var(--blue); }
+.wr-map circle { fill: var(--yellow); stroke: var(--blue); stroke-width: 2.5; }
+.wr-places { margin: 10px 0 0; padding: 0; list-style: none; }
+.wr-places li { display: flex; align-items: baseline; justify-content: space-between; gap: 14px; padding: 12px 0; border-top: 2px solid rgba(255, 255, 255, .55); }
+.wr-places li:first-child { border-top: 0; }
+.wr-place { min-width: 0; font-family: var(--condensed); font-size: 30px; font-weight: 700; line-height: 1.1; overflow-wrap: anywhere; }
+.wr-count { flex: none; font-family: var(--condensed); font-size: 26px; font-weight: 800; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.wr-rows { margin-top: 8px; }
+.wr-rows li { font-family: var(--condensed); font-size: 25px; font-weight: 700; line-height: 1.2; padding: 12px 0; border-top: 2px solid rgba(255, 255, 255, .4); }
+.wr-rows li:first-child { border-top: 0; }
+.wr-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px 18px; margin: 18px 0 4px; }
+.wr-grid div { display: flex; flex-direction: column-reverse; }
+.wr-grid dd { margin: 0; font-family: var(--condensed); font-size: 40px; font-weight: 800; line-height: 1; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.wr-grid dd small { font-size: .5em; font-weight: 700; margin-left: 4px; }
+.wr-grid dt { font-size: 15px; opacity: .86; margin-top: 3px; }
+.wr-share { align-self: flex-start; justify-self: start; min-height: 50px; margin-top: 18px; padding: 10px 28px; border-radius: 11px; background: var(--yellow); color: var(--on-yellow); font-size: 18px; font-weight: 700; }
+/* Sideways (a car's screen showing the phone): the big figure on the left, the rest beside it. */
+@media (orientation: landscape) and (max-height: 520px) {
+  .wrapped { padding-top: calc(6px + var(--safe-t)); padding-bottom: calc(8px + var(--safe-b)); }
+  .wrapped-stage { margin-top: 10px; }
+  .wrapped-card { max-width: 780px; }
+  .wr-plate { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); align-items: center; column-gap: 30px; padding: 22px 28px; }
+  .wr-head { align-self: stretch; justify-content: flex-start; }
+  .wr-is-intro { min-height: 0; }
+  .wr-is-intro .wr-head { justify-content: space-between; }
+  .wr-is-intro .wr-foot { margin-top: 12px; }
+  .wr-is-places .wr-head, .wr-is-habits .wr-head { align-self: start; }
+  .wr-map { max-height: 58vh; margin: 4px 0 0; }
+  .wr-year { font-size: clamp(64px, 22vh, 120px); }
+  .wr-big { font-size: clamp(54px, 18vh, 96px); }
+  .wr-word { font-size: clamp(48px, 15vh, 80px); }
+  .wr-months { height: 48px; margin-top: 8px; }
+  .wr-places { margin-top: 0; }
+  .wr-places li, .wr-rows li { padding: 8px 0; }
+  .wr-place, .wr-rows li { font-size: 23px; }
+  .wr-count { font-size: 21px; }
+  .wr-grid { margin: 0; gap: 10px 18px; }
+  .wr-grid dd { font-size: 34px; }
+  .wr-share { margin-top: 10px; }
+  .wr-foot { margin-top: 8px; }
+}

@@ -6087,6 +6087,10 @@ await check('monthly summary: a drive is counted with its cost; months move; del
   assert.ok(last.slow >= 25, `slow ${last.slow}`);
   assert.ok(last.cost > 0, 'with this week\'s price');
   assert.equal(last.to, 'Suria KLCC');
+  // For the year: where it ended, the state on the way, the town.
+  assert.ok(Math.abs(last.e[0] - P.d[0]) < 0.002 && Math.abs(last.e[1] - P.d[1]) < 0.002, `${last.e}`);
+  assert.deepEqual(last.st, ['Kuala Lumpur']);
+  assert.equal(last.tw, 'Kuala Lumpur');
   // Stopping dead for the jam, and pulling away from it at once, are noticed.
   assert.deepEqual([last.b, last.a, last.sc], [1, 1, 88]);
   assert.equal(await text(page, '#arrival-report-title'), 'Markah pemanduan: 88/100');
@@ -6127,6 +6131,106 @@ await check('monthly summary: a drive is counted with its cost; months move; del
   assert.equal(await vis(page, '#settings'), true);
   await page.click('label:has(#keep-trips)');
   assert.equal(await page.evaluate(() => JSON.parse(localStorage.getItem('pintu.settings')).keepTrips), false);
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
+await check('your year with Pintu: road signs tapped through, with the distance, the time, a map of where, the places, the smoothest month and a share', async () => {
+  const y = new Date().getFullYear();
+  const at = (m, d, h) => new Date(y, m, d, h, 0).getTime();
+  const trips = [];
+  // Most weekday mornings to the office, some evenings home, now and then up to Ipoh and down to Melaka.
+  for (let m = 0; m <= 9; m++) {
+    for (const d of [5, 6, 7, 12, 13]) {
+      trips.push({ at: at(m, d, 8), km: 21.4, s: 2100, slow: 640, cost: 2.6, mode: 'car', to: 'Menara Pejabat', e: [101.6869, 3.1478], st: ['Selangor', 'Kuala Lumpur'], tw: 'Kuala Lumpur', sc: m === 2 ? 96 : 84, b: 1, a: 0, o: 30 });
+      trips.push({ at: at(m, d, 19), km: 21.9, s: 2500, slow: 900, cost: 2.7, mode: 'car', to: 'Rumah', e: [101.5851, 3.0738], st: ['Kuala Lumpur', 'Selangor'], tw: 'Petaling Jaya', sc: 80, b: 2, a: 1, o: 60 });
+    }
+  }
+  trips.push({ at: at(3, 18, 12), km: 205, s: 9000, slow: 900, cost: 24, mode: 'car', to: 'Ipoh Parade', e: [101.0901, 4.5975], st: ['Selangor', 'Perak'], tw: 'Ipoh' });
+  trips.push({ at: at(6, 2, 13), km: 148, s: 6800, slow: 700, cost: 17, mode: 'car', to: 'Jonker Street', e: [102.2464, 2.1953], st: ['Selangor', 'Negeri Sembilan', 'Melaka'], tw: 'Melaka', w: true });
+  trips.sort((a, b) => a.at - b.at);
+  const { ctx, page, log } = await newApp(browser, { ...quiet, scale: 2, storage: { 'pintu.safetySeen': 'true', 'pintu.trips': trips } });
+  await page.click('#btn-settings');
+  assert.equal(await vis(page, '#set-years'), true);
+  assert.match(await text(page, '#set-years .year-btn'), new RegExp(`Tahun ${y} anda`));
+  await page.click('#summary-open');
+  assert.equal(await vis(page, '#summary-years'), true);
+  await page.click('#summary-years .year-btn');
+  assert.equal(await vis(page, '#wrapped'), true);
+  const card = () => text(page, '#wrapped-card');
+  const bars = await page.locator('#wrapped-bars span').count();
+  assert.equal(bars, 8);
+  assert.match(await card(), new RegExp(`Pintu\\s*${y}\\s*Tahun anda bersama Pintu, setakat ini`));
+  await noOverflow(page, 'wrapped intro');
+  await page.screenshot({ path: `${shots}/108-wrapped-intro.png` });
+
+  // The distance, counted up, and what it's like.
+  await page.click('#wrapped-next');
+  await page.waitForFunction(() => /^2,?518km$/.test(document.querySelector('.wr-big').textContent));
+  assert.match(await card(), /dalam 102 perjalanan, pada 52 hari/);
+  assert.match(await card(), /Lebuhraya Utara-Selatan dari hujung ke hujung 3[.,]3 kali/);
+  assert.equal(await page.locator('.wr-months span').count(), 12);
+  await page.waitForTimeout(1000);
+  await page.screenshot({ path: `${shots}/108-wrapped-distance.png` });
+
+  await page.click('#wrapped-next');
+  assert.match(await card(), /Masa di jalan/);
+  assert.match(await card(), /tersangkut dalam kesesakan/);
+  assert.match(await card(), /RM\d/);
+  await page.screenshot({ path: `${shots}/108-wrapped-time.png` });
+
+  // Where: the states lit, a dot for each place, the towns.
+  await page.click('#wrapped-next');
+  await page.waitForSelector('.wr-map path');
+  const lit = await page.$$eval('.wr-map path.lit', (els) => els.length);
+  assert.equal(lit, 5);
+  assert.equal(await page.locator('.wr-map circle').count(), 4);
+  assert.match(await card(), /5 negeri, 4 bandar/);
+  assert.match(await card(), /Kuala Lumpur, Melaka, Negeri Sembilan, Perak, Selangor/);
+  await noOverflow(page, 'wrapped map');
+  await page.screenshot({ path: `${shots}/108-wrapped-map.png` });
+
+  // The places, like a direction sign.
+  await page.click('#wrapped-next');
+  const places = await page.locator('.wr-places li').allInnerTexts();
+  assert.deepEqual(places.map((p) => p.replace(/\s+/g, ' ')), ['Menara Pejabat 50 kali', 'Rumah 50 kali']);
+  await page.screenshot({ path: `${shots}/108-wrapped-places.png` });
+
+  await page.click('#wrapped-next');
+  assert.match(await card(), /Bulan paling lancar/);
+  assert.match(await card(), /Mac/);
+  assert.match(await card(), /Purata markah pemanduan 88\/100/);
+  await page.click('#wrapped-next');
+  assert.match(await card(), /Selalunya bertolak sekitar 7:\d\d PG/);
+  assert.match(await card(), /Perjalanan paling jauh: 205 km ke Ipoh Parade/);
+  assert.match(await card(), /148 km untuk kerja/);
+  await page.screenshot({ path: `${shots}/108-wrapped-habits.png` });
+
+  // Back a sign, and forward again with the keyboard.
+  await page.click('#wrapped-prev');
+  assert.match(await card(), /Bulan paling lancar/);
+  await page.keyboard.press('ArrowRight');
+  await page.keyboard.press('ArrowRight');
+  assert.match(await card(), /Kongsi/);
+  await noOverflow(page, 'wrapped end');
+  await page.screenshot({ path: `${shots}/108-wrapped-end.png` });
+  // Sideways, as on a car's screen: still one sign, all of it there.
+  await page.setViewportSize({ width: 844, height: 390 });
+  await noOverflow(page, 'wrapped sideways');
+  const fits = await page.$eval('.wr-plate', (e) => e.scrollHeight <= e.clientHeight + 1);
+  await page.screenshot({ path: `${shots}/108-wrapped-sideways.png` });
+  assert.ok(fits, 'the sign fits sideways');
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.evaluate(() => { navigator.share = async (d) => { window.__shared = d; }; });
+  await page.click('.wr-share');
+  await page.waitForFunction(() => window.__shared);
+  const shared = await page.evaluate(() => window.__shared);
+  assert.match(shared.text, new RegExp(`^Tahun ${y} saya bersama Pintu: 2,?518 km, 102 perjalanan, 5 negeri\\.$`));
+
+  // Past the last sign: back where it was opened.
+  await page.click('#wrapped-next');
+  assert.equal(await vis(page, '#wrapped'), false);
+  assert.equal(await vis(page, '#summary'), true);
   assert.deepEqual(log.errors, []);
   await ctx.close();
 });

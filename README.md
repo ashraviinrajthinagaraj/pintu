@@ -587,6 +587,24 @@ for each day, driving time, time stuck, fuel cost, the longest trip and where yo
 the months before. Lines older than 13 months are dropped, it can be switched off, and "Padam
 semua ringkasan" (two taps) deletes them.
 
+### Your year
+
+"Tahun 2026 anda", in the monthly summary and in settings, tells the year as road signs, tapped
+through like stories: green like an expressway's, blue like any other road's (`js/wrapped.js`).
+The distance (counted up once, with a bar for each month, and how many times that is the
+North–South Expressway end to end, or the world round), the time on the road and stuck, the
+fuel or charging cost, a map of the states you drove in lit up with a dot for each place you
+went, the towns, the places you went most, your smoothest month (the best average driving mark,
+from months with three marked drives or more) and furthest month, when you usually set off, the
+day you drive most, your longest trip, the kilometres for work, and a last sign to share.
+
+For this, each trip's line also keeps where it ended (to about 100 m), the states its routes went
+through (`data/states.json`) and the town it went to when search said. Trips kept before that are
+placed on the map by name, when the place is home, work or a recent search. It's all worked out
+on the phone; nothing is sent. This year shows from five trips, "setakat ini" until December. A
+year that's over is kept as its summary (`pintu.wrapped`, a few hundred characters), since the
+lines behind it go after 13 months.
+
 ## Sharing a trip
 
 While driving, "Kongsi" sends a link through the phone's share sheet. Whoever opens it sees
@@ -1078,7 +1096,8 @@ On the new phone, or in the Play Store's Pintu, entering the code under **Ada ko
 all in. The hub only ever sees the locked copy and a fingerprint of the code to find it by, never
 the code, so it can't open it. What belongs to the old phone alone stays there: its morning and
 parking alerts, a trip or hike being shared right now, and maps saved for no signal (save those
-again on the new phone).
+again on the new phone). The copy is squeezed (gzip) before it's locked, so a year of trips fits
+with room to spare.
 
 ## Limits
 

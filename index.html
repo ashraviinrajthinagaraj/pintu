@@ -894,6 +894,7 @@
       <h3 id="set-summary-title"></h3>
       <p id="summary-text" class="tip"></p>
       <button id="summary-open" class="outline-btn" type="button"></button>
+      <div id="set-years" class="year-btns" hidden></div>
       <label class="switch switch-block">
         <input id="keep-trips" type="checkbox">
         <span class="switch-track" aria-hidden="true"></span>
@@ -1313,6 +1314,7 @@
     <h2 id="summary-title" class="panel-title"></h2>
   </div>
   <div class="panel-body panel-pad">
+    <div id="summary-years" class="year-btns" hidden></div>
     <div class="month-nav">
       <button id="month-prev" class="icon-btn" type="button"></button>
       <h3 id="month-name" aria-live="polite"></h3>
@@ -1334,6 +1336,17 @@
     </div>
     <button id="month-csv" class="outline-btn" type="button" hidden></button>
     <button id="month-forget" class="link-btn center" type="button"></button>
+  </div>
+</section>
+
+<!-- The year with Pintu: a sign at a time, tapped through -->
+<section id="wrapped" class="wrapped" hidden>
+  <div id="wrapped-bars" class="wrapped-bars" aria-hidden="true"></div>
+  <button id="wrapped-close" class="icon-btn wrapped-close" type="button"></button>
+  <div id="wrapped-stage" class="wrapped-stage">
+    <div id="wrapped-card" class="wrapped-card" aria-live="polite"></div>
+    <button id="wrapped-prev" class="wrapped-tap wrapped-tap-prev" type="button"></button>
+    <button id="wrapped-next" class="wrapped-tap wrapped-tap-next" type="button"></button>
   </div>
 </section>
 

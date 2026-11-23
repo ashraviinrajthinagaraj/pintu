@@ -5,7 +5,7 @@ import assert from 'node:assert/strict';
 import { DatabaseSync } from 'node:sqlite';
 import { Hub, MOVE_KEEP_MS, MOVES_MAX } from '../server/hub.js';
 import { CONFIG } from '../js/config.js';
-import { fingerprint, gather, lock, makeMove, MoveError, readCode, showCode, STAYS, takeMove, unlock } from '../js/move.js';
+import { fingerprint, gather, lock, makeMove, MOVE_MAX, MoveError, readCode, showCode, STAYS, takeMove, unlock } from '../js/move.js';
 
 class Shelf {
   constructor(o = {}) { this.m = new Map(Object.entries(o)); }
@@ -151,4 +151,13 @@ test("through Pintu's server: a move may be bigger than anything else sent to th
   const back = await worker.fetch(new Request(`https://pintu.example.workers.dev/move?id=${'d'.repeat(32)}`, { headers: { origin: 'https://ashraviinrajthinagaraj.github.io', 'cf-connecting-ip': '5.6.7.8' } }), env);
   assert.equal((await back.json()).data, big);
   forgetCounts();
+});
+
+test('a full year of trips is squeezed before it is locked, well inside what the hub takes', async () => {
+  const trips = Array.from({ length: 2500 }, (_, i) => ({ at: 1767225600000 + i * 3600e3, km: 12.4, s: 1260, slow: 300, cost: 3.1, mode: 'car', to: i % 3 ? 'Pejabat' : 'Rumah', e: [101.712, 3.158], st: ['Selangor', 'Kuala Lumpur'], tw: 'Petaling Jaya', w: false, from: '' }));
+  const keys = { trips: JSON.stringify(trips) };
+  assert.ok(keys.trips.length > MOVE_MAX * 0.6);
+  const data = await lock('abcdefghjkmn', keys);
+  assert.ok(data.length < MOVE_MAX / 4, `${data.length}`);
+  assert.equal((await unlock('abcdefghjkmn', data)).keys.trips, keys.trips);
 });

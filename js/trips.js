@@ -40,6 +40,12 @@ export function cleanTrip(t) {
     // For claiming mileage: marked as work, and where it started.
     w: !!t.w,
     from: String(t.from || '').slice(0, 60),
+    // For the year (js/wrapped.js): where it ended, to about 100 m; the states
+    // it went through; and the town it went to, when the place said.
+    ...(Array.isArray(t.e) && t.e.length === 2 && Math.abs(t.e[0]) <= 180 && Math.abs(t.e[1]) <= 90 && t.e.every(Number.isFinite)
+      ? { e: [Math.round(t.e[0] * 1000) / 1000, Math.round(t.e[1] * 1000) / 1000] } : {}),
+    ...(Array.isArray(t.st) && t.st.length ? { st: [...new Set(t.st.filter((x) => typeof x === 'string' && x && x.length <= 30))].slice(0, 16) } : {}),
+    ...(typeof t.tw === 'string' && t.tw.trim() ? { tw: t.tw.trim().slice(0, 40) } : {}),
     // How it was driven: hard brakes, sharp starts, seconds over the limit, the mark.
     ...(Number.isFinite(Number(t.sc)) && t.sc !== null ? {
       b: Math.round(n(t.b)), a: Math.round(n(t.a)), o: Math.round(n(t.o)), sc: Math.max(0, Math.min(100, Math.round(Number(t.sc)))),

@@ -58,9 +58,20 @@ async function lockKey(code) {
   );
 }
 
+// Squeezed before it's locked, where the phone can: a year of trips is mostly
+// the same words over and over.
+async function squeeze(bytes) {
+  if (typeof CompressionStream !== 'function') return bytes;
+  return new Uint8Array(await new Response(new Blob([bytes]).stream().pipeThrough(new CompressionStream('gzip'))).arrayBuffer());
+}
+async function unsqueeze(bytes) {
+  if (bytes[0] !== 0x1f || bytes[1] !== 0x8b) return bytes;
+  return new Uint8Array(await new Response(new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer());
+}
+
 export async function lock(code, keys, now = Date.now()) {
   const iv = crypto.getRandomValues(new Uint8Array(12));
-  const plain = enc.encode(JSON.stringify({ v: 1, app: 'pintu', at: now, keys }));
+  const plain = await squeeze(enc.encode(JSON.stringify({ v: 1, app: 'pintu', at: now, keys })));
   const sealed = new Uint8Array(await crypto.subtle.encrypt({ name: 'AES-GCM', iv }, await lockKey(code), plain));
   const out = new Uint8Array(iv.length + sealed.length);
   out.set(iv);
@@ -70,7 +81,7 @@ export async function lock(code, keys, now = Date.now()) {
 
 export async function unlock(code, data) {
   const bytes = unb64(data);
-  const plain = await crypto.subtle.decrypt({ name: 'AES-GCM', iv: bytes.subarray(0, 12) }, await lockKey(code), bytes.subarray(12));
+  const plain = await unsqueeze(new Uint8Array(await crypto.subtle.decrypt({ name: 'AES-GCM', iv: bytes.subarray(0, 12) }, await lockKey(code), bytes.subarray(12))));
   const body = JSON.parse(new TextDecoder().decode(plain));
   if (body?.app !== 'pintu' || body.v !== 1 || !body.keys || typeof body.keys !== 'object') throw new Error('not a move');
   return body;

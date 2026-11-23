@@ -63,7 +63,7 @@ import { deviceCode, get, isCode, post } from './hub.js';
 import { inApp, nativePlugin } from './native.js';
 import * as voice from './voice.js';
 import { LABEL_BOX, clearOf, clearOfBoxes, labelSize, labelSpots, trafficBar, trafficGradient } from './route-labels.js';
-import { loadStates, shapesOf, stateAt, stretchIn } from './states.js';
+import { loadStates, namesOf, shapesOf, stateAt, statesAlong, stretchIn } from './states.js';
 import { schoolTime } from './school.js';
 import { rideState } from './ride.js';
 import { makeMove, MoveError, readCode, showCode, takeMove } from './move.js';
@@ -74,6 +74,7 @@ import { fetchDepartures, isStop, REFRESH_MS as DEPS_REFRESH_MS, SHOWN as DEPS_S
 import { arrowFor, turnArrow } from './turn-arrow.js';
 import { fuelFactor, thriftiest } from './eco.js';
 import { calmest } from './calm.js';
+import { farAs, keepYears, mapOf, yearSummary, yearsToTell } from './wrapped.js';
 import { HikeLog, climbLeft, darkness, downSeconds, heightAt, isDark, profileOf, profileShape, profileStats, sunTimes } from './hike.js';
 import { fetchStorm, stormAdvice } from './storm.js';
 import { HikeShare, backByFrom, followHike, suggestBackBy, watchHike } from './hikeshare.js';
@@ -276,6 +277,9 @@ function applyStaticText() {
   $('set-summary-title').textContent = t('setSummary');
   $('summary-text').textContent = t('summaryText');
   $('summary-open').textContent = t('summaryOpen');
+  label($('wrapped-close'), t('back'), UI.close);
+  $('wrapped-prev').setAttribute('aria-label', t('wrappedPrev'));
+  $('wrapped-next').setAttribute('aria-label', t('wrappedNext'));
   $('keep-trips-label').textContent = t('keepTrips');
   $('summary-title').textContent = t('summaryTitle');
   label($('month-prev'), t('monthPrev'), UI.back);
@@ -1597,6 +1601,7 @@ function render() {
   $('sos').hidden = overlay !== 'sos';
   $('vehicle').hidden = overlay !== 'vehicle';
   $('summary').hidden = overlay !== 'summary';
+  $('wrapped').hidden = overlay !== 'wrapped';
   $('report-sheet').hidden = overlay !== 'roadreport';
   $('together').hidden = overlay !== 'together';
   $('convoy-join').hidden = overlay !== 'convoyjoin';
@@ -1642,6 +1647,7 @@ addEventListener('popstate', (e) => {
   if (was === 'mall') S.mallCtrl?.abort();
   if (was === 'area-pick') { clearInterval(S.areaTimer); S.areaTimer = null; }
   if (was === 'photoview' && S.overlay !== 'photoview') S.photoView = null;
+  if (was === 'wrapped' && S.overlay !== 'wrapped') S.wrapped = null;
   if (was === 'pointback' && S.overlay !== 'pointback') closePointBack();
   if (was === 'ride' && S.overlay !== 'ride') endRide();
   if (was === 'sos') S.sosCtrl?.abort();
@@ -2225,10 +2231,10 @@ async function runSearch(q, { near = null } = {}) {
 }
 
 function addRecent(place) {
-  const { name, detail, lng, lat, country } = place;
+  const { name, detail, lng, lat, country, town } = place;
   const key = (p) => `${p.name}|${p.lng.toFixed(4)}|${p.lat.toFixed(4)}`;
   const rest = load('recents', []).filter((p) => key(p) !== key(place));
-  save('recents', [{ name, detail, lng, lat, country }, ...rest].slice(0, RECENT_LIMIT));
+  save('recents', [{ name, detail, lng, lat, country, ...(town ? { town } : {}) }, ...rest].slice(0, RECENT_LIMIT));
 }
 
 // Like a map app: the map flies to the place and shows it first, with the way to
@@ -5031,8 +5037,8 @@ const savedPlaces = () => load('saved', {});
 const savingPlace = () => SAVED_KINDS.includes(S.searchFor);
 
 function setSaved(kind, place) {
-  const { name, detail, lng, lat, country } = place;
-  save('saved', { ...savedPlaces(), [kind]: { name, detail: detail || '', lng, lat, country: country || '' } });
+  const { name, detail, lng, lat, country, town } = place;
+  save('saved', { ...savedPlaces(), [kind]: { name, detail: detail || '', lng, lat, country: country || '', ...(town ? { town } : {}) } });
   delete S.savedEta?.[kind];
   renderSaved();
   toast(t('savedDone', { name: t(kind) }));
@@ -5466,6 +5472,8 @@ function startGuidance({ simulate }) {
   S.drivenKm = 0;
   S.tripKm = 0;
   S.tripStart = Date.now();
+  S.tripStates = new Set();
+  noteTripStates(S.route);
   S.crawl = new CrawlClock();
   S.drive = new DriveReport();
   S.lastDrivenS = null;
@@ -6658,6 +6666,7 @@ async function reroute(fix, { added = false } = {}) {
 // A new route mid-trip: everything that follows the route starts again on it.
 function useRoute(route) {
   S.route = route;
+  noteTripStates(route);
   S.guidance = new Guidance(route, { walking: S.mode === 'walk', newDriver: newDriver() });
   motion.setRoute(route);
   startScene(route);
@@ -6778,7 +6787,19 @@ function keepTripSummary() {
     ...(report ? { b: report.brakes, a: report.starts, o: report.overS, sc: report.score } : {}),
     km: S.tripKm, s: S.crawl?.span || (Date.now() - S.tripStart) / 1000, slow: S.crawl?.slow || 0, cost: plan?.cost ?? null, mode: S.mode, to: S.dest?.name || '',
     l: plan?.unit === 'L' ? plan.used : null, g: v?.grade || null, from: S.tripFrom || '',
+    // For the year: where it ended, the states on the way, the town.
+    e: S.fix ? [S.fix.lng, S.fix.lat] : S.dest ? [S.dest.lng, S.dest.lat] : null,
+    st: [...(S.tripStates || [])], tw: S.dest?.town || '',
   });
+}
+
+// The states each route of the trip goes through, for the year's map.
+function noteTripStates(route) {
+  if (S.sim || onFoot() || !route || !S.settings.keepTrips) return;
+  const into = S.tripStates;
+  loadStates().then((states) => {
+    for (const name of namesOf(statesAlong(states, route))) into?.add(name);
+  }).catch(() => {});
 }
 
 // The trip's over one way or another: put everything back.
@@ -8115,6 +8136,14 @@ function wire() {
   $('report-btn').addEventListener('click', sendReport);
   $('keep-trips').addEventListener('change', (e) => setSetting('keepTrips', e.target.checked));
   $('summary-open').addEventListener('click', openSummary);
+  $('wrapped-close').addEventListener('click', () => history.back());
+  $('wrapped-prev').addEventListener('click', () => stepWrapped(-1));
+  $('wrapped-next').addEventListener('click', () => stepWrapped(1));
+  addEventListener('keydown', (e) => {
+    if (S.overlay !== 'wrapped') return;
+    if (e.key === 'ArrowRight') stepWrapped(1);
+    if (e.key === 'ArrowLeft') stepWrapped(-1);
+  });
   $('summary-back').addEventListener('click', () => history.back());
   $('month-prev').addEventListener('click', () => shiftMonth(-1));
   $('month-next').addEventListener('click', () => shiftMonth(1));
@@ -8204,6 +8233,7 @@ function wire() {
   });
   $('btn-settings').addEventListener('click', () => {
     openOverlay('settings');
+    renderYearButtons();
     renderVoiceStatus();
     voice.checkHumanVoice().then(renderVoiceStatus);
     renderInstall();
@@ -9248,6 +9278,7 @@ function shiftMonth(by) {
 
 function renderSummary() {
   if (!S.month) return;
+  renderYearButtons();
   const lang = getLang();
   const trips = keptTrips();
   const months = tripMonths(trips);
@@ -9317,6 +9348,277 @@ function renderSummary() {
     row.append(dt, dd);
     return row;
   }));
+}
+
+/* ---------- The year with Pintu ---------- */
+
+// Places the phone knows by name, to place trips kept before they said where they ended.
+const knownPlaces = () => [...load('recents', []), ...Object.values(savedPlaces())];
+
+// A year that's over is kept as its summary, before its lines go after 13 months.
+function keepPastYears() {
+  try {
+    const next = keepYears(keptTrips(), load('wrapped', {}), Date.now(), { known: knownPlaces() });
+    if (next) save('wrapped', next);
+  } catch { /* nothing to keep */ }
+}
+
+const thisYearSoFar = (year) => { const d = new Date(); return year === d.getFullYear() && d.getMonth() < 11; };
+
+function renderYearButtons() {
+  const years = S.settings.keepTrips ? yearsToTell(keptTrips(), load('wrapped', {})).slice(0, 3) : [];
+  for (const id of ['set-years', 'summary-years']) {
+    const box = $(id);
+    box.hidden = !years.length;
+    box.replaceChildren(...years.map((year) => {
+      const b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'plate year-btn';
+      const big = document.createElement('strong');
+      big.textContent = t('wrappedOpen', { year });
+      b.append(big);
+      if (thisYearSoFar(year)) {
+        const small = document.createElement('span');
+        small.textContent = t('wrappedSoFar');
+        b.append(small);
+      }
+      b.addEventListener('click', () => openWrapped(year));
+      return b;
+    }));
+  }
+}
+
+// The year from the lines still kept, or as it was kept when that's fuller.
+function wrappedSummary(year, states = null) {
+  const fresh = yearSummary(keptTrips(), year, { states, known: knownPlaces() });
+  const kept = load('wrapped', {})[year];
+  return kept && (!fresh || kept.trips > fresh.trips) ? kept : fresh;
+}
+
+function openWrapped(year) {
+  const sum = wrappedSummary(year);
+  if (!sum) return;
+  S.wrapped = { year, sum, at: 0, states: null };
+  openOverlay('wrapped');
+  renderWrapped(true);
+  // The outlines of the states, for the map and for trips that only said where they ended.
+  loadStates().then((states) => {
+    if (S.wrapped?.year !== year) return;
+    S.wrapped.states = states;
+    S.wrapped.sum = wrappedSummary(year, states);
+    renderWrapped(false);
+  }).catch(() => {});
+}
+
+function stepWrapped(by) {
+  const w = S.wrapped;
+  if (!w) return;
+  const n = wrappedCards(w).length;
+  if (w.at + by >= n) { history.back(); return; }
+  if (w.at + by < 0) return;
+  w.at += by;
+  renderWrapped(true);
+}
+
+function renderWrapped(fresh) {
+  const w = S.wrapped;
+  if (!w || S.overlay !== 'wrapped') return;
+  const cards = wrappedCards(w);
+  w.at = Math.max(0, Math.min(w.at, cards.length - 1));
+  $('wrapped-bars').replaceChildren(...cards.map((_, i) => {
+    const bar = document.createElement('span');
+    if (i < w.at) bar.className = 'done';
+    if (i === w.at) bar.className = 'now';
+    return bar;
+  }));
+  const card = $('wrapped-card');
+  card.replaceChildren(cards[w.at]());
+  card.dataset.card = String(w.at);
+  if (fresh) {
+    card.classList.remove('is-new');
+    void card.offsetWidth;
+    card.classList.add('is-new');
+  }
+  $('wrapped-prev').disabled = w.at === 0;
+}
+
+// A little element: tag.class, with text.
+function h(tag, cls, text) {
+  const e = document.createElement(tag);
+  if (cls) e.className = cls;
+  if (text != null) e.textContent = text;
+  return e;
+}
+
+const wholeNumber = (n) => Math.round(n).toLocaleString(locale());
+const monthName = (m) => new Date(2026, m, 1).toLocaleDateString(locale(), { month: 'long' });
+const weekdayName = (d) => new Date(2026, 0, 4 + d).toLocaleDateString(locale(), { weekday: 'long' });
+
+// The number on the distance sign, counted up once as it comes into view.
+function countUp(el, to, unit) {
+  const show = (v) => { el.firstChild.textContent = wholeNumber(v); };
+  el.append(h('span', '', ''), h('small', '', unit));
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches || to < 10) { show(to); return; }
+  const start = performance.now(), ms = 900;
+  const tick = (now) => {
+    if (!el.isConnected) return;
+    const f = Math.min(1, (now - start) / ms);
+    show(to * (1 - (1 - f) ** 3));
+    if (f < 1) requestAnimationFrame(tick);
+  };
+  show(0);
+  requestAnimationFrame(tick);
+}
+
+// The year as road signs, one at a time: green like an expressway's, blue like
+// any other road's.
+function wrappedCards(w) {
+  const s = w.sum;
+  const lang = getLang();
+  // A sign: what it's about and its big figure, then the rest. Side by side when sideways.
+  const plate = (tone, kind, head, body) => {
+    const d = h('div', `plate wr-plate wr-is-${kind}${tone === 'blue' ? ' blue' : ''}`);
+    const top = h('div', 'wr-head');
+    top.append(...head.filter(Boolean));
+    const rest = h('div', 'wr-body');
+    rest.append(...body.filter(Boolean));
+    d.append(top, rest);
+    return d;
+  };
+  const cards = [];
+
+  cards.push(() => plate('green', 'intro',
+    [h('p', 'wr-small', 'Pintu'), h('p', 'wr-year', String(s.year))],
+    [h('p', 'wr-sub', thisYearSoFar(s.year) ? `${t('wrappedIntro')}, ${t('wrappedSoFar')}` : t('wrappedIntro')),
+      h('p', 'wr-foot', t('wrappedTap'))]));
+
+  cards.push(() => {
+    const big = h('p', 'wr-big');
+    countUp(big, s.km, 'km');
+    const most = Math.max(1, ...s.monthKm);
+    const bars = h('div', 'wr-months');
+    bars.setAttribute('aria-hidden', 'true');
+    s.monthKm.forEach((km) => { const b = h('span'); b.style.setProperty('--h', `${Math.max(km ? 6 : 2, Math.round((km / most) * 100))}%`); bars.append(b); });
+    const far = farAs(s.km);
+    const like = far.kind === 'earth' ? t('wrappedEarth', { n: far.n.toLocaleString(locale()) })
+      : far.kind === 'nse' ? t('wrappedNse', { n: far.n.toLocaleString(locale()) }) : t('wrappedNsePart', { pct: far.pct });
+    return plate('green', 'distance',
+      [h('p', 'wr-small', t('wrappedDistance')), big],
+      [h('p', 'wr-sub', t('wrappedKmLine', { n: wholeNumber(s.trips), days: wholeNumber(s.days) })), bars, h('p', 'wr-line', like)]);
+  });
+
+  cards.push(() => {
+    const hours = s.seconds / 3600;
+    const big = h('p', 'wr-big');
+    if (hours >= 1) big.append(h('span', '', wholeNumber(hours)), h('small', '', t('wrappedHoursUnit')));
+    else big.append(h('span', '', fmtDuration(s.seconds, lang)));
+    const pct = Math.round((100 * s.slow) / Math.max(1, s.seconds));
+    return plate('blue', 'time',
+      [h('p', 'wr-small', t('wrappedTime')), big],
+      [s.slow >= 60 ? h('p', 'wr-line', t('wrappedStuck', { time: fmtDuration(s.slow, lang), pct })) : null,
+        s.cost != null ? h('p', 'wr-line', t(s.costAll ? 'wrappedCost' : 'wrappedCostSome', { cost: wholeNumber(s.cost) })) : null]);
+  });
+
+  cards.push(() => {
+    const body = [];
+    const counts = [];
+    if (s.states.length) counts.push(s.states.length === 1 ? t('wrappedStatesOne') : t('wrappedStates', { n: s.states.length }));
+    if (s.towns.length) counts.push(s.towns.length === 1 ? t('wrappedTownsOne') : t('wrappedTowns', { n: s.towns.length }));
+    if (counts.length) body.push(h('p', 'wr-mid', counts.join(', ')));
+    if (s.states.length) body.push(h('p', 'wr-line', s.states.join(', ')));
+    if (s.towns.length) body.push(h('p', 'wr-line wr-faint', s.towns.slice(0, 8).join(', ')));
+    if (!s.states.length && !s.points.length) body.push(h('p', 'wr-line', t('wrappedMapLater')));
+    const map = w.states && (s.states.length || s.points.length) ? wrappedMap(w.states, s) : null;
+    return plate('blue', 'where', [h('p', 'wr-small', t('wrappedWhere')), map], body);
+  });
+
+  if (s.places.length) {
+    cards.push(() => {
+      const list = h('ol', 'wr-places');
+      for (const p of s.places) {
+        const li = h('li');
+        li.append(h('span', 'wr-place', p.name), h('span', 'wr-count', `${wholeNumber(p.count)} ${t('wrappedTimes')}`));
+        list.append(li);
+      }
+      return plate('blue', 'places', [h('p', 'wr-small', t('wrappedPlaces'))], [list]);
+    });
+  }
+
+  if (s.smoothest || s.busiest) {
+    cards.push(() => {
+      const furthest = s.busiest ? t('wrappedBusiest', { month: monthName(s.busiest.month), km: fmtDistance(s.busiest.km * 1000) }) : null;
+      if (s.smoothest) {
+        return plate('green', 'month',
+          [h('p', 'wr-small', t('wrappedSmooth')), h('p', 'wr-word', monthName(s.smoothest.month))],
+          [h('p', 'wr-sub', t('wrappedSmoothLine', { score: s.smoothest.score })), furthest ? h('p', 'wr-line', furthest) : null]);
+      }
+      return plate('green', 'month',
+        [h('p', 'wr-small', t('wrappedFurthest')), h('p', 'wr-word', monthName(s.busiest.month))],
+        [h('p', 'wr-sub', fmtDistance(s.busiest.km * 1000))]);
+    });
+  }
+
+  cards.push(() => {
+    const rows = h('ul', 'wr-rows');
+    const add = (text) => rows.append(h('li', '', text));
+    add(t('wrappedHour', { clock: fmtClock(new Date(2026, 0, 1, s.hour, 0), lang) }));
+    add(t('wrappedDay', { day: weekdayName(s.weekday) }));
+    if (s.longest) add(s.longest.to ? t('wrappedLongest', { km: fmtDistance(s.longest.km * 1000), to: s.longest.to }) : t('wrappedLongestKm', { km: fmtDistance(s.longest.km * 1000) }));
+    if (s.workKm >= 1) add(t('wrappedWork', { km: fmtDistance(s.workKm * 1000) }));
+    return plate('blue', 'habits', [h('p', 'wr-small', t('wrappedHabits'))], [rows]);
+  });
+
+  cards.push(() => {
+    const grid = h('dl', 'wr-grid');
+    const stat = (value, name, unit) => {
+      const d = h('div');
+      const dd = h('dd', '', value);
+      if (unit) dd.append(h('small', '', unit));
+      d.append(h('dt', '', name), dd);
+      grid.append(d);
+    };
+    stat(wholeNumber(s.km), t('wrappedDistance'), 'km');
+    stat(wholeNumber(s.trips), t('wrappedTripsLabel'));
+    stat(wholeNumber(s.seconds / 3600), t('wrappedHoursLabel'));
+    if (s.states.length) stat(String(s.states.length), s.states.length === 1 ? t('wrappedStatesOne').replace(/^1\s*/, '') : t('wrappedStates', { n: '' }).trim());
+    const share = h('button', 'wr-share', t('shareTrip'));
+    share.type = 'button';
+    share.addEventListener('click', () => shareWrapped(s));
+    return plate('green', 'end', [h('p', 'wr-small', 'Pintu'), h('p', 'wr-year', String(s.year))], [grid, share, h('p', 'wr-foot', t('wrappedOnPhone'))]);
+  });
+  return cards;
+}
+
+// The states drawn, lit where you drove, a dot where you went.
+function wrappedMap(states, s) {
+  const m = mapOf(states, { lit: s.states, points: s.points });
+  const NS = 'http://www.w3.org/2000/svg';
+  const svg = document.createElementNS(NS, 'svg');
+  svg.setAttribute('viewBox', `0 0 ${m.width} ${m.height}`);
+  svg.setAttribute('class', 'wr-map');
+  svg.setAttribute('role', 'img');
+  svg.setAttribute('aria-label', s.states.join(', ') || t('wrappedWhere'));
+  for (const shape of m.shapes) {
+    const path = document.createElementNS(NS, 'path');
+    path.setAttribute('d', shape.d);
+    path.setAttribute('class', shape.lit ? 'lit' : '');
+    svg.append(path);
+  }
+  for (const dot of m.dots) {
+    const c = document.createElementNS(NS, 'circle');
+    c.setAttribute('cx', dot.x);
+    c.setAttribute('cy', dot.y);
+    c.setAttribute('r', dot.r);
+    svg.append(c);
+  }
+  return svg;
+}
+
+function shareWrapped(s) {
+  const states = s.states.length ? (s.states.length === 1 ? t('wrappedStatesOne') : t('wrappedStates', { n: s.states.length })) : '';
+  const trips = s.trips === 1 ? t('monthTripsOne') : t('monthTrips', { n: wholeNumber(s.trips) });
+  const text = t('wrappedShareText', { year: s.year, km: `${wholeNumber(s.km)} km`, trips, states }).replace(/, \./, '.');
+  shareLink(new URL('./', location.href).href, text, `Pintu ${s.year}`);
 }
 
 /* ---------- Work trips, BUDI95 and the car ---------- */
@@ -9605,6 +9907,7 @@ async function main() {
   applyStaticText();
   renderSegments();
   wire();
+  keepPastYears();
   replaceHistory('idle');
   show('idle');
   offerResume();

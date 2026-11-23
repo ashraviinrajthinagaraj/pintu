@@ -12,7 +12,9 @@ export function toPlace(feature) {
     .join(', ');
   // What sort of place: a station or a bus stop gets its departures shown.
   const kind = [p.osm_value, p.osm_key].filter((k) => typeof k === 'string' && k);
-  return { name, detail, lng, lat, country: p.countrycode || '', ...(kind.length ? { kind } : {}) };
+  // Its town, for the year's summary of where you went.
+  const town = p.city || p.county || '';
+  return { name, detail, lng, lat, country: p.countrycode || '', ...(kind.length ? { kind } : {}), ...(town && town !== name ? { town } : {}) };
 }
 
 export function parseResults(json) {
