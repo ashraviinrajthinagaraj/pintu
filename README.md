@@ -711,6 +711,15 @@ the server, the card simply has no photos.
 ## Rain and floods
 
 - **Rain:** the Open-Meteo forecast at each point along the route, at the time you'd get there.
+- **Rain falling now:** from weather radar, [RainViewer](https://www.rainviewer.com/)'s picture
+  of the last 10 minutes, which in Malaysia comes from MET Malaysia's radars (`js/radar.js`). The
+  phone reads the picture's colours at every 500 m of the next 30 km of the route; rain there is
+  shown and said ahead of the forecast, as it's what's falling, not what might. On a motorbike the
+  warning adds where to put the raincoat on: somewhere safe, not under a flyover. On the main
+  screen on a motorbike, a pill says how far the nearest rain is, within 10 km. **Tunjuk radar
+  hujan di peta** (in settings and in the weather sheet) lays the radar over the map, kept to the
+  newest picture. RainViewer's free tiles are for personal use, credited, past pictures only (no
+  forecast) and to zoom 7, about 600 m a pixel; nothing about you is sent, only which tiles.
 - **Official warnings:** MET Malaysia's, through data.gov.my, kept if they name a state the route
   passes through. Which states that is comes from the state boundaries kept with the app
   (`js/states.js`), checked every 2 km along the route; if they can't be loaded, from the search

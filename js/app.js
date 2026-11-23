@@ -67,6 +67,7 @@ import { loadStates, shapesOf, stateAt, stretchIn } from './states.js';
 import { schoolTime } from './school.js';
 import { rideState } from './ride.js';
 import { makeMove, MoveError, readCode, showCode, takeMove } from './move.js';
+import { fetchFrame, RADAR_CREDIT, RADAR_EVERY_MS, RadarReader, radarTiles, rainOnRoute } from './radar.js';
 import { carActive, carDistance as distanceOnCard, carSeenAt, carStep, HEARTBEAT_MS as CAR_BEAT_MS, onCarScreen, sendIcon, sendPlaces, sendResults, sendState, startCar } from './car.js';
 import { fetchDepartures, isStop, REFRESH_MS as DEPS_REFRESH_MS, SHOWN as DEPS_SHOWN, stillToGo, whenLeaves } from './departures.js';
 import { arrowFor, turnArrow } from './turn-arrow.js';
@@ -139,7 +140,7 @@ const S = {
   routeError: null,
   mode: load('mode', 'car'),
   avoidTolls: load('avoidTolls', false),
-  settings: { lang: 'ms', theme: 'auto', muted: false, view3d: true, solat: true, simSpeed: 4, voiceLevel: 'full', voiceCharacter: 'standard', speedLimit: true, weather: true, hudMirror: true, hudInk: 'white', speedCameras: true, camerasMap: true, satellite: false, transit: false, hiking: false, backSeat: true, photos: true, litAtNight: true, wheelchair: false, roadWarnings: true, sayLights: false, traffic: true, trafficMap: true, offlineMap: true, keepDrive: true, keepTrips: true, saver: 'auto', name: '', commute: { ...COMMUTE_DEFAULTS }, ...load('settings', {}) },
+  settings: { lang: 'ms', theme: 'auto', muted: false, view3d: true, solat: true, simSpeed: 4, voiceLevel: 'full', voiceCharacter: 'standard', speedLimit: true, weather: true, radarMap: false, hudMirror: true, hudInk: 'white', speedCameras: true, camerasMap: true, satellite: false, transit: false, hiking: false, backSeat: true, photos: true, litAtNight: true, wheelchair: false, roadWarnings: true, sayLights: false, traffic: true, trafficMap: true, offlineMap: true, keepDrive: true, keepTrips: true, saver: 'auto', name: '', commute: { ...COMMUTE_DEFAULTS }, ...load('settings', {}) },
   vehicles: load('vehicles', {}),
   looks: { ...DEFAULT_LOOKS, ...load('looks', {}) },
   scene: null,
@@ -503,12 +504,15 @@ function applyStaticText() {
   $('set-weather-title').textContent = t('setWeather');
   $('weather-text').textContent = t('weatherText');
   $('weather-on-label').textContent = t('weatherOn');
+  $('radar-map-on-label').textContent = t('radarMapOn');
+  $('weather-radar-map-label').textContent = t('radarMapOn');
   label($('weather-back'), t('back'), UI.close);
   label($('camview-back'), t('back'), UI.close);
   label($('mall-back'), t('back'), UI.close);
   $('weather-title').textContent = t('weatherTitle');
   $('weather-note').textContent = t('weatherNote');
-  $('weather-credit').textContent = t('weatherCredit');
+  $('weather-credit').textContent = `${t('weatherCredit')} `;
+  $('weather-credit').insertAdjacentHTML('beforeend', `${RADAR_CREDIT}.`);
   $('weather-rivers').textContent = t('checkRivers');
   $('weather-rivers').href = CONFIG.weather.riversUrl;
   $('weather-roads').textContent = t('checkRoads');
@@ -739,6 +743,8 @@ function renderSegments() {
   $('traffic-map-on').checked = S.settings.trafficMap;
   $('traffic-map-on').disabled = !S.settings.traffic;
   $('weather-on').checked = S.settings.weather;
+  $('radar-map-on').checked = S.settings.radarMap;
+  $('weather-radar-map').checked = S.settings.radarMap;
   $('backseat-on').checked = S.settings.backSeat;
   $('photos-on').checked = S.settings.photos;
   $('lit-on').checked = S.settings.litAtNight !== false;
@@ -811,6 +817,7 @@ function show(view) {
   syncTransit();
   renderShareBtn();
   renderConvoy();
+  renderRainNear();
   $('btn-report').hidden = view !== 'nav' || !togetherReady() || onFoot();
 }
 
@@ -1736,6 +1743,7 @@ function onGpsError(err) {
 function receiveFix(fix) {
   S.gpsDenied = false;
   S.fix = fix;
+  if (!S.rainNear && S.view === 'idle') renderRainNear();
   // When the fix was taken, which is a little before it got here.
   const takenAt = performance.now() - (fix.lag || 0);
   if (S.view === 'nav' && !S.sim) S.driveLog?.add(fix);
@@ -6998,18 +7006,138 @@ function keepWeatherFresh(st) {
   if (!S.settings.weather || onFoot() || S.simScrub) return;
   const stale = S.weather?.routeId !== S.route.id || Date.now() - S.weather.at > WEATHER_REFRESH_MS;
   if (stale) loadWeather(S.route, st.s);
+  // Radar has a new picture every 10 minutes, and the road ahead moves on.
+  if (S.radar?.routeId !== S.route.id || Date.now() - S.radar.at > RADAR_EVERY_MS) loadRadar(S.route, st.s);
 }
 
-// The next rain still ahead of where you are now.
-function rainAhead(s) {
+// The next rain still ahead of where you are now: falling now, by radar, if
+// there's any on the next stretch of road; else as forecast.
+function rainAhead(s, routeId = S.route?.id) {
+  const r = S.radar;
+  if (r?.first && r.routeId === routeId && r.first.s >= s - 500) {
+    return { ...r.first, ahead: Math.max(0, r.first.s - s), radar: true, at: r.frameAt };
+  }
   const first = S.weather?.rain?.first;
   if (!first || first.s < s - 1000) return null;
   return { ...first, ahead: Math.max(0, first.s - s) };
 }
 
 function rainLine(rain, ahead) {
+  if (rain.radar) {
+    const what = t(`radar_${rain.kind}`);
+    return ahead < 1000 ? t('radarHere', { what }) : t('radarAhead', { what, distance: fmtDistance(ahead) });
+  }
   if (ahead < 1000) return t(`${rain.kind}Here`);
   return t(`${rain.kind}Ahead`, { distance: fmtDistance(ahead), clock: fmtClock(new Date(rain.at), getLang()) });
+}
+
+/* ---------- Rain falling now, from radar ---------- */
+
+// The newest radar picture, asked for at most every few minutes and shared by
+// the map, the road ahead and the main screen. See radar.js.
+async function radarFrame(signal) {
+  const had = S.radarFrame;
+  if (had && Date.now() - had.fetched < 4 * 60000) return had.frame;
+  const frame = await fetchFrame({ signal });
+  S.radarFrame = { frame, fetched: Date.now(), reader: null };
+  return frame;
+}
+
+// One reader per picture, so tiles already read aren't fetched again.
+function radarReader(frame) {
+  const had = S.radarFrame;
+  if (had?.frame === frame && had.reader) return had.reader;
+  const reader = new RadarReader(frame);
+  if (had?.frame === frame) had.reader = reader;
+  return reader;
+}
+
+async function loadRadar(route, fromS = 0) {
+  if (!S.settings.weather || onFoot()) {
+    S.radar = null;
+    return;
+  }
+  const mine = { routeId: route.id, at: Date.now(), pending: true };
+  S.radar = mine;
+  try {
+    const frame = await radarFrame();
+    const found = await rainOnRoute(route, fromS, radarReader(frame));
+    if (S.radar !== mine) return;
+    S.radar = { routeId: route.id, at: mine.at, frameAt: frame.at, ...found };
+  } catch {
+    if (S.radar !== mine) return;
+    S.radar = { routeId: route.id, at: mine.at, failed: true };
+  }
+  if (S.view === 'preview' && route.id === S.routes[S.selected]?.id) renderPlanWeather(route);
+  if (S.overlay === 'weather') renderWeatherSheet();
+}
+
+// "Radar, 8 minutes ago: ..." for the weather sheet.
+function radarLine() {
+  const r = S.radar;
+  if (!r || r.pending) return t('radarChecking');
+  if (r.failed) return t('radarFailed');
+  const age = Math.max(0, Math.round((Date.now() - r.frameAt) / 60000));
+  const s = S.view === 'nav' ? (S.lastState?.s ?? 0) : 0;
+  const what = r.first && r.first.s >= s - 500
+    ? rainLine({ ...r.first, radar: true }, Math.max(0, r.first.s - s))
+    : t('radarDry', { distance: fmtDistance(Math.max(0, r.upTo - s)) });
+  return t('radarAge', { min: age, what });
+}
+
+// The radar over the map, when wanted, kept to the newest picture.
+async function renderRadarLayer() {
+  clearTimeout(S.radarLayerTimer);
+  if (!S.settings.radarMap) {
+    mapView?.setRadar(null);
+    return;
+  }
+  try {
+    const frame = await radarFrame();
+    if (S.settings.radarMap) mapView?.setRadar(radarTiles(frame));
+  } catch {
+    toast(t('radarFailed'));
+  }
+  S.radarLayerTimer = setTimeout(renderRadarLayer, 5 * 60000);
+}
+
+// On a motorbike, before setting off: rain falling within 10 km of here, on
+// the main screen. Looked at again with each new picture.
+async function renderRainNear() {
+  const pill = $('hud-rain');
+  const fix = S.fix;
+  const want = S.settings.weather && driveMode() === 'motorcycle' && !onFoot() && S.view === 'idle' && fix;
+  if (!want) {
+    pill.hidden = true;
+    return;
+  }
+  if (S.rainNear && Date.now() - S.rainNear.at < RADAR_EVERY_MS && haversine([fix.lng, fix.lat], S.rainNear.where) < 2000) {
+    showRainNear();
+    return;
+  }
+  const mine = { at: Date.now(), where: [fix.lng, fix.lat], pending: true };
+  S.rainNear = mine;
+  try {
+    const frame = await radarFrame();
+    const near = await radarReader(frame).nearest(fix.lng, fix.lat, 10000);
+    if (S.rainNear !== mine) return;
+    S.rainNear = { ...mine, pending: false, near };
+  } catch {
+    if (S.rainNear === mine) S.rainNear = { ...mine, pending: false, failed: true };
+  }
+  showRainNear();
+}
+
+function showRainNear() {
+  const pill = $('hud-rain');
+  const r = S.rainNear;
+  const near = r && !r.pending && !r.failed ? r.near : null;
+  pill.hidden = !near || S.view !== 'idle';
+  if (!near) return;
+  const what = t(`radar_${near.kind}`);
+  pill.innerHTML = `${UI.rain}<span></span>`;
+  pill.querySelector('span').textContent = near.m < 1000 ? t('radarHere', { what }) : t('radarNear', { what, distance: fmtDistance(near.m) });
+  pill.classList.toggle('is-heavy', near.kind !== 'rain');
 }
 
 // The warning worth showing first: a danger one, then a storm, then the rest.
@@ -7054,6 +7182,7 @@ function renderPlanWeather(route) {
   const w = S.weather;
   row.hidden = !S.settings.weather || onFoot();
   if (row.hidden) return;
+  if (route && S.radar?.routeId !== route.id) loadRadar(route);
   if (route && w?.routeId !== route.id) {
     loadWeather(route);
     return;
@@ -7066,7 +7195,9 @@ function renderPlanWeather(route) {
     detail.textContent = '';
     return;
   }
-  if (w.rain?.first) title.textContent = rainLine(w.rain.first, w.rain.first.s);
+  const first = rainAhead(0, route?.id);
+  row.classList.toggle('is-wet', !!(first || w?.warnings?.length));
+  if (first) title.textContent = rainLine(first, first.ahead);
   else title.textContent = t(w.rainFailed ? 'weatherFailed' : 'weatherClear');
   // The warnings have their own row above.
   detail.textContent = '';
@@ -7081,6 +7212,7 @@ function renderWeatherSheet() {
   const w = S.weather;
   const lang = getLang();
   const s = S.lastState?.s ?? 0;
+  $('weather-radar').textContent = radarLine();
   const rain = $('weather-rain');
   if (!w || w.pending) rain.textContent = t('weatherChecking');
   else if (w.rainFailed) rain.textContent = t('weatherFailed');
@@ -7136,11 +7268,14 @@ function sayWeather(st) {
   if (S.settings.voiceLevel !== 'full' || S.simScrub || (S.sim && S.sim.factor >= SIM_FAST)) return;
   const rain = rainAhead(st.s);
   if (!rain || rain.ahead > RAIN_SAY_M || st.distanceToNext < 400) return;
-  const key = `${S.route.id}:${rain.kind}`;
+  const key = `${S.route.id}:${rain.kind}:${rain.radar ? 'radar' : 'forecast'}`;
   if (S.weatherSaid === key) return;
   S.weatherSaid = key;
   const lang = getLang();
-  const text = t(`${rain.kind}Say`, { distance: sayDistance(Math.max(rain.ahead, 200), lang) });
+  const distance = sayDistance(Math.max(rain.ahead, 200), lang);
+  let text = rain.radar ? t('radarSay', { what: t(`radar_${rain.kind}`), distance }) : t(`${rain.kind}Say`, { distance });
+  // On a motorbike: where to put the raincoat on, and where not to.
+  if (driveMode() === 'motorcycle') text += ` ${t('riderSay')}`;
   speakText(dress(S.settings.voiceCharacter, 'rain', text, lang), { wait: voice.WAIT_JOKE_MS });
 }
 
@@ -8084,6 +8219,20 @@ function wire() {
   $('weather-on').addEventListener('change', (e) => {
     setSetting('weather', e.target.checked);
     S.weather = null;
+    S.radar = null;
+    renderRainNear();
+  });
+  for (const id of ['radar-map-on', 'weather-radar-map']) {
+    $(id).addEventListener('change', (e) => {
+      setSetting('radarMap', e.target.checked);
+      $('radar-map-on').checked = $('weather-radar-map').checked = e.target.checked;
+      renderRadarLayer();
+    });
+  }
+  $('hud-rain').addEventListener('click', () => {
+    setSetting('radarMap', true);
+    $('radar-map-on').checked = $('weather-radar-map').checked = true;
+    renderRadarLayer();
   });
   $('avoid-tolls').addEventListener('change', (e) => {
     S.avoidTolls = e.target.checked;
@@ -9369,6 +9518,9 @@ async function main() {
   offerResume();
   if (onCarScreen()) beginCarScreen();
   else startGpsIfAllowed();
+  // Rain near you on a motorbike, and the radar on the map if it's wanted.
+  if (S.settings.radarMap) renderRadarLayer();
+  setInterval(renderRainNear, 60000);
   if (inApp()) watchCarScreen();
   // Mid-hike, where you are matters from the start.
   if (hiking()) gps.start();

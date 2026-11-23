@@ -31,6 +31,8 @@
   <div id="hud-height" class="pill hud-height" role="status" hidden><span id="hud-height-icon"></span><strong id="hud-height-m"></strong></div>
   <button id="hud-prayer" class="pill pill-yellow" type="button" hidden></button>
   <button id="hud-range" class="pill" type="button" hidden></button>
+  <!-- On a motorbike: rain falling near you now, from radar -->
+  <button id="hud-rain" class="pill pill-rain" type="button" hidden></button>
   <div id="explore-row" class="explore-row" role="group">
     <button class="explore-chip" data-cat="sights" type="button"></button>
     <button class="explore-chip" data-cat="food" type="button"></button>
@@ -792,6 +794,12 @@
     <div class="dest-title"><h2 id="weather-title"></h2></div>
   </div>
   <div id="weather-rain" class="weather-rain" role="status"></div>
+  <p id="weather-radar" class="weather-radar" role="status"></p>
+  <label class="switch switch-block weather-radar-map">
+    <input id="weather-radar-map" type="checkbox">
+    <span class="switch-track" aria-hidden="true"></span>
+    <span id="weather-radar-map-label"></span>
+  </label>
   <div id="weather-warnings"></div>
   <p id="weather-note" class="tip"></p>
   <div class="link-row">
@@ -1102,6 +1110,11 @@
         <input id="weather-on" type="checkbox">
         <span class="switch-track" aria-hidden="true"></span>
         <span id="weather-on-label"></span>
+      </label>
+      <label class="switch switch-block">
+        <input id="radar-map-on" type="checkbox">
+        <span class="switch-track" aria-hidden="true"></span>
+        <span id="radar-map-on-label"></span>
       </label>
     </div>
     <div class="setting">

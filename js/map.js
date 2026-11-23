@@ -5,6 +5,7 @@ import { boundsOf, sliceBetween, sliceFrom } from './geo.js';
 import { INCIDENTS, drawIncident, flowFilter, flowPaint, incidentFilter, incidentImageId } from './traffic-map.js';
 import { CATEGORY_ICONS, UI, destPinSvg, puckSvg } from './icons.js';
 import { DEM_CREDIT, DEM_MAX_Z, DEM_TILES } from './terrain.js';
+import { RADAR_CREDIT, RADAR_MAX_Z } from './radar.js';
 
 const load = (tag, attrs) => new Promise((resolve, reject) => {
   const el = document.createElement(tag);
@@ -443,6 +444,8 @@ export class MapView {
     const beforeId = this._routeInsertPoint(m.getStyle().layers);
     this._addSatellite(m.getStyle().layers, beforeId);
     this._addHillshade(m.getStyle().layers, beforeId);
+    this._radarAt = beforeId;
+    this._addRadar();
     this._addTrafficLayers(beforeId);
 
     // One set of 3D buildings for day and night, so the switch behaves the same.
@@ -874,6 +877,30 @@ export class MapView {
   }
 
   // Hiking: trails and peaks, shaded hills, and the way you've come.
+  // Rain falling now, from radar, over the roads and under the route and the
+  // names (see radar.js). `tiles` is the newest picture's, or null for none.
+  setRadar(tiles) {
+    this.radarTiles = tiles || null;
+    // Until the map has its style, it comes with the rest of the layers.
+    if (this.map?.isStyleLoaded?.()) this._addRadar();
+  }
+
+  _addRadar() {
+    const m = this.map;
+    const tiles = this.radarTiles;
+    if (!tiles) {
+      if (m.getLayer('pintu-radar')) m.setLayoutProperty('pintu-radar', 'visibility', 'none');
+      return;
+    }
+    const src = m.getSource('pintu-radar');
+    if (!src) m.addSource('pintu-radar', { type: 'raster', tiles: [tiles], tileSize: 256, maxzoom: RADAR_MAX_Z, attribution: RADAR_CREDIT });
+    else if (src.tiles?.[0] !== tiles) src.setTiles([tiles]);
+    if (!m.getLayer('pintu-radar')) {
+      m.addLayer({ id: 'pintu-radar', type: 'raster', source: 'pintu-radar', paint: { 'raster-opacity': 0.62, 'raster-fade-duration': 0 } }, this._radarAt);
+    }
+    m.setLayoutProperty('pintu-radar', 'visibility', 'visible');
+  }
+
   setHiking(on) {
     this.hikeOn = !!on;
     this.setTrails(this.hikeOn);

@@ -21,6 +21,7 @@ import { feed as feedRT, vehicle as vehicleRT } from '../helpers/gtfs-rt.js';
 import { klTrip, masjidJamekStops, masjidJamekTimes, pjTrip, plan as transitPlan } from '../helpers/transitous.js';
 import { trimPlan } from '../../server/transit.js';
 import { trimDepartures } from '../../server/departures.js';
+import { HEAVY, RAIN, radarList, radarTile } from '../helpers/radar-tile.js';
 
 const require = createRequire('/opt/npm-tools/node_modules/');
 const { chromium, devices } = require('playwright');
@@ -90,9 +91,9 @@ async function pickPlace(page, n = 0) {
   if (await page.locator('#placecard').isVisible()) await page.click('#placecard-go');
 }
 
-async function newApp(browser, { humanVoices = true, realAudio = false, tiles, hangAll = false, forecast, warnings, appServer, photonFeatures, url: startUrl, viewport = { width: 390, height: 844 }, stadia = 401, voices = [{ lang: 'ms-MY', name: 'Malay' }, { lang: 'en-GB', name: 'British' }], routeResponse, storage, mapFail, sw = 'block', scale = 1, locale = 'ms-MY', overpass = OVERPASS, alongData, solat, traffic, tomtom, fuel, init, hub, transit, terrain } = {}) {
+async function newApp(browser, { humanVoices = true, realAudio = false, tiles, hangAll = false, forecast, warnings, appServer, photonFeatures, url: startUrl, viewport = { width: 390, height: 844 }, stadia = 401, voices = [{ lang: 'ms-MY', name: 'Malay' }, { lang: 'en-GB', name: 'British' }], routeResponse, storage, mapFail, sw = 'block', scale = 1, locale = 'ms-MY', overpass = OVERPASS, alongData, solat, traffic, tomtom, fuel, init, hub, transit, terrain, radar } = {}) {
   const ctx = await browser.newContext({ viewport, deviceScaleFactor: scale, hasTouch: true, serviceWorkers: sw, locale, timezoneId: 'Asia/Kuala_Lumpur' });
-  const log = { stadia: 0, alongData: 0, sgCameras: 0, transit: [], fossgis: [], matrix: [], compare: [], photon: [], overpass: [], solat: [], trace: [], tiles: [], forecast: [], warnings: 0, server: [], traffic: [], tomtom: [], fuel: [], hub: [], terrain: [], errors: [], external: new Set() };
+  const log = { stadia: 0, alongData: 0, sgCameras: 0, transit: [], fossgis: [], matrix: [], compare: [], photon: [], overpass: [], solat: [], trace: [], tiles: [], forecast: [], warnings: 0, server: [], traffic: [], tomtom: [], fuel: [], hub: [], terrain: [], radar: [], errors: [], external: new Set() };
   // Never the real server: a stand-in if the test wants one, and otherwise as if there were none.
   await ctx.route('**/js/config.js', async (route) => {
     const original = await readFile(path.join(root, 'js/config.js'), 'utf8');
@@ -181,6 +182,15 @@ async function newApp(browser, { humanVoices = true, realAudio = false, tiles, h
       if (answer.__encoded) return route.fulfill({ status: 200, body: answer.__encoded, contentType: 'application/vnd.pintu.audio+base64', headers: CORS });
       if (answer.__audio) return route.fulfill({ status: 200, body: Buffer.from(answer.__audio), contentType: answer.__type || 'audio/mpeg', headers: CORS });
       return route.fulfill({ json: answer, headers: CORS });
+    }
+    // Rain radar: as the test paints it, or none to be had.
+    if (host === 'api.rainviewer.com' || host === 'tilecache.rainviewer.com') {
+      log.radar.push(url);
+      if (!radar) return route.abort();
+      if (host === 'api.rainviewer.com') return route.fulfill({ json: radarList(Date.now()), headers: CORS });
+      const m = /\/v2\/radar\/newest\/(256|512)\/(\d+)\/(\d+)\/(\d+)\/2\/[01]_0\.png$/.exec(new URL(url).pathname);
+      if (!m) return route.fulfill({ status: 404, body: '', headers: CORS });
+      return route.fulfill({ body: radarTile(+m[2], +m[3], +m[4], +m[1], radar), contentType: 'image/png', headers: CORS });
     }
     if (host === 'api.open-meteo.com') {
       log.forecast.push(url);
@@ -3232,6 +3242,68 @@ await check('rain: warned about on the way, once, and never over a turn', async 
   assert.equal(await vis(page, '#weather'), true);
   assert.deepEqual(log.errors, []);
   await ctx.close();
+});
+
+await check('rain radar: rain falling now on the road ahead beats the forecast, on the map when asked, said with a word for riders, and near you on a motorbike', async () => {
+  const trip = prepareTrip(cityTrip());
+  // Heavy rain over the last stretch, near Suria KLCC.
+  const radar = (lng, lat) => (Math.hypot((lng - P.d[0]) * 111, (lat - P.d[1]) * 111) < 0.9 ? HEAVY : null);
+  const { ctx, page, log } = await newApp(browser, { ...quiet, scale: 2, viewport: { width: 390, height: 664 }, forecast: dryForecast, warnings: () => [], radar });
+  await toPreview(page);
+  await page.click('#mode-moto');
+  await page.waitForFunction(() => /^Hujan lebat sekarang, .* di depan$/.test(document.getElementById('plan-weather-title').textContent), null, { timeout: 15000 });
+  assert.ok(log.radar.some((u) => u === 'https://api.rainviewer.com/public/weather-maps.json'));
+  assert.ok(log.radar.some((u) => /\/v2\/radar\/newest\/512\/7\/\d+\/\d+\/2\/0_0\.png$/.test(u)), 'read unblurred at zoom 7');
+  await page.locator('#plan-weather').scrollIntoViewIfNeeded();
+  await page.click('#plan-weather');
+  await page.waitForSelector('#weather:not([hidden])');
+  assert.match(await text(page, '#weather-radar'), /^Radar, \d+ min lalu: Hujan lebat sekarang, .* di depan$/);
+  assert.match(await page.locator('#weather-credit').innerHTML(), /<a href="https:\/\/www\.rainviewer\.com\/"[^>]*>Weather data by RainViewer<\/a>/);
+  // On the map.
+  await page.click('label:has(#weather-radar-map)');
+  await page.waitForFunction(() => window.__map?.getLayer('pintu-radar') && window.__map.getLayoutProperty('pintu-radar', 'visibility') === 'visible');
+  assert.deepEqual(await page.evaluate(() => window.__map.getSource('pintu-radar').tiles), ['https://tilecache.rainviewer.com/v2/radar/newest/256/{z}/{x}/{y}/2/1_0.png']);
+  await page.waitForTimeout(600);
+  await page.screenshot({ path: `${shots}/105-radar-sheet.png` });
+  await page.click('#weather-back');
+  await page.waitForTimeout(800);
+  await page.screenshot({ path: `${shots}/105-radar-map.png` });
+  assert.equal(await page.evaluate(() => JSON.parse(localStorage.getItem('pintu.settings')).radarMap), true, 'kept on');
+
+  // Riding: said once, with where to put the raincoat on.
+  await page.click('#start');
+  if (await page.locator('#safety').isVisible()) await page.click('#safety-ok');
+  await page.waitForSelector('#nav-bar');
+  await roll(page, trip, 0, 300, 12);
+  await page.waitForFunction(() => (window.__said || []).some((x) => /Hujan lebat sekarang di depan/.test(x.text)));
+  const words = (await said(page)).map((x) => x.text).filter((w) => /Hujan lebat/.test(w));
+  assert.equal(words.length, 1, words.join(' | '));
+  assert.match(words[0], /Berhenti di tempat selamat untuk pakai baju hujan, bukan di bawah jejantas\./);
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+
+  // On the main screen on a motorbike: rain near you. Tap for the radar.
+  const near = await newApp(browser, { ...quiet, scale: 2, radar: (lng, lat) => (Math.hypot((lng - P.a[0]) * 111, (lat - P.a[1]) * 111) < 4 && Math.hypot((lng - P.a[0]) * 111, (lat - P.a[1]) * 111) > 2.5 ? RAIN : null), storage: { 'pintu.safetySeen': 'true', 'pintu.mode': JSON.stringify('motorcycle') } });
+  await near.page.click('#btn-locate');
+  await near.page.evaluate(([lng, lat]) => window.__gps.push(lng, lat, { accuracy: 10 }), P.a);
+  await near.page.waitForSelector('#hud-rain:not([hidden])');
+  assert.match(await text(near.page, '#hud-rain'), /^Hujan (2|3)(\.\d)? km dari sini$/);
+  await near.page.click('#hud-rain');
+  await near.page.waitForFunction(() => window.__map?.getLayer('pintu-radar'));
+  await near.page.screenshot({ path: `${shots}/105-radar-near.png` });
+  await near.ctx.close();
+
+  // In a car, none on the main screen; and no radar to be had: the forecast, and said plainly.
+  const car = await newApp(browser, { ...quiet, forecast: (u) => wetForecast(u, { fromPoint: 1, code: 61, mm: 3 }), warnings: () => [] });
+  await car.page.evaluate(([lng, lat]) => window.__gps.push(lng, lat, { accuracy: 10 }), P.a);
+  await toPreview(car.page);
+  await car.page.waitForFunction(() => /Mungkin hujan/.test(document.getElementById('plan-weather-title').textContent));
+  await car.page.locator('#plan-weather').scrollIntoViewIfNeeded();
+  await car.page.click('#plan-weather');
+  await car.page.waitForFunction(() => document.getElementById('weather-radar').textContent === 'Radar hujan tak dapat dimuatkan.');
+  assert.equal(await vis(car.page, '#hud-rain'), false);
+  assert.deepEqual(car.log.errors, []);
+  await car.ctx.close();
 });
 
 await check('HUD: big, black, flipped for the windscreen, and easy to leave', async () => {

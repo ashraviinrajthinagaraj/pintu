@@ -14,7 +14,7 @@ export const terrarium = (r, g, b) => r * 256 + g + b / 256 - 32768;
 
 // The picture's pixels, as the browser decodes it, with no colour correction
 // (that would change the heights).
-async function decodePng(blob) {
+export async function decodePng(blob) {
   const bmp = await createImageBitmap(blob, { colorSpaceConversion: 'none', premultiplyAlpha: 'none' });
   const canvas = typeof OffscreenCanvas !== 'undefined'
     ? new OffscreenCanvas(bmp.width, bmp.height)

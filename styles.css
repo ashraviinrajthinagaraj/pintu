@@ -2035,3 +2035,10 @@ html.is-car .maplibregl-ctrl-bottom-left { left: var(--car-left, 0px); bottom: v
 .move-row { display: flex; gap: 10px; align-items: center; }
 .move-row .text-input { flex: 1; min-width: 0; text-transform: uppercase; letter-spacing: .05em; }
 .move-row .outline-btn { margin-top: 0; flex: none; }
+
+/* Rain falling now, from radar: on the main screen on a motorbike, and in the weather sheet */
+.pill-rain { display: inline-flex; align-items: center; gap: 6px; background: #0B5E8E; color: #fff; }
+.pill-rain svg { width: 18px; height: 18px; color: #fff; margin: 0; }
+.pill-rain.is-heavy { background: #B26A00; }
+.weather-radar { margin: 0 0 10px; color: var(--ink); font-weight: 600; }
+.weather-radar-map { margin-bottom: 8px; }

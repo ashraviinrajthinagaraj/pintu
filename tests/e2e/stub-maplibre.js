@@ -54,7 +54,9 @@
     getZoom() { return this.cam.zoom; }
     getPitch() { return this.cam.pitch; }
     setStyle(url, o) { calls.push(['setStyle', url, o]); this.styleUrl = url; this.sources = { openmaptiles: {} }; this.layers = []; setTimeout(() => { this._fire('style.load', {}); this.draw(); }, 5); }
-    addSource(id, s) { if (this.sources[id]) throw new Error(`source ${id} exists`); this.sources[id] = { ...s, setData: (d) => { this.sources[id].data = d; this.draw(); } }; }
+    addSource(id, s) { if (this.sources[id]) throw new Error(`source ${id} exists`); this.sources[id] = { ...s, setData: (d) => { this.sources[id].data = d; this.draw(); }, setTiles: (t) => { this.sources[id].tiles = t; } }; }
+    isStyleLoaded() { return this.ready; }
+    getLayoutProperty(id, key) { return this.layout[id] ?? this.getLayer(id)?.layout?.[key]; }
     getSource(id) { return this.sources[id]; }
     addImage(id, img, o = {}) { (this.images ||= {})[id] = { ...img, pixelRatio: o.pixelRatio || 1 }; }
     hasImage(id) { return !!this.images?.[id]; }
