@@ -464,6 +464,7 @@
   </div>
   <div class="nav-float">
     <button id="btn-hud" class="round round-text round-hud" type="button"></button>
+    <button id="btn-dashcam" class="round round-rec" type="button" hidden><span class="rec-dot" aria-hidden="true"></span></button>
     <button id="btn-3d" class="round round-text" type="button"></button>
     <button id="btn-mute" class="round" type="button"></button>
     <button id="btn-report" class="round round-report" type="button" hidden></button>
@@ -1018,6 +1019,16 @@
         <span id="newdriver-on-label"></span>
       </label>
     </div>
+    <div class="setting" id="set-dashcam">
+      <h3 id="set-dashcam-title"></h3>
+      <p id="dashcam-text" class="tip"></p>
+      <label class="switch switch-block">
+        <input id="dashcam-on" type="checkbox">
+        <span class="switch-track" aria-hidden="true"></span>
+        <span id="dashcam-on-label"></span>
+      </label>
+      <button id="clips-open" class="outline-btn" type="button"></button>
+    </div>
     <div class="setting" id="set-crash">
       <h3 id="set-crash-title"></h3>
       <p id="crash-set-text" class="tip"></p>
@@ -1327,6 +1338,23 @@
   <div class="car-links">
     <a id="hw-call" class="link-btn hw-call" href="tel:999" hidden></a>
     <button id="hw-go" class="link-btn" type="button" hidden></button>
+  </div>
+</section>
+
+<!-- What the dashcam kept -->
+<section id="clips" class="fullpanel" hidden>
+  <div class="panel-head">
+    <button id="clips-back" class="icon-btn" type="button"></button>
+    <h2 id="clips-title" class="panel-title"></h2>
+  </div>
+  <div class="panel-body panel-pad">
+    <p id="clips-empty" class="tip" hidden></p>
+    <div id="clip-player" class="clip-player" hidden>
+      <video id="clip-video" class="clip-video" controls playsinline></video>
+      <p id="clip-playing" class="tip"></p>
+    </div>
+    <ul id="clips-list" class="clips-list"></ul>
+    <p id="clips-note" class="tip"></p>
   </div>
 </section>
 

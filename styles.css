@@ -2217,3 +2217,20 @@ html.is-car .maplibregl-ctrl-bottom-left { left: var(--car-left, 0px); bottom: v
 .kampung-tick { display: flex; align-items: center; gap: 12px; min-height: 48px; padding: 6px 0; border-top: 1px solid var(--line); }
 .kampung-tick input { flex: none; width: 22px; height: 22px; accent-color: var(--green); }
 .kampung-tick input:checked + span { color: var(--mute); text-decoration: line-through; }
+
+/* ---------- The dashcam ---------- */
+.round-rec { display: grid; place-items: center; }
+.rec-dot { width: 18px; height: 18px; border-radius: 50%; background: #E53935; box-shadow: 0 0 0 3px rgba(229, 57, 53, .3); animation: rec 2s ease-in-out infinite; }
+.round-rec.is-saving .rec-dot { border-radius: 4px; animation: none; }
+@keyframes rec { 50% { opacity: .45; } }
+@media (prefers-reduced-motion: reduce) { .rec-dot { animation: none; } }
+.clip-player { margin-bottom: 14px; }
+.clip-video { width: 100%; max-height: 46vh; border-radius: 12px; background: #000; }
+.clips-list { margin: 0 0 12px; padding: 0; list-style: none; }
+.clip-row { display: flex; flex-direction: column; gap: 6px; padding: 12px 0; border-top: 1px solid var(--line); }
+.clip-main { display: flex; flex-direction: column; gap: 2px; }
+.clip-main strong { font-size: 18px; }
+.clip-detail { color: var(--mute); font-size: 15px; font-variant-numeric: tabular-nums; }
+.clip-tag { align-self: flex-start; margin-top: 4px; padding: 1px 9px; border-radius: 6px; background: #C62828; color: #fff; font-size: 14px; font-weight: 700; }
+.clip-acts { display: flex; flex-wrap: wrap; gap: 4px 18px; }
+.clip-delete[data-armed="1"] { color: var(--red); text-decoration-color: var(--red); }

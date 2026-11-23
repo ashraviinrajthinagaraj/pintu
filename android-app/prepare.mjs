@@ -1,7 +1,7 @@
 // Run after `npx cap add android`: what the plain Capacitor project needs
 // for Pintu. Permissions for location with the screen off, the notification
-// that goes with it, Android Auto (car/), the version, and signing with
-// Pintu's own key.
+// that goes with it, the camera for the dashcam, Android Auto (car/), the
+// version, and signing with Pintu's own key.
 import { copyFileSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 
 const manifestPath = 'android/app/src/main/AndroidManifest.xml';
@@ -13,11 +13,13 @@ const permissions = [
   'android.permission.FOREGROUND_SERVICE_LOCATION',
   'android.permission.POST_NOTIFICATIONS',
   'android.permission.WAKE_LOCK',
+  // The dashcam: the back camera, while driving. No microphone.
+  'android.permission.CAMERA',
 ];
 // Android Auto: Pintu's map on the car's screen, with the car's own cards.
 permissions.push('androidx.car.app.NAVIGATION_TEMPLATES', 'androidx.car.app.ACCESS_SURFACE');
 const missing = permissions.filter((p) => !manifest.includes(`"${p}"`));
-manifest = manifest.replace('</manifest>', `${missing.map((p) => `    <uses-permission android:name="${p}" />`).join('\n')}\n    <uses-feature android:name="android.hardware.location.gps" android:required="false" />\n</manifest>`);
+manifest = manifest.replace('</manifest>', `${missing.map((p) => `    <uses-permission android:name="${p}" />`).join('\n')}\n    <uses-feature android:name="android.hardware.location.gps" android:required="false" />\n    <uses-feature android:name="android.hardware.camera" android:required="false" />\n</manifest>`);
 if (!manifest.includes('PintuCarAppService')) {
   manifest = manifest.replace('</application>', `
         <service android:name=".car.PintuCarAppService" android:exported="true">

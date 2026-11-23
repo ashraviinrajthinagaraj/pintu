@@ -74,6 +74,7 @@ import { fetchDepartures, isStop, REFRESH_MS as DEPS_REFRESH_MS, SHOWN as DEPS_S
 import { arrowFor, turnArrow } from './turn-arrow.js';
 import { fuelFactor, thriftiest } from './eco.js';
 import { calmest } from './calm.js';
+import { Dashcam, clipFiles, deleteClip, getClip, keepClip, listClips } from './dashcam.js';
 import { LONG_KM, festivalNear, isRamadan, planDrive, prayersBetween } from './kampung.js';
 import { ANSWER_S, CrashWatch, endGuard, followGuard, guardAlert, guardLink, guardOk, guardStatus, myGuard, startGuard, watchGuard } from './crash.js';
 import { farAs, keepYears, mapOf, yearSummary, yearsToTell } from './wrapped.js';
@@ -145,7 +146,7 @@ const S = {
   routeError: null,
   mode: load('mode', 'car'),
   avoidTolls: load('avoidTolls', false),
-  settings: { lang: 'ms', theme: 'auto', muted: false, view3d: true, solat: true, simSpeed: 4, voiceLevel: 'full', voiceCharacter: 'standard', speedLimit: true, newDriver: false, crashDetect: true, weather: true, radarMap: false, halal: false, hudMirror: true, hudInk: 'white', speedCameras: true, camerasMap: true, satellite: false, transit: false, hiking: false, backSeat: true, photos: true, litAtNight: true, wheelchair: false, roadWarnings: true, sayLights: false, traffic: true, trafficMap: true, offlineMap: true, keepDrive: true, keepTrips: true, saver: 'auto', name: '', commute: { ...COMMUTE_DEFAULTS }, ...load('settings', {}) },
+  settings: { lang: 'ms', theme: 'auto', muted: false, view3d: true, solat: true, simSpeed: 4, voiceLevel: 'full', voiceCharacter: 'standard', speedLimit: true, newDriver: false, crashDetect: true, dashcam: false, weather: true, radarMap: false, halal: false, hudMirror: true, hudInk: 'white', speedCameras: true, camerasMap: true, satellite: false, transit: false, hiking: false, backSeat: true, photos: true, litAtNight: true, wheelchair: false, roadWarnings: true, sayLights: false, traffic: true, trafficMap: true, offlineMap: true, keepDrive: true, keepTrips: true, saver: 'auto', name: '', commute: { ...COMMUTE_DEFAULTS }, ...load('settings', {}) },
   vehicles: load('vehicles', {}),
   looks: { ...DEFAULT_LOOKS, ...load('looks', {}) },
   scene: null,
@@ -491,6 +492,13 @@ function applyStaticText() {
   $('plan-toll-chev').innerHTML = UI.chevron;
   label($('plan-parking-clear'), t('parkingRemove'), UI.close);
   renderSaved();
+  $('set-dashcam-title').textContent = t('setDashcam');
+  $('dashcam-text').textContent = t('dashcamText');
+  $('dashcam-on-label').textContent = t('dashcamOn');
+  label($('clips-back'), t('back'), UI.back);
+  $('clips-title').textContent = t('clipsTitle');
+  $('clips-note').textContent = t('clipsNote');
+  $('btn-dashcam').setAttribute('aria-label', t('dashcamSave'));
   label($('kampung-back'), t('back'), UI.back);
   $('kampung-title').textContent = t('kampungTitle');
   $('kampung-when-label').textContent = t('kampungWhen');
@@ -749,6 +757,7 @@ function renderSegments() {
   $('limit-on').checked = S.settings.speedLimit;
   $('newdriver-on').checked = !!S.settings.newDriver;
   $('crash-on').checked = S.settings.crashDetect !== false;
+  $('dashcam-on').checked = !!S.settings.dashcam;
   $('camera-on').checked = S.settings.speedCameras;
   renderTngSetting();
   renderBudiSetting();
@@ -1624,6 +1633,7 @@ function render() {
   $('vehicle').hidden = overlay !== 'vehicle';
   $('summary').hidden = overlay !== 'summary';
   $('wrapped').hidden = overlay !== 'wrapped';
+  $('clips').hidden = overlay !== 'clips';
   $('kampung').hidden = overlay !== 'kampung';
   $('guardwatch').hidden = overlay !== 'guardwatch';
   $('crash').hidden = !S.crash;
@@ -1673,6 +1683,7 @@ addEventListener('popstate', (e) => {
   if (was === 'area-pick') { clearInterval(S.areaTimer); S.areaTimer = null; }
   if (was === 'photoview' && S.overlay !== 'photoview') S.photoView = null;
   if (was === 'wrapped' && S.overlay !== 'wrapped') S.wrapped = null;
+  if (was === 'clips' && S.overlay !== 'clips') closeClipPlayer();
   if (was === 'guardwatch' && S.overlay !== 'guardwatch') closeGuardWatch();
   if (was === 'pointback' && S.overlay !== 'pointback') closePointBack();
   if (was === 'ride' && S.overlay !== 'ride') endRide();
@@ -5510,6 +5521,7 @@ function startGuidance({ simulate }) {
   // A crash noticed: in a car or on a motorbike, driving for real.
   S.crashWatch = !simulate && S.settings.crashDetect !== false && (S.mode === 'car' || S.mode === 'motorcycle') ? new CrashWatch() : null;
   listenMotion(!!S.crashWatch);
+  if (!simulate && S.settings.dashcam && (S.mode === 'car' || S.mode === 'motorcycle')) startDashcam();
   S.crawl = new CrawlClock();
   S.drive = new DriveReport();
   S.lastDrivenS = null;
@@ -6845,6 +6857,7 @@ function stopGuidance() {
   keepTripSummary();
   S.crashWatch = null;
   listenMotion(false);
+  stopDashcam();
   // On a car's screen, location always comes from the app.
   gps.useBackground(onCarScreen() ? nativePlugin('BackgroundGeolocation') : null, t('bgMessage'));
   S.crawl = null;
@@ -8276,6 +8289,7 @@ function wire() {
     renderYearButtons();
     S.guardStopArmed = false;
     renderGuardSetting();
+    renderClipsButton();
     renderVoiceStatus();
     voice.checkHumanVoice().then(renderVoiceStatus);
     renderInstall();
@@ -8355,6 +8369,13 @@ function wire() {
   $('voice-turns').addEventListener('click', () => setVoiceLevel('turns'));
   $('limit-on').addEventListener('change', (e) => setSetting('speedLimit', e.target.checked));
   $('crash-on').addEventListener('change', (e) => setSetting('crashDetect', e.target.checked));
+  $('dashcam-on').addEventListener('change', (e) => {
+    setSetting('dashcam', e.target.checked);
+    if (S.view === 'nav') { if (e.target.checked) startDashcam(); else stopDashcam(); }
+  });
+  $('btn-dashcam').addEventListener('click', () => saveDashClip('tap'));
+  $('clips-open').addEventListener('click', openClips);
+  $('clips-back').addEventListener('click', () => history.back());
   $('plan-kampung').addEventListener('click', openKampung);
   $('kampung-back').addEventListener('click', () => history.back());
   for (const id of ['kampung-date', 'kampung-time']) $(id).addEventListener('change', readKampungWhen);
@@ -9407,6 +9428,185 @@ function renderSummary() {
   }));
 }
 
+/* ---------- The dashcam ---------- */
+
+async function startDashcam() {
+  if (S.dashcam) return;
+  // Shorter pieces only where a test asks for them.
+  const cam = new Dashcam({ ...(globalThis.__dashcamTiming || {}), onLost: () => { if (S.dashcam === cam) { S.dashcam = null; renderDashBtn(); toast(t('dashcamLost'), 6000); } } });
+  S.dashcam = cam;
+  renderDashBtn();
+  try {
+    await cam.start();
+  } catch {
+    if (S.dashcam === cam) S.dashcam = null;
+    toast(t('dashcamFailed'), 7000);
+  }
+  renderDashBtn();
+}
+
+function stopDashcam() {
+  S.dashcam?.stop();
+  S.dashcam = null;
+  renderDashBtn();
+}
+
+function renderDashBtn() {
+  const b = $('btn-dashcam');
+  b.hidden = !S.dashcam?.on;
+  b.classList.toggle('is-saving', !!S.dashSaving);
+}
+
+// The two minutes before and the half minute after, kept on the phone.
+async function saveDashClip(reason) {
+  const cam = S.dashcam;
+  if (!cam?.on || (S.dashSaving && reason !== 'crash')) return;
+  S.dashSaving = true;
+  renderDashBtn();
+  if (reason !== 'crash') toast(t('dashSaving'), 5000);
+  const fix = S.fix;
+  try {
+    const clip = await cam.save(reason);
+    await keepClip({ ...clip, lat: fix?.lat ?? null, lng: fix?.lng ?? null, kmh: fix?.speed != null ? Math.round(fix.speed * 3.6) : null });
+    if (!S.crash) toast(t('dashSaved', { time: fmtDuration(clip.seconds, getLang()) }), 5000);
+  } catch {
+    toast(t('dashSaveFailed'), 6000);
+  } finally {
+    S.dashSaving = false;
+    renderDashBtn();
+  }
+}
+
+async function renderClipsButton() {
+  let n = 0;
+  try { n = (await listClips()).length; } catch { /* no storage here */ }
+  $('clips-open').textContent = t('clipsOpen', { n });
+}
+
+async function openClips() {
+  openOverlay('clips');
+  closeClipPlayer();
+  await renderClips();
+}
+
+async function renderClips() {
+  let clips = [];
+  try { clips = await listClips(); } catch { /* no storage here */ }
+  $('clips-empty').hidden = clips.length > 0;
+  $('clips-empty').textContent = t('clipsEmpty');
+  const lang = getLang();
+  $('clips-list').replaceChildren(...clips.map((c) => {
+    const li = h('li', `clip-row${c.reason === 'crash' ? ' is-crash' : ''}`);
+    const d = new Date(c.at);
+    const main = h('div', 'clip-main');
+    main.append(h('strong', '', `${d.toLocaleDateString(locale(), { weekday: 'short', day: 'numeric', month: 'short' })}, ${fmtClock(d, lang)}`));
+    const bits = [fmtDuration(c.seconds, lang)];
+    if (c.kmh != null) bits.push(t('clipKmh', { n: c.kmh }));
+    if (c.lat != null) bits.push(`${c.lat.toFixed(5)}, ${c.lng.toFixed(5)}`);
+    main.append(h('span', 'clip-detail', bits.join(' · ')));
+    if (c.reason === 'crash') main.append(h('span', 'clip-tag', t('clipCrash')));
+    const play = h('button', 'link-btn', t('clipPlay'));
+    play.type = 'button';
+    play.addEventListener('click', () => playClip(c.id));
+    const share = h('button', 'link-btn', t('clipShare'));
+    share.type = 'button';
+    share.addEventListener('click', () => shareClip(c.id));
+    const del = h('button', 'link-btn clip-delete', t('clipDelete'));
+    del.type = 'button';
+    del.addEventListener('click', async () => {
+      if (del.dataset.armed !== '1') { del.dataset.armed = '1'; del.textContent = t('clipDeleteSure'); return; }
+      await deleteClip(c.id);
+      closeClipPlayer();
+      renderClips();
+    });
+    const acts = h('div', 'clip-acts');
+    acts.append(play, share, del);
+    li.append(main, acts);
+    return li;
+  }));
+}
+
+// A clip's pieces, one after another.
+async function playClip(id) {
+  const clip = await getClip(id);
+  if (!clip) return;
+  closeClipPlayer();
+  const video = $('clip-video');
+  const urls = clip.blobs.map((b) => URL.createObjectURL(b));
+  S.clipPlaying = { urls, i: 0 };
+  const show = () => {
+    const p = S.clipPlaying;
+    if (!p) return;
+    video.src = p.urls[p.i];
+    $('clip-playing').textContent = t('clipPiece', { i: p.i + 1, n: p.urls.length });
+    video.play?.().catch(() => {});
+  };
+  video.onended = () => { const p = S.clipPlaying; if (p && p.i < p.urls.length - 1) { p.i++; show(); } };
+  $('clip-player').hidden = false;
+  show();
+}
+
+function closeClipPlayer() {
+  const p = S.clipPlaying;
+  S.clipPlaying = null;
+  const video = $('clip-video');
+  video.pause?.();
+  video.removeAttribute('src');
+  for (const u of p?.urls || []) URL.revokeObjectURL(u);
+  $('clip-player').hidden = true;
+}
+
+const SHARE_CHUNK = 3 * 256 * 1024;     // a multiple of three, so base64 pieces join up
+const toBase64 = (blob) => new Promise((resolve, reject) => {
+  const r = new FileReader();
+  r.onload = () => resolve(String(r.result).split(',')[1] || '');
+  r.onerror = () => reject(r.error);
+  r.readAsDataURL(blob);
+});
+
+// To WhatsApp, the gallery or Drive: the phone's share sheet with the files.
+async function shareClip(id) {
+  const clip = await getClip(id);
+  if (!clip) return;
+  const files = clipFiles(clip);
+  const title = t('clipShareTitle');
+  const appShare = nativePlugin('Share');
+  const fs = nativePlugin('Filesystem');
+  try {
+    if (appShare && fs) {
+      // The app's web view can't share files itself: they're written out, a piece at a time, then shared.
+      const uris = [];
+      for (const f of files) {
+        const path = `pintu/${f.name}`;
+        for (let i = 0; i < f.size; i += SHARE_CHUNK) {
+          const data = await toBase64(f.slice(i, i + SHARE_CHUNK));
+          if (i === 0) await fs.writeFile({ path, data, directory: 'CACHE', recursive: true });
+          else await fs.appendFile({ path, data, directory: 'CACHE' });
+        }
+        uris.push((await fs.getUri({ path, directory: 'CACHE' })).uri);
+      }
+      await appShare.share({ title, files: uris, dialogTitle: title });
+      return;
+    }
+    if (navigator.canShare?.({ files })) {
+      await navigator.share({ title, files });
+      return;
+    }
+  } catch (e) {
+    if (e?.name === 'AbortError' || /cancel/i.test(e?.message || '')) return;
+  }
+  // Otherwise, saved to the phone's downloads.
+  for (const f of files) {
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(f);
+    a.download = f.name;
+    document.body.append(a);
+    a.click();
+    a.remove();
+    setTimeout(() => URL.revokeObjectURL(a.href), 60000);
+  }
+}
+
 /* ---------- Balik kampung ---------- */
 
 const kampungShown = (route) => !!route && (S.mode === 'car' || S.mode === 'motorcycle') && route.distanceKm >= LONG_KM;
@@ -9624,6 +9824,7 @@ function startCrashCheck() {
   if (S.crash) return;
   S.crash = { left: ANSWER_S, fix: S.fix, timer: null };
   S.driveLog?.event('crash check');
+  saveDashClip('crash');
   render();
   renderCrash();
   $('crash-ok').focus();

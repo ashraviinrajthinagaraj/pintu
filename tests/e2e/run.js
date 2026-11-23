@@ -6699,6 +6699,59 @@ await check('a crash: an emergency contact invited and following, a hard knock a
   await a.ctx.close();
 });
 
+await check('dashcam: switched on, the back camera records while driving, the red button keeps a clip of before and after, played, saved and deleted', async () => {
+  const camBrowser = await chromium.launch({ args: ['--use-fake-device-for-media-stream', '--use-fake-ui-for-media-stream'] });
+  try {
+    const { ctx, page, log } = await newApp(camBrowser, {
+      scale: 2, init: 'window.__dashcamTiming = { pieceMs: 1500, afterMs: 1500 };',
+      storage: { 'pintu.safetySeen': 'true' },
+    });
+    await page.click('#btn-settings');
+    assert.equal(await text(page, '#set-dashcam-title'), 'Kamera papan pemuka');
+    assert.equal(await page.isChecked('#dashcam-on'), false, 'off until asked for');
+    await page.locator('#dashcam-on').evaluate((e) => e.click());
+    await page.waitForFunction(() => /Klip tersimpan \(0\)/.test(document.getElementById('clips-open').textContent));
+    await page.click('#settings-back');
+    await toNav(page);
+    await page.waitForSelector('#btn-dashcam:not([hidden])');
+    assert.equal(await page.getAttribute('#btn-dashcam', 'aria-label'), 'Simpan klip kamera');
+    await page.waitForTimeout(3500);
+    await page.click('#btn-dashcam');
+    assert.match(await text(page, '#toast'), /^Menyimpan klip/);
+    await page.waitForFunction(() => /^Klip .+ disimpan\.$/.test(document.getElementById('toast').textContent), null, { timeout: 15000 });
+    await page.screenshot({ path: `${shots}/115-dashcam-nav.png` });
+    await page.click('#btn-end');
+    await page.click('#btn-end');
+    await page.waitForSelector('#btn-settings', { state: 'visible' });
+    if (await vis(page, '#arrival')) await page.click('#arrival-done');
+
+    await page.click('#btn-settings');
+    await page.waitForFunction(() => document.getElementById('clips-open').textContent === 'Klip tersimpan (1)');
+    await page.click('#clips-open');
+    await page.waitForSelector('.clip-row');
+    assert.match(await text(page, '.clip-row .clip-detail'), /^\d+ s|min/);
+    await page.locator('.clip-row .link-btn', { hasText: 'Main' }).click();
+    await page.waitForSelector('#clip-player:not([hidden])');
+    assert.match(await page.getAttribute('#clip-video', 'src'), /^blob:/);
+    assert.match(await text(page, '#clip-playing'), /^Bahagian 1 daripada \d+$/);
+    await noOverflow(page, 'clips');
+    await page.screenshot({ path: `${shots}/116-clips.png` });
+    // No share sheet here: the pieces are saved as downloads.
+    const downloading = page.waitForEvent('download');
+    await page.locator('.clip-row .link-btn', { hasText: 'Kongsi' }).click();
+    assert.match((await downloading).suggestedFilename(), /^pintu-\d{8}-\d{6}-1\.(mp4|webm)$/);
+    const del = page.locator('.clip-row .clip-delete');
+    await del.click();
+    assert.equal(await del.textContent(), 'Tekan lagi untuk padam');
+    await del.click();
+    await page.waitForSelector('#clips-empty:not([hidden])');
+    assert.deepEqual(log.errors, []);
+    await ctx.close();
+  } finally {
+    await camBrowser.close();
+  }
+});
+
 await check('a crash check is not made on a practice drive, or with it switched off', async () => {
   const { ctx, page } = await newApp(browser, { ...quiet, storage: { 'pintu.safetySeen': 'true', 'pintu.settings': { crashDetect: false } } });
   await toNav(page);

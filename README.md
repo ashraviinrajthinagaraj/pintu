@@ -763,6 +763,24 @@ sheet tells them you were fine after all. Up to five people; "Hantar ujian" send
 that says it's a test. Nothing is sent unless a crash goes unanswered: no trips, no positions,
 just the one spot at that moment, kept 24 hours. The switch turns it all off.
 
+## Dashcam
+
+Settings, **Kamera papan pemuka** (off until switched on): while driving a car or riding a
+motorbike, the phone's back camera records the road, with the phone in a holder and the camera
+facing ahead (`js/dashcam.js`). It records in 30-second pieces, each one playable on its own, and
+keeps only the last few in memory: nothing is written anywhere unless a clip is saved. The red
+button on the driving screen saves one, and so does a crash check (see Crashes): the two minutes
+before and the 30 seconds after, about 15 MB a minute, kept on the phone in IndexedDB. No sound is
+recorded.
+
+**Klip tersimpan** lists them, newest first, with when, how long, the speed and where. Each plays
+in Pintu, piece after piece; **Kongsi** hands the pieces to the share sheet (in the Android app,
+written to its cache a piece at a time and shared with `@capacitor/filesystem` and
+`@capacitor/share`; in a browser, through the Web Share API, or saved as downloads where there's
+no share sheet). Past 20 clips the oldest go, except a crash's. It records as MP4 where the phone
+can, WebM otherwise. The camera stops if another app takes it, and Pintu says so. The Android app
+asks for the camera (`android.permission.CAMERA`, with the camera not required to install).
+
 ## Places on the map, and nearby
 
 Choosing a place from search shows it before anything else, as map apps do: the map flies there,
