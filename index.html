@@ -614,6 +614,8 @@
     <p id="sos-coords" class="sos-coords"></p>
   </div>
   <button id="sos-share" class="plate plate-btn plate-ghost sheet-action" type="button"></button>
+  <p id="sos-told" class="sos-told" hidden></p>
+  <button id="sos-ok" class="link-btn" type="button" hidden></button>
   <p id="sos-hosp-label" class="field-label"></p>
   <p id="sos-hosp-status" class="tip"></p>
   <ol id="sos-hospitals" class="sos-hospitals"></ol>
@@ -1010,6 +1012,21 @@
         <span id="newdriver-on-label"></span>
       </label>
     </div>
+    <div class="setting" id="set-crash">
+      <h3 id="set-crash-title"></h3>
+      <p id="crash-set-text" class="tip"></p>
+      <label class="switch switch-block">
+        <input id="crash-on" type="checkbox">
+        <span class="switch-track" aria-hidden="true"></span>
+        <span id="crash-on-label"></span>
+      </label>
+      <p id="guard-status" class="tip"></p>
+      <div class="link-row">
+        <button id="guard-invite" class="outline-btn" type="button"></button>
+        <button id="guard-test" class="outline-btn" type="button" hidden></button>
+      </div>
+      <button id="guard-stop" class="link-btn" type="button" hidden></button>
+    </div>
     <div class="setting">
       <h3 id="set-limit-title"></h3>
       <p id="limit-text" class="tip"></p>
@@ -1307,6 +1324,22 @@
   </div>
 </section>
 
+<!-- Someone who asked to be told if Pintu thinks you've crashed -->
+<section id="guardwatch" class="sheet sheet-auto" hidden>
+  <div class="sheet-grip" aria-hidden="true"></div>
+  <div class="sheet-head">
+    <button id="gw-back" class="icon-btn" type="button"></button>
+    <div class="dest-title"><h2 id="gw-title"></h2><p id="gw-status" class="hw-status"></p></div>
+  </div>
+  <p id="gw-text" class="tip"></p>
+  <button id="gw-notify" class="plate plate-btn sheet-action" type="button" hidden></button>
+  <p id="gw-notified" class="tip" hidden></p>
+  <div class="car-links">
+    <a id="gw-call" class="link-btn hw-call" href="tel:999" hidden></a>
+    <button id="gw-go" class="link-btn" type="button" hidden></button>
+  </div>
+</section>
+
 <!-- The month in trips -->
 <section id="summary" class="fullpanel" hidden>
   <div class="panel-head">
@@ -1337,6 +1370,15 @@
     <button id="month-csv" class="outline-btn" type="button" hidden></button>
     <button id="month-forget" class="link-btn center" type="button"></button>
   </div>
+</section>
+
+<!-- A hard knock as the car stopped dead: are you OK? -->
+<section id="crash" class="crash" role="alertdialog" aria-labelledby="crash-title" aria-describedby="crash-sub" hidden>
+  <p id="crash-count" class="crash-count" aria-hidden="true"></p>
+  <h2 id="crash-title" class="crash-title"></h2>
+  <p id="crash-sub" class="crash-sub"></p>
+  <button id="crash-ok" class="crash-ok" type="button"></button>
+  <button id="crash-help" class="crash-help" type="button"></button>
 </section>
 
 <!-- The year with Pintu: a sign at a time, tapped through -->

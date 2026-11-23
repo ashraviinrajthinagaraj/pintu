@@ -59,7 +59,7 @@ import { frameDue, saverOn, watchBattery } from './battery.js';
 import { REPORT_KINDS, REPORTS_EVERY_MS, fetchReports, justPassed, reportAhead, reportBox, reportsOnRoute, sendReport as sendRoadReport, voteReport } from './road-reports.js';
 import { Convoy, TripShare, convoyOrder, watchTrip } from './together.js';
 import { COMMUTE_DEFAULTS, DAY_ORDER, CommuteError, canNotify, commuteOff, commuteOn, commuteTest, pushSubscription } from './commute.js';
-import { deviceCode, get, isCode, post } from './hub.js';
+import { deviceCode, get, isCode, posOf, post } from './hub.js';
 import { inApp, nativePlugin } from './native.js';
 import * as voice from './voice.js';
 import { LABEL_BOX, clearOf, clearOfBoxes, labelSize, labelSpots, trafficBar, trafficGradient } from './route-labels.js';
@@ -74,6 +74,7 @@ import { fetchDepartures, isStop, REFRESH_MS as DEPS_REFRESH_MS, SHOWN as DEPS_S
 import { arrowFor, turnArrow } from './turn-arrow.js';
 import { fuelFactor, thriftiest } from './eco.js';
 import { calmest } from './calm.js';
+import { ANSWER_S, CrashWatch, endGuard, followGuard, guardAlert, guardLink, guardOk, guardStatus, myGuard, startGuard, watchGuard } from './crash.js';
 import { farAs, keepYears, mapOf, yearSummary, yearsToTell } from './wrapped.js';
 import { HikeLog, climbLeft, darkness, downSeconds, heightAt, isDark, profileOf, profileShape, profileStats, sunTimes } from './hike.js';
 import { fetchStorm, stormAdvice } from './storm.js';
@@ -143,7 +144,7 @@ const S = {
   routeError: null,
   mode: load('mode', 'car'),
   avoidTolls: load('avoidTolls', false),
-  settings: { lang: 'ms', theme: 'auto', muted: false, view3d: true, solat: true, simSpeed: 4, voiceLevel: 'full', voiceCharacter: 'standard', speedLimit: true, newDriver: false, weather: true, radarMap: false, halal: false, hudMirror: true, hudInk: 'white', speedCameras: true, camerasMap: true, satellite: false, transit: false, hiking: false, backSeat: true, photos: true, litAtNight: true, wheelchair: false, roadWarnings: true, sayLights: false, traffic: true, trafficMap: true, offlineMap: true, keepDrive: true, keepTrips: true, saver: 'auto', name: '', commute: { ...COMMUTE_DEFAULTS }, ...load('settings', {}) },
+  settings: { lang: 'ms', theme: 'auto', muted: false, view3d: true, solat: true, simSpeed: 4, voiceLevel: 'full', voiceCharacter: 'standard', speedLimit: true, newDriver: false, crashDetect: true, weather: true, radarMap: false, halal: false, hudMirror: true, hudInk: 'white', speedCameras: true, camerasMap: true, satellite: false, transit: false, hiking: false, backSeat: true, photos: true, litAtNight: true, wheelchair: false, roadWarnings: true, sayLights: false, traffic: true, trafficMap: true, offlineMap: true, keepDrive: true, keepTrips: true, saver: 'auto', name: '', commute: { ...COMMUTE_DEFAULTS }, ...load('settings', {}) },
   vehicles: load('vehicles', {}),
   looks: { ...DEFAULT_LOOKS, ...load('looks', {}) },
   scene: null,
@@ -489,6 +490,18 @@ function applyStaticText() {
   $('plan-toll-chev').innerHTML = UI.chevron;
   label($('plan-parking-clear'), t('parkingRemove'), UI.close);
   renderSaved();
+  $('set-crash-title').textContent = t('setCrash');
+  $('crash-set-text').textContent = t('crashSetText');
+  $('crash-on-label').textContent = t('crashOn');
+  $('guard-test').textContent = t('guardTest');
+  $('crash-title').textContent = t('crashTitle');
+  $('crash-ok').textContent = t('crashOk');
+  $('crash-help').textContent = t('crashHelp');
+  label($('gw-back'), t('back'), UI.close);
+  $('gw-notify').textContent = t('gwNotify');
+  $('gw-call').textContent = t('hwCall');
+  $('gw-go').textContent = t('hwGo');
+  $('sos-ok').textContent = t('sosOk');
   $('set-newdriver-title').textContent = t('setNewDriver');
   $('newdriver-text').textContent = t('newDriverText');
   $('newdriver-on-label').textContent = t('newDriverOn');
@@ -727,6 +740,7 @@ function renderSegments() {
   set('voice-turns', S.settings.voiceLevel === 'turns');
   $('limit-on').checked = S.settings.speedLimit;
   $('newdriver-on').checked = !!S.settings.newDriver;
+  $('crash-on').checked = S.settings.crashDetect !== false;
   $('camera-on').checked = S.settings.speedCameras;
   renderTngSetting();
   renderBudiSetting();
@@ -820,7 +834,7 @@ function applyTheme() {
 /* ---------- Views ---------- */
 
 // Sheets that open over the main screen, in place of its buttons.
-const IDLE_SHEETS = new Set(['explore', 'placecard', 'car', 'watch', 'hikewatch', 'sos']);
+const IDLE_SHEETS = new Set(['explore', 'placecard', 'car', 'watch', 'hikewatch', 'guardwatch', 'sos']);
 
 function show(view) {
   S.view = view;
@@ -1602,6 +1616,8 @@ function render() {
   $('vehicle').hidden = overlay !== 'vehicle';
   $('summary').hidden = overlay !== 'summary';
   $('wrapped').hidden = overlay !== 'wrapped';
+  $('guardwatch').hidden = overlay !== 'guardwatch';
+  $('crash').hidden = !S.crash;
   $('report-sheet').hidden = overlay !== 'roadreport';
   $('together').hidden = overlay !== 'together';
   $('convoy-join').hidden = overlay !== 'convoyjoin';
@@ -1648,6 +1664,7 @@ addEventListener('popstate', (e) => {
   if (was === 'area-pick') { clearInterval(S.areaTimer); S.areaTimer = null; }
   if (was === 'photoview' && S.overlay !== 'photoview') S.photoView = null;
   if (was === 'wrapped' && S.overlay !== 'wrapped') S.wrapped = null;
+  if (was === 'guardwatch' && S.overlay !== 'guardwatch') closeGuardWatch();
   if (was === 'pointback' && S.overlay !== 'pointback') closePointBack();
   if (was === 'ride' && S.overlay !== 'ride') endRide();
   if (was === 'sos') S.sosCtrl?.abort();
@@ -1675,7 +1692,7 @@ addEventListener('animationend', (e) => { if (e.target?.classList?.contains('she
 function observeBottom() {
   if (bottomObserver) {
     bottomObserver.disconnect();
-    for (const id of ['preview', 'nav-bar', 'where', 'saved-row', 'car-pill', 'stops', 'steps', 'weather', 'explore', 'placecard', 'car', 'watch', 'hikewatch', 'hike-panel']) bottomObserver.observe($(id));
+    for (const id of ['preview', 'nav-bar', 'where', 'saved-row', 'car-pill', 'stops', 'steps', 'weather', 'explore', 'placecard', 'car', 'watch', 'hikewatch', 'guardwatch', 'hike-panel']) bottomObserver.observe($(id));
   }
   updateBottomInset();
 }
@@ -2162,6 +2179,12 @@ function openIncoming() {
   const watch = q.get('watch');
   const convoy = q.get('convoy');
   const hike = q.get('hike');
+  const guard = q.get('guard');
+  if (isCode(guard, 10)) {
+    history.replaceState(history.state, '', location.pathname);
+    if (togetherReady()) openGuardWatch(guard);
+    return;
+  }
   if (isCode(hike, 10)) {
     history.replaceState(history.state, '', location.pathname);
     if (togetherReady()) openHikeWatch(hike);
@@ -5474,6 +5497,9 @@ function startGuidance({ simulate }) {
   S.tripStart = Date.now();
   S.tripStates = new Set();
   noteTripStates(S.route);
+  // A crash noticed: in a car or on a motorbike, driving for real.
+  S.crashWatch = !simulate && S.settings.crashDetect !== false && (S.mode === 'car' || S.mode === 'motorcycle') ? new CrashWatch() : null;
+  listenMotion(!!S.crashWatch);
   S.crawl = new CrawlClock();
   S.drive = new DriveReport();
   S.lastDrivenS = null;
@@ -5579,6 +5605,7 @@ function startGuidance({ simulate }) {
 function onNavFix(fix, takenAt) {
   const st = S.guidance.update(fix);
   S.lastState = st;
+  if (S.crashWatch && !S.sim && S.crashWatch.fix({ speed: fix.speed, time: fix.time ?? Date.now() })) startCrashCheck();
 
   const speed = fix.motionSpeed ?? fix.speed ?? 0;
   if (st.onRoute) motion.onRoute(st.s, speed, takenAt);
@@ -6430,6 +6457,7 @@ function openSos() {
   gps.start();
   openOverlay('sos');
   renderSos();
+  renderSosTold();
   loadSosHospitals();
 }
 
@@ -6805,6 +6833,8 @@ function noteTripStates(route) {
 // The trip's over one way or another: put everything back.
 function stopGuidance() {
   keepTripSummary();
+  S.crashWatch = null;
+  listenMotion(false);
   // On a car's screen, location always comes from the app.
   gps.useBackground(onCarScreen() ? nativePlugin('BackgroundGeolocation') : null, t('bgMessage'));
   S.crawl = null;
@@ -8234,6 +8264,8 @@ function wire() {
   $('btn-settings').addEventListener('click', () => {
     openOverlay('settings');
     renderYearButtons();
+    S.guardStopArmed = false;
+    renderGuardSetting();
     renderVoiceStatus();
     voice.checkHumanVoice().then(renderVoiceStatus);
     renderInstall();
@@ -8312,6 +8344,16 @@ function wire() {
   $('voice-full').addEventListener('click', () => setVoiceLevel('full'));
   $('voice-turns').addEventListener('click', () => setVoiceLevel('turns'));
   $('limit-on').addEventListener('change', (e) => setSetting('speedLimit', e.target.checked));
+  $('crash-on').addEventListener('change', (e) => setSetting('crashDetect', e.target.checked));
+  $('guard-invite').addEventListener('click', () => ensureName(inviteGuard));
+  $('guard-test').addEventListener('click', testGuard);
+  $('guard-stop').addEventListener('click', stopGuard);
+  $('crash-ok').addEventListener('click', () => answerCrash(true));
+  $('crash-help').addEventListener('click', () => answerCrash(false));
+  $('gw-back').addEventListener('click', () => history.back());
+  $('gw-notify').addEventListener('click', notifyGuardWatch);
+  $('gw-go').addEventListener('click', goToGuarded);
+  $('sos-ok').addEventListener('click', sayImOk);
   $('newdriver-on').addEventListener('change', (e) => {
     setSetting('newDriver', e.target.checked);
     if (S.guidance) S.guidance.newDriver = e.target.checked && S.mode !== 'walk';
@@ -9348,6 +9390,258 @@ function renderSummary() {
     row.append(dt, dd);
     return row;
   }));
+}
+
+/* ---------- A crash, noticed ---------- */
+
+// The phone's motion sensor, while driving: a hard knock is one half of a crash.
+function listenMotion(on) {
+  if (on && !S.onMotion) {
+    S.onMotion = (e) => {
+      const w = S.crashWatch;
+      if (!w) return;
+      const a = e.acceleration;
+      if (a && a.x != null) w.motion(a, Date.now());
+      else if (e.accelerationIncludingGravity?.x != null) w.motion(e.accelerationIncludingGravity, Date.now(), true);
+    };
+    addEventListener('devicemotion', S.onMotion);
+    // Some phones ask first; the tap on Mula is the moment to.
+    try { globalThis.DeviceMotionEvent?.requestPermission?.().catch(() => {}); } catch { /* not asked here */ }
+  } else if (!on && S.onMotion) {
+    removeEventListener('devicemotion', S.onMotion);
+    S.onMotion = null;
+  }
+}
+
+// Are you OK? Thirty seconds to say, before help is asked for.
+function startCrashCheck() {
+  if (S.crash) return;
+  S.crash = { left: ANSWER_S, fix: S.fix, timer: null };
+  S.driveLog?.event('crash check');
+  render();
+  renderCrash();
+  $('crash-ok').focus();
+  const nudge = () => {
+    navigator.vibrate?.([600, 250, 600, 250, 600]);
+    speakText(`[plain]${t('crashSay', { n: S.crash?.left ?? ANSWER_S })}`, { wait: voice.WAIT_TURN_MS });
+  };
+  nudge();
+  S.crash.timer = setInterval(() => {
+    const c = S.crash;
+    if (!c) return;
+    c.left -= 1;
+    if (c.left <= 0) { answerCrash(false); return; }
+    renderCrash();
+    if (c.left % 10 === 0) nudge();
+  }, 1000);
+}
+
+function renderCrash() {
+  if (!S.crash) return;
+  $('crash-count').textContent = String(S.crash.left);
+  $('crash-sub').textContent = t('crashSub', { n: S.crash.left });
+}
+
+async function answerCrash(ok) {
+  const c = S.crash;
+  if (!c) return;
+  clearInterval(c.timer);
+  S.crash = null;
+  S.crashWatch?.answered(Date.now());
+  render();
+  if (ok) {
+    S.driveLog?.event('crash check: fine');
+    toast(t('crashFine'));
+    return;
+  }
+  // No answer, or help asked for: the 999 button, and whoever looks out is told.
+  S.driveLog?.event('crash check: help');
+  openSos();
+  speakText(`[plain]${t('crashHelpSay')}`);
+  const g = myGuard();
+  const fix = S.fix || c.fix;
+  if (!g) { S.crashTold = { at: Date.now(), none: true }; renderSosTold(); return; }
+  S.crashTold = { at: Date.now(), sending: true };
+  renderSosTold();
+  try {
+    const r = await guardAlert(g, { pos: posOf(fix), name: S.settings.name || '' });
+    S.crashTold = { at: Date.now(), n: r.told || 0, sent: true };
+  } catch {
+    S.crashTold = { at: Date.now(), failed: true };
+  }
+  renderSosTold();
+}
+
+// On the SOS sheet, after a crash: who was told, and a way to say you're fine.
+function renderSosTold() {
+  const told = S.crashTold && Date.now() - S.crashTold.at < 3600e3 ? S.crashTold : null;
+  const el = $('sos-told');
+  el.hidden = !told;
+  $('sos-ok').hidden = !told?.sent;
+  if (!told) return;
+  el.textContent = told.none ? t('sosToldNone') : told.sending ? t('sosToldSending') : told.failed ? t('sosToldFailed')
+    : told.n === 1 ? t('sosToldOne') : told.n ? t('sosTold', { n: told.n }) : t('sosToldNobody');
+}
+
+async function sayImOk() {
+  const g = myGuard();
+  S.crashTold = null;
+  renderSosTold();
+  if (!g) return;
+  try {
+    await guardOk(g);
+    toast(t('sosOkSent'));
+  } catch {
+    toast(t('sosOkFailed'), 6000);
+  }
+}
+
+/* ---------- Whoever looks out for you ---------- */
+
+async function renderGuardSetting() {
+  const g = myGuard();
+  $('guard-invite').textContent = t(g ? 'guardInviteMore' : 'guardInvite');
+  $('guard-test').hidden = !g;
+  $('guard-stop').hidden = !g;
+  $('guard-stop').textContent = t(S.guardStopArmed ? 'guardStopSure' : 'guardStop');
+  $('guard-stop').classList.toggle('is-armed', !!S.guardStopArmed);
+  const status = $('guard-status');
+  status.textContent = g ? t('guardChecking') : t('guardNone');
+  if (!g || !togetherReady()) return;
+  try {
+    const r = await guardStatus(g);
+    if (myGuard()?.id !== g.id) return;
+    status.textContent = r.watchers === 1 ? t('guardOne') : r.watchers ? t('guardMany', { n: r.watchers }) : t('guardWaiting');
+  } catch (e) {
+    if (e?.status === 404) {
+      remove('guard');
+      renderGuardSetting();
+      return;
+    }
+    status.textContent = t('guardOffline');
+  }
+}
+
+async function inviteGuard() {
+  if (!togetherReady()) return;
+  let g = myGuard();
+  try {
+    g ||= await startGuard(S.settings.name);
+  } catch {
+    toast(t('guardFailed'), 6000);
+    return;
+  }
+  renderGuardSetting();
+  shareLink(guardLink(g), t('guardShareText', { name: S.settings.name }), t('guardShareTitle'));
+}
+
+async function testGuard() {
+  const g = myGuard();
+  if (!g) return;
+  try {
+    const r = await guardAlert(g, { test: true, name: S.settings.name || '' });
+    toast(r.told === 1 ? t('guardTestedOne') : r.told ? t('guardTested', { n: r.told }) : t('guardTestedNobody'), 6000);
+  } catch (e) {
+    toast(e?.status === 429 ? t('guardTooSoon') : t('guardFailed'), 6000);
+  }
+}
+
+async function stopGuard() {
+  const g = myGuard();
+  if (!g) return;
+  if (!S.guardStopArmed) {
+    S.guardStopArmed = true;
+    renderGuardSetting();
+    return;
+  }
+  S.guardStopArmed = false;
+  await endGuard(g);
+  renderGuardSetting();
+  toast(t('guardStopped'));
+}
+
+// The other side: someone asked you to look out for them.
+function openGuardWatch(id) {
+  S.guardWatch = { id, data: null, gone: false, failures: 0, timer: null, fitted: false };
+  openOverlay('guardwatch');
+  renderGuardWatch();
+  pollGuardWatch();
+}
+
+async function pollGuardWatch() {
+  const w = S.guardWatch;
+  if (!w) return;
+  clearTimeout(w.timer);
+  try {
+    w.data = await watchGuard(w.id);
+    w.failures = 0;
+  } catch (e) {
+    if (e?.status === 404) w.gone = true;
+    else w.failures++;
+  }
+  if (S.guardWatch !== w) return;
+  renderGuardWatch();
+  if (!w.gone) w.timer = setTimeout(pollGuardWatch, 60000);
+}
+
+function renderGuardWatch() {
+  const w = S.guardWatch;
+  if (!w) return;
+  const d = w.data;
+  const lang = getLang();
+  const name = d?.name || t('watchSomeone');
+  const clock = (ms) => fmtClock(new Date(ms), lang);
+  const alert = d?.alert && !d.alert.ok ? d.alert : null;
+  $('gw-title').textContent = w.gone ? t('gwGone') : alert ? t('gwCrash', { name }) : t('gwTitle', { name });
+  const status = $('gw-status');
+  status.textContent = alert ? t('gwCrashAt', { time: clock(alert.at) }) : d?.alert?.ok ? t('gwOkAt', { name, time: clock(d.alert.ok) }) : '';
+  status.classList.toggle('is-late', !!alert);
+  $('gw-text').textContent = w.gone ? '' : w.failures ? t('watchFailed') : alert ? t('gwCrashText', { name }) : d ? t('gwText', { name }) : '';
+  const followed = load('guardsFollowed', []).includes(w.id);
+  $('gw-notify').hidden = !d || followed || !canNotify();
+  $('gw-notified').hidden = !d || !followed || !!alert;
+  if (d) $('gw-notified').textContent = t('gwNotified', { name });
+  $('gw-call').hidden = !alert;
+  $('gw-go').hidden = !alert;
+  if (!mapView) return;
+  mapView.setFriends(alert ? [{ id: 'guard', name, pos: alert.pos, color: FRIEND_COLORS[0] }] : []);
+  if (alert && !w.fitted) {
+    w.fitted = true;
+    mapView.fit([[[alert.pos.lng, alert.pos.lat], [alert.pos.lng + 0.004, alert.pos.lat + 0.004], [alert.pos.lng - 0.004, alert.pos.lat - 0.004]]], { top: 120, bottom: $('guardwatch').offsetHeight + 40, left: 50, right: 50 });
+  }
+}
+
+async function notifyGuardWatch() {
+  const w = S.guardWatch;
+  if (!w?.data) return;
+  try {
+    if (!canNotify()) throw new Error('unsupported');
+    const allowed = Notification.permission === 'granted' ? 'granted' : await Notification.requestPermission();
+    if (allowed !== 'granted') throw new Error('denied');
+    const reg = await navigator.serviceWorker.ready;
+    const sub = await pushSubscription(reg);
+    await followGuard(w.id, sub, getLang());
+    save('guardsFollowed', [w.id, ...load('guardsFollowed', []).filter((x) => x !== w.id)].slice(0, 20));
+  } catch {
+    toast(t('hwNotifyFailed'), 7000);
+  }
+  renderGuardWatch();
+}
+
+function goToGuarded() {
+  const d = S.guardWatch?.data;
+  const pos = d?.alert?.pos;
+  if (!pos) return;
+  const place = { name: t('hwPlace', { name: d.name || t('watchSomeone') }), detail: '', lng: pos.lng, lat: pos.lat, country: '' };
+  S.afterBack = () => goTo(place, { remember: false });
+  history.back();
+}
+
+function closeGuardWatch() {
+  if (!S.guardWatch) return;
+  clearTimeout(S.guardWatch.timer);
+  S.guardWatch = null;
+  mapView?.setFriends(convoyFriends());
 }
 
 /* ---------- The year with Pintu ---------- */

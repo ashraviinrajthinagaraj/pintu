@@ -44,6 +44,12 @@ export const HIKE_POINTS_PER_CALL = 500;
 export const HIKE_WATCHERS_MAX = 5;
 export const HIKE_AGAIN_MS = 3600e3;            // a second word, an hour after the first
 export const HIKES_PER_RUN = 20;
+// Someone to tell after a crash: whoever opened your invitation and allowed
+// notifications is woken if Pintu thinks you've crashed and you don't answer.
+export const GUARD_WATCHERS_MAX = 5;
+export const GUARD_ALERT_MS = 24 * 3600e3;      // an alert stays readable this long
+export const GUARD_EVERY_MS = 10 * 60e3;        // at most one alert in this long
+export const GUARD_IDLE_MS = 30 * 86400e3;      // an invitation nobody took is dropped after this
 // A phone's things on the way to another phone, locked there with a code the hub never sees.
 export const MOVE_KEEP_MS = 7 * 86400e3;
 export const MOVE_MAX = 500000;
@@ -77,6 +83,8 @@ CREATE TABLE IF NOT EXISTS reminders (id TEXT PRIMARY KEY, key TEXT, endpoint TE
 CREATE TABLE IF NOT EXISTS hikes (id TEXT PRIMARY KEY, key TEXT, name TEXT, pos TEXT, track TEXT, back_by INTEGER, started INTEGER, updated INTEGER, ended INTEGER, alerted INTEGER);
 CREATE TABLE IF NOT EXISTS moves (id TEXT PRIMARY KEY, data TEXT, made INTEGER);
 CREATE TABLE IF NOT EXISTS hike_watchers (hike TEXT, endpoint TEXT, lang TEXT, message TEXT, message_at INTEGER, PRIMARY KEY (hike, endpoint));
+CREATE TABLE IF NOT EXISTS guards (id TEXT PRIMARY KEY, key TEXT, name TEXT, made INTEGER, alert TEXT, alert_at INTEGER, ok_at INTEGER, test INTEGER);
+CREATE TABLE IF NOT EXISTS guard_watchers (guard TEXT, endpoint TEXT, lang TEXT, message TEXT, message_at INTEGER, PRIMARY KEY (guard, endpoint));
 `;
 
 /* ---------- Checking what phones send ---------- */
@@ -267,6 +275,56 @@ const HIKE = {
   },
 };
 
+const GUARD = {
+  ms: {
+    someone: 'Seseorang',
+    crash: (n) => `${n} mungkin terlibat dalam kemalangan`,
+    crashBody: (at) => `Pintu mengesan hentakan kuat pada ${at} dan tiada jawapan. Buka untuk lokasinya. Jika tidak dapat dihubungi, telefon 999.`,
+    ok: (n) => `${n} kata dia OK`,
+    okBody: (at) => `Dijawab pada ${at}.`,
+    test: (n) => `Ujian daripada ${n}`,
+    testBody: () => 'Beginilah anda akan dimaklumkan jika Pintu mengesan kemalangan. Tiada apa yang berlaku.',
+  },
+  en: {
+    someone: 'Someone',
+    crash: (n) => `${n} may have been in a crash`,
+    crashBody: (at) => `Pintu felt a hard knock at ${at} and got no answer. Open for where. If you can't reach them, call 999.`,
+    ok: (n) => `${n} says they're OK`,
+    okBody: (at) => `Answered at ${at}.`,
+    test: (n) => `A test from ${n}`,
+    testBody: () => "This is how you'd be told if Pintu thought there had been a crash. Nothing has happened.",
+  },
+  zh: {
+    someone: '有人',
+    crash: (n) => `${n} 可能发生了车祸`,
+    crashBody: (at) => `Pintu 在 ${at} 测到猛烈撞击，而且没有回应。打开查看位置。如果联系不上，请拨打 999。`,
+    ok: (n) => `${n} 说没事`,
+    okBody: (at) => `在 ${at} 回应。`,
+    test: (n) => `${n} 发来的测试`,
+    testBody: () => '如果 Pintu 测到车祸，您会这样收到通知。现在什么事也没有。',
+  },
+  ta: {
+    someone: 'ஒருவர்',
+    crash: (n) => `${n} விபத்தில் சிக்கியிருக்கலாம்`,
+    crashBody: (at) => `${at}-க்கு Pintu கடுமையான மோதலை உணர்ந்தது, பதில் இல்லை. இருப்பிடத்தைக் காணத் திறக்கவும். தொடர்பு கொள்ள முடியாவிட்டால் 999-ஐ அழைக்கவும்.`,
+    ok: (n) => `${n} நலமாக இருப்பதாகச் சொல்கிறார்`,
+    okBody: (at) => `${at}-க்குப் பதிலளித்தார்.`,
+    test: (n) => `${n} அனுப்பிய சோதனை`,
+    testBody: () => 'Pintu விபத்தை உணர்ந்தால் இப்படித்தான் உங்களுக்குத் தெரிவிக்கப்படும். எதுவும் நடக்கவில்லை.',
+  },
+};
+
+// What someone looking out for you is told: a crash, that you're OK after all, or a test.
+export function guardMessage(kind, { id, name, at }, lang = 'ms') {
+  const l = GUARD[lang] ? lang : 'ms';
+  const w = GUARD[l];
+  const who = name || w.someone;
+  const url = `./?guard=${id}`;
+  if (kind === 'ok') return { title: w.ok(who), body: w.okBody(clock(at, l)), url, tag: 'guard' };
+  if (kind === 'test') return { title: w.test(who), body: w.testBody(), url, tag: 'guard' };
+  return { title: w.crash(who), body: w.crashBody(clock(at, l)), url, tag: 'guard', urgent: true };
+}
+
 // What someone watching a hike is told: late, still late an hour on, or back.
 export function hikeMessage(kind, { id, name, backBy, seen, now }, lang = 'ms') {
   const l = HIKE[lang] ? lang : 'ms';
@@ -384,6 +442,12 @@ export class Hub {
       case '/hike/end': return this.hikeEnd(body);
       case '/hike/watch': return this.hikeWatch(body);
       case '/hike': return this.hikeGet(q.get('id'));
+      case '/guard/start': return this.guardStart(body);
+      case '/guard/watch': return this.guardWatch(body);
+      case '/guard/alert': return this.guardAlert(body);
+      case '/guard/ok': return this.guardOk(body);
+      case '/guard/end': return this.guardEnd(body);
+      case '/guard': return this.guardGet(q.get('id'), q.get('key'));
       case '/move/put': return this.movePut(body);
       case '/move': return this.moveGet(q.get('id'));
       case '/cron': return json(await this.cron());
@@ -476,6 +540,95 @@ export class Hub {
       name: s.name, dest: JSON.parse(s.dest), pos: JSON.parse(s.pos), eta: s.eta, remaining: s.remaining,
       at: s.updated, now, ended: !!s.ended || quiet || now - s.started > SHARE_MS, arrived: !!s.arrived,
     });
+  }
+
+  /* ----- Someone to tell after a crash ----- */
+
+  guardStart(b) {
+    const id = randomId(10), key = randomId(22);
+    this.run('INSERT INTO guards (id, key, name, made, alert, alert_at, ok_at, test) VALUES (?, ?, ?, ?, NULL, 0, 0, 0)', id, key, text(b?.name, 30), this.now());
+    return json({ id, key });
+  }
+
+  ownGuard(b) {
+    if (!isId(b?.id, 10) || !isId(b?.key, 22)) return null;
+    const g = this.row('SELECT * FROM guards WHERE id = ?', b.id);
+    return g && g.key === b.key ? g : null;
+  }
+
+  // For whoever was invited: whose it is and any alert. For its owner (with the
+  // key), how many are looking out.
+  guardGet(id, key) {
+    if (!isId(id, 10)) return nope('no such invitation', 404);
+    const g = this.row('SELECT * FROM guards WHERE id = ?', id);
+    if (!g) return nope('ended', 404);
+    const now = this.now();
+    const watchers = this.row('SELECT COUNT(*) AS n FROM guard_watchers WHERE guard = ?', id)?.n || 0;
+    const alert = g.alert && now - g.alert_at <= GUARD_ALERT_MS ? { pos: JSON.parse(g.alert), at: g.alert_at, ok: g.ok_at >= g.alert_at ? g.ok_at : null } : null;
+    return json({ name: g.name, watchers, alert, now, mine: key === g.key });
+  }
+
+  guardWatch(b) {
+    if (!isId(b?.id, 10)) return nope('no such invitation', 404);
+    const g = this.row('SELECT * FROM guards WHERE id = ?', b.id);
+    if (!g) return nope('ended', 404);
+    const sub = cleanSubscription(b?.sub);
+    if (!sub) return nope('notifications not supported here');
+    const lang = MORNING_LANGS.includes(b.lang) ? b.lang : 'ms';
+    const had = this.row('SELECT 1 AS x FROM guard_watchers WHERE guard = ? AND endpoint = ?', g.id, sub.endpoint);
+    const count = this.row('SELECT COUNT(*) AS n FROM guard_watchers WHERE guard = ?', g.id)?.n || 0;
+    if (!had && count >= GUARD_WATCHERS_MAX) return nope('too many', 429);
+    this.run(`INSERT INTO guard_watchers (guard, endpoint, lang, message, message_at) VALUES (?, ?, ?, NULL, 0)
+      ON CONFLICT(guard, endpoint) DO UPDATE SET lang = excluded.lang`, g.id, sub.endpoint, lang);
+    return json({ ok: true });
+  }
+
+  // A crash Pintu thinks happened and nobody answered, or a test: everyone looking out is woken.
+  async guardAlert(b) {
+    const g = this.ownGuard(b);
+    if (!g) return nope('no such invitation', 404);
+    const now = this.now();
+    const test = !!b.test;
+    const pos = test ? null : cleanPos(b?.pos);
+    if (!test && !pos) return nope('no position');
+    // A test doesn't stand in the way of a real alert, nor one alert another soon after.
+    if (now - ((test ? g.test : g.alert_at) || 0) < GUARD_EVERY_MS) return nope('too soon', 429);
+    const name = text(b.name, 30) || g.name;
+    if (test) this.run('UPDATE guards SET test = ?, name = ? WHERE id = ?', now, name, g.id);
+    else this.run('UPDATE guards SET alert = ?, alert_at = ?, ok_at = 0, name = ? WHERE id = ?', JSON.stringify(pos), now, name, g.id);
+    const told = await this.tellGuards({ ...g, name }, test ? 'test' : 'crash', now);
+    return json({ ok: true, told });
+  }
+
+  // You were fine after all: whoever was told is told that too.
+  async guardOk(b) {
+    const g = this.ownGuard(b);
+    if (!g) return nope('no such invitation', 404);
+    const now = this.now();
+    if (!g.alert || now - g.alert_at > GUARD_ALERT_MS) return json({ ok: true, told: 0 });
+    this.run('UPDATE guards SET ok_at = ? WHERE id = ?', now, g.id);
+    return json({ ok: true, told: await this.tellGuards(g, 'ok', now) });
+  }
+
+  guardEnd(b) {
+    const g = this.ownGuard(b);
+    if (g) {
+      this.run('DELETE FROM guard_watchers WHERE guard = ?', g.id);
+      this.run('DELETE FROM guards WHERE id = ?', g.id);
+    }
+    return json({ ok: true });
+  }
+
+  async tellGuards(g, kind, now) {
+    let sent = 0;
+    for (const w of this.rows('SELECT * FROM guard_watchers WHERE guard = ?', g.id)) {
+      const message = guardMessage(kind, { id: g.id, name: g.name, at: now }, w.lang);
+      this.run('UPDATE guard_watchers SET message = ?, message_at = ? WHERE guard = ? AND endpoint = ?', JSON.stringify(message), now, g.id, w.endpoint);
+      const res = await this.wake(w.endpoint, now, kind === 'crash' ? 24 * 3600 : 3600);
+      if (res && (res.status === 404 || res.status === 410)) this.run('DELETE FROM guard_watchers WHERE guard = ? AND endpoint = ?', g.id, w.endpoint);
+      else if (res?.ok) sent++;
+    }
+    return sent;
   }
 
   /* ----- A hike, shared with someone at home ----- */
@@ -746,6 +899,7 @@ export class Hub {
       this.row('SELECT message, message_at FROM commuters WHERE endpoint = ?', sub.endpoint),
       this.row('SELECT message, message_at FROM reminders WHERE endpoint = ?', sub.endpoint),
       this.row('SELECT message, message_at FROM hike_watchers WHERE endpoint = ? ORDER BY message_at DESC LIMIT 1', sub.endpoint),
+      this.row('SELECT message, message_at FROM guard_watchers WHERE endpoint = ? ORDER BY message_at DESC LIMIT 1', sub.endpoint),
     ].filter((r) => r?.message && this.now() - r.message_at <= MESSAGE_MS).sort((a, b) => b.message_at - a.message_at);
     if (!found.length) return nope('nothing', 404);
     return json(JSON.parse(found[0].message));
@@ -906,6 +1060,8 @@ export class Hub {
     this.run('DELETE FROM hikes WHERE started < ? OR (ended > 0 AND ended < ?)', now - HIKE_MAX_MS - HIKE_KEEP_MS, now - HIKE_KEEP_MS);
     this.run('DELETE FROM hike_watchers WHERE hike NOT IN (SELECT id FROM hikes)');
     this.run('DELETE FROM moves WHERE made < ?', now - MOVE_KEEP_MS);
+    // An invitation nobody took up is let go; one with someone looking out stays.
+    this.run('DELETE FROM guards WHERE made < ? AND id NOT IN (SELECT guard FROM guard_watchers)', now - GUARD_IDLE_MS);
     const due = this.rows('SELECT * FROM commuters').filter((c) => commuteDue(c, now)).slice(0, COMMUTE_PER_RUN);
     let sent = 0;
     for (const c of due) {

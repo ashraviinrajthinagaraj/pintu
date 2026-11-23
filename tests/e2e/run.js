@@ -45,7 +45,7 @@ const ORIGIN = `http://127.0.0.1:${server.address().port}/`;
 
 const stub = await readFile(path.join(root, 'tests/e2e/stub-maplibre.js'), 'utf8');
 const CORS = { 'access-control-allow-origin': '*', 'access-control-allow-headers': '*', 'access-control-allow-methods': '*' };
-const HUB_PATHS = /^\/(share|reports|convoy|commute|push|remind|fares|marks|hike|move)(\/|$)/;
+const HUB_PATHS = /^\/(share|reports|convoy|commute|push|remind|fares|marks|hike|move|guard)(\/|$)/;
 
 // The real hub from server/hub.js, on an in-memory database, as a stand-in server.
 function standInHub({ now = () => Date.now(), env = {}, fetchImpl } = {}) {
@@ -6593,6 +6593,126 @@ await check('a hike shared with someone at home: a time asked, a link sent, foll
   assert.deepEqual([...a.log.errors, ...b.log.errors], []);
   await b.ctx.close();
   await a.ctx.close();
+});
+
+await check('a crash: an emergency contact invited and following, a hard knock as the car stops dead, "are you OK?", help, the contact told where, then "I\'m OK after all"', async () => {
+  const pushed = [];
+  const hub = standInHub({ fetchImpl: async (url) => { pushed.push(String(url)); return new Response(null, { status: 201 }); } });
+  const a = await newApp(browser, { scale: 2, hub, init: SHARE_SHEET, storage: { 'pintu.safetySeen': 'true', 'pintu.settings': { name: 'Ash' } } });
+  await a.page.click('#btn-settings');
+  assert.equal(await text(a.page, '#set-crash-title'), 'Kemalangan');
+  assert.equal(await a.page.isChecked('#crash-on'), true, 'on unless switched off');
+  assert.match(await text(a.page, '#guard-status'), /^Belum ada kenalan kecemasan/);
+  await a.page.click('#guard-invite');
+  await a.page.waitForFunction(() => window.__shared.length === 1);
+  const shared = (await a.page.evaluate(() => window.__shared))[0];
+  assert.match(shared.url, /\?guard=[a-z2-9]{10}$/);
+  assert.match(shared.text, /^Ash mahu anda dimaklumkan jika Pintu mengesan kemalangan/);
+  await a.page.waitForFunction(() => /Belum ada sesiapa/.test(document.getElementById('guard-status').textContent));
+
+  // Mak opens the link and allows notifications.
+  const id = shared.url.split('=')[1];
+  const b = await newApp(browser, { ...quiet, scale: 2, hub, init: FAKE_PUSH(), url: `${ORIGIN}?guard=${id}` });
+  await b.page.waitForFunction(() => document.getElementById('gw-title').textContent === 'Kenalan kecemasan Ash');
+  assert.match(await text(b.page, '#gw-text'), /^Ash mahu anda dimaklumkan/);
+  assert.equal(await vis(b.page, '#gw-call'), false);
+  await b.page.click('#gw-notify');
+  await b.page.waitForSelector('#gw-notified:not([hidden])');
+  await b.page.screenshot({ path: `${shots}/109-guard-follow.png` });
+
+  // Back on Ash's phone: one person will be told; a test reaches them.
+  await a.page.click('#settings-back');
+  await a.page.click('#btn-settings');
+  await a.page.waitForFunction(() => document.getElementById('guard-status').textContent === '1 orang akan dimaklumkan.');
+  await a.page.click('#guard-test');
+  await a.page.waitForFunction(() => document.getElementById('toast').textContent === 'Ujian dihantar kepada 1 orang.');
+  assert.equal(pushed.length, 1);
+  let msg = await (await hub.fetch(new Request('https://hub/commute/message', { method: 'POST', body: JSON.stringify({ endpoint: pushed[0] }) }))).json();
+  assert.equal(msg.title, 'Ujian daripada Ash');
+  await a.page.click('#settings-back');
+
+  // Driving: 60 km/h, then a knock as the car stops dead.
+  await toNav(a.page);
+  const route = prepareTrip(cityTrip());
+  // A later knock: the page's clock moved on, since the phone's sensor keeps its own time.
+  const crash = (shiftS) => a.page.evaluate(({ pts, shift }) => {
+    if (shift) { const real = Date.now.bind(Date); Date.now = () => real() + shift; }
+    const now = Date.now();
+    const knock = (x) => { const e = new Event('devicemotion'); Object.defineProperty(e, 'acceleration', { value: { x, y: 0, z: 0 } }); dispatchEvent(e); };
+    knock(0.2);
+    pts.forEach(([lng, lat], i) => window.__gps.push(lng, lat, { speed: 16.7, heading: 90, time: now - 5000 + i * 1000, accuracy: 8 }));
+    knock(60);
+    const [lng, lat] = pts.at(-1);
+    window.__gps.push(lng, lat, { speed: 0, heading: 90, time: now + 1000, accuracy: 8 });
+  }, { pts: [100, 117, 134, 151, 168].map((m) => pointAt(route, m)), shift: shiftS * 1000 });
+  await a.page.waitForFunction(() => window.__gps.cb);
+  await crash(0);
+  await a.page.waitForSelector('#crash:not([hidden])', { timeout: 5000 });
+  assert.equal(await text(a.page, '#crash-title'), 'Adakah anda OK?');
+  assert.match(await text(a.page, '#crash-count'), /^(30|29)$/);
+  assert.match(await text(a.page, '#crash-sub'), /Jika tiada jawapan dalam (30|29) saat/);
+  await a.page.waitForTimeout(500);
+  assert.ok((await said(a.page)).some((x) => /^Adakah anda okay\? Pintu merasa hentakan kuat\./.test(x.text)), JSON.stringify(await said(a.page)));
+  await noOverflow(a.page, 'crash check');
+  await a.page.screenshot({ path: `${shots}/110-crash-check.png` });
+  // Fine: gone, and the drive carries on.
+  await a.page.click('#crash-ok');
+  assert.equal(await vis(a.page, '#crash'), false);
+  assert.equal(await text(a.page, '#toast'), 'Baik. Pandu dengan selamat.');
+  assert.equal(await vis(a.page, '#nav-bar'), true);
+  assert.equal(pushed.length, 1, 'nobody told');
+
+  // Another, two minutes on: help asked for this time.
+  await crash(120);
+  await a.page.waitForSelector('#crash:not([hidden])');
+  await a.page.click('#crash-help');
+  await a.page.waitForSelector('#sos:not([hidden])');
+  await a.page.waitForFunction(() => document.getElementById('sos-told').textContent === '1 kenalan kecemasan telah dimaklumkan, dengan lokasi anda.', null, { timeout: 5000 })
+    .catch(async () => { throw new Error(`told: ${await text(a.page, '#sos-told')} | ${JSON.stringify(a.log.hub.slice(-2))}`); });
+  assert.equal(await a.page.getAttribute('#sos-call', 'href'), 'tel:999');
+  assert.equal(pushed.length, 2);
+  msg = await (await hub.fetch(new Request('https://hub/commute/message', { method: 'POST', body: JSON.stringify({ endpoint: pushed[1] }) }))).json();
+  assert.equal(msg.title, 'Ash mungkin terlibat dalam kemalangan');
+  assert.equal(msg.url, `./?guard=${id}`);
+  const alertSent = a.log.hub.find((x) => x.path === '/guard/alert' && !x.body.test);
+  assert.ok(Math.abs(alertSent.body.pos.lng - pointAt(route, 168)[0]) < 1e-4);
+  await a.page.screenshot({ path: `${shots}/111-crash-sos.png` });
+
+  // Mak's phone: where, and 999.
+  await b.page.goto(`${ORIGIN}?guard=${id}`);
+  await b.page.waitForFunction(() => document.getElementById('gw-title').textContent === 'Ash mungkin terlibat dalam kemalangan');
+  assert.match(await text(b.page, '#gw-status'), /^Hentakan kuat pada \d+:\d\d \w+, tiada jawapan$/);
+  assert.equal(await vis(b.page, '#gw-call'), true);
+  assert.equal(await b.page.locator('.friend .friend-name').innerText(), 'Ash');
+  await b.page.screenshot({ path: `${shots}/112-guard-alert.png` });
+
+  // Ash was fine after all.
+  await a.page.click('#sos-ok');
+  await a.page.waitForFunction(() => document.getElementById('toast').textContent === 'Mereka telah dimaklumkan anda OK.');
+  assert.equal(pushed.length, 3);
+  await b.page.goto(`${ORIGIN}?guard=${id}`);
+  await b.page.waitForFunction(() => document.getElementById('gw-title').textContent === 'Kenalan kecemasan Ash');
+  assert.match(await text(b.page, '#gw-status'), /^Ash kata dia OK \(\d+:\d\d \w+\)$/);
+  assert.equal(await vis(b.page, '#gw-call'), false);
+  assert.deepEqual([...a.log.errors, ...b.log.errors], []);
+  await b.ctx.close();
+  await a.ctx.close();
+});
+
+await check('a crash check is not made on a practice drive, or with it switched off', async () => {
+  const { ctx, page } = await newApp(browser, { ...quiet, storage: { 'pintu.safetySeen': 'true', 'pintu.settings': { crashDetect: false } } });
+  await toNav(page);
+  const route = prepareTrip(cityTrip());
+  await page.evaluate(({ pts }) => {
+    const now = Date.now();
+    const e = new Event('devicemotion'); Object.defineProperty(e, 'acceleration', { value: { x: 60, y: 0, z: 0 } });
+    pts.forEach(([lng, lat], i) => window.__gps.push(lng, lat, { speed: 16.7, heading: 90, time: now - 5000 + i * 1000 }));
+    dispatchEvent(e);
+    window.__gps.push(pts[4][0], pts[4][1], { speed: 0, heading: 90, time: now + 1000 });
+  }, { pts: [100, 117, 134, 151, 168].map((m) => pointAt(route, m)) });
+  await page.waitForTimeout(300);
+  assert.equal(await vis(page, '#crash'), false);
+  await ctx.close();
 });
 
 await check('morning alert: needs home and work, then switched on, changed, tried and switched off', async () => {

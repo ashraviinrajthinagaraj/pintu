@@ -506,3 +506,66 @@ test('a hike: a later time to be back by starts the warnings afresh, and the tra
   // Someone with no name is "Someone".
   assert.equal((await call('/commute/message', { endpoint: 'https://fcm.googleapis.com/fcm/send/w' })).body.title, 'Seseorang belum balik dari mendaki');
 });
+
+test('crash contacts: invited, woken by a crash with where it was, told when you\'re fine, and a test that says it\'s one', async () => {
+  const { call, pushes, tick } = hub();
+  const { id, key } = (await call('/guard/start', { name: 'Ash' })).body;
+  // Family opens the link and allows notifications.
+  const sub = { endpoint: 'https://fcm.googleapis.com/fcm/send/mak' };
+  assert.equal((await call(`/guard?id=${id}`)).body.name, 'Ash');
+  assert.equal((await call('/guard/watch', { id, sub, lang: 'en' })).status, 200);
+  assert.equal((await call('/guard/watch', { id, sub: { endpoint: 'https://evil.example/x' } })).status, 400);
+  let mine = (await call(`/guard?id=${id}&key=${key}`)).body;
+  assert.deepEqual([mine.watchers, mine.mine, mine.alert], [1, true, null]);
+  assert.equal((await call(`/guard?id=${id}&key=nope`)).body.mine, false);
+
+  // A test first: woken, and told it's a test, with nothing to see on the map.
+  const test1 = await call('/guard/alert', { id, key, test: true });
+  assert.deepEqual([test1.status, test1.body.told], [200, 1]);
+  let msg = (await call('/commute/message', sub)).body;
+  assert.equal(msg.title, 'A test from Ash');
+  assert.equal((await call(`/guard?id=${id}`)).body.alert, null);
+  assert.equal((await call('/guard/alert', { id, key, test: true })).status, 429, 'not again so soon');
+
+  // A crash nobody answered, just after: woken with where.
+  tick(60e3);
+  assert.equal((await call('/guard/alert', { id, key: 'x'.repeat(22), pos: { lng: 101.7, lat: 3.1 } })).status, 404, 'only the owner');
+  assert.equal((await call('/guard/alert', { id, key })).status, 400, 'a crash needs a place');
+  const crash = await call('/guard/alert', { id, key, pos: { lng: 101.712, lat: 3.158, speed: 0 }, name: 'Ash K' });
+  assert.equal(crash.body.told, 1);
+  assert.equal(pushes.length, 2);
+  msg = (await call('/commute/message', sub)).body;
+  assert.equal(msg.title, 'Ash K may have been in a crash');
+  assert.match(msg.body, /^Pintu felt a hard knock at 8:01 am and got no answer\./);
+  assert.equal((await call('/guard/alert', { id, key, pos: { lng: 101.7, lat: 3.1 } })).status, 429, 'one alert, not a stream');
+  assert.equal(msg.url, `./?guard=${id}`);
+  assert.equal(msg.urgent, true);
+  let seen = (await call(`/guard?id=${id}`)).body;
+  assert.equal(seen.alert.pos.lng, 101.712);
+  assert.equal(seen.alert.ok, null);
+
+  // "I'm OK after all."
+  tick(60e3);
+  assert.equal((await call('/guard/ok', { id, key })).body.told, 1);
+  msg = (await call('/commute/message', sub)).body;
+  assert.equal(msg.title, "Ash K says they're OK");
+  seen = (await call(`/guard?id=${id}`)).body;
+  assert.ok(seen.alert.ok > seen.alert.at);
+
+  // A day on, the alert has gone; stopping deletes it all.
+  tick(25 * 3600e3);
+  assert.equal((await call(`/guard?id=${id}`)).body.alert, null);
+  assert.equal((await call('/guard/end', { id, key })).status, 200);
+  assert.equal((await call(`/guard?id=${id}`)).status, 404);
+});
+
+test('crash contacts: an invitation nobody took up is let go after a month; one with a watcher stays', async () => {
+  const { call, tick } = hub();
+  const lone = (await call('/guard/start', { name: 'A' })).body;
+  const kept = (await call('/guard/start', { name: 'B' })).body;
+  await call('/guard/watch', { id: kept.id, sub: { endpoint: 'https://fcm.googleapis.com/fcm/send/b' } });
+  tick(31 * 86400e3);
+  await call('/cron');
+  assert.equal((await call(`/guard?id=${lone.id}`)).status, 404);
+  assert.equal((await call(`/guard?id=${kept.id}`)).status, 200);
+});

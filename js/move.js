@@ -12,7 +12,7 @@ const PREFIX = 'pintu.';
 // What stays with this phone: things tied to it (its alerts, a trip or hike
 // shared right now, maps saved for no signal) and things worth nothing elsewhere.
 export const STAYS = new Set([
-  'device', 'commuteId', 'convoy', 'share', 'hikeShare', 'hikesFollowed', 'hike', 'trip',
+  'device', 'commuteId', 'convoy', 'share', 'hikeShare', 'hikesFollowed', 'guardsFollowed', 'hike', 'trip',
   'carScreen', 'errors', 'tomtomUse', 'areas', 'mapSaved', 'parkingRemind',
 ]);
 

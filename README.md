@@ -714,6 +714,28 @@ The red SOS button, on the map and while driving, opens a sheet with a button th
 coordinates in large type to read out, a button to send a map link of where you are, and the three
 nearest hospitals (`amenity=hospital`: clinics are left out), each a tap away from a route.
 
+### Crashes
+
+While driving a car or riding a motorbike (not on a practice drive), Pintu watches for a crash
+(`js/crash.js`): a knock of 3.5 g or more felt by the phone's motion sensor, and within a few
+seconds the car going from 25 km/h or more to a near stop. A pothole doesn't stop you, braking
+hard doesn't knock like that, and a phone dropped in a slow car wasn't going fast enough. Where
+the phone has no motion sensor, it takes a stop from 50 km/h or more to nothing within 2.5 seconds,
+still stopped 4 seconds later: past what brakes can do.
+
+Then the screen turns into a yellow warning sign: **Adakah anda OK?**, counting down from 30, with
+the question spoken and the phone buzzing every 10 seconds. **Saya OK** puts it away and the drive
+carries on (not asked again for a minute and a half). **Minta bantuan sekarang**, or no answer,
+opens the SOS sheet with the 999 button and your coordinates, and tells your emergency contacts.
+
+**Emergency contacts** are set up in Settings, **Kemalangan**: "Jemput kenalan kecemasan" sends a
+link through the share sheet. Whoever opens it and allows notifications is woken by the hub
+(`server/hub.js`, guards) if a crash goes unanswered: "Ash mungkin terlibat dalam kemalangan",
+opening to a map of where it was, with 999 and a route there. "Saya OK sebenarnya" on the SOS
+sheet tells them you were fine after all. Up to five people; "Hantar ujian" sends them a test
+that says it's a test. Nothing is sent unless a crash goes unanswered: no trips, no positions,
+just the one spot at that moment, kept 24 hours. The switch turns it all off.
+
 ## Places on the map, and nearby
 
 Choosing a place from search shows it before anything else, as map apps do: the map flies there,

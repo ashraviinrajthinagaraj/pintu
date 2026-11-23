@@ -23,7 +23,7 @@ test('notifications ask the same server the app uses', () => {
   assert.equal(sw.match(/const SERVER = '([^']+)'/)[1], CONFIG.server);
 });
 
-test('a notification only ever opens Pintu itself: work, the car, or a hike someone shared', async () => {
+test('a notification only ever opens Pintu itself: work, the car, a hike someone shared, or a crash alert', async () => {
   const listeners = {};
   const opened = [];
   const self = {
@@ -44,8 +44,9 @@ test('a notification only ever opens Pintu itself: work, the car, or a hike some
   };
   assert.equal(await click('./?go=car'), 'https://ashraviinrajthinagaraj.github.io/pintu/?go=car');
   assert.equal(await click('./?hike=abcdefghjk'), 'https://ashraviinrajthinagaraj.github.io/pintu/?hike=abcdefghjk');
+  assert.equal(await click('./?guard=abcdefghjk'), 'https://ashraviinrajthinagaraj.github.io/pintu/?guard=abcdefghjk');
   // Anything else that came with the message: work, on Pintu's own page.
-  for (const bad of ['https://evil.example/', './?hike=abc', './?hike=abcdefghjk&x=1', '//evil.example/?hike=abcdefghjk']) {
+  for (const bad of ['https://evil.example/', './?hike=abc', './?hike=abcdefghjk&x=1', '//evil.example/?hike=abcdefghjk', './?guard=abc', './?guardx=abcdefghjk']) {
     assert.equal(await click(bad), 'https://ashraviinrajthinagaraj.github.io/pintu/?go=work', bad);
   }
 });
