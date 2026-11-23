@@ -7160,7 +7160,8 @@ await check('balik kampung: a long drive planned with a rest every two hours at 
   await page.fill('#kampung-date', await page.evaluate(() => { const d = new Date(); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`; }));
   await page.fill('#kampung-time', '11:00');
   await page.locator('#kampung-time').dispatchEvent('change');
-  await page.waitForFunction(() => document.querySelectorAll('#kampung-line .kl-row').length === 3);
+  // Once JAKIM's times are in.
+  await page.waitForFunction(() => document.querySelectorAll('#kampung-line .kl-row').length === 3 && /Zohor/.test(document.getElementById('kampung-line').textContent));
   const rows = await page.$$eval('#kampung-line .kl-row', (els) => els.map((li) => [...li.querySelectorAll('.kl-clock, .kl-main > *, .kl-tag')].filter((e) => !e.classList.contains('kl-tags')).map((e) => e.textContent).join(' ')));
   assert.match(rows[0], /^11:00 PG Bertolak$/);
   assert.match(rows[1], /^1:0\d PTG R&R Tapah 19\d km Zohor 1:00 PTG$/);
