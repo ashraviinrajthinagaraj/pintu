@@ -10,7 +10,7 @@ import { Gps, SimulatedDrive } from './location.js';
 import { MapView } from './map.js';
 import { Motion, pointAt } from './motion.js';
 import { findAlongRoute, placeOnRoute, thinAlong } from './places.js';
-import { NAMES, PrayerTimes, closePrayer, prayerDuringTrip } from './prayer.js';
+import { NAMES, PrayerTimes, closePrayer, parseMonth, prayerDuringTrip } from './prayer.js';
 import { RouteError, distanceAfter, fetchDriveTimes, fetchRoadDetails, fetchRoutes, limitAt, routeProviders, timeBetween } from './routing.js';
 import { MAX_STOPS, suggestOrder } from './errands.js';
 import { loadWildlife, zoneAhead, zonesOnRoute } from './wildlife.js';
@@ -74,6 +74,7 @@ import { fetchDepartures, isStop, REFRESH_MS as DEPS_REFRESH_MS, SHOWN as DEPS_S
 import { arrowFor, turnArrow } from './turn-arrow.js';
 import { fuelFactor, thriftiest } from './eco.js';
 import { calmest } from './calm.js';
+import { LONG_KM, festivalNear, isRamadan, planDrive, prayersBetween } from './kampung.js';
 import { ANSWER_S, CrashWatch, endGuard, followGuard, guardAlert, guardLink, guardOk, guardStatus, myGuard, startGuard, watchGuard } from './crash.js';
 import { farAs, keepYears, mapOf, yearSummary, yearsToTell } from './wrapped.js';
 import { HikeLog, climbLeft, darkness, downSeconds, heightAt, isDark, profileOf, profileShape, profileStats, sunTimes } from './hike.js';
@@ -490,6 +491,13 @@ function applyStaticText() {
   $('plan-toll-chev').innerHTML = UI.chevron;
   label($('plan-parking-clear'), t('parkingRemove'), UI.close);
   renderSaved();
+  label($('kampung-back'), t('back'), UI.back);
+  $('kampung-title').textContent = t('kampungTitle');
+  $('kampung-when-label').textContent = t('kampungWhen');
+  $('kampung-fast-label').textContent = t('kampungFast');
+  $('kampung-check-title').textContent = t('kampungCheckTitle');
+  $('plan-kampung-icon').innerHTML = UI.home;
+  $('plan-kampung-chev').innerHTML = UI.chevron;
   $('set-crash-title').textContent = t('setCrash');
   $('crash-set-text').textContent = t('crashSetText');
   $('crash-on-label').textContent = t('crashOn');
@@ -1616,6 +1624,7 @@ function render() {
   $('vehicle').hidden = overlay !== 'vehicle';
   $('summary').hidden = overlay !== 'summary';
   $('wrapped').hidden = overlay !== 'wrapped';
+  $('kampung').hidden = overlay !== 'kampung';
   $('guardwatch').hidden = overlay !== 'guardwatch';
   $('crash').hidden = !S.crash;
   $('report-sheet').hidden = overlay !== 'roadreport';
@@ -3440,6 +3449,7 @@ function renderPlan() {
   renderPlanOffline(route);
   renderPlanArrive(route);
   renderPlanBest(route);
+  renderPlanKampung(route);
   renderPlanConvoy();
   renderPlanParking();
   renderPlanPhotos();
@@ -8345,6 +8355,11 @@ function wire() {
   $('voice-turns').addEventListener('click', () => setVoiceLevel('turns'));
   $('limit-on').addEventListener('change', (e) => setSetting('speedLimit', e.target.checked));
   $('crash-on').addEventListener('change', (e) => setSetting('crashDetect', e.target.checked));
+  $('plan-kampung').addEventListener('click', openKampung);
+  $('kampung-back').addEventListener('click', () => history.back());
+  for (const id of ['kampung-date', 'kampung-time']) $(id).addEventListener('change', readKampungWhen);
+  $('kampung-fast').addEventListener('change', (e) => { if (S.kampung) { S.kampung.fasting = e.target.checked; renderKampung(); } });
+  $('kampung-add').addEventListener('click', addKampungStops);
   $('guard-invite').addEventListener('click', () => ensureName(inviteGuard));
   $('guard-test').addEventListener('click', testGuard);
   $('guard-stop').addEventListener('click', stopGuard);
@@ -9390,6 +9405,197 @@ function renderSummary() {
     row.append(dt, dd);
     return row;
   }));
+}
+
+/* ---------- Balik kampung ---------- */
+
+const kampungShown = (route) => !!route && (S.mode === 'car' || S.mode === 'motorcycle') && route.distanceKm >= LONG_KM;
+
+function renderPlanKampung(route) {
+  const row = $('plan-kampung');
+  row.hidden = !kampungShown(route);
+  if (row.hidden) return;
+  const fest = festivalNear(Date.now());
+  $('plan-kampung-title').textContent = t('kampungRow');
+  $('plan-kampung-detail').textContent = fest ? t('kampungRowFest', { name: t(`fest_${fest.key}`) }) : t('kampungRowDetail');
+  if (S.overlay === 'kampung') renderKampung();
+}
+
+function openKampung() {
+  const route = S.routes[S.selected];
+  if (!route) return;
+  const soon = new Date();
+  soon.setMinutes(Math.ceil(soon.getMinutes() / 15) * 15, 0, 0);
+  const same = S.kampung?.routeId === route.id;
+  S.kampung = { routeId: route.id, departAt: same ? S.kampung.departAt : soon.getTime(), fasting: same ? S.kampung.fasting : null };
+  openOverlay('kampung');
+  const d = new Date(S.kampung.departAt);
+  const two = (n) => String(n).padStart(2, '0');
+  $('kampung-date').value = `${d.getFullYear()}-${two(d.getMonth() + 1)}-${two(d.getDate())}`;
+  $('kampung-time').value = `${two(d.getHours())}:${two(d.getMinutes())}`;
+  renderKampung();
+}
+
+function readKampungWhen() {
+  if (!S.kampung) return;
+  const [y, m, d] = ($('kampung-date').value || '').split('-').map(Number);
+  const [hh, mm] = ($('kampung-time').value || '').split(':').map(Number);
+  if (![y, m, d, hh, mm].every(Number.isFinite)) return;
+  S.kampung.departAt = new Date(y, m - 1, d, hh, mm).getTime();
+  renderKampung();
+}
+
+// JAKIM's times for the month you leave, where you start and where you're going.
+function kampungSolat(departAt) {
+  if (!S.settings.solat) return { state: 'off' };
+  const from = S.routeFrom || S.fix;
+  const to = routeEnd();
+  if (!from || !to) return { state: 'off' };
+  const d = new Date(departAt);
+  const y = d.getFullYear(), m = d.getMonth() + 1;
+  const key = `${from.lat.toFixed(1)},${from.lng.toFixed(1)}|${to.lat.toFixed(1)},${to.lng.toFixed(1)}|${y}-${m}`;
+  S.kampungSolat ??= {};
+  if (S.kampungSolat[key]) return S.kampungSolat[key];
+  const entry = { state: 'loading' };
+  S.kampungSolat[key] = entry;
+  const one = (p) => fetch(`${CONFIG.solatUrl}/${p.lat.toFixed(2)}/${p.lng.toFixed(2)}?year=${y}&month=${m}`)
+    .then((res) => (res.ok ? res.json() : null)).then((json) => (json ? parseMonth(json) : null)).catch(() => null);
+  Promise.all([one(from), one(to)]).then(([a, b]) => {
+    Object.assign(entry, { state: a || b ? 'ready' : 'none', origin: a || b, dest: b || a });
+    renderKampung();
+  });
+  return entry;
+}
+
+function renderKampung() {
+  const k = S.kampung;
+  if (!k || S.overlay !== 'kampung') return;
+  const route = S.routes.find((r) => r.id === k.routeId) || S.routes[S.selected];
+  if (!route) return;
+  const lang = getLang();
+  const clock = (ms) => {
+    const d = new Date(ms);
+    const day = d.toDateString() !== new Date(k.departAt).toDateString() ? ` ${d.toLocaleDateString(locale(), { weekday: 'short' })}` : '';
+    return `${fmtClock(d, lang)}${day}`;
+  };
+  $('kampung-trip').textContent = t('kampungTrip', { dest: S.dest?.name || '', km: fmtDistance(route.distanceKm * 1000), time: fmtDuration(route.time, lang) });
+
+  // The festive rush, if it's that time.
+  const fest = festivalNear(k.departAt);
+  $('kampung-festive').hidden = !fest;
+  if (fest) {
+    const on = new Date(fest.start).toLocaleDateString(locale(), { weekday: 'long', day: 'numeric', month: 'long' });
+    $('kampung-festive-title').textContent = t('kampungFestTitle', { name: t(`fest_${fest.key}`), date: on });
+    $('kampung-festive-text').textContent = `${t(`fest_${fest.phase}${fest.peak ? 'Peak' : ''}`)} ${t('festTraffic')}`;
+    $('kampung-festive').classList.toggle('is-peak', fest.peak);
+  }
+
+  const ramadan = isRamadan(k.departAt);
+  $('kampung-fast-wrap').hidden = !ramadan;
+  const fasting = ramadan && k.fasting !== false;
+  $('kampung-fast').checked = fasting;
+
+  // The R&Rs come with what's along the route; prayers from JAKIM.
+  const along = alongOf(route);
+  const status = $('kampung-status');
+  if (!along && S.along?.state === 'loading') {
+    status.textContent = t('kampungFinding');
+    $('kampung-line').replaceChildren();
+    $('kampung-add').hidden = true;
+    renderKampungCheck(k);
+    return;
+  }
+  const solat = kampungSolat(k.departAt);
+  status.textContent = !along ? t('kampungNoRests') : solat.state === 'loading' ? t('kampungSolatLoading') : '';
+  const end = k.departAt + (route.time + 4 * 3600) * 1000;
+  const mid = k.departAt + (route.time / 2) * 1000;
+  const prayers = solat.state === 'ready' ? [...prayersBetween(solat.origin, k.departAt, mid), ...prayersBetween(solat.dest, mid, end)] : [];
+  const pv = pricedVehicle();
+  const fuel = pv ? tripPlan(pv, route.distanceKm, fuelOf(route)) : null;
+  const refillKm = fuel && fuel.status !== 'enough' ? fuel.refillWithinKm : null;
+  const plan = planDrive(route, along?.rests || [], { departAt: k.departAt, prayers, fasting, refillKm });
+  k.plan = plan;
+
+  const rows = [];
+  const row = (kind, at, title, km, tags = [], icon = '') => {
+    const li = h('li', `kl-row kl-${kind}`);
+    const main = h('div', 'kl-main');
+    main.append(h('strong', '', title));
+    if (km != null) main.append(h('span', 'kl-km', km));
+    if (tags.length) {
+      const box = h('span', 'kl-tags');
+      for (const [text, cls] of tags) box.append(h('span', `kl-tag${cls ? ` ${cls}` : ''}`, text));
+      main.append(box);
+    }
+    const dot = h('span', 'kl-dot');
+    dot.setAttribute('aria-hidden', 'true');
+    if (icon) dot.innerHTML = icon;
+    li.append(h('span', 'kl-clock', clock(at)), dot, main);
+    rows.push({ at, li });
+  };
+  row('depart', k.departAt, t('kampungDepart'), null, [], UI.car);
+  for (const x of plan.stops) {
+    const tags = [];
+    const prayerAt = x.prayer ? fmtClock(new Date(x.prayer.at), lang) : '';
+    if (x.why.includes('iftar')) tags.push([t('kampungIftar', { clock: prayerAt }), 'kl-iftar']);
+    else if (x.why.includes('solat')) tags.push([t('kampungSolat', { name: NAMES[x.prayer.name], clock: prayerAt }), 'kl-solat']);
+    else tags.push([t('kampungRest'), '']);
+    if (x.why.includes('fuel')) tags.push([t('kampungFuel'), 'kl-fuel']);
+    const name = x.rest ? x.rest.name || t(x.rest.kind === 'rnr' ? 'kampungRnr' : 'kampungLayby') : t('kampungNoRnr');
+    const icon = x.why.includes('iftar') ? UI.moon : x.why.includes('solat') ? UI.surau : x.why.includes('fuel') ? UI.fuel : UI.coffee;
+    row('stop', x.at, name, fmtDistance(x.along), tags, icon);
+  }
+  for (const p of plan.onWay) row('prayer', p.at, t('kampungOnWay', { name: NAMES[p.name] }), null, [[t('kampungOnWayTag'), 'kl-solat']], UI.surau);
+  row('arrive', plan.arriveAt, t('kampungArrive', { dest: S.dest?.name || '' }), fmtDistance(route.length), [], UI.flag);
+  rows.sort((a, b) => a.at - b.at);
+  $('kampung-line').replaceChildren(...rows.map((r) => r.li));
+  $('kampung-note').textContent = t('kampungNote', { stops: plan.stops.length, time: fmtDuration(plan.stopped, lang) });
+  const addable = plan.stops.filter((x) => x.rest && !S.stops.some((st) => Math.abs(st.lat - x.rest.lat) < 1e-4 && Math.abs(st.lng - x.rest.lng) < 1e-4));
+  $('kampung-add').hidden = !addable.length || S.stops.length >= MAX_STOPS;
+  $('kampung-add').textContent = t('kampungAdd', { n: Math.min(addable.length, MAX_STOPS - S.stops.length) });
+  renderKampungCheck(k);
+}
+
+const KAMPUNG_CHECKS = ['tyres', 'oil', 'lights', 'tng', 'charger', 'water', 'sleep', 'tell'];
+
+function renderKampungCheck(k) {
+  const day = new Date(k.departAt).toDateString();
+  const kept = load('kampungCheck', null);
+  const ticks = kept?.day === day ? kept.ticks : [];
+  $('kampung-check').replaceChildren(...KAMPUNG_CHECKS.map((key) => {
+    const li = h('li');
+    const box = h('label', 'kampung-tick');
+    const input = document.createElement('input');
+    input.type = 'checkbox';
+    input.checked = ticks.includes(key);
+    input.addEventListener('change', () => {
+      const now = load('kampungCheck', null);
+      const list = now?.day === day ? now.ticks : [];
+      save('kampungCheck', { day, ticks: input.checked ? [...new Set([...list, key])] : list.filter((x) => x !== key) });
+    });
+    box.append(input, h('span', '', t(`kampungCheck_${key}`)));
+    li.append(box);
+    return li;
+  }));
+}
+
+// The planned rests, as stops on the route.
+function addKampungStops() {
+  const plan = S.kampung?.plan;
+  if (!plan) return;
+  const room = MAX_STOPS - S.stops.length;
+  const adding = plan.stops.filter((x) => x.rest && !S.stops.some((st) => Math.abs(st.lat - x.rest.lat) < 1e-4 && Math.abs(st.lng - x.rest.lng) < 1e-4)).slice(0, room);
+  if (!adding.length) return;
+  for (const x of adding) {
+    const route = S.routes[S.selected];
+    const where = route ? placeOnRoute(route, x.rest, 0) : null;
+    S.stops.push({ name: x.rest.name || t(x.rest.kind === 'rnr' ? 'kampungRnr' : 'kampungLayby'), detail: '', lat: x.rest.lat, lng: x.rest.lng, category: 'rest', along: where ? where.along : Infinity });
+  }
+  S.stops.sort((a, b) => a.along - b.along);
+  mapView?.setStopPins(stopPins());
+  toast(t('kampungAdded', { n: adding.length }));
+  history.back();
+  loadRoutes();
 }
 
 /* ---------- A crash, noticed ---------- */

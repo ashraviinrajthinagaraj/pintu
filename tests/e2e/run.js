@@ -7079,6 +7079,72 @@ const onTheWay = () => (asked) => {
   ].filter(wanted) };
 };
 
+await check('balik kampung: a long drive planned with a rest every two hours at an R&R, Zohor at a stop, the arrival with the stops, the festive rush, and the stops added', async () => {
+  // Up the North–South Expressway from KL, a little over three hours.
+  const trip = buildTrip([101.70, 3.15], [
+    { to: [101.70, 3.20], type: 1, street: 'Jalan Kuching', kph: 50 },
+    { to: [101.70, 6.00], type: 25, street: ['E1', 'Lebuhraya Utara-Selatan'], kph: 100, highway: true },
+  ]);
+  const rnr = (id, lat, name) => ({ type: 'way', id, center: { lat, lon: 101.698 }, tags: { highway: 'services', name } });
+  const rests = () => ({ elements: [rnr(901, 4.41, 'R&R Awal'), { type: 'node', id: 902, lat: 4.86, lon: 101.698, tags: { highway: 'rest_area' } }, rnr(903, 4.93, 'R&R Tapah')] });
+  const today = (h, m = 0) => { const d = new Date(); d.setHours(h, m, 0, 0); return d.getTime(); };
+  const { ctx, page, log } = await newApp(browser, {
+    scale: 2, routeResponse: () => ({ trip }), alongData: rests,
+    solat: { dhuhr: today(13, 0), asr: today(18, 30) },
+    storage: { 'pintu.safetySeen': 'true' },
+  });
+  await page.evaluate(() => window.__gps.push(101.70, 3.15, { accuracy: 10 }));
+  await page.click('#where');
+  await page.fill('#search-input', 'klcc');
+  await page.waitForSelector('#search-results .place');
+  await pickPlace(page);
+  await page.waitForSelector('#plan-kampung:not([hidden])');
+  assert.equal(await text(page, '#plan-kampung-title'), 'Balik kampung? Rancang hentian');
+  await page.click('#plan-kampung');
+  assert.equal(await vis(page, '#kampung'), true);
+  assert.match(await text(page, '#kampung-trip'), /^Ke Suria KLCC: 31\d km, 3 j \d+ min memandu$/);
+  // Leaving at 11 today: a rest at R&R Tapah about two hours on, where Zohor will have come in.
+  await page.fill('#kampung-date', await page.evaluate(() => { const d = new Date(); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`; }));
+  await page.fill('#kampung-time', '11:00');
+  await page.locator('#kampung-time').dispatchEvent('change');
+  await page.waitForFunction(() => document.querySelectorAll('#kampung-line .kl-row').length === 3);
+  const rows = await page.$$eval('#kampung-line .kl-row', (els) => els.map((li) => [...li.querySelectorAll('.kl-clock, .kl-main > *, .kl-tag')].filter((e) => !e.classList.contains('kl-tags')).map((e) => e.textContent).join(' ')));
+  assert.match(rows[0], /^11:00 PG Bertolak$/);
+  assert.match(rows[1], /^1:0\d PTG R&R Tapah 19\d km Zohor 1:00 PTG$/);
+  assert.match(rows[2], /^2:\d\d PTG Sampai di Suria KLCC 31\d km$/);
+  assert.match(await text(page, '#kampung-note'), /^1 hentian, 30 min semuanya/);
+  assert.ok(log.solat.some((u) => /\?year=\d{4}&month=\d{1,2}$/.test(u)), 'the month you leave');
+  assert.equal(await vis(page, '#kampung-festive'), false, 'not near a festival');
+  assert.equal(await vis(page, '#kampung-fast-wrap'), false);
+  // The checklist is kept.
+  await page.locator('.kampung-tick').first().click();
+  assert.ok(JSON.parse(await page.evaluate(() => localStorage.getItem('pintu.kampungCheck'))).ticks.includes('tyres'));
+  await noOverflow(page, 'balik kampung');
+  await page.screenshot({ path: `${shots}/113-kampung.png`, fullPage: true });
+
+  // Two days before Raya, in Ramadan: the rush, and fasting.
+  await page.fill('#kampung-date', '2027-03-08');
+  await page.locator('#kampung-date').dispatchEvent('change');
+  await page.waitForSelector('#kampung-festive:not([hidden])');
+  assert.match(await text(page, '#kampung-festive-title'), /^Hari Raya Aidilfitri, Rabu,? 10 Mac/);
+  assert.match(await text(page, '#kampung-festive'), /Dua hari sebelum perayaan paling sesak/);
+  assert.equal(await vis(page, '#kampung-fast-wrap'), true);
+  assert.equal(await page.isChecked('#kampung-fast'), true);
+  await page.screenshot({ path: `${shots}/114-kampung-raya.png` });
+
+  // The rest, added to the route.
+  assert.equal(await text(page, '#kampung-add'), 'Tambah 1 hentian ke laluan');
+  const asked = log.fossgis.length;
+  await page.click('#kampung-add');
+  await page.waitForFunction((n) => document.querySelectorAll('#plan-stops .stop-row').length === 1, asked);
+  assert.equal(await vis(page, '#kampung'), false);
+  assert.match(await text(page, '#plan-stops'), /R&R Tapah/);
+  await until(() => log.fossgis.length > asked, 5000, 'asked again with the stop');
+  assert.equal(log.fossgis.at(-1).locations.length, 3);
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
 await check('route plan: your car, the tolls with known fares, and R&Rs along the way', async () => {
   const storage = {
     'pintu.safetySeen': 'true',

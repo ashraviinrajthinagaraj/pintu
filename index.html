@@ -350,6 +350,12 @@
         <p id="best-pick" class="best-pick"></p>
       </div>
     </div>
+    <!-- A long way home: rests, solat, berbuka and fuel, planned -->
+    <button id="plan-kampung" class="plan-row" type="button" hidden>
+      <span id="plan-kampung-icon" class="plan-icon"></span>
+      <span class="plan-main"><strong id="plan-kampung-title"></strong><span id="plan-kampung-detail"></span></span>
+      <span id="plan-kampung-chev" class="plan-chev"></span>
+    </button>
     <button id="plan-convoy" class="plan-row" type="button" hidden>
       <span id="plan-convoy-icon" class="plan-icon"></span>
       <span class="plan-main"><strong id="plan-convoy-title"></strong><span id="plan-convoy-detail"></span></span>
@@ -1321,6 +1327,39 @@
   <div class="car-links">
     <a id="hw-call" class="link-btn hw-call" href="tel:999" hidden></a>
     <button id="hw-go" class="link-btn" type="button" hidden></button>
+  </div>
+</section>
+
+<!-- Balik kampung: the long drive home, stop by stop -->
+<section id="kampung" class="fullpanel" hidden>
+  <div class="panel-head">
+    <button id="kampung-back" class="icon-btn" type="button"></button>
+    <h2 id="kampung-title" class="panel-title"></h2>
+  </div>
+  <div class="panel-body panel-pad">
+    <p id="kampung-trip" class="kampung-trip"></p>
+    <div id="kampung-festive" class="kampung-festive" hidden>
+      <strong id="kampung-festive-title"></strong>
+      <p id="kampung-festive-text"></p>
+    </div>
+    <div class="kampung-when">
+      <p id="kampung-when-label" class="field-label"></p>
+      <div class="kampung-when-row">
+        <input id="kampung-date" class="time-input" type="date">
+        <input id="kampung-time" class="time-input" type="time">
+      </div>
+    </div>
+    <label id="kampung-fast-wrap" class="switch switch-block" hidden>
+      <input id="kampung-fast" type="checkbox">
+      <span class="switch-track" aria-hidden="true"></span>
+      <span id="kampung-fast-label"></span>
+    </label>
+    <p id="kampung-status" class="tip" role="status"></p>
+    <ol id="kampung-line" class="kampung-line"></ol>
+    <p id="kampung-note" class="tip"></p>
+    <button id="kampung-add" class="plate plate-btn sheet-action" type="button" hidden></button>
+    <h3 id="kampung-check-title" class="kampung-check-title"></h3>
+    <ul id="kampung-check" class="kampung-check"></ul>
   </div>
 </section>
 

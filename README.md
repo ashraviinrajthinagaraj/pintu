@@ -676,6 +676,33 @@ is than the busiest hour; tapping any other bar says the same for that one. Each
 TomTom request, so nothing is asked until the row is opened, eight at most per day looked at,
 and each day's answers are kept while the plan is open.
 
+## Balik kampung
+
+On a drive of 150 km or more, by car or motorbike, the plan has **Balik kampung? Rancang hentian**
+(`js/kampung.js`). Pick when you'll leave, and it lays the drive out like a strip of expressway:
+
+- **A rest about every two hours**, at an R&R where there's one near the mark (a lay-by if not;
+  "find somewhere safe to stop" if neither is mapped), none in the last half hour. Twenty minutes
+  each.
+- **Solat:** JAKIM's times for the month you leave, where you start and where you're going (the
+  first half of the drive by one, the second by the other). Each prayer is made at the first stop
+  after it comes in, if one is within an hour and a half; if not, at an R&R reached in that time;
+  if neither, it's listed where it comes in, to stop at a surau or mosque. A solat stop is 30
+  minutes.
+- **Berbuka:** in Ramadan (from the phone's Islamic calendar; the switch can turn it off), an R&R
+  reached close to Maghrib, for 45 minutes.
+- **Fuel:** with your car's range set and not enough for the drive, the last stop in reach, or an
+  R&R before you'd run low.
+- **When you'd arrive**, with all the stops counted.
+- **The festive rush:** within six days before Hari Raya Aidilfitri, Aidiladha, Chinese New Year,
+  Deepavali or Christmas, or three days after, a yellow sign says what the roads are like then,
+  with the two days before and the last day off called out as the worst. The dates are the
+  national holidays from the Prime Minister's Department's list, kept in `FESTIVALS` (update each
+  year; the Islamic ones can move a day). The drive times come from usual traffic, and it says so.
+- A checklist for before you go (tyres, oil, lights, Touch 'n Go, charger, water, sleep, telling
+  the family), ticks kept for that day, and **Tambah hentian ke laluan** to put the rests on the
+  route as stops.
+
 ## Junction views
 
 Before a highway exit, ramp or fork (manoeuvre types 17 to 24), a picture shows the branch to take,

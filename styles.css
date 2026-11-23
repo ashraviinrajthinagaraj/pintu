@@ -2185,3 +2185,35 @@ html.is-car .maplibregl-ctrl-bottom-left { left: var(--car-left, 0px); bottom: v
   .crash-ok { min-height: 60px; margin-top: 6px; font-size: 28px; }
   .crash-help { min-height: 48px; }
 }
+
+/* ---------- Balik kampung: the drive home as a strip of expressway ---------- */
+.kampung-trip { font-family: var(--condensed); font-size: 22px; font-weight: 700; line-height: 1.2; margin: 4px 0 14px; }
+.kampung-festive { position: relative; margin-bottom: 16px; padding: 14px 16px; border-radius: 14px; background: var(--yellow); color: var(--on-yellow); }
+.kampung-festive::after { content: ""; position: absolute; inset: 3px; border: 2px solid var(--on-yellow); border-radius: 11px; pointer-events: none; }
+.kampung-festive strong { display: block; margin-bottom: 4px; font-family: var(--condensed); font-size: 21px; font-weight: 800; line-height: 1.15; }
+.kampung-festive p { font-size: 16px; line-height: 1.38; }
+.kampung-when { margin-bottom: 8px; }
+.kampung-when-row { display: flex; gap: 10px; }
+.kampung-when-row input { flex: 1; min-width: 0; }
+.kampung-line { position: relative; margin: 18px 0 6px; padding: 0; list-style: none; }
+.kl-row { position: relative; display: grid; grid-template-columns: 84px 34px minmax(0, 1fr); column-gap: 12px; align-items: start; padding-bottom: 20px; }
+.kl-row::before { content: ""; position: absolute; left: calc(84px + 12px + 15px); top: 6px; bottom: -6px; width: 4px; background: var(--green); }
+.kl-row:last-child::before { display: none; }
+.kl-clock { padding-top: 5px; text-align: right; font-family: var(--condensed); font-size: 19px; font-weight: 700; line-height: 1.1; font-variant-numeric: tabular-nums; }
+.kl-dot { position: relative; z-index: 1; display: grid; place-items: center; width: 34px; height: 34px; border-radius: 50%; background: var(--panel-2); border: 3px solid var(--green); }
+.kl-dot svg { width: 18px; height: 18px; }
+.kl-depart .kl-dot, .kl-arrive .kl-dot { background: var(--green); border-color: #fff; color: #fff; }
+.kl-prayer .kl-dot { border-style: dashed; border-color: var(--sky); }
+.kl-main { display: flex; flex-direction: column; gap: 2px; min-width: 0; padding-top: 4px; }
+.kl-main strong { font-size: 18px; line-height: 1.2; overflow-wrap: anywhere; }
+.kl-km { color: var(--mute); font-size: 15px; }
+.kl-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
+.kl-tag { padding: 1px 9px; border-radius: 6px; background: var(--panel-3); font-size: 14px; font-weight: 700; }
+.kl-solat { background: rgba(90, 166, 255, .18); color: #A9CFFF; }
+.kl-iftar { background: rgba(255, 199, 44, .18); color: var(--yellow); }
+.kl-fuel { background: rgba(255, 122, 110, .16); color: var(--red); }
+.kampung-check-title { margin: 24px 0 6px; font-family: var(--condensed); font-size: 21px; font-weight: 700; }
+.kampung-check { margin: 0 0 24px; padding: 0; list-style: none; }
+.kampung-tick { display: flex; align-items: center; gap: 12px; min-height: 48px; padding: 6px 0; border-top: 1px solid var(--line); }
+.kampung-tick input { flex: none; width: 22px; height: 22px; accent-color: var(--green); }
+.kampung-tick input:checked + span { color: var(--mute); text-decoration: line-through; }
