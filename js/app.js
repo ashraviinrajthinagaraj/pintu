@@ -74,6 +74,7 @@ import { fetchDepartures, isStop, REFRESH_MS as DEPS_REFRESH_MS, SHOWN as DEPS_S
 import { arrowFor, turnArrow } from './turn-arrow.js';
 import { fuelFactor, thriftiest } from './eco.js';
 import { calmest } from './calm.js';
+import { nextBuses, normLine } from './nearbus.js';
 import { Dashcam, clipFiles, deleteClip, getClip, keepClip, listClips } from './dashcam.js';
 import { LONG_KM, festivalNear, isRamadan, planDrive, prayersBetween } from './kampung.js';
 import { ANSWER_S, CrashWatch, endGuard, followGuard, guardAlert, guardLink, guardOk, guardStatus, myGuard, startGuard, watchGuard } from './crash.js';
@@ -1588,7 +1589,62 @@ function transitTick() {
 }
 
 function renderVehicles() {
-  if (S.transit) mapView?.setTransitVehicles(vehicleFeatures(S.transit.live.vehicles()));
+  if (!S.transit) return;
+  // The bus layer on: every bus and train. Off, with a stop's board or a bus to
+  // wait for: only the buses that one's about.
+  const only = !transitShown() && S.stopBuses ? [...S.stopBuses.values()].map((x) => x.v) : null;
+  mapView?.setVehiclesOnly(!!only);
+  mapView?.setTransitVehicles(vehicleFeatures(only || S.transit.live.vehicles()));
+  if (S.deps && S.overlay === 'placecard') drawDepartures();
+  if (S.ride && S.overlay === 'ride') renderRide();
+}
+
+/* ---------- The real bus ---------- */
+
+// The live feeds around a stop, asked for even with the bus layer off (as
+// often as the portal allows, like the layer). Then the next bus of each line.
+function busesFor(stop, lines) {
+  if (!stop || !lines.length) return new Map();
+  if (!S.transit) {
+    loadTransitData();
+    return new Map();
+  }
+  const box = [stop.lng - 0.1, stop.lat - 0.1, stop.lng + 0.1, stop.lat + 0.1];
+  if (!document.hidden) S.transit.live.poll(box, 14);
+  return nextBuses(stop, lines, S.transit.live.vehicles());
+}
+
+function setStopBuses(found) {
+  const was = S.stopBuses;
+  const key = (m) => [...(m?.values() || [])].map((x) => `${x.v.feed.id}:${x.v.id}:${x.v.at}`).join('|');
+  S.stopBuses = found?.size ? found : null;
+  if (key(was) !== key(S.stopBuses)) {
+    const only = !transitShown() && S.stopBuses ? [...S.stopBuses.values()].map((x) => x.v) : null;
+    mapView?.setVehiclesOnly(!!only);
+    if (only || !transitShown()) mapView?.setTransitVehicles(vehicleFeatures(only || []));
+  }
+}
+
+function clearStopBuses() {
+  if (!S.stopBuses) return;
+  S.stopBuses = null;
+  mapView?.setVehiclesOnly(false);
+  if (S.transit && transitShown()) mapView?.setTransitVehicles(vehicleFeatures(S.transit.live.vehicles()));
+}
+
+// "The real bus: 1.2 km away, about 5 min", or where it was if that's a while ago.
+function busLine(found) {
+  const distance = fmtDistance(found.road);
+  if (found.here) return t('busHere');
+  if (found.old) return t('busSeen', { distance, min: Math.round((Date.now() - found.v.at) / 60000) });
+  return t('busAway', { distance, min: found.min });
+}
+
+// The stop and the bus, both on screen.
+function showBus(stop, found) {
+  if (!mapView || !found) return;
+  const a = [stop.lng, stop.lat], b = [found.v.lng, found.v.lat];
+  mapView.fit([[a, b]], { top: 110, bottom: (document.querySelector('.sheet:not([hidden])')?.offsetHeight || 300) + 30, left: 60, right: 60 });
 }
 
 // What a tapped bus or train is, and how fresh its position is.
@@ -2717,6 +2773,7 @@ function endRide() {
   if (!S.ride) return;
   clearInterval(S.ride.timer);
   S.ride = null;
+  clearStopBuses();
   if (S.view !== 'nav') releaseWake();
 }
 
@@ -2730,6 +2787,7 @@ function renderRide() {
   box.classList.toggle('is-now', st.phase === 'getoff');
   const chip = $('ride-chip');
   chip.replaceChildren(...(st.leg ? [rideChip(st.leg)] : []));
+  if (st.phase !== 'waiting') clearStopBuses();
   if (st.phase === 'done') {
     $('ride-title').textContent = t('rideDone', { dest: routeEnd()?.name || '' });
     $('ride-detail').textContent = '';
@@ -2739,7 +2797,14 @@ function renderRide() {
   const stop = leg.to.name || '';
   if (st.phase === 'waiting') {
     $('ride-title').textContent = t('rideWait', { name: leg.name || t(`journeyKind_${leg.kind}`), stop: leg.from.name || '' });
-    $('ride-detail').textContent = t('rideWaitDetail', { clock: clock(leg.start), toward: leg.toward || stop });
+    let detail = t('rideWaitDetail', { clock: clock(leg.start), toward: leg.toward || stop });
+    // Waiting for a bus: where it really is.
+    const from = leg.from && Number.isFinite(leg.from.lat) ? { lat: leg.from.lat, lng: leg.from.lng ?? leg.from.lon } : null;
+    const buses = leg.kind === 'bus' && from && Number.isFinite(from.lng) ? busesFor(from, [leg.name]) : new Map();
+    setStopBuses(buses);
+    const found = buses.get(normLine(leg.name));
+    if (found) detail += ` ${busLine(found)}.`;
+    $('ride-detail').textContent = detail;
   } else if (st.phase === 'riding') {
     $('ride-title').textContent = t('rideOn', { stop });
     $('ride-detail').textContent = st.stopsLeft > 1 ? t('rideOnDetail', { n: st.stopsLeft, clock: clock(leg.end) }) : t('rideOnDetailOne', { clock: clock(leg.end) });
@@ -4640,6 +4705,7 @@ function stopDepartures() {
   if (!S.deps) return;
   clearInterval(S.deps.timer);
   S.deps = null;
+  clearStopBuses();
 }
 
 async function loadDepartures(d) {
@@ -4692,6 +4758,10 @@ function drawDepartures() {
   $('placecard-deps-title').textContent = t('depsTitle');
   const now = Date.now();
   const list = d.data ? stillToGo(d.data.list, now).slice(0, DEPS_SHOWN) : [];
+  const stop = d.data?.stop && Number.isFinite(d.data.stop.lat) ? d.data.stop : d.place;
+  const buses = busesFor(stop, [...new Set(list.filter((x) => x.kind === 'bus' && !x.cancelled).map((x) => x.name))]);
+  setStopBuses(buses);
+  const told = new Set();
   $('placecard-deps-list').replaceChildren(...list.map((dep) => {
     const li = document.createElement('li');
     li.className = 'dep-row';
@@ -4707,6 +4777,18 @@ function drawDepartures() {
       track.textContent = t('depsTrack', { track: dep.track });
       where.append(track);
     }
+    // The next of this line: where the real bus is, a tap to see it.
+    const line = normLine(dep.name);
+    const found = dep.kind === 'bus' && !told.has(line) ? buses.get(line) : null;
+    if (found) {
+      told.add(line);
+      const real = document.createElement('button');
+      real.type = 'button';
+      real.className = `dep-bus${found.here ? ' is-here' : ''}${found.old ? ' is-old' : ''}`;
+      real.textContent = busLine(found);
+      real.addEventListener('click', () => showBus(stop, found));
+      where.append(real);
+    }
     li.append(rideChip(dep), where, depWhen(dep, now));
     return li;
   }));
@@ -4716,7 +4798,7 @@ function drawDepartures() {
   else if (!d.data) note.textContent = t(d.error === 'offline' ? 'depsOffline' : 'depsFail');
   else if (d.error) note.textContent = t('depsStale', { time: journeyClock(d.fresh) });
   else if (!list.length) note.textContent = t('depsNone');
-  else note.textContent = t('depsCredit');
+  else note.textContent = buses.size ? `${t('depsCredit')}. ${t('busCredit')}` : t('depsCredit');
 }
 
 /* ---------- Street photos of a place ---------- */

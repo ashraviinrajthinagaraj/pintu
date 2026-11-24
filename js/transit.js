@@ -71,7 +71,7 @@ function* fields(bytes, start = 0, end = bytes.length) {
 const text = (bytes, f) => new TextDecoder().decode(bytes.subarray(f.start, f.end));
 
 function vehicleOf(bytes, start, end) {
-  const v = { id: '', trip: '', route: '', lat: NaN, lng: NaN, bearing: null, at: null, label: '' };
+  const v = { id: '', trip: '', route: '', lat: NaN, lng: NaN, bearing: null, speed: null, at: null, label: '' };
   for (const f of fields(bytes, start, end)) {
     if (f.field === 1 && f.start != null) {          // TripDescriptor
       for (const g of fields(bytes, f.start, f.end)) {
@@ -84,6 +84,7 @@ function vehicleOf(bytes, start, end) {
         if (g.field === 1) v.lat = num;
         else if (g.field === 2) v.lng = num;
         else if (g.field === 3 && Number.isFinite(num)) v.bearing = num;
+        else if (g.field === 5 && Number.isFinite(num)) v.speed = num;   // m/s or km/h, by feed: only 0 is sure
       }
     } else if (f.field === 5 && f.value != null) v.at = f.value * 1000;
     else if (f.field === 8 && f.start != null) {     // VehicleDescriptor
@@ -208,9 +209,11 @@ export function routeOf(v, feed) {
   const id = v.route || feed?.trips?.[v.trip] || '';
   const r = feed?.routes?.[id];
   const fallback = feed?.kind === 'train' ? '#3C5A9F' : '#1565C0';
-  // A feed with no timetable: its id, if that's a route number people would know ("K10").
-  const bare = !Object.keys(feed?.routes || {}).length && /^[A-Z]{0,3}\d{1,4}[A-Z]?$/.test(id);
-  if (!r) return { number: bare ? id : '', name: '', colour: fallback };
+  // A feed with no timetable, or one whose live ids aren't its timetable's
+  // ("T155 Outbound" from the MRT feeders): the number people would know ("K10", "T155").
+  const token = /^(\S+)\s+(inbound|outbound)$/i.exec(id)?.[1] ?? (!Object.keys(feed?.routes || {}).length ? id : '');
+  const bare = /^[A-Z]{0,3}\d{1,4}[A-Z]?$/.test(token) ? token : '';
+  if (!r) return { number: bare, name: '', colour: fallback };
   return { number: r[0] || '', name: r[1] || '', colour: r[2] || fallback };
 }
 

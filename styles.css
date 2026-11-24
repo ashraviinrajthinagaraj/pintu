@@ -603,6 +603,10 @@ a { color: inherit; }
 .dep-when b { font-family: var(--condensed); font-size: 19px; font-variant-numeric: tabular-nums; }
 .dep-when.is-live b::before { content: ""; display: inline-block; width: 7px; height: 7px; margin: 0 5px 2px 0; border-radius: 50%; background: #4CD38A; vertical-align: middle; }
 .dep-row.is-cancelled .dep-toward { text-decoration: line-through; opacity: .7; }
+/* Where the real bus is: a tap shows it with the stop. */
+.dep-bus { align-self: flex-start; margin-top: 2px; padding: 0; color: var(--sky); font-size: 14px; font-weight: 600; text-align: left; text-decoration: underline; text-decoration-color: rgba(127, 178, 240, .45); text-underline-offset: 3px; }
+.dep-bus.is-here { color: var(--green-text, #5FD08A); }
+.dep-bus.is-old { color: var(--mute); }
 .dep-when.is-late, .dep-when small.is-late, .deps-note.is-late { color: var(--red); }
 .deps-note { margin: 4px 0 0; font-size: 13px; color: var(--mute); }
 .plan-thumbs { width: 52px; height: 40px; flex: none; border-radius: 8px; overflow: hidden; background: var(--panel-3); }

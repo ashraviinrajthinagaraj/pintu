@@ -304,6 +304,18 @@ seconds (as often as it changes), and leaves a feed alone for a minute and a hal
 refusal. A position more than ten minutes old is dropped. Nothing is asked for while you're on
 the way somewhere, or with Pintu in the background. Somewhere no feed covers says so once.
 
+**The real bus, on a stop's board.** A bus stop's next departures (see Departures) also say where
+the next bus of each line on the board really is: "Bas sebenar: 1.6 km lagi, kira-kira 5 min", or
+"sudah di perhentian" when it's there (`js/nearbus.js`). It's the nearest bus of that line within
+10 km that's heading this way (facing within 75° of the stop; a bus standing still with no heading
+counts only within 1.5 km). The time is a rough guess: the road a third longer than the straight
+line, at the 18 km/h a city bus averages with its stops. A position over three minutes old says
+how long ago it was seen instead. A tap shows the stop and the bus together, and only those buses
+are drawn on the map, with the bus layer left off. Waiting for a bus on a trip by public transport
+says the same under "Tunggu bas". The feeds are read the same way as for the layer, within the
+portal's four requests a minute. The MRT feeders' live ids ("T155 Outbound") aren't their
+timetable's, so the number in them is used.
+
 The LRT and MRT have no live feed yet, so their trains aren't shown, only their lines. BAS.MY's
 Kota Bharu and Kuala Terengganu timetables are empty for now, so their buses show without their
 routes' names (only a number, where the feed gives one), over an area set by hand. Each

@@ -649,7 +649,7 @@ export class MapView {
   // on it up close, and the route's number beside it closer still.
   _addTransitVehicles(beforeId) {
     const m = this.map;
-    const visibility = this.transitOn ? 'visible' : 'none';
+    const visibility = this.transitOn || this.vehiclesOnly ? 'visible' : 'none';
     if (!m.getSource('pintu-vehicles')) m.addSource('pintu-vehicles', { type: 'geojson', data: this.data.vehicles, attribution: TRANSIT_ATTRIBUTION });
     for (const kind of TRANSIT_KINDS) {
       if (m.hasImage?.(`pintu-transit-${kind}`)) continue;
@@ -944,8 +944,17 @@ export class MapView {
     }
     const visibility = this.transitOn ? 'visible' : 'none';
     for (const id of ['pintu-rail-edge', 'pintu-rail', 'pintu-stations', ...TRANSIT_VEHICLE_LAYERS]) {
-      if (m.getLayer?.(id)) m.setLayoutProperty(id, 'visibility', visibility);
+      if (m.getLayer?.(id)) m.setLayoutProperty(id, 'visibility', id.startsWith('pintu-transit-veh') && this.vehiclesOnly ? 'visible' : visibility);
     }
+  }
+
+  // Just some buses, with the rest of public transport off: a stop's next ones.
+  setVehiclesOnly(on) {
+    this.vehiclesOnly = !!on;
+    const m = this.map;
+    if (!m) return;
+    const visibility = this.transitOn || this.vehiclesOnly ? 'visible' : 'none';
+    for (const id of TRANSIT_VEHICLE_LAYERS) if (m.getLayer?.(id)) m.setLayoutProperty(id, 'visibility', visibility);
   }
 
   setTransitVehicles(featureCollection) {

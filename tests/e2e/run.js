@@ -5530,6 +5530,64 @@ await check('buses and trains: the lines in their colours, live buses where the 
   await ctx.close();
 });
 
+await check('the real bus: a bus stop board says where the next bus of each line really is, shows it on the map, and the bus layer stays off', async () => {
+  const secs = () => Math.floor(Date.now() / 1000);
+  const soon = (min) => new Date(Date.now() + min * 60000).toISOString();
+  const appServer = (url) => (url.pathname === '/departures' ? {
+    stop: { name: 'Lebuh Ampang', lat: 3.1480, lon: 101.6990 },
+    departures: [
+      { mode: 'BUS', agency: 'Rapid KL', name: '303', colour: '006CFF', toward: 'Taman Mulia Jaya', at: soon(6), planned: soon(6) },
+      { mode: 'BUS', agency: 'Rapid KL', name: '300', colour: '006CFF', toward: 'Terminal Maluri', at: soon(9), planned: soon(9) },
+      { mode: 'BUS', agency: 'Rapid KL', name: '303', colour: '006CFF', toward: 'Taman Mulia Jaya', at: soon(26), planned: soon(26) },
+    ],
+  } : null);
+  const photonFeatures = [{ type: 'Feature', geometry: { type: 'Point', coordinates: [101.6990, 3.1480] }, properties: { name: 'Lebuh Ampang', osm_key: 'highway', osm_value: 'bus_stop', city: 'Kuala Lumpur', countrycode: 'MY' } }];
+  const { ctx, page, log } = await newApp(browser, {
+    ...quiet, scale: 2, appServer, photonFeatures,
+    transit: (url) => (url.endsWith('rapid-bus-kl') ? feedRT([
+      // 1.2 km south, heading north: the next 303.
+      vehicleRT({ id: 'a', route: 'U3030', lat: 3.1372, lng: 101.6990, bearing: 2, at: secs() - 20, vid: 'WVK361' }),
+      // Closer, but going the other way.
+      vehicleRT({ id: 'b', route: 'U3030', lat: 3.1534, lng: 101.6990, bearing: 5, at: secs() - 20, vid: 'WVK999' }),
+      // A 300 just at the stop.
+      vehicleRT({ id: 'c', route: 'U3000', lat: 3.1487, lng: 101.6991, bearing: 180, at: secs() - 10, vid: 'WUW1664' }),
+      // A line not on the board.
+      vehicleRT({ id: 'd', route: 'U7520', lat: 3.1470, lng: 101.6980, bearing: 0, at: secs() - 10, vid: 'W7169Q' }),
+    ], secs()) : feedRT([], secs())),
+  });
+  assert.equal(await page.getAttribute('#btn-transit', 'aria-pressed'), 'false');
+  await page.click('#where');
+  await page.fill('#search-input', 'lebuh ampang');
+  await page.waitForSelector('#search-results .place');
+  await page.locator('#search-results .place').first().click();
+  await page.waitForSelector('#placecard-deps .dep-bus');
+  const rows = await page.$$eval('#placecard-deps .dep-row', (els) => els.map((li) => [li.querySelector('.ride-name')?.textContent, li.querySelector('.dep-bus')?.textContent || '']));
+  assert.deepEqual(rows, [
+    ['303', 'Bas sebenar: 1.6 km lagi, kira-kira 5 min'],
+    ['300', 'Bas sebenar sudah di perhentian, atau hampir'],
+    ['303', ''],
+  ]);
+  assert.equal(await text(page, '#placecard-deps-note'), 'Jadual daripada Transitous. Kedudukan bas: data.gov.my');
+  assert.match(log.transit[0].url, /rapid-bus-kl$/);
+  // Only those two buses on the map, with the bus layer itself still off.
+  const shown = await page.evaluate(() => window.__map.sources['pintu-vehicles'].data.features.map((f) => f.properties.id).sort());
+  assert.deepEqual(shown, ['WUW1664', 'WVK361']);
+  assert.equal(await page.evaluate(() => window.__map.layout['pintu-transit-veh'] ?? window.__map.getLayer('pintu-transit-veh')?.layout?.visibility), 'visible');
+  assert.equal(await page.evaluate(() => window.__map.layout['pintu-rail'] ?? window.__map.getLayer('pintu-rail')?.layout?.visibility), 'none');
+  // A tap shows the stop and the bus together.
+  const fits = await page.evaluate(() => window.__map.fits?.length ?? 0);
+  await page.locator('.dep-bus').first().click();
+  await page.waitForFunction((n) => (window.__map.fits?.length ?? 0) > n, fits).catch(() => {});
+  await noOverflow(page, 'real bus');
+  await page.screenshot({ path: `${shots}/117-real-bus.png` });
+  // Closed: the buses go with it.
+  await page.click('#placecard-back');
+  await page.waitForFunction(() => window.__map.sources['pintu-vehicles'].data.features.length === 0 || (window.__map.layout['pintu-transit-veh'] ?? window.__map.getLayer('pintu-transit-veh')?.layout?.visibility) === 'none');
+  assert.equal(await page.evaluate(() => window.__map.layout['pintu-transit-veh'] ?? window.__map.getLayer('pintu-transit-veh')?.layout?.visibility), 'none');
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
 await check('buses and trains: somewhere with no live feed says so, once', async () => {
   const { ctx, page, log } = await newApp(browser, { ...quiet, storage: { 'pintu.safetySeen': 'true', 'pintu.settings': { transit: true } } });
   await page.evaluate(() => window.__map.jumpTo({ center: [116.07, 5.98], zoom: 14 }));   // Kota Kinabalu
