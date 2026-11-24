@@ -75,6 +75,7 @@ import { arrowFor, turnArrow } from './turn-arrow.js';
 import { fuelFactor, thriftiest } from './eco.js';
 import { calmest } from './calm.js';
 import { nextBuses, normLine } from './nearbus.js';
+import { ARRIVED_M, CLEAR_AHEAD_M, CLEAR_M, LEFT_M, LOOK_M, SOON_M, WATCH_MS, pickShelter, rainGone } from './shelter.js';
 import { Dashcam, clipFiles, deleteClip, getClip, keepClip, listClips } from './dashcam.js';
 import { LONG_KM, festivalNear, isRamadan, planDrive, prayersBetween } from './kampung.js';
 import { ANSWER_S, CrashWatch, endGuard, followGuard, guardAlert, guardLink, guardOk, guardStatus, myGuard, startGuard, watchGuard } from './crash.js';
@@ -5752,6 +5753,7 @@ function onNavFix(fix, takenAt) {
   renderJam(st);
   flushSpeech();
   if (!st.prompts.length) sayWeather(st);
+  checkShelter(st, fix);
   watchDrive(fix, st);
   prepareAhead(st, fix);
   if (st.stopReached != null) onStopReached();
@@ -6484,6 +6486,127 @@ function takeRest() {
   addStop({ id: target.id, name: restName(target), lat: target.lat, lng: target.lng, category: 'rest' });
 }
 
+/* ---------- Rain ahead, on a motorbike: somewhere to wait it out ---------- */
+
+const SHELTER_OFFER_MS = 90000;
+
+function checkShelter(st, fix) {
+  if (driveMode() !== 'motorcycle' || S.sim || !S.settings.weather || !S.route) return;
+  watchShelter(fix);
+  if (S.shelter?.taken || S.shelterLooking) return;
+  const rain = rainAhead(st.s);
+  if (!rain?.radar || rain.ahead > LOOK_M || rain.ahead < SOON_M) return;
+  // Once for each patch of rain.
+  const key = `${S.route.id}:${Math.round(rain.s / 3000)}`;
+  if (S.shelterKey === key) return;
+  S.shelterKey = key;
+  findShelter(st.s, rain);
+}
+
+// Petrol stations along the way, and the R&Rs already known: the one to wait at.
+async function findShelter(fromS, rain) {
+  const route = S.route;
+  S.shelterLooking = true;
+  const rests = restsOnRoute(route, S.restPool || []).map((r) => ({ ...r, name: restName(r), shelter: 'rest' }));
+  let fuel = [];
+  try {
+    const ctrl = new AbortController();
+    const timer = setTimeout(() => ctrl.abort(), 12000);
+    fuel = await findAlongRoute(route, 'fuel', fromS, { signal: ctrl.signal }).finally(() => clearTimeout(timer));
+  } catch { /* the R&Rs, if any */ }
+  S.shelterLooking = false;
+  if (S.route !== route || S.view !== 'nav') return;
+  const s = S.lastState?.s ?? fromS;
+  const pick = pickShelter([...rests, ...fuel.map((p) => ({ ...p, shelter: 'fuel' }))], { s, rainS: rain.s });
+  offerShelter(pick, rain, s);
+}
+
+function offerShelter(pick, rain, s) {
+  const lang = getLang();
+  S.shelterPick = pick;
+  $('shelter-title').textContent = rainLine(rain, Math.max(0, rain.s - s));
+  if (pick) {
+    const name = pick.name || t(pick.shelter === 'rest' ? 'nameRest' : 'shelterFuel');
+    const clock = fmtClock(new Date(Date.now() + timeBetween(S.route, s, pick.along) * 1000), lang);
+    $('shelter-detail').textContent = t('shelterAt', { name, distance: fmtDistance(pick.along - s), clock });
+    $('shelter-yes').textContent = t('shelterStop');
+    $('shelter-no').textContent = t('shelterNo');
+    $('shelter-no').hidden = false;
+    speakText(t('shelterSay', { name, distance: sayDistance(Math.max(200, pick.along - s), lang) }), { wait: voice.WAIT_JOKE_MS });
+  } else {
+    $('shelter-detail').textContent = t('shelterNone');
+    $('shelter-yes').textContent = t('restOk');
+    $('shelter-no').hidden = true;
+  }
+  $('shelter-offer').hidden = false;
+  clearTimeout(S.shelterTimer);
+  S.shelterTimer = setTimeout(hideShelter, SHELTER_OFFER_MS);
+}
+
+function hideShelter() {
+  clearTimeout(S.shelterTimer);
+  $('shelter-offer').hidden = true;
+}
+
+function takeShelter() {
+  const pick = S.shelterPick;
+  hideShelter();
+  if (!pick || S.view !== 'nav') return;
+  S.shelter = { place: pick, taken: true, waiting: false, since: 0, timer: null };
+  addStop({ id: pick.id, name: pick.name || t(pick.shelter === 'rest' ? 'nameRest' : 'shelterFuel'), lat: pick.lat, lng: pick.lng, category: pick.shelter === 'rest' ? 'rest' : 'fuel' });
+}
+
+// Stopped there: watched until the rain has moved off. Ridden on: done.
+function watchShelter(fix) {
+  const sh = S.shelter;
+  if (!sh?.taken || !fix) return;
+  const away = haversine([fix.lng, fix.lat], [sh.place.lng, sh.place.lat]);
+  if (!sh.waiting && away <= ARRIVED_M && (fix.speed ?? 0) < 1.5) {
+    sh.waiting = true;
+    sh.since = Date.now();
+    toast(t('shelterWaiting'), 6000);
+    speakText(t('shelterWaiting'));
+    checkShelterRain();
+    sh.timer = setInterval(checkShelterRain, 60000);
+  } else if (sh.waiting && away > LEFT_M) {
+    endShelter();
+  } else if (sh.waiting && Date.now() - (sh.lastCheck || 0) >= 60000) {
+    checkShelterRain();
+  }
+}
+
+async function checkShelterRain() {
+  const sh = S.shelter;
+  if (!sh?.waiting || sh.checking) return;
+  if (Date.now() - sh.since > WATCH_MS) { endShelter(); return; }
+  sh.checking = true;
+  sh.lastCheck = Date.now();
+  try {
+    const frame = await radarFrame();
+    // A picture taken before you stopped says nothing new.
+    if (frame.at > sh.lastFrame || !sh.lastFrame) {
+      sh.lastFrame = frame.at;
+      const reader = radarReader(frame);
+      const s = S.lastState?.s ?? 0;
+      const near = await reader.nearest(sh.place.lng, sh.place.lat, CLEAR_M);
+      const ahead = S.route ? await rainOnRoute(S.route, s, reader, CLEAR_AHEAD_M + 1000) : null;
+      if (S.shelter === sh && rainGone(near, ahead, s)) {
+        toast(t('shelterClear'), 8000);
+        speakText(t('shelterClear'));
+        try { navigator.vibrate?.([200, 100, 200]); } catch { /* no buzz */ }
+        endShelter();
+      }
+    }
+  } catch { /* the next picture, then */ }
+  sh.checking = false;
+}
+
+function endShelter() {
+  clearInterval(S.shelter?.timer);
+  S.shelter = null;
+  hideShelter();
+}
+
 /* ---------- Touch 'n Go ---------- */
 
 const tngBalance = () => cleanBalance(load('tng', null));
@@ -6967,6 +7090,7 @@ function stopGuidance() {
   S.featureCtrl?.abort();
   S.features = [];
   hideRest();
+  endShelter();
   payTolls();
   $('road-alert').hidden = true;
   S.tollCtrl?.abort();
@@ -8332,6 +8456,8 @@ function wire() {
   });
   $('tng-balance').addEventListener('keydown', (e) => { if (e.key === 'Enter') $('tng-save').click(); });
   $('rest-yes').addEventListener('click', takeRest);
+  $('shelter-yes').addEventListener('click', takeShelter);
+  $('shelter-no').addEventListener('click', hideShelter);
   $('road-alert').addEventListener('click', () => askNotHere(S.roadNear?.kind, S.roadNear));
   $('camera-alert').addEventListener('click', () => askNotHere('camera', S.cameraNear));
   $('mark-ask-yes').addEventListener('click', () => answerNotHere(true));

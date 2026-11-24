@@ -91,7 +91,7 @@ async function pickPlace(page, n = 0) {
   if (await page.locator('#placecard').isVisible()) await page.click('#placecard-go');
 }
 
-async function newApp(browser, { humanVoices = true, realAudio = false, tiles, hangAll = false, forecast, warnings, appServer, photonFeatures, url: startUrl, viewport = { width: 390, height: 844 }, stadia = 401, voices = [{ lang: 'ms-MY', name: 'Malay' }, { lang: 'en-GB', name: 'British' }], routeResponse, storage, mapFail, sw = 'block', scale = 1, locale = 'ms-MY', overpass = OVERPASS, alongData, solat, traffic, tomtom, fuel, init, hub, transit, terrain, radar } = {}) {
+async function newApp(browser, { humanVoices = true, realAudio = false, tiles, hangAll = false, forecast, warnings, appServer, photonFeatures, url: startUrl, viewport = { width: 390, height: 844 }, stadia = 401, voices = [{ lang: 'ms-MY', name: 'Malay' }, { lang: 'en-GB', name: 'British' }], routeResponse, storage, mapFail, sw = 'block', scale = 1, locale = 'ms-MY', overpass = OVERPASS, alongData, solat, traffic, tomtom, fuel, init, hub, transit, terrain, radar, radarClock = () => Date.now() } = {}) {
   const ctx = await browser.newContext({ viewport, deviceScaleFactor: scale, hasTouch: true, serviceWorkers: sw, locale, timezoneId: 'Asia/Kuala_Lumpur' });
   const log = { stadia: 0, alongData: 0, sgCameras: 0, transit: [], fossgis: [], matrix: [], compare: [], photon: [], overpass: [], solat: [], trace: [], tiles: [], forecast: [], warnings: 0, server: [], traffic: [], tomtom: [], fuel: [], hub: [], terrain: [], radar: [], errors: [], external: new Set() };
   // Never the real server: a stand-in if the test wants one, and otherwise as if there were none.
@@ -187,7 +187,7 @@ async function newApp(browser, { humanVoices = true, realAudio = false, tiles, h
     if (host === 'api.rainviewer.com' || host === 'tilecache.rainviewer.com') {
       log.radar.push(url);
       if (!radar) return route.abort();
-      if (host === 'api.rainviewer.com') return route.fulfill({ json: radarList(Date.now()), headers: CORS });
+      if (host === 'api.rainviewer.com') return route.fulfill({ json: radarList(radarClock()), headers: CORS });
       const m = /\/v2\/radar\/newest\/(256|512)\/(\d+)\/(\d+)\/(\d+)\/2\/[01]_0\.png$/.exec(new URL(url).pathname);
       if (!m) return route.fulfill({ status: 404, body: '', headers: CORS });
       return route.fulfill({ body: radarTile(+m[2], +m[3], +m[4], +m[1], radar), contentType: 'image/png', headers: CORS });
@@ -3303,6 +3303,82 @@ await check('rain radar: rain falling now on the road ahead beats the forecast, 
   await car.page.waitForFunction(() => document.getElementById('weather-radar').textContent === 'Radar hujan tak dapat dimuatkan.');
   assert.equal(await vis(car.page, '#hud-rain'), false);
   assert.deepEqual(car.log.errors, []);
+  await car.ctx.close();
+});
+
+await check('rain shelter: on a motorbike with heavy rain ahead, a petrol station on your side before it is offered and said, taken as a stop, and the rain\'s end said while you wait', async () => {
+  const trip = prepareTrip(cityTrip());
+  // Heavy rain over the last stretch; a petrol station on the left a kilometre on.
+  let raining = true;
+  const radar = (lng, lat) => (raining && Math.hypot((lng - P.d[0]) * 111, (lat - P.d[1]) * 111) < 0.9 ? HEAVY : null);
+  let radarNow = Date.now();
+  const [sx, sy] = pointAt(trip, 1000);
+  const [ax, ay] = pointAt(trip, 990), [bx, by] = pointAt(trip, 1010);
+  // Left of the way you're going, 25 m off.
+  const len = Math.hypot(bx - ax, by - ay);
+  const station = { lng: sx - ((by - ay) / len) * 0.000225, lat: sy + ((bx - ax) / len) * 0.000225 };
+  const overpass = { elements: [{ type: 'node', id: 501, lat: station.lat, lon: station.lng, tags: { amenity: 'fuel', name: 'Petronas Jalan Ampang' } }] };
+  const { ctx, page, log } = await newApp(browser, {
+    ...quiet, scale: 2, forecast: dryForecast, warnings: () => [], radar, radarClock: () => radarNow, overpass,
+    storage: { 'pintu.safetySeen': 'true', 'pintu.mode': JSON.stringify('motorcycle') },
+  });
+  await toPreview(page);
+  await page.waitForFunction(() => /^Hujan lebat sekarang/.test(document.getElementById('plan-weather-title').textContent), null, { timeout: 15000 });
+  await page.click('#start');
+  await page.waitForSelector('#nav-bar');
+  await roll(page, trip, 0, 200, 12);
+  await page.waitForSelector('#shelter-offer:not([hidden])', { timeout: 20000 });
+  assert.match(await text(page, '#shelter-title'), /^Hujan lebat sekarang, .* di depan$/);
+  assert.match(await text(page, '#shelter-detail'), /^Berteduh di Petronas Jalan Ampang, [\d.]+ ?(m|km) lagi \(\d+:\d\d \w+\)\.$/);
+  assert.equal(await text(page, '#shelter-yes'), 'Singgah');
+  await page.waitForFunction(() => (window.__said || []).some((x) => /^Petronas Jalan Ampang dalam .*: tempat selamat untuk berteduh\.$/.test(x.text)));
+  await noOverflow(page, 'shelter');
+  await page.screenshot({ path: `${shots}/118-shelter.png` });
+  const asked = log.fossgis.length;
+  await page.click('#shelter-yes');
+  assert.equal(await vis(page, '#shelter-offer'), false);
+  for (let i = 0; i < 80 && log.fossgis.length <= asked; i++) await page.waitForTimeout(100);
+  assert.ok(log.fossgis.length > asked, 'the route asked again through the station');
+  assert.equal(log.fossgis.at(-1).locations.length, 3);
+
+  // Stopped at the station: watching the radar.
+  await page.evaluate(({ lng, lat }) => { for (let i = 0; i < 3; i++) window.__gps.push(lng, lat, { speed: 0, accuracy: 8 }); }, station);
+  await page.waitForFunction(() => document.getElementById('toast').textContent === 'Pintu akan beritahu bila hujan sudah berlalu.');
+  // Ten minutes on, a new radar picture with the rain gone: said so.
+  raining = false;
+  radarNow += 11 * 60000;
+  await page.evaluate(() => { const real = Date.now.bind(Date); Date.now = () => real() + 6 * 60000; });
+  await page.evaluate(({ lng, lat }) => window.__gps.push(lng, lat, { speed: 0, accuracy: 8 }), station);
+  await page.waitForFunction(() => (window.__said || []).some((x) => x.text === 'Hujan sudah berlalu. Boleh teruskan perjalanan.'), null, { timeout: 15000 });
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
+await check('rain shelter: not in a car, and with nowhere before the rain, just where not to stop', async () => {
+  const trip = prepareTrip(cityTrip());
+  const radar = (lng, lat) => (Math.hypot((lng - P.d[0]) * 111, (lat - P.d[1]) * 111) < 0.9 ? HEAVY : null);
+  const moto = await newApp(browser, { ...quiet, forecast: dryForecast, warnings: () => [], radar, overpass: { elements: [] }, storage: { 'pintu.safetySeen': 'true', 'pintu.mode': JSON.stringify('motorcycle') } });
+  await toPreview(moto.page);
+  await moto.page.waitForFunction(() => /^Hujan lebat sekarang/.test(document.getElementById('plan-weather-title').textContent), null, { timeout: 15000 });
+  await moto.page.click('#start');
+  await moto.page.waitForSelector('#nav-bar');
+  await roll(moto.page, trip, 0, 200, 12);
+  await moto.page.waitForSelector('#shelter-offer:not([hidden])', { timeout: 20000 });
+  assert.equal(await text(moto.page, '#shelter-detail'), 'Tiada stesen minyak atau R&R sebelum hujan. Berhenti di tempat selamat, bukan di bawah jejantas.');
+  assert.equal(await vis(moto.page, '#shelter-no'), false);
+  await moto.page.click('#shelter-yes');
+  assert.equal(await vis(moto.page, '#shelter-offer'), false);
+  await moto.ctx.close();
+
+  const car = await newApp(browser, { ...quiet, forecast: dryForecast, warnings: () => [], radar });
+  await toPreview(car.page);
+  await car.page.waitForFunction(() => /^Hujan lebat sekarang/.test(document.getElementById('plan-weather-title').textContent), null, { timeout: 15000 });
+  await car.page.click('#start');
+  if (await car.page.locator('#safety').isVisible()) await car.page.click('#safety-ok');
+  await car.page.waitForSelector('#nav-bar');
+  await roll(car.page, trip, 0, 400, 12);
+  await car.page.waitForTimeout(1500);
+  assert.equal(await vis(car.page, '#shelter-offer'), false);
   await car.ctx.close();
 });
 

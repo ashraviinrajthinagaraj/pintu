@@ -865,6 +865,17 @@ the server, the card simply has no photos.
 These are forecasts and area warnings, not road conditions, so Pintu never says a road is safe. A
 failed check says it failed.
 
+
+**Somewhere to wait it out, on a motorbike** (`js/shelter.js`). When the radar shows rain falling
+on the road within 15 km ahead (and more than 700 m, when it's just "stop somewhere safe"), Pintu
+looks for a petrol station along the route (`findAlongRoute`) and the R&Rs it already knows, on
+your side of the road and no detour (within 250 m), and offers the last one you can reach 800 m
+before the rain: "Berteduh di Petronas Jalan Ampang, 1 km lagi", said aloud too, with **Singgah** to
+make it a stop. With none before the rain, the first just inside it; with none at all, where not
+to stop: never under a flyover or in an underpass, which blocks the road and has killed riders.
+Once for each patch of rain. Stopped there (within 120 m), Pintu watches the radar, with each new
+picture, and says when the rain has moved off: none within 3 km and none on the next 5 km of
+road. Riding on, or two hours, ends the watch.
 ## HUD mode
 
 A black screen with the next turn, the distance and your speed, flipped top to bottom. Lay the phone
