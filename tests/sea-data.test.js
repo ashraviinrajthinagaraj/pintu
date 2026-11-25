@@ -134,3 +134,30 @@ test('strips fetched apart, put together: a way in two strips counts once', asyn
   assert.equal(m.terminals.length, 1);
   assert.deepEqual(m.links, [[[0, 0], [1, 1]], [[2, 2], [3, 3]]]);
 });
+
+test('fetched piece by piece: the ferries and each box of bridges kept apart, put together', async () => {
+  const { mergeStrips, piecesIn } = await import('../scripts/sea-data.mjs');
+  const names = ['strip-0.json', ...Array.from({ length: 35 }, (_, i) => `strip-${i + 1}-ferries.json`), 'strip-3-b0.json', 'strip-3-b-60.json', 'notes.txt'];
+  const { files, missing } = piecesIn(names);
+  assert.deepEqual(missing, []);
+  assert.equal(files.length, 38);
+  assert.ok(!files.includes('notes.txt'));
+  assert.deepEqual(piecesIn(['strip-0.json', 'strip-1-b0.json']).missing.slice(0, 3), [1, 2, 3], 'bridges without the ferries: not enough');
+  // A strip's ferries in one piece, its bridges in others.
+  const m = mergeStrips([{ ferryWays: [{ id: 1 }], terminals: [] }, { links: [{ id: 9, ends: [[0, 0], [1, 0]] }] }]);
+  assert.equal(m.ferryWays.length, 1);
+  assert.equal(m.links.length, 1);
+});
+
+test('bridges asked for only in boxes with land in them', async () => {
+  const { landBounds, landIn } = await import('../scripts/sea-data.mjs');
+  const bounds = landBounds([{ features: [
+    { geometry: { type: 'Polygon', coordinates: [[[101, 2], [104, 2], [104, 6], [101, 2]]] } },
+    { geometry: { type: 'MultiPolygon', coordinates: [[[[109, 1], [119, 1], [119, 7], [109, 1]]], [[[-160, 19], [-155, 19], [-155, 22], [-160, 19]]]] } },
+  ] }]);
+  assert.equal(bounds.length, 3);
+  assert.equal(landIn(bounds, [100, 0, 110, 15]), true, 'the peninsula');
+  assert.equal(landIn(bounds, [110, -15, 120, 0]), false, 'the Java Sea, here');
+  assert.equal(landIn(bounds, [-160, 15, -150, 30]), true, 'Hawaii');
+  assert.equal(landIn(bounds, [-140, -45, -130, -30]), false, 'the open Pacific');
+});

@@ -520,13 +520,15 @@ async function fetchText(url, opts = {}, ms = 600000) {
 }
 
 // A modest question, asked patiently: the public servers turn away ones that
-// ask for a lot of memory or time, and are busy at times.
-async function overpass(query, waits = [20, 60, 120, 240]) {
+// ask for a lot of memory or time, and are busy at times. Not asked again
+// after `until`.
+async function overpass(query, waits = [20, 60, 120, 240], { until = Infinity, ms = 330000 } = {}) {
   for (let round = 0; round <= waits.length; round++) {
     for (const server of SERVERS) {
+      if (Date.now() > until) throw new Error('out of time');
       const started = Date.now();
       try {
-        const json = JSON.parse(await fetchText(server, { method: 'POST', body: new URLSearchParams({ data: query }) }, 330000));
+        const json = JSON.parse(await fetchText(server, { method: 'POST', body: new URLSearchParams({ data: query }) }, ms));
         if (json.remark && /error|timed out|out of memory/i.test(json.remark)) throw new Error(json.remark);
         console.log(`  ${new URL(server).host}: ${json.elements?.length ?? 0} in ${Math.round((Date.now() - started) / 1000)} s`);
         return json.elements || [];
@@ -543,12 +545,34 @@ async function overpass(query, waits = [20, 60, 120, 240]) {
 const STRIPS = Array.from({ length: 36 }, (_, i) => [-180 + i * 10, -180 + (i + 1) * 10]);
 const bbox = ([w, e]) => `(-90,${w},90,${e})`;
 
-// One strip of the world from OpenStreetMap: its ferries, named terminals, and
-// long road bridges and tunnels (just their ends).
-async function fetchStrip(strip) {
-  const ferryWays = [], terminals = [], links = [];
+// The boxes of 15° in which long bridges and tunnels are asked for.
+const SOUTHS = Array.from({ length: 9 }, (_, i) => -60 + i * 15);
+
+// Which boxes have land in them, from Natural Earth's land: [{ w, s, e, n }]
+// for each piece of land, and a test for a box. Over open sea, nothing's asked.
+export function landBounds(collections) {
+  const out = [];
+  const ring = (r) => {
+    let w = Infinity, s = Infinity, e = -Infinity, n = -Infinity;
+    for (const [x, y] of r) { w = Math.min(w, x); e = Math.max(e, x); s = Math.min(s, y); n = Math.max(n, y); }
+    if (w <= e) out.push({ w, s, e, n });
+  };
+  for (const c of collections) {
+    for (const f of c.features || []) {
+      const g = f.geometry;
+      if (g?.type === 'Polygon') ring(g.coordinates[0]);
+      else if (g?.type === 'MultiPolygon') for (const p of g.coordinates) ring(p[0]);
+    }
+  }
+  return out;
+}
+export const landIn = (bounds, [w, s, e, n]) => bounds.some((b) => b.w <= e && b.e >= w && b.s <= n && b.n >= s);
+
+// A strip's ferries and named terminals.
+async function fetchFerries(strip, until) {
+  const ferryWays = [], terminals = [];
   console.log(`ferries ${strip.join('..')}`);
-  const els = await overpass(`[out:json][timeout:300];way["route"="ferry"]${bbox(strip)};out tags geom;nwr["amenity"="ferry_terminal"]["name"]${bbox(strip)};out tags center;`);
+  const els = await overpass(`[out:json][timeout:300];way["route"="ferry"]${bbox(strip)};out tags geom;nwr["amenity"="ferry_terminal"]["name"]${bbox(strip)};out tags center;`, undefined, { until });
   for (const el of els) {
     if (el.type === 'way' && el.tags?.route === 'ferry') ferryWays.push({ id: el.id, tags: el.tags, nodes: el.nodes, geometry: el.geometry });
     else if (el.tags?.amenity === 'ferry_terminal') {
@@ -556,27 +580,56 @@ async function fetchStrip(strip) {
       if (Number.isFinite(lat) && Number.isFinite(lon)) terminals.push({ key: `${el.type}${el.id}`, pt: [lon, lat], name: el.tags.name });
     }
   }
-  // Long bridges and tunnels on main roads, in boxes of 15° so no question is
-  // too big. A box no server will answer is left out (its islands stay apart)
-  // rather than losing the month's data.
+  return { ferryWays, terminals };
+}
+
+// Long bridges and tunnels on main roads in a box of 15° (just their ends), so
+// islands joined by road count as one land.
+async function fetchLinks(strip, south, until) {
   const roads = '["highway"~"^(motorway|trunk|primary)$"]';
-  const skipped = [];
-  for (let south = -60; south < 75; south += 15) {
-    const box = `(${south},${strip[0]},${south + 15},${strip[1]})`;
-    console.log(`bridges and tunnels ${strip.join('..')} ${south}..${south + 15}`);
-    let joins = [];
-    try {
-      joins = await overpass(`[out:json][timeout:240];(way${roads}["bridge"]${box}(if:length()>500);way${roads}["tunnel"]${box}(if:length()>500););out skel geom;`, [30, 90]);
-    } catch {
-      skipped.push(box);
-      console.log(`  left out: ${box}`);
-    }
-    for (const el of joins) {
-      const g = el.geometry || [];
-      if (g.length >= 2) links.push({ id: el.id, ends: [[g[0].lon, g[0].lat], [g.at(-1).lon, g.at(-1).lat]] });
-    }
+  const box = `(${south},${strip[0]},${south + 15},${strip[1]})`;
+  console.log(`bridges and tunnels ${strip.join('..')} ${south}..${south + 15}`);
+  const els = await overpass(`[out:json][timeout:180];(way${roads}["bridge"]${box}(if:length()>500);way${roads}["tunnel"]${box}(if:length()>500););out skel geom;`, [30, 90], { until, ms: 200000 });
+  const links = [];
+  for (const el of els) {
+    const g = el.geometry || [];
+    if (g.length >= 2) links.push({ id: el.id, ends: [[g[0].lon, g[0].lat], [g.at(-1).lon, g.at(-1).lat]] });
   }
-  return { ferryWays, terminals, links, skipped };
+  return { links };
+}
+
+// One strip, piece by piece into `dir`: its ferries (strip-<i>-ferries.json),
+// then its bridges box by box (strip-<i>-b<south>.json), where there's land.
+// Each piece is kept as it comes, so a run that stops part way (the servers
+// busy, or out of time) asks only for the rest next time. A strip fetched
+// whole by an earlier version (strip-<i>.json) is kept as it is.
+async function fetchStripPieces(i, dir, { bounds, until }) {
+  const strip = STRIPS[i];
+  const piece = async (name, ask) => {
+    const file = `${dir}strip-${i}-${name}.json`;
+    try { JSON.parse(await readFile(file, 'utf8')); return; } catch { /* ask for it */ }
+    try {
+      await writeFile(file, JSON.stringify(await ask()));
+    } catch (err) {
+      console.log(`  left for next time: strip ${i} ${name} (${err.message})`);
+    }
+  };
+  await piece('ferries', () => fetchFerries(strip, until));
+  for (const south of SOUTHS) {
+    if (bounds && !landIn(bounds, [strip[0], south, strip[1], south + 15])) continue;
+    await piece(`b${south}`, () => fetchLinks(strip, south, until));
+  }
+}
+
+// The pieces in a directory: every strip's ferries, or the strips missing.
+export function piecesIn(names) {
+  const whole = new Set(), ferries = new Set();
+  for (const n of names) {
+    const m = n.match(/^strip-(\d+)(-ferries)?\.json$/);
+    if (m) (m[2] ? ferries : whole).add(+m[1]);
+  }
+  const missing = STRIPS.map((_, i) => i).filter((i) => !whole.has(i) && !ferries.has(i));
+  return { files: names.filter((n) => /^strip-\d+(-[a-z0-9-]+)?\.json$/.test(n)), missing };
 }
 
 // Strips fetched apart (each a file), put together: the same way crossing two
@@ -623,32 +676,43 @@ async function save(got, outDir) {
 
 const DEFAULT_OUT = new URL('../data/sea/', import.meta.url).pathname;
 
-// node scripts/sea-data.mjs                       everything, in one go
-// node scripts/sea-data.mjs strips <from> <to> <dir>   strips from..to-1 into dir (one file each)
-// node scripts/sea-data.mjs build <dir> [out]     the rest, from the strips in dir
+// Strips from..to-1 into `dir`, piece by piece. SEA_STOP_AFTER_MIN: no new
+// question after so many minutes, so what's been fetched is kept before a
+// job's time is up.
+async function fetchPieces(from, to, dir) {
+  dir = dir.replace(/\/?$/, '/');
+  await mkdir(dir, { recursive: true });
+  const until = Date.now() + (+process.env.SEA_STOP_AFTER_MIN || Infinity) * 60000;
+  let bounds = null;
+  try {
+    bounds = landBounds(await Promise.all(LAND_FILES.map(async (f) => JSON.parse(await fetchText(NE + f)))));
+  } catch (err) {
+    console.log(`land not had (${err.message}): every box asked`);
+  }
+  for (let i = from; i < to && i < STRIPS.length; i++) {
+    try { JSON.parse(await readFile(`${dir}strip-${i}.json`, 'utf8')); console.log(`strip ${i}: kept`); continue; } catch { /* fetch it */ }
+    await fetchStripPieces(i, dir, { bounds, until });
+  }
+}
+
+// The data, from the pieces in `dir`: every strip's ferries are needed; a box
+// of bridges not had leaves its islands apart.
+async function buildFrom(dir, out) {
+  dir = dir.replace(/\/?$/, '/');
+  const { files, missing } = piecesIn(await readdir(dir));
+  if (missing.length) throw new Error(`no ferries yet for strips ${missing.join(', ')}: run again to fetch them`);
+  const parts = await Promise.all(files.map(async (n) => JSON.parse(await readFile(dir + n, 'utf8'))));
+  await save({ ...(await fetchBase()), ...mergeStrips(parts) }, out);
+}
+
+// node scripts/sea-data.mjs [out]                      everything (pieces kept in ./strips)
+// node scripts/sea-data.mjs strips <from> <to> <dir>   strips from..to-1 into dir, piece by piece
+// node scripts/sea-data.mjs build <dir> [out]          the rest, from the pieces in dir
 async function main([mode, ...args]) {
-  if (mode === 'strips') {
-    const [from, to, dir] = [+args[0], +args[1], args[2]];
-    await mkdir(dir, { recursive: true });
-    for (let i = from; i < to && i < STRIPS.length; i++) {
-      const file = `${dir.replace(/\/?$/, '/')}strip-${i}.json`;
-      // Fetched already this month (kept from a run that stopped): not again.
-      try { JSON.parse(await readFile(file, 'utf8')); console.log(`strip ${i}: kept`); continue; } catch { /* fetch it */ }
-      await writeFile(file, JSON.stringify(await fetchStrip(STRIPS[i])));
-    }
-    return;
-  }
-  if (mode === 'build') {
-    const dir = args[0].replace(/\/?$/, '/');
-    const names = (await readdir(dir)).filter((n) => /^strip-\d+\.json$/.test(n));
-    if (names.length !== STRIPS.length) throw new Error(`only ${names.length} of ${STRIPS.length} strips`);
-    const parts = await Promise.all(names.map(async (n) => JSON.parse(await readFile(dir + n, 'utf8'))));
-    await save({ ...(await fetchBase()), ...mergeStrips(parts) }, args[1] || DEFAULT_OUT);
-    return;
-  }
-  const parts = [];
-  for (const strip of STRIPS) parts.push(await fetchStrip(strip));
-  await save({ ...(await fetchBase()), ...mergeStrips(parts) }, mode || DEFAULT_OUT);
+  if (mode === 'strips') return fetchPieces(+args[0], +args[1], args[2]);
+  if (mode === 'build') return buildFrom(args[0], args[1] || DEFAULT_OUT);
+  await fetchPieces(0, STRIPS.length, 'strips');
+  await buildFrom('strips', mode || DEFAULT_OUT);
 }
 
 if (import.meta.url === `file://${process.argv[1]}`) {

@@ -38,21 +38,25 @@ jobs:
           node-version: 22
       - id: month
         run: echo "m=$(date -u +%Y-%m)" >> "$GITHUB_OUTPUT"
-      # Strips fetched by an earlier run this month are kept, so a run that
+      # Pieces fetched by an earlier run this month are kept, so a run that
       # stopped part way only fetches the rest.
       - uses: actions/cache/restore@v4
         with:
           path: strips
-          key: sea-strips-${{ matrix.part }}-${{ steps.month.outputs.m }}-${{ github.run_id }}
+          key: sea-strips-${{ matrix.part }}-${{ steps.month.outputs.m }}-${{ github.run_id }}-${{ github.run_attempt }}
           restore-keys: sea-strips-${{ matrix.part }}-${{ steps.month.outputs.m }}-
+      # Stops asking after two hours, so what it has is kept and passed on.
       - name: Ferries, terminals, bridges and tunnels from OpenStreetMap
+        env:
+          SEA_STOP_AFTER_MIN: '120'
         run: node scripts/sea-data.mjs strips $(( ${{ matrix.part }} * 6 )) $(( ${{ matrix.part }} * 6 + 6 )) strips
       - uses: actions/cache/save@v4
         if: always()
         with:
           path: strips
-          key: sea-strips-${{ matrix.part }}-${{ steps.month.outputs.m }}-${{ github.run_id }}
+          key: sea-strips-${{ matrix.part }}-${{ steps.month.outputs.m }}-${{ github.run_id }}-${{ github.run_attempt }}
       - uses: actions/upload-artifact@v4
+        if: always()
         with:
           name: strips-${{ matrix.part }}
           path: strips/
