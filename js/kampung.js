@@ -84,6 +84,9 @@ export function prayersBetween(data, from, to) {
   return out.sort((a, b) => a.at - b.at);
 }
 
+// How long a stop takes: a rest, solat, or breaking the fast.
+export const restOfStop = (x) => (x.why.includes('iftar') ? IFTAR_REST_S : x.why.includes('solat') ? PRAYER_REST_S : REST_S);
+
 // The whole drive, stop by stop, with the clock: when you'd reach each stop,
 // what it's for (a rest, solat, berbuka, fuel), and when you'd arrive.
 // `prayers` are the times to fit in ([{ name, at }], from the zones you start
@@ -99,7 +102,7 @@ export function planDrive(route, rests, { departAt, prayers = [], fasting = fals
     stops.sort((a, b) => a.along - b.along);
     return stop;
   };
-  const restOf = (x) => (x.why.includes('iftar') ? IFTAR_REST_S : x.why.includes('solat') ? PRAYER_REST_S : REST_S);
+  const restOf = restOfStop;
   // When you'd reach each stop, with the stops before it.
   const timed = () => {
     let spent = 0;

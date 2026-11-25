@@ -820,6 +820,19 @@ On a drive of 150 km or more, by car or motorbike, the plan has **Balik kampung?
   the family), ticks kept for that day, and **Tambah hentian ke laluan** to put the rests on the
   route as stops.
 
+### Over days, and over borders
+
+A drive longer than a day's driving, or one over a land border (KL to Hat Yai and on to Bangkok,
+Miri to Brunei), is planned the same way, over days (`js/roadtrip.js`): "Perjalanan jauh". The
+plan is split into days of six, eight or ten hours' driving (chosen in the panel; eight to begin
+with), each with its heading ("Hari 2 · Rabu, 2 Disember"). The night's stop is at an R&R or
+lay-by if there's one within the last 45 minutes, otherwise where the hours run out, named after
+the town it's near, with a link to search the hotels there on Google Maps; the next day starts
+at 8 am, after at least eight hours. The borders on the way come into the plan with their
+hours: one that would be shut when you got there means waiting for it to open, if that's two
+hours or less, or the night before it. Solat isn't fitted into a trip over days, as its times
+would move with each night: the panel says so.
+
 ## Junction views
 
 Before a highway exit, ramp or fork (manoeuvre types 17 to 24), a picture shows the branch to take,

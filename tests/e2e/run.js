@@ -3516,6 +3516,27 @@ await check('a land border: into Thailand at Bukit Kayu Hitam, when it\'s open, 
   await noOverflow(page, 'border');
   await page.evaluate(() => document.getElementById('plan-border').scrollIntoView({ block: 'center' }));
   await page.screenshot({ path: `${shots}/119b-border.png` });
+  // Planned over days: the border in the trip, with its hours; shut late at night, a night before it.
+  await page.waitForSelector('#plan-kampung:not([hidden])');
+  await page.click('#plan-kampung');
+  await page.waitForSelector('#kampung:not([hidden])');
+  assert.equal(await text(page, '#kampung-title'), 'Perjalanan jauh');
+  await page.fill('#kampung-date', '2026-12-01');
+  await page.fill('#kampung-time', '20:00');
+  await page.dispatchEvent('#kampung-time', 'change');
+  await page.waitForFunction(() => [...document.querySelectorAll('#kampung-line .kl-border strong')].some((x) => x.textContent === 'Sempadan Thailand di Bukit Kayu Hitam'));
+  assert.match(await text(page, '#kampung-line .kl-day'), /^Hari 1 · /);
+  assert.equal(await text(page, '#kampung-line .kl-border .kl-tag'), 'Buka 6:00 PG – tengah malam');
+  await page.fill('#kampung-time', '23:50');
+  await page.dispatchEvent('#kampung-time', 'change');
+  await page.waitForSelector('#kampung-line .kl-night');
+  assert.match(await text(page, '#kampung-line .kl-night .kl-tag'), /^Sempadan ditutup: bertolak 8:\d\d PG/);
+  assert.equal(await text(page, '#kampung-line .kl-night .link-btn'), 'Cari hotel');
+  assert.equal(await page.locator('#kampung-line .kl-day').count(), 2);
+  await noOverflow(page, 'trip');
+  await page.screenshot({ path: `${shots}/119c-trip.png` });
+  await page.click('#kampung-back');
+  await page.waitForSelector('#kampung', { state: 'hidden' });
   // Driving: said about 20 km before, and welcomed just after.
   await page.click('#start');
   await page.waitForSelector('#nav-bar');
