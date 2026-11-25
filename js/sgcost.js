@@ -30,3 +30,12 @@ export function sgCharges(at) {
 }
 
 export const sgTotal = (c) => c.vep + c.erp - (c.eveningFree ? c.vep : 0);
+
+// The RTS Link: the train over the strait from Bukit Chagar in JB to Woodlands
+// North, about five minutes, 6 am to midnight, with both countries'
+// immigration done at Bukit Chagar. Passengers from February 2027 (put back
+// from the end of 2026; Mothership, October 2026). Fares weren't set.
+export const RTS_FROM = new Date(2027, 1, 1).getTime();
+export const BUKIT_CHAGAR = { name: 'Stesen RTS Link Bukit Chagar', lng: 103.7650, lat: 1.4660 };
+// From Johor Bahru and around: the RTS is worth offering.
+export const nearJb = (p) => !!p && p.lat > 1.35 && p.lat < 1.75 && p.lng > 103.45 && p.lng < 104.1;

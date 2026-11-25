@@ -3576,6 +3576,11 @@ await check('into Singapore: what a Malaysian car pays there that day, VEP and t
   assert.ok(lines.some((x) => /^ERP /.test(x)));
   assert.equal(lines.at(-1), 'Dibayar dari kad Autopass bila keluar: mohon 2 minggu awal, aktifkan dalam talian, dan tambah nilai dahulu (tiada mesin di sempadan).');
   assert.equal(await vis(page, '#plan-border'), false, 'Singapore has its own');
+  // From JB: the RTS Link over the strait, and the drive to its station.
+  assert.match(await text(page, '#plan-sg-rts'), /^Atau naik RTS Link dari Bukit Chagar ke Woodlands North: kira-kira 5 minit, /);
+  assert.equal(await text(page, '#plan-sg-rts-go'), 'Pandu ke stesen RTS Bukit Chagar');
+  await page.click('#plan-sg-rts-go');
+  await page.waitForFunction(() => /Bukit Chagar|Kuala Lumpur/.test(document.getElementById('dest-name').textContent));
   assert.deepEqual(log.errors, []);
   await ctx.close();
 });

@@ -83,7 +83,7 @@ import { ARRIVED_M, CLEAR_AHEAD_M, CLEAR_M, LEFT_M, LOOK_M, SOON_M, WATCH_MS, pi
 import { Dashcam, clipFiles, deleteClip, getClip, keepClip, listClips } from './dashcam.js';
 import { LONG_KM, festivalNear, isRamadan, planDrive, prayersBetween, restOfStop } from './kampung.js';
 import { DAY_S, planDays } from './roadtrip.js';
-import { FROM_2027, sgCharges, sgTotal } from './sgcost.js';
+import { BUKIT_CHAGAR, FROM_2027, RTS_FROM, nearJb, sgCharges, sgTotal } from './sgcost.js';
 import { WHY as FILL_WHY, fillAhead, lastStation } from './fillup.js';
 import { CURRENCY, SYMBOL, fmtRM, loadRates, toRinggit } from './fx.js';
 import { ANSWER_S, CrashWatch, endGuard, followGuard, guardAlert, guardLink, guardOk, guardStatus, myGuard, startGuard, watchGuard } from './crash.js';
@@ -1533,6 +1533,25 @@ function renderPlanSg(route) {
   if (rm != null) $('plan-sg-title').textContent = t('sgTitleRm', { day, total, rm: fmtRM(rm) });
   renderFill($('plan-sg-fill'), route, c);
   renderFx($('plan-sg-fx'), 'SG');
+  // From JB: the RTS Link, train over the strait, leaving the car in Johor.
+  const rts = nearJb(S.routeFrom) && withCar();
+  $('plan-sg-rts').hidden = !rts;
+  $('plan-sg-rts-go').hidden = !rts;
+  if (rts) {
+    $('plan-sg-rts').textContent = t(Date.now() < RTS_FROM ? 'rtsSoon' : 'rtsNow');
+    $('plan-sg-rts-go').textContent = t('rtsGo');
+  }
+}
+
+// To the RTS station at Bukit Chagar: as the map has it, if it's found near where it should be.
+async function goRts() {
+  let place = { ...BUKIT_CHAGAR, detail: 'Johor Bahru', country: 'MY' };
+  try {
+    const found = (await searchPlaces('RTS Bukit Chagar', { near: BUKIT_CHAGAR })).find((p) => haversine([p.lng, p.lat], [BUKIT_CHAGAR.lng, BUKIT_CHAGAR.lat]) < 1500);
+    if (found) place = found;
+  } catch { /* the station's place as known */ }
+  S.stops = [];
+  openPreview(place);
 }
 
 // While driving: the border coming up, and the country you're in after it.
@@ -9088,6 +9107,7 @@ function wire() {
   $('start').addEventListener('click', () => (seaFirst() ? seaGo(seaFirst()) : beginTrip({ simulate: awayFromStart() })));
   $('sea-fly-go').addEventListener('click', () => S.sea?.fly && seaGo({ airport: S.sea.fly.from }));
   $('plan-fly-go').addEventListener('click', () => S.planFly?.fly && seaGo({ airport: S.planFly.fly.from }));
+  $('plan-sg-rts-go').addEventListener('click', goRts);
   $('try-sim').addEventListener('click', () => {
     if (awayFromStart()) driveViaStart();
     else beginTrip({ simulate: true });
