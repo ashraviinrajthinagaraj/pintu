@@ -72,6 +72,7 @@ import { schoolTime } from './school.js';
 import { rideState } from './ride.js';
 import { makeMove, MoveError, readCode, showCode, takeMove } from './move.js';
 import { halalFirst } from './halal.js';
+import { phrasesFor } from './phrases.js';
 import { MEET_ASKED, MEET_ENOUGH, MEET_MAX_S, MEET_MIN_S, dedupe, fairest, middles } from './halfway.js';
 import { fetchFrame, RADAR_CREDIT, RADAR_EVERY_MS, RadarReader, radarTiles, rainOnRoute } from './radar.js';
 import { carActive, carDistance as distanceOnCard, carSeenAt, carStep, HEARTBEAT_MS as CAR_BEAT_MS, onCarScreen, sendIcon, sendPlaces, sendResults, sendState, startCar } from './car.js';
@@ -1468,6 +1469,55 @@ function renderPlanBorder(route) {
   $('plan-border-there').textContent = t('borderThere', { country, police: info.police, ambulance: info.ambulance });
   renderFill($('plan-border-fill'), route, c);
   renderFx($('plan-border-fx'), c.into);
+  S.borderInto = c.into;
+  renderPhrases(c.into);
+}
+
+// A few words for over there: Thai, or the Indonesian that isn't Malay. Heard
+// in the phone's voice for that language, or shown to someone. See phrases.js.
+function renderPhrases(country) {
+  const set = phrasesFor(country, getLang());
+  const btn = $('plan-border-phrases-btn');
+  const box = $('plan-border-phrases');
+  btn.hidden = !set;
+  const open = !!set && S.phrasesOpen === country;
+  box.hidden = !open;
+  if (!set) return;
+  btn.textContent = t(open ? 'phrasesHide' : `phrases_${country}`);
+  btn.setAttribute('aria-expanded', String(open));
+  if (!open) return;
+  const heard = voice.canSpeakIn(set.tag);
+  $('plan-border-phrases-note').textContent = [t(`phrasesNote_${country}`), t(heard ? 'phrasesTap' : 'phrasesShow')].join(' ');
+  $('plan-border-phrase-list').replaceChildren(...set.list.map((p) => {
+    const li = document.createElement('li');
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'phrase';
+    const words = document.createElement('span');
+    words.className = 'phrase-words';
+    const said = document.createElement('strong');
+    said.lang = set.tag;
+    said.textContent = p.text;
+    words.append(said);
+    for (const [cls, text] of [['phrase-say', p.say], ['phrase-mean', p.mean], ['phrase-hint', p.hint]]) {
+      if (!text) continue;
+      const s = document.createElement('span');
+      s.className = cls;
+      s.textContent = text;
+      words.append(s);
+    }
+    b.append(words);
+    if (heard) {
+      const icon = document.createElement('span');
+      icon.className = 'phrase-play';
+      icon.setAttribute('aria-hidden', 'true');
+      icon.innerHTML = UI.sound;
+      b.append(icon);
+    }
+    b.addEventListener('click', () => (heard ? voice.speakIn(p.text, set.tag) : toast(t('phrasesNoVoice'), 5000)));
+    li.append(b);
+    return li;
+  }));
 }
 
 // The last petrol station before a border, found once for the route.
@@ -9202,6 +9252,10 @@ function wire() {
   $('plan-fly-go').addEventListener('click', () => S.planFly?.fly && seaGo({ airport: S.planFly.fly.from }));
   $('plan-sg-rts-go').addEventListener('click', goRts);
   $('plan-meet-go').addEventListener('click', findMeet);
+  $('plan-border-phrases-btn').addEventListener('click', () => {
+    S.phrasesOpen = S.phrasesOpen === S.borderInto ? null : S.borderInto;
+    renderPhrases(S.borderInto);
+  });
   $('try-sim').addEventListener('click', () => {
     if (awayFromStart()) driveViaStart();
     else beginTrip({ simulate: true });

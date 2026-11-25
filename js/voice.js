@@ -443,3 +443,32 @@ export function onVoicesReady(fn) {
   const s = synth();
   if (s && s.addEventListener) s.addEventListener('voiceschanged', fn);
 }
+
+/* ---------- Another language's voice ---------- */
+
+// Has the phone a voice for a language (`th`, `id`)? The Android app's own
+// voice is asked anyway: it fetches what it lacks, or says nothing.
+export function canSpeakIn(tag) {
+  if (!synth()) return !!appVoice();
+  const prefix = norm(tag).slice(0, 2);
+  return voices().some((v) => norm(v.lang).startsWith(prefix));
+}
+
+// A phrase in that language, a little slower, for someone to hear and copy.
+export function speakIn(text, tag) {
+  if (!text) return;
+  stopTalking();
+  const s = synth();
+  if (!s) {
+    if (appVoice()) Promise.resolve(appVoice().speak({ text, lang: tag, rate: 0.85, pitch: 1, queueStrategy: 0 })).catch(() => {});
+    return;
+  }
+  const prefix = norm(tag).slice(0, 2);
+  const v = voices().find((x) => norm(x.lang) === norm(tag)) || voices().find((x) => norm(x.lang).startsWith(prefix));
+  const u = new SpeechSynthesisUtterance(text);
+  u.lang = tag;
+  if (v) u.voice = v;
+  u.rate = 0.85;
+  s.cancel();
+  setTimeout(() => { try { s.speak(u); } catch { /* no voice today */ } }, 40);
+}

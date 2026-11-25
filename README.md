@@ -479,6 +479,13 @@ charges in ringgit too, from Bank Negara's middle rate at noon as
 [data.gov.my](https://data.gov.my/data-catalogue/exchangerates_daily_1200) publishes it each
 trading day (CC BY 4.0). Asked for at most twice a day, and kept for when there's no signal.
 
+**A few words for over there** (`js/phrases.js`): "Frasa Thai" opens a short list for the road:
+hello, thank you, how much, fill the tank, where's the petrol station, the toilet, halal food, not
+spicy, and help, in Thai script with how to say it and what it means. Tap one to hear it in the
+phone's Thai voice, or show the words to someone. For Indonesia, the words that differ from Malay
+("Mobil saya": there, *kereta* means a train; *bensin*, *rumah sakit*, *bisa*). Brunei speaks
+Malay, so none there.
+
 ## Wild elephants
 
 Some roads run through forest where wild elephants cross, and hitting one is deadly for both.

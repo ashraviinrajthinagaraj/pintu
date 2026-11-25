@@ -3500,7 +3500,8 @@ await check('a land border: into Thailand at Bukit Kayu Hitam, when it\'s open, 
     { to: [100.47, 7.0], kph: 80, street: 'Route 4' },
   ]);
   const trip = prepareTrip(raw());
-  const { ctx, page, log } = await newApp(browser, { ...quiet, scale: 2, forecast: dryForecast, warnings: () => [], routeResponse: () => ({ trip: raw(), alternates: [] }), photonFeatures: [seaPlace('Hat Yai', [100.47, 7.0], 'TH', 'Songkhla')] });
+  const voices = [{ lang: 'ms-MY', name: 'Malay' }, { lang: 'en-GB', name: 'British' }, { lang: 'th-TH', name: 'Thai' }];
+  const { ctx, page, log } = await newApp(browser, { ...quiet, scale: 2, voices, forecast: dryForecast, warnings: () => [], routeResponse: () => ({ trip: raw(), alternates: [] }), photonFeatures: [seaPlace('Hat Yai', [100.47, 7.0], 'TH', 'Songkhla')] });
   await page.evaluate(([lng, lat]) => window.__gps.push(lng, lat, { accuracy: 10 }), start);
   await page.click('#where');
   await page.fill('#search-input', 'hat yai');
@@ -3522,6 +3523,26 @@ await check('a land border: into Thailand at Bukit Kayu Hitam, when it\'s open, 
   assert.match(await text(page, '#plan-border-fill'), /^Isi minyak di Malaysia dahulu: petrol lebih mahal di Thailand\./);
   await page.waitForSelector('#plan-border-fx:not([hidden])');
   assert.equal(await text(page, '#plan-border-fx'), '฿100 = RM12.95 (Bank Negara, 2026-11-24)');
+  // A few Thai words, heard in the phone's Thai voice.
+  assert.equal(await text(page, '#plan-border-phrases-btn'), 'Frasa Thai');
+  assert.equal(await vis(page, '#plan-border-phrases'), false);
+  await page.click('#plan-border-phrases-btn');
+  assert.equal(await text(page, '#plan-border-phrases-btn'), 'Tutup frasa');
+  assert.equal(await text(page, '#plan-border-phrases-note'), 'Tambah khrap (lelaki) atau kha (perempuan) di hujung supaya sopan. Ketik untuk dengar.');
+  assert.equal(await page.locator('#plan-border-phrase-list .phrase').count(), 13);
+  const thanks = page.locator('#plan-border-phrase-list .phrase').nth(1);
+  assert.equal(await thanks.locator('strong').textContent(), 'ขอบคุณ');
+  assert.equal(await thanks.locator('.phrase-say').textContent(), 'khop khun');
+  assert.equal(await thanks.locator('.phrase-mean').textContent(), 'Terima kasih');
+  await page.evaluate(() => { window.__said.length = 0; });
+  await thanks.click();
+  await page.waitForFunction(() => window.__said.length > 0);
+  assert.deepEqual((await said(page)).map((x) => [x.text, x.lang, x.voice]), [['ขอบคุณ', 'th-TH', 'Thai']]);
+  await noOverflow(page, 'phrases');
+  await page.evaluate(() => document.getElementById('plan-border-phrases').scrollIntoView({ block: 'center' }));
+  await page.screenshot({ path: `${shots}/119d-phrases.png` });
+  await page.click('#plan-border-phrases-btn');
+  assert.equal(await vis(page, '#plan-border-phrases'), false);
   await noOverflow(page, 'border');
   await page.evaluate(() => document.getElementById('plan-border').scrollIntoView({ block: 'center' }));
   await page.screenshot({ path: `${shots}/119b-border.png` });
