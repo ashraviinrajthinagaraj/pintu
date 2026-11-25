@@ -236,6 +236,36 @@ The plan now has a line for each crossing (`js/ferries.js`): its name and the ti
 the ferry, and a "Jadual" link that searches the web for when it sails. No open timetable for
 Malaysia's ferries exists to read the times from.
 
+**Across the sea**, where no road and no ferry on the map goes (`js/sea.js`): Kota Kinabalu,
+Labuan, Batam or Jakarta from KL. Pintu knows which side of the sea each place is on
+(Peninsular Malaysia with Singapore and southern Thailand, Borneo, Labuan, Batam, Sumatra and
+Java) and the ferries that really sail between them, checked in November 2026:
+
+| Crossing | Cars? | How long | How often |
+|---|---|---|---|
+| Stulang Laut (JB) – Batam Centre | No | about 2 h | several a day |
+| HarbourFront (Singapore) – Batam Centre | No | about 1 h | several a day |
+| Batu Ampar (Batam) – Tanjung Priok (Jakarta), PELNI's KM Kelud | No | about 32 h | about once a week |
+| Menumbok – Labuan | Yes | about 1 h | several a day |
+| Bakauheni (Sumatra) – Merak (Java) | Yes | about 2 h | day and night |
+
+For somewhere across the sea, instead of routes the preview shows the way leg by leg: the
+drive to the terminal, each crossing (how long, how often, whether your car can come or has
+to be parked, a passport if it's another country, and where to find the times), the taxi or
+bus on from the other side, and the rest of the way. Up to two crossings; KL to Jakarta is
+the drive to Stulang Laut, the boat to Batam and the ship to Jakarta, about 40 hours. The
+roads are dotted on the map, as rough lines (the real route comes when you go), and the
+crossings are in sea blue. The big button is the first part of the way: "Pandu ke Stulang
+Laut" plans the route to the terminal like any other.
+
+Where no ferry goes, it says so plainly rather than inventing one. No ferry has sailed between
+the peninsula and Sabah, Sarawak or Labuan for decades; the Melaka – Dumai car ferry to
+Sumatra is still only planned; the KK – Labuan ferry from Jesselton Point is suspended for now,
+so Labuan from KK goes by Menumbok. Then, or when the way by sea takes more than eight hours,
+Pintu offers flying: the nearest airport on each side, the drive to the airport, and a link
+to search the flights (Pintu shows no flights itself). Ferries start and stop, so the list
+needs looking over each year, as the festival dates do.
+
 ## By bus, train and on foot
 
 The **Transit** choice next to Kereta, Motor and Jalan plans the trip by public transport,

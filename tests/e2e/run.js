@@ -1997,6 +1997,100 @@ await check('ferries: the car ferry to Langkawi in the plan, with the time on th
   await ctx.close();
 });
 
+const seaPlace = (name, [lng, lat], countrycode, state) => ({ type: 'Feature', geometry: { type: 'Point', coordinates: [lng, lat] }, properties: { name, state, countrycode, type: 'city' } });
+async function toSea(page, q) {
+  await page.evaluate(([lng, lat]) => window.__gps.push(lng, lat, { accuracy: 10 }), P.a);
+  await page.click('#where');
+  await page.fill('#search-input', q);
+  await page.waitForSelector('#search-results .place');
+  await pickPlace(page);
+  await page.waitForSelector('#sea:not([hidden])');
+}
+const seaSteps = (page) => page.$$eval('#sea-legs .sea-step', (els) => els.map((el) => [...el.querySelectorAll('strong, p, a')].map((x) => x.textContent)));
+
+await check('across the sea: KL to Jakarta by the boat to Batam and the ship on, the car left in Johor, and the drive to Stulang Laut', async () => {
+  const { ctx, page, log } = await newApp(browser, { ...quiet, scale: 2, photonFeatures: [seaPlace('Jakarta', [106.8456, -6.2088], 'ID', 'DKI Jakarta')] });
+  await toSea(page, 'jakarta');
+  assert.equal(log.fossgis.length, 0, 'no road goes there to ask for');
+  assert.equal(await text(page, '#sea-head'), 'Merentas laut ke Jawa');
+  assert.match(await text(page, '#sea-sum'), /^Kira-kira \d+ j( \d+ min)? perjalanan, belum termasuk menunggu feri\.$/);
+  const steps = await seaSteps(page);
+  assert.equal(steps.length, 6);
+  assert.equal(steps[0][0], 'Pandu ke Terminal Feri Stulang Laut');
+  assert.match(steps[0][1], /^3\d\d km, kira-kira \d j/);
+  assert.deepEqual(steps[1].slice(0, 2), ['Feri: Stulang Laut ke Batam Centre', 'Kira-kira 2 j di atas air · Beberapa kali sehari']);
+  assert.ok(steps[1].includes('Penumpang sahaja: letak kenderaan di Stulang Laut'));
+  assert.ok(steps[1].includes('Ke negara lain: bawa pasport'));
+  assert.equal(steps[1].at(-1), 'Jadual');
+  assert.equal(steps[2][0], 'Teksi atau bas ke Pelabuhan Batu Ampar');
+  assert.match(steps[2][1], /^\d km, kira-kira \d+ min$/);
+  assert.deepEqual(steps[3].slice(0, 2), ['Feri: Batu Ampar ke Tanjung Priok', 'Kira-kira 32 j di atas air · Kira-kira seminggu sekali']);
+  assert.ok(!steps[3].some((x) => /pasport|letak/.test(x)), 'Batam to Jakarta stays in Indonesia, and the car is already parked');
+  assert.equal(steps[3].at(-1), 'Jadual di pelni.co.id');
+  assert.equal(await page.locator('#sea-legs .sea-ferry a').nth(1).getAttribute('href'), 'https://www.pelni.co.id/');
+  assert.equal(await page.locator('#sea-legs .sea-ferry a').first().getAttribute('href'), 'https://www.google.com/search?q=Stulang%20Laut%20%E2%80%93%20Batam%20Centre%20jadual%20feri');
+  assert.equal(steps[4][0], 'Teksi atau bas ke Jakarta');
+  assert.deepEqual(steps[5], ['Jakarta']);
+  // A day and a half by sea: flying is there too.
+  assert.equal(await vis(page, '#sea-fly'), true);
+  assert.equal(await text(page, '#sea-fly-title'), 'Atau terbang, KUL ke CGK');
+  assert.equal(await page.getAttribute('#sea-fly-find', 'href'), 'https://www.google.com/travel/flights?q=Flights%20from%20KUL%20to%20CGK');
+  assert.equal(await text(page, '#sea-fly-go'), 'Pandu ke lapangan terbang (KUL)');
+  assert.equal(await text(page, '#sea-check'), 'Jadual feri berubah. Semak sebelum pergi.');
+  // On the map: the roads dotted, the crossings at sea, and all of it on screen.
+  const lines = await page.evaluate(() => window.__map.getSource('pintu-journey').data.features.filter((f) => f.geometry.type === 'LineString').map((f) => !!f.properties.walk));
+  assert.deepEqual(lines, [true, false, true, false, true]);
+  assert.equal(await page.locator('.route-opt').count(), 0);
+  assert.equal(await page.isEnabled('#start'), true);
+  assert.equal(await text(page, '#start'), 'Pandu ke Stulang Laut');
+  await noOverflow(page, 'sea');
+  await page.screenshot({ path: `${shots}/13g-sea-jakarta.png` });
+  await page.locator('#sea-legs .sea-ferry').nth(1).scrollIntoViewIfNeeded();
+  await page.screenshot({ path: `${shots}/13g-sea-jakarta-ship.png` });
+  await page.locator('#sea-check').scrollIntoViewIfNeeded();
+  await page.screenshot({ path: `${shots}/13g-sea-jakarta-fly.png` });
+  // The first part of the way: a route to the terminal, as to anywhere.
+  await page.click('#start');
+  await page.waitForSelector('.route-opt');
+  assert.equal(await text(page, '#dest-name'), 'Terminal Feri Stulang Laut');
+  assert.equal(await text(page, '#dest-detail'), 'Feri dalam perjalanan ke Jakarta');
+  assert.equal(await vis(page, '#sea'), false);
+  assert.equal(log.fossgis.length, 1);
+  const end = log.fossgis[0].locations.at(-1);
+  assert.deepEqual([end.lon, end.lat], [103.7885, 1.4697]);
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
+await check('across the sea: no ferry to Kota Kinabalu, said plainly, and the airport instead', async () => {
+  const { ctx, page, log } = await newApp(browser, { ...quiet, photonFeatures: [seaPlace('Kota Kinabalu', [116.0735, 5.9804], 'MY', 'Sabah')] });
+  await toSea(page, 'kota kinabalu');
+  assert.equal(await text(page, '#sea-head'), 'Tiada feri ke Borneo dari sini');
+  assert.match(await text(page, '#sea-sum'), /^Tiada feri belayar antara Semenanjung dengan Sabah, Sarawak atau Labuan/);
+  assert.equal(await vis(page, '#sea-legs'), false);
+  assert.equal(await text(page, '#sea-fly-title'), 'Terbang, KUL ke BKI');
+  assert.equal(await text(page, '#sea-fly-detail'), 'KLIA – Kota Kinabalu International Airport');
+  assert.equal(await page.getAttribute('#sea-fly-find', 'href'), 'https://www.google.com/travel/flights?q=Flights%20from%20KUL%20to%20BKI');
+  assert.equal(await vis(page, '#sea-fly-go'), false, 'the big button is the drive to the airport');
+  assert.equal(await text(page, '#sea-check'), '');
+  assert.equal(await text(page, '#start'), 'Pandu ke lapangan terbang (KUL)');
+  assert.equal(await page.evaluate(() => window.__map.getSource('pintu-journey').data.features.length), 0);
+  await page.screenshot({ path: `${shots}/13h-sea-none.png` });
+  // On foot or by bus, the same answer, without asking anyone for a route.
+  await page.click('#mode-transit');
+  await page.waitForFunction(() => document.querySelector('#start').textContent === 'Pergi ke lapangan terbang (KUL)');
+  assert.equal(await vis(page, '#journey'), false);
+  assert.equal(await vis(page, '#sea'), true);
+  assert.equal(log.fossgis.length, 0);
+  await page.click('#mode-car');
+  await page.waitForFunction(() => document.querySelector('#start').textContent === 'Pandu ke lapangan terbang (KUL)');
+  await page.click('#start');
+  await page.waitForSelector('.route-opt');
+  assert.equal(await text(page, '#dest-name'), 'KLIA (KUL)');
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
 await check('Singapore: both crossings with their times and photos; the quicker one taken in a tap', async () => {
   const JB = [103.7637, 1.4627], SG = [103.8198, 1.3521];
   const causeway = () => buildTrip(JB, [
