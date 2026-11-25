@@ -1,0 +1,46 @@
+# Keeps data/sea/ up to date: the land, the ferries and the airports Pintu
+# plans with where no road goes (scripts/sea-data.mjs). Runs once a month, and
+# whenever the hand-checked Southeast Asian ferries change.
+name: Sea crossings data
+
+on:
+  schedule:
+    - cron: '41 18 3 * *'    # the 4th of each month, 02:41 in Malaysia
+  workflow_dispatch:
+  push:
+    branches: [main, sea-data]
+    paths:
+      - 'scripts/sea-data.mjs'
+      - 'data/sea/checked.json'
+      - '.github/workflows/sea-data.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sea-data
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Build from Natural Earth, OpenStreetMap and OurAirports
+        run: node --max-old-space-size=12000 scripts/sea-data.mjs
+      - name: Save if changed
+        run: |
+          git add -A data/sea
+          if git diff --cached --quiet; then
+            echo "No change."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update the sea crossings data: land, ferries and airports"
+          git pull --rebase origin "${GITHUB_REF_NAME}"
+          git push origin "HEAD:${GITHUB_REF_NAME}"
