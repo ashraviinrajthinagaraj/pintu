@@ -31,6 +31,7 @@ folder as it is.
 | Trips by bus and train | [Transitous](https://transitous.org/sources/), a free community journey planner fed with the operators' timetables (Prasarana, KTMB, BAS.MY, Rapid Penang, Singapore's LTA and more) and OpenStreetMap, asked through Pintu's server | For open-source, non-commercial apps; each request names Pintu and links here; no more than 600 searches a day from the server. Credited under the trips |
 | Buses and trains (if shown) | Lines, stations and route names in `data/transit.json`, from the [GTFS timetables](https://developer.data.gov.my/realtime-api/gtfs-static) on data.gov.my, refreshed every Monday (`scripts/transit-data.mjs`); live positions from the [GTFS Realtime feeds](https://developer.data.gov.my/realtime-api/gtfs-realtime), asked for by the phone | Prasarana, KTMB and BAS.MY, CC BY 4.0, credited on the map. 4 requests a minute, so no more than one every 16 s |
 | Solat times | [Waktu Solat API](https://api.waktusolat.app/), from JAKIM e-Solat | Not run by JAKIM. If it's down, Pintu shows no times |
+| Exchange rates | Bank Negara's middle rate at noon, from [data.gov.my](https://data.gov.my/data-catalogue/exchangerates_daily_1200) | CC BY 4.0. Kept for 12 hours |
 | Haze (the API) | The Department of Environment's APIMS readings, as the [Malaysia IPU](https://github.com/ashraviinrajthinagaraj/malaysia-ipu) dashboard publishes them each hour (`data/readings.json` there) | The latest reading at each of 68 stations; nothing is said from readings over three hours old |
 | Ways across the sea | `data/sea/`: land from Natural Earth, ferries from OpenStreetMap and checked by hand in Southeast Asia, airports from OurAirports, rebuilt monthly (`scripts/sea-data.mjs`) | See Ferries |
 
@@ -458,6 +459,16 @@ What each asks of a Malaysian car:
 
 All three drive on the left, as Malaysia does. The hours change at festive times, so Pintu
 always says to check before you go.
+
+**Fill up before the border** (`js/fillup.js`): the route screen names the last petrol station on
+the way before it, and why: Brunei turns back a foreign car with less than three-quarters of a
+tank; petrol costs much more in Singapore, and more in Thailand. While driving, it's said once,
+about 15 km before that station.
+
+**In ringgit** (`js/fx.js`): what the money there is worth ("฿100 = RM12.95"), and Singapore's
+charges in ringgit too, from Bank Negara's middle rate at noon as
+[data.gov.my](https://data.gov.my/data-catalogue/exchangerates_daily_1200) publishes it each
+trading day (CC BY 4.0). Asked for at most twice a day, and kept for when there's no signal.
 
 ## Wild elephants
 

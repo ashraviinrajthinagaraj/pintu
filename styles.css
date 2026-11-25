@@ -2022,6 +2022,7 @@ a { color: inherit; }
 .plan-papers { margin: 6px 0 4px; padding-left: 18px; font-size: 14px; color: var(--ink); list-style: disc; }
 .plan-papers li { margin: 2px 0; }
 .plan-papers li.is-note { list-style: none; margin-left: -18px; color: var(--yellow); }
+.plan-main .plan-fill { color: var(--yellow); margin: 2px 0 4px; }
 .plan-storm.is-danger .plan-icon { background: #E5483B; color: #fff; }
 .plan-storm.is-danger .plan-main strong { color: #FF8A80; }
 .hike-storm { display: flex; align-items: center; gap: 6px; margin: -2px 0 10px; font-size: 14px; font-weight: 600; color: var(--yellow); }

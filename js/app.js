@@ -84,6 +84,8 @@ import { Dashcam, clipFiles, deleteClip, getClip, keepClip, listClips } from './
 import { LONG_KM, festivalNear, isRamadan, planDrive, prayersBetween, restOfStop } from './kampung.js';
 import { DAY_S, planDays } from './roadtrip.js';
 import { FROM_2027, sgCharges, sgTotal } from './sgcost.js';
+import { WHY as FILL_WHY, fillAhead, lastStation } from './fillup.js';
+import { CURRENCY, SYMBOL, fmtRM, loadRates, toRinggit } from './fx.js';
 import { ANSWER_S, CrashWatch, endGuard, followGuard, guardAlert, guardLink, guardOk, guardStatus, myGuard, startGuard, watchGuard } from './crash.js';
 import { farAs, keepYears, mapOf, yearSummary, yearsToTell } from './wrapped.js';
 import { HikeLog, climbLeft, darkness, downSeconds, heightAt, isDark, profileOf, profileShape, profileStats, sunTimes } from './hike.js';
@@ -1463,6 +1465,45 @@ function renderPlanBorder(route) {
   });
   $('plan-border-papers').replaceChildren(...items);
   $('plan-border-there').textContent = t('borderThere', { country, police: info.police, ambulance: info.ambulance });
+  renderFill($('plan-border-fill'), route, c);
+  renderFx($('plan-border-fx'), c.into);
+}
+
+// The last petrol station before a border, found once for the route.
+function fillFor(route, c) {
+  if (S.fill?.routeId !== route.id) {
+    S.fill = { routeId: route.id, stations: null };
+    findAlongRoute(route, 'fuel', 0).then((stations) => {
+      if (S.fill?.routeId !== route.id) return;
+      S.fill.stations = stations;
+      if (S.view === 'preview' && S.routes[S.selected]?.id === route.id) { renderPlanBorder(route); renderPlanSg(route); }
+    }).catch(() => { if (S.fill?.routeId === route.id) S.fill.stations = []; });
+  }
+  return S.fill.stations ? lastStation(S.fill.stations, c.s) : null;
+}
+function renderFill(el, route, c) {
+  const why = FILL_WHY[c.into];
+  el.hidden = !why;
+  if (!why) return;
+  const st = fillFor(route, c);
+  el.textContent = [t(why), st ? t('fillAt', { name: st.name || t('shelterFuel'), km: fmtDistance(c.s - st.along) }) : ''].filter(Boolean).join(' ');
+}
+// What the money there is in ringgit, from Bank Negara's rates.
+function renderFx(el, into) {
+  const code = CURRENCY[into];
+  el.hidden = true;
+  if (!code) return;
+  if (!S.fx) {
+    S.fx = { state: 'loading' };
+    loadRates().then((rates) => { S.fx = { state: 'ready', rates }; const r = S.routes[S.selected]; if (S.view === 'preview' && r) { renderPlanBorder(r); renderPlanSg(r); } })
+      .catch(() => { S.fx = { state: 'error' }; });
+    return;
+  }
+  const rates = S.fx.rates;
+  if (!rates?.[code]) return;
+  const unit = code === 'idr' ? 100000 : code === 'thb' ? 100 : 1;
+  el.hidden = false;
+  el.textContent = t('fxLine', { amount: `${SYMBOL[code]}${unit.toLocaleString('en-MY')}`, rm: `RM${(rates[code] * unit).toFixed(2)}`, date: rates.date });
 }
 
 // Into Singapore: what a Malaysian car pays that day, VEP and ERP, from the
@@ -1488,6 +1529,10 @@ function renderPlanSg(route) {
   if (ch.rules === 2026 && FROM_2027 - Date.now() < 120 * 86400e3) lines.push(t('sg2027'));
   lines.push(t('sgAutopass'));
   $('plan-sg-lines').replaceChildren(...lines.map((text) => h('li', '', text)));
+  const rm = toRinggit(total, 'sgd', S.fx?.rates);
+  if (rm != null) $('plan-sg-title').textContent = t('sgTitleRm', { day, total, rm: fmtRM(rm) });
+  renderFill($('plan-sg-fill'), route, c);
+  renderFx($('plan-sg-fx'), 'SG');
 }
 
 // While driving: the border coming up, and the country you're in after it.
@@ -1498,6 +1543,27 @@ function watchBorders() {
   if (S.navBorders.list) return;
   loadStates().then((states) => { if (S.navBorders?.routeId === route.id) S.navBorders.list = crossingsOn(route, states); }).catch(() => {});
 }
+// While driving: the last petrol station before a border, said once before it.
+function sayFill(st) {
+  if (S.settings.voiceLevel === 'off' || S.simScrub || (S.sim && S.sim.factor >= SIM_FAST) || !S.route || onFoot()) return;
+  const list = S.navBorders?.routeId === S.route.id ? S.navBorders.list : null;
+  if (!list?.length) return;
+  if (S.navFill?.routeId !== S.route.id) {
+    const route = S.route;
+    S.navFill = { routeId: route.id, fills: null, said: false };
+    findAlongRoute(route, 'fuel', 0).then((stations) => {
+      if (S.navFill?.routeId !== route.id) return;
+      S.navFill.fills = list.filter((c) => FILL_WHY[c.into]).map((c) => ({ ...c, station: lastStation(stations, c.s) }));
+    }).catch(() => {});
+    return;
+  }
+  const near = !S.navFill.said && fillAhead(S.navFill.fills, st.s);
+  if (!near || st.distanceToNext < 400) return;
+  S.navFill.said = true;
+  const lang = getLang();
+  speakText(t(`fillSay_${near.into}`, { name: near.station.name || t('shelterFuel'), distance: sayDistance(near.ahead, lang) }), { wait: voice.WAIT_TURN_MS });
+}
+
 function sayBorder(st) {
   if (S.settings.voiceLevel === 'off' || S.simScrub || (S.sim && S.sim.factor >= SIM_FAST) || !S.route) return;
   if (S.navBorders?.routeId !== S.route.id) { watchBorders(); return; }
@@ -6124,6 +6190,7 @@ function onNavFix(fix, takenAt) {
   if (!st.prompts.length) sayWeather(st);
   if (!st.prompts.length) sayHaze(st);
   if (!st.prompts.length) sayBorder(st);
+  if (!st.prompts.length) sayFill(st);
   checkShelter(st, fix);
   watchDrive(fix, st);
   prepareAhead(st, fix);

@@ -213,6 +213,11 @@ async function newApp(browser, { humanVoices = true, realAudio = false, tiles, h
       if (answer.__status) return route.fulfill({ status: answer.__status, body: '', headers: CORS });
       return route.fulfill({ body: Buffer.from(answer), contentType: 'application/x-protobuf', headers: CORS });
     }
+    if (host === 'api.data.gov.my' && url.includes('exchangerates')) {
+      // Bank Negara's noon rates: the baht and rupiah per 100, as some are given.
+      log.fx = (log.fx || 0) + 1;
+      return route.fulfill({ json: [{ date: '2026-11-24', rate_type: 'middle', sgd: 3.3012, bnd: 3.2999, thb: 12.95, idr: 0.02791, usd: 4.31 }], headers: CORS });
+    }
     if (host === 'api.data.gov.my') {
       log.warnings++;
       return warnings ? route.fulfill({ json: warnings(), headers: CORS }) : route.abort();
@@ -3513,6 +3518,9 @@ await check('a land border: into Thailand at Bukit Kayu Hitam, when it\'s open, 
     'Kastam Thailand memberi dokumen import sementara di sempadan: simpan sehingga anda keluar.',
   ]);
   assert.equal(await text(page, '#plan-border-there'), 'Di Thailand: pandu di sebelah kiri, seperti di Malaysia. Kecemasan: polis 191, ambulans 1669.');
+  assert.match(await text(page, '#plan-border-fill'), /^Isi minyak di Malaysia dahulu: petrol lebih mahal di Thailand\./);
+  await page.waitForSelector('#plan-border-fx:not([hidden])');
+  assert.equal(await text(page, '#plan-border-fx'), '฿100 = RM12.95 (Bank Negara, 2026-11-24)');
   await noOverflow(page, 'border');
   await page.evaluate(() => document.getElementById('plan-border').scrollIntoView({ block: 'center' }));
   await page.screenshot({ path: `${shots}/119b-border.png` });
@@ -3559,7 +3567,10 @@ await check('into Singapore: what a Malaysian car pays there that day, VEP and t
   await page.waitForSelector('#search-results .place');
   await pickPlace(page);
   await page.waitForSelector('#plan-sg:not([hidden])');
-  assert.match(await text(page, '#plan-sg-title'), /^Di Singapura (hari ini|\S+): kira-kira S\$\d+$/);
+  await page.waitForFunction(() => /\(RM\d+(\.\d\d)?\)$/.test(document.getElementById('plan-sg-title').textContent));
+  assert.match(await text(page, '#plan-sg-title'), /^Di Singapura (hari ini|\S+): kira-kira S\$\d+ \(RM\d+(\.\d\d)?\)$/);
+  assert.match(await text(page, '#plan-sg-fill'), /^Isi minyak di Johor dahulu: petrol jauh lebih mahal di Singapura\./);
+  assert.equal(await text(page, '#plan-sg-fx'), 'S$1 = RM3.30 (Bank Negara, 2026-11-24)');
   const lines = await page.$$eval('#plan-sg-lines li', (els) => els.map((el) => el.textContent));
   assert.ok(lines.some((x) => /^VEP /.test(x)));
   assert.ok(lines.some((x) => /^ERP /.test(x)));
