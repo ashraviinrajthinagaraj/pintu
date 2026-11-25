@@ -73,6 +73,7 @@ import { rideState } from './ride.js';
 import { makeMove, MoveError, readCode, showCode, takeMove } from './move.js';
 import { halalFirst } from './halal.js';
 import { phrasesFor } from './phrases.js';
+import { JB_SENTRAL, KTMB_URL, SRT_URL, trainToThailand } from './trains.js';
 import { MEET_ASKED, MEET_ENOUGH, MEET_MAX_S, MEET_MIN_S, dedupe, fairest, middles } from './halfway.js';
 import { fetchFrame, RADAR_CREDIT, RADAR_EVERY_MS, RadarReader, radarTiles, rainOnRoute } from './radar.js';
 import { carActive, carDistance as distanceOnCard, carSeenAt, carStep, HEARTBEAT_MS as CAR_BEAT_MS, onCarScreen, sendIcon, sendPlaces, sendResults, sendState, startCar } from './car.js';
@@ -1432,6 +1433,7 @@ function renderPlanDark(route) {
 // time, what to bring, and what's different there. Singapore has its own.
 function renderPlanBorder(route) {
   const row = $('plan-border');
+  $('plan-train').hidden = true;
   if (!route || S.mode === 'transit') { row.hidden = true; return; }
   if (S.borders?.routeId !== route.id) {
     S.borders = { routeId: route.id, list: null };
@@ -1471,6 +1473,23 @@ function renderPlanBorder(route) {
   renderFx($('plan-border-fx'), c.into);
   S.borderInto = c.into;
   renderPhrases(c.into);
+  renderPlanTrain(c);
+}
+
+// Into Thailand from the north-west: the train, leaving the car at home. See trains.js.
+function renderPlanTrain(c) {
+  const row = $('plan-train');
+  row.hidden = !withCar() || !trainToThailand(c);
+  if (row.hidden) return;
+  $('plan-train-icon').innerHTML = UI.train;
+  $('plan-train-title').textContent = t('trainThTitle');
+  $('plan-train-detail').textContent = t('trainThDetail');
+  const ktmb = $('plan-train-ktmb');
+  ktmb.href = KTMB_URL;
+  ktmb.textContent = t('trainKtmb');
+  const srt = $('plan-train-srt');
+  srt.href = SRT_URL;
+  srt.textContent = t('trainSrt');
 }
 
 // A few words for over there: Thai, or the Indonesian that isn't Malay. Heard
@@ -1584,21 +1603,31 @@ function renderPlanSg(route) {
   if (rm != null) $('plan-sg-title').textContent = t('sgTitleRm', { day, total, rm: fmtRM(rm) });
   renderFill($('plan-sg-fill'), route, c);
   renderFx($('plan-sg-fx'), 'SG');
-  // From JB: the RTS Link, train over the strait, leaving the car in Johor.
-  const rts = nearJb(S.routeFrom) && withCar();
-  $('plan-sg-rts').hidden = !rts;
-  $('plan-sg-rts-go').hidden = !rts;
-  if (rts) {
-    $('plan-sg-rts').textContent = t(Date.now() < RTS_FROM ? 'rtsSoon' : 'rtsNow');
-    $('plan-sg-rts-go').textContent = t('rtsGo');
+  // From JB: the train over the strait, leaving the car in Johor. The Shuttle
+  // Tebrau from JB Sentral till the RTS Link from Bukit Chagar opens.
+  const rail = nearJb(S.routeFrom) && withCar();
+  const rts = Date.now() >= RTS_FROM;
+  $('plan-sg-tebrau').hidden = !rail || rts;
+  $('plan-sg-rts').hidden = !rail;
+  $('plan-sg-rts-go').hidden = !rail;
+  $('plan-sg-ktmb').hidden = !rail || rts;
+  if (rail) {
+    $('plan-sg-tebrau').textContent = t('tebrauNow');
+    $('plan-sg-rts').textContent = t(rts ? 'rtsNow' : 'rtsSoon');
+    $('plan-sg-rts-go').textContent = t(rts ? 'rtsGo' : 'tebrauGo');
+    $('plan-sg-ktmb').href = KTMB_URL;
+    $('plan-sg-ktmb').textContent = t('ktmbTickets');
   }
 }
 
-// To the RTS station at Bukit Chagar: as the map has it, if it's found near where it should be.
-async function goRts() {
-  let place = { ...BUKIT_CHAGAR, detail: 'Johor Bahru', country: 'MY' };
+// To the station for the train over the strait (JB Sentral, or the RTS at
+// Bukit Chagar once open): as the map has it, if it's found where it should be.
+async function goRail() {
+  const rts = Date.now() >= RTS_FROM;
+  const known = rts ? BUKIT_CHAGAR : JB_SENTRAL;
+  let place = { ...known, detail: 'Johor Bahru', country: 'MY' };
   try {
-    const found = (await searchPlaces('RTS Bukit Chagar', { near: BUKIT_CHAGAR })).find((p) => haversine([p.lng, p.lat], [BUKIT_CHAGAR.lng, BUKIT_CHAGAR.lat]) < 1500);
+    const found = (await searchPlaces(rts ? 'RTS Bukit Chagar' : 'JB Sentral', { near: known })).find((p) => haversine([p.lng, p.lat], [known.lng, known.lat]) < 1500);
     if (found) place = found;
   } catch { /* the station's place as known */ }
   S.stops = [];
@@ -9250,7 +9279,7 @@ function wire() {
   $('start').addEventListener('click', () => (seaFirst() ? seaGo(seaFirst()) : beginTrip({ simulate: awayFromStart() })));
   $('sea-fly-go').addEventListener('click', () => S.sea?.fly && seaGo({ airport: S.sea.fly.from }));
   $('plan-fly-go').addEventListener('click', () => S.planFly?.fly && seaGo({ airport: S.planFly.fly.from }));
-  $('plan-sg-rts-go').addEventListener('click', goRts);
+  $('plan-sg-rts-go').addEventListener('click', goRail);
   $('plan-meet-go').addEventListener('click', findMeet);
   $('plan-border-phrases-btn').addEventListener('click', () => {
     S.phrasesOpen = S.phrasesOpen === S.borderInto ? null : S.borderInto;

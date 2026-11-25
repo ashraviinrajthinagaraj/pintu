@@ -436,6 +436,10 @@ there (the station as the map finds it, or where it's known to be). Before Febru
 the service is due to start then (it was put back from the end of 2026); from then it also says
 the hours, 6 am to midnight. Fares weren't set when this was written, so none is shown.
 
+Until then, it offers KTM's Shuttle Tebrau from JB Sentral to Woodlands (about five minutes; tickets
+sell out, so book early with KTMB), and the button drives to JB Sentral instead. The Shuttle Tebrau
+is to end six months after the RTS Link opens (Bernama, April 2026).
+
 ## Over a land border
 
 When a route leaves Malaysia by land for Thailand, Brunei or Indonesian Borneo (`js/borders.js`),
@@ -478,6 +482,15 @@ about 15 km before that station.
 charges in ringgit too, from Bank Negara's middle rate at noon as
 [data.gov.my](https://data.gov.my/data-catalogue/exchangerates_daily_1200) publishes it each
 trading day (CC BY 4.0). Asked for at most twice a day, and kept for when there's no signal.
+
+**Or by train** (`js/trains.js`): crossing into Thailand from Kedah or Perlis (Bukit Kayu Hitam,
+Padang Besar, Wang Kelian, Durian Burung), the route screen also offers the train: KTM's ETS to
+Padang Besar, then the State Railway of Thailand's trains, to Hat Yai (about 45 minutes, twice a
+day) or on to Bangkok (once a day, in the evening), with both countries' immigration inside
+Padang Besar station. It links to [KTMB](https://www.ktmb.com.my/) for the ETS and
+[SRT's D-Ticket](https://dticket.railway.co.th/) for the Thai train, and says to check the
+times. There's no through train from Malaysia: the Bangkok–Butterworth service agreed in 2025
+hadn't started when this was written.
 
 **A few words for over there** (`js/phrases.js`): "Frasa Thai" opens a short list for the road:
 hello, thank you, how much, fill the tank, where's the petrol station, the toilet, halal food, not

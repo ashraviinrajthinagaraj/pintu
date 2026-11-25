@@ -3523,6 +3523,11 @@ await check('a land border: into Thailand at Bukit Kayu Hitam, when it\'s open, 
   assert.match(await text(page, '#plan-border-fill'), /^Isi minyak di Malaysia dahulu: petrol lebih mahal di Thailand\./);
   await page.waitForSelector('#plan-border-fx:not([hidden])');
   assert.equal(await text(page, '#plan-border-fx'), '฿100 = RM12.95 (Bank Negara, 2026-11-24)');
+  // Or by train: the ETS to Padang Besar, then the Thai train.
+  assert.equal(await text(page, '#plan-train-title'), 'Atau naik keretapi');
+  assert.match(await text(page, '#plan-train-detail'), /^ETS KTM ke Padang Besar, kemudian keretapi Thailand \(SRT\) ke Hat Yai/);
+  assert.equal(await page.getAttribute('#plan-train-ktmb', 'href'), 'https://www.ktmb.com.my/');
+  assert.equal(await page.getAttribute('#plan-train-srt', 'href'), 'https://dticket.railway.co.th/');
   // A few Thai words, heard in the phone's Thai voice.
   assert.equal(await text(page, '#plan-border-phrases-btn'), 'Frasa Thai');
   assert.equal(await vis(page, '#plan-border-phrases'), false);
@@ -3598,11 +3603,24 @@ await check('into Singapore: what a Malaysian car pays there that day, VEP and t
   assert.ok(lines.some((x) => /^ERP /.test(x)));
   assert.equal(lines.at(-1), 'Dibayar dari kad Autopass bila keluar: mohon 2 minggu awal, aktifkan dalam talian, dan tambah nilai dahulu (tiada mesin di sempadan).');
   assert.equal(await vis(page, '#plan-border'), false, 'Singapore has its own');
-  // From JB: the RTS Link over the strait, and the drive to its station.
-  assert.match(await text(page, '#plan-sg-rts'), /^Atau naik RTS Link dari Bukit Chagar ke Woodlands North: kira-kira 5 minit, /);
-  assert.equal(await text(page, '#plan-sg-rts-go'), 'Pandu ke stesen RTS Bukit Chagar');
-  await page.click('#plan-sg-rts-go');
-  await page.waitForFunction(() => /Bukit Chagar|Kuala Lumpur/.test(document.getElementById('dest-name').textContent));
+  // From JB: the train over the strait, and the drive to its station. The
+  // Shuttle Tebrau from JB Sentral till the RTS Link opens in February 2027.
+  await noOverflow(page, 'singapore');
+  await page.evaluate(() => document.getElementById('plan-sg').scrollIntoView({ block: 'center' }));
+  await page.screenshot({ path: `${shots}/119e-singapore.png` });
+  if (Date.now() < new Date(2027, 1, 1).getTime()) {
+    assert.match(await text(page, '#plan-sg-tebrau'), /^Atau naik Shuttle Tebrau KTM dari JB Sentral ke Woodlands: kira-kira 5 minit, tanpa VEP atau ERP\./);
+    assert.match(await text(page, '#plan-sg-rts'), /^RTS Link dari Bukit Chagar ke Woodlands North dijangka mula Februari 2027/);
+    assert.equal(await page.getAttribute('#plan-sg-ktmb', 'href'), 'https://www.ktmb.com.my/');
+    assert.equal(await text(page, '#plan-sg-rts-go'), 'Pandu ke JB Sentral');
+    await page.click('#plan-sg-rts-go');
+    await page.waitForFunction(() => document.getElementById('dest-name').textContent === 'JB Sentral');
+  } else {
+    assert.match(await text(page, '#plan-sg-rts'), /^Atau naik RTS Link dari Bukit Chagar ke Woodlands North: kira-kira 5 minit, /);
+    assert.equal(await text(page, '#plan-sg-rts-go'), 'Pandu ke stesen RTS Bukit Chagar');
+    await page.click('#plan-sg-rts-go');
+    await page.waitForFunction(() => /Bukit Chagar/.test(document.getElementById('dest-name').textContent));
+  }
   assert.deepEqual(log.errors, []);
   await ctx.close();
 });

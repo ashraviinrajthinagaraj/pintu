@@ -1898,6 +1898,7 @@ a { color: inherit; }
 #sea-fly-last { display: block; color: var(--mute); }
 .grab-btn { color: #00B14F; }
 .sea-step .grab-btn { justify-self: start; min-height: 40px; }
+.plan-main .plan-gap { margin-top: 6px; }
 .phrase-list { list-style: none; margin: 4px 0 0; padding: 0; }
 .phrase-list li { border-top: 1px solid var(--line); }
 .phrase-list li:first-child { border-top: 0; }
