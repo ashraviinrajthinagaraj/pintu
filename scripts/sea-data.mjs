@@ -544,7 +544,42 @@ async function overpass(query) {
 const STRIPS = Array.from({ length: 36 }, (_, i) => [-180 + i * 10, -180 + (i + 1) * 10]);
 const bbox = ([w, e]) => `(-90,${w},90,${e})`;
 
-async function fetchAll() {
+// One strip of the world from OpenStreetMap: its ferries, named terminals, and
+// long road bridges and tunnels (just their ends).
+async function fetchStrip(strip) {
+  const ferryWays = [], terminals = [], links = [];
+  console.log(`ferries ${strip.join('..')}`);
+  const els = await overpass(`[out:json][timeout:300];way["route"="ferry"]${bbox(strip)};out tags geom;nwr["amenity"="ferry_terminal"]["name"]${bbox(strip)};out tags center;`);
+  for (const el of els) {
+    if (el.type === 'way' && el.tags?.route === 'ferry') ferryWays.push({ id: el.id, tags: el.tags, nodes: el.nodes, geometry: el.geometry });
+    else if (el.tags?.amenity === 'ferry_terminal') {
+      const lat = el.lat ?? el.center?.lat, lon = el.lon ?? el.center?.lon;
+      if (Number.isFinite(lat) && Number.isFinite(lon)) terminals.push({ key: `${el.type}${el.id}`, pt: [lon, lat], name: el.tags.name });
+    }
+  }
+  console.log(`bridges and tunnels ${strip.join('..')}`);
+  const roads = '["highway"~"^(motorway|trunk|primary|secondary)$"]';
+  const joins = await overpass(`[out:json][timeout:300];(way${roads}["bridge"]${bbox(strip)}(if:length()>400);way${roads}["tunnel"]${bbox(strip)}(if:length()>400););out skel geom;`);
+  for (const el of joins) {
+    const g = el.geometry || [];
+    if (g.length >= 2) links.push({ id: el.id, ends: [[g[0].lon, g[0].lat], [g.at(-1).lon, g.at(-1).lat]] });
+  }
+  return { ferryWays, terminals, links };
+}
+
+// Strips fetched apart (each a file), put together: the same way crossing two
+// strips counts once.
+export function mergeStrips(parts) {
+  const ferryWays = new Map(), terminals = new Map(), links = new Map();
+  for (const p of parts) {
+    for (const w of p.ferryWays || []) ferryWays.set(w.id, w);
+    for (const t of p.terminals || []) terminals.set(t.key, t);
+    for (const l of p.links || []) links.set(l.id, l.ends);
+  }
+  return { ferryWays: [...ferryWays.values()], terminals: [...terminals.values()], links: [...links.values()] };
+}
+
+async function fetchBase() {
   const landCollections = [];
   for (const f of LAND_FILES) {
     console.log(`land: ${f}`);
@@ -552,48 +587,53 @@ async function fetchAll() {
   }
   console.log('airports');
   const airportRows = parseCsv(await fetchText(AIRPORTS_CSV));
-
-  const ferryWays = new Map(), terminals = new Map(), links = new Map();
-  for (const strip of STRIPS) {
-    console.log(`ferries ${strip.join('..')}`);
-    const els = await overpass(`[out:json][timeout:300];way["route"="ferry"]${bbox(strip)};out tags geom;nwr["amenity"="ferry_terminal"]["name"]${bbox(strip)};out tags center;`);
-    for (const el of els) {
-      if (el.type === 'way' && el.tags?.route === 'ferry') ferryWays.set(el.id, el);
-      else if (el.tags?.amenity === 'ferry_terminal') {
-        const lat = el.lat ?? el.center?.lat, lon = el.lon ?? el.center?.lon;
-        if (Number.isFinite(lat) && Number.isFinite(lon)) terminals.set(`${el.type}${el.id}`, { pt: [lon, lat], name: el.tags.name });
-      }
-    }
-    console.log(`bridges and tunnels ${strip.join('..')}`);
-    const roads = '["highway"~"^(motorway|trunk|primary|secondary)$"]';
-    const joins = await overpass(`[out:json][timeout:300];(way${roads}["bridge"]${bbox(strip)}(if:length()>400);way${roads}["tunnel"]${bbox(strip)}(if:length()>400););out skel geom;`);
-    for (const el of joins) {
-      const g = el.geometry || [];
-      if (g.length >= 2) links.set(el.id, [[g[0].lon, g[0].lat], [g.at(-1).lon, g.at(-1).lat]]);
-    }
-  }
-  return { landCollections, airportRows, ferryWays: [...ferryWays.values()], terminals: [...terminals.values()], links: [...links.values()] };
+  return { landCollections, airportRows };
 }
 
-async function main(outDir = new URL('../data/sea/', import.meta.url).pathname) {
-  const checked = JSON.parse(await readFile(new URL('checked.json', `file://${outDir.replace(/\/?$/, '/')}`), 'utf8'));
-  const got = await fetchAll();
+async function save(got, outDir) {
+  const out = outDir.replace(/\/?$/, '/');
+  const checked = JSON.parse(await readFile(`${out}checked.json`, 'utf8'));
   const data = build({ ...got, checked, updated: new Date().toISOString().slice(0, 10) });
   console.log(JSON.stringify(data.counts));
   for (const [k, min] of Object.entries(AT_LEAST)) {
     if (data.counts[k] < min) throw new Error(`only ${data.counts[k]} ${k}: not saved`);
   }
   // The land squares, written afresh.
-  const dir = `${outDir.replace(/\/?$/, '/')}land/`;
+  const dir = `${out}land/`;
   await rm(dir, { recursive: true, force: true });
   await mkdir(dir, { recursive: true });
   for (const [k, list] of data.tiles) await writeFile(`${dir}${k}.json`, `${JSON.stringify(list)}\n`);
-  await writeFile(`${outDir.replace(/\/?$/, '/')}ferries.json`, serialise(data.ferries, ['t', 'f']));
-  await writeFile(`${outDir.replace(/\/?$/, '/')}airports.json`, serialise(data.airports, ['a']));
+  await writeFile(`${out}ferries.json`, serialise(data.ferries, ['t', 'f']));
+  await writeFile(`${out}airports.json`, serialise(data.airports, ['a']));
   const files = await readdir(dir);
   console.log(`wrote ${files.length} land squares, ${data.counts.ferries} ferries, ${data.counts.airports} airports`);
 }
 
+const DEFAULT_OUT = new URL('../data/sea/', import.meta.url).pathname;
+
+// node scripts/sea-data.mjs                       everything, in one go
+// node scripts/sea-data.mjs strips <from> <to> <dir>   strips from..to-1 into dir (one file each)
+// node scripts/sea-data.mjs build <dir> [out]     the rest, from the strips in dir
+async function main([mode, ...args]) {
+  if (mode === 'strips') {
+    const [from, to, dir] = [+args[0], +args[1], args[2]];
+    await mkdir(dir, { recursive: true });
+    for (let i = from; i < to && i < STRIPS.length; i++) await writeFile(`${dir.replace(/\/?$/, '/')}strip-${i}.json`, JSON.stringify(await fetchStrip(STRIPS[i])));
+    return;
+  }
+  if (mode === 'build') {
+    const dir = args[0].replace(/\/?$/, '/');
+    const names = (await readdir(dir)).filter((n) => /^strip-\d+\.json$/.test(n));
+    if (names.length !== STRIPS.length) throw new Error(`only ${names.length} of ${STRIPS.length} strips`);
+    const parts = await Promise.all(names.map(async (n) => JSON.parse(await readFile(dir + n, 'utf8'))));
+    await save({ ...(await fetchBase()), ...mergeStrips(parts) }, args[1] || DEFAULT_OUT);
+    return;
+  }
+  const parts = [];
+  for (const strip of STRIPS) parts.push(await fetchStrip(strip));
+  await save({ ...(await fetchBase()), ...mergeStrips(parts) }, mode || DEFAULT_OUT);
+}
+
 if (import.meta.url === `file://${process.argv[1]}`) {
-  main(process.argv[2]).catch((err) => { console.error(err.message); process.exit(1); });
+  main(process.argv.slice(2)).catch((err) => { console.error(err.message); process.exit(1); });
 }

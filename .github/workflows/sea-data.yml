@@ -1,6 +1,8 @@
 # Keeps data/sea/ up to date: the land, the ferries and the airports Pintu
 # plans with where no road goes (scripts/sea-data.mjs). Runs once a month, and
-# whenever the hand-checked Southeast Asian ferries change.
+# whenever the hand-checked Southeast Asian ferries change. The world is asked
+# for in six parts at once (each from its own machine, so the map servers share
+# the load), then put together.
 name: Sea crossings data
 
 on:
@@ -19,19 +21,45 @@ permissions:
 
 concurrency:
   group: sea-data
-  cancel-in-progress: false
+  cancel-in-progress: true
 
 jobs:
-  update:
+  strips:
     runs-on: ubuntu-latest
-    timeout-minutes: 150
+    timeout-minutes: 120
+    strategy:
+      fail-fast: true
+      matrix:
+        part: [0, 1, 2, 3, 4, 5]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - name: Build from Natural Earth, OpenStreetMap and OurAirports
-        run: node --max-old-space-size=12000 scripts/sea-data.mjs
+      - name: Ferries, terminals, bridges and tunnels from OpenStreetMap
+        run: node scripts/sea-data.mjs strips $(( ${{ matrix.part }} * 6 )) $(( ${{ matrix.part }} * 6 + 6 )) strips
+      - uses: actions/upload-artifact@v4
+        with:
+          name: strips-${{ matrix.part }}
+          path: strips/
+          retention-days: 3
+
+  build:
+    needs: strips
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: strips-*
+          path: strips
+          merge-multiple: true
+      - name: Put together with Natural Earth's land and OurAirports' airports
+        run: node --max-old-space-size=12000 scripts/sea-data.mjs build strips
       - name: Save if changed
         run: |
           git add -A data/sea

@@ -122,3 +122,15 @@ test('the whole build: land squares, ferries checked and not, airports, and the 
   assert.deepEqual(tile.map((p) => p[0]), [0, 1, 0]);
   assert.deepEqual(tile[0][1].slice(0, 4), [0, 0, 1000, 0]);
 });
+
+test('strips fetched apart, put together: a way in two strips counts once', async () => {
+  const { mergeStrips } = await import('../scripts/sea-data.mjs');
+  const w = { id: 7, tags: { route: 'ferry' }, nodes: [1, 2], geometry: [] };
+  const m = mergeStrips([
+    { ferryWays: [w], terminals: [{ key: 'n1', pt: [0, 0], name: 'A' }], links: [{ id: 3, ends: [[0, 0], [1, 1]] }] },
+    { ferryWays: [w], terminals: [{ key: 'n1', pt: [0, 0], name: 'A' }], links: [{ id: 3, ends: [[0, 0], [1, 1]] }, { id: 4, ends: [[2, 2], [3, 3]] }] },
+  ]);
+  assert.equal(m.ferryWays.length, 1);
+  assert.equal(m.terminals.length, 1);
+  assert.deepEqual(m.links, [[[0, 0], [1, 1]], [[2, 2], [3, 3]]]);
+});
