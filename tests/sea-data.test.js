@@ -136,6 +136,30 @@ test('the whole build: land squares, ferries checked and not, airports, and the 
   assert.deepEqual(tile[0][1].slice(0, 4), [0, 0, 1000, 0]);
 });
 
+test('road joins checked by hand make land one, and a checked landing just off the coast is on it', () => {
+  const data = build({
+    landCollections: WORLD,
+    links: [],
+    ferryWays: [],
+    terminals: [],
+    airportRows: [],
+    checked: {
+      joins: [{ name: 'Causeway', a: [0.9, 0.5], b: [2.1, 0.5] }],
+      ferries: [
+        { id: 'reclaimed', a: { name: 'New Pier', lng: 1.02, lat: 0.5 }, b: { name: 'North Pier', lng: 0.25, lat: 1.3 }, cars: false, mins: 30, often: 'daily', by: 'Boat' },
+        { id: 'rock', a: { name: 'Rock', lng: 1.5, lat: 1.5 }, b: { name: 'North Pier', lng: 0.25, lat: 1.3 }, cars: false, mins: 30, often: 'daily', by: 'Boat' },
+      ],
+    },
+    updated: '2026-11-25',
+  });
+  assert.equal(data.counts.joined, 1);
+  const tile = data.tiles.get('18_9');
+  assert.equal(tile[0][0], tile[1][0], 'the two squares joined by the causeway are one land');
+  const { t, f } = data.ferries;
+  assert.equal(t[f[0][0]][2], tile[0][0], 'the pier on reclaimed land is on the land beside it');
+  assert.equal(t[f[1][0]][2], 2, 'a rock far out at sea is an island of its own (lands 0 and 1 are the squares)');
+});
+
 test('strips fetched apart, put together: a way in two strips counts once', async () => {
   const { mergeStrips } = await import('../scripts/sea-data.mjs');
   const w = { id: 7, tags: { route: 'ferry' }, nodes: [1, 2], geometry: [] };

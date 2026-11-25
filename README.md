@@ -263,6 +263,11 @@ map servers are slow; start it by hand after changing `checked.json`):
   takes those first. Everywhere else, and where nothing checked goes, the ferries are
   OpenStreetMap's, and Pintu says "Dari peta terbuka: semak ia masih belayar".
 - The airports with scheduled flights, from OurAirports (public domain).
+- Road joins the map's bridges miss, set by hand (`joins` in `checked.json`): the Johor–Singapore
+  Causeway (drawn as an embankment) and the Second Link (drawn in pieces that meet at sea), so
+  Singapore is on the same land as the peninsula; and a few elsewhere (Øresund, the Great and
+  Little Belt, the King Fahd Causeway). A checked landing just off the land map's coast, on land
+  reclaimed since (Tanah Merah), counts as on the land beside it.
 
 Checked in November 2026:
 
@@ -277,6 +282,7 @@ Checked in November 2026:
 | Bakauheni (Sumatra) – Merak (Java) | Yes | about 2 h | day and night |
 | Mersing – Tioman; Lumut – Pangkor | No | 2 h; 40 min | several a day |
 | Kuala Besut – Perhentian; Merang – Redang | No | 40 min; 1 h | mostly March to October |
+| Kuala Perlis – Kuah (Langkawi); Kuala Kedah – Kuah | No | about 1 h 15; 1 h 45 | three a day each since March 2026, cut from five for the price of diesel |
 | Kuah (Langkawi) – Tammalang (Satun) | No | about 1 h 15 | once a day |
 | Tawau – Nunukan; Tawau – Tarakan | No | 1 h; 3 h 30 | daily |
 

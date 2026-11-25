@@ -31,6 +31,7 @@ export const TILE = 10;              // degrees a square of land
 const SIMPLIFY = 0.004;              // about 400 m: plenty to tell islands apart
 const ON_LAND = 0.02;                // a terminal this near the coast is on it (about 2 km)
 const BRIDGE_END = 0.01;             // a bridge's end this near a coast is on it
+const CHECKED_NEAR = 0.03;           // a checked landing this near a coast (about 3 km) is on it
 const MIN_KM = 0.8;                  // a ferry shorter than this joins nothing new
 const VIA_TOLERANCE = 0.02;          // the crossing's line, to draw: within 2 km
 const MAX_VIA = 16;
@@ -430,7 +431,9 @@ const r3 = (v) => Math.round(v * 1e3) / 1e3;
 export function build({ landCollections, links, ferryWays, terminals, airportRows, checked, updated }) {
   const polys = landPolygons(landCollections);
   const land = new Land(polys);
-  const { ids, joined } = landIds(land, links);
+  // With the road joins the map's bridges miss (checked.json): a causeway
+  // drawn as an embankment, or a bridge drawn in pieces that meet at sea.
+  const { ids, joined } = landIds(land, [...links, ...(checked?.joins || []).map((j) => [j.a, j.b])]);
   let next = Math.max(-1, ...ids) + 1;
   // A landing on an island too small for the land map: an island of its own,
   // shared with any other landing within 3 km.
@@ -455,10 +458,13 @@ export function build({ landCollections, links, ferryWays, terminals, airportRow
   };
 
   const ferries = [];
+  // A checked landing just off the land map's coast (on land reclaimed since,
+  // like Tanah Merah's) is on the land nearest it.
+  const checkedAt = (pt) => { const i = land.at(pt, CHECKED_NEAR); return i >= 0 ? ids[i] : landAt(pt); };
   // The hand-checked ones first: preferred, with what's known about them.
   for (const f of checked?.ferries || []) {
-    const a = stop(`c:${f.id}:a`, [f.a.lng, f.a.lat], landAt([f.a.lng, f.a.lat]), f.a.name, f.a.short, f.a.country);
-    const b = stop(`c:${f.id}:b`, [f.b.lng, f.b.lat], landAt([f.b.lng, f.b.lat]), f.b.name, f.b.short, f.b.country);
+    const a = stop(`c:${f.id}:a`, [f.a.lng, f.a.lat], checkedAt([f.a.lng, f.a.lat]), f.a.name, f.a.short, f.a.country);
+    const b = stop(`c:${f.id}:b`, [f.b.lng, f.b.lat], checkedAt([f.b.lng, f.b.lat]), f.b.name, f.b.short, f.b.country);
     ferries.push([a, b, f.mins, f.cars ? 1 : 0, f.by, (f.via || []).flat().map(r3), { id: f.id, checked: 1, often: f.often, ...(f.link ? { link: f.link } : {}) }]);
   }
   const blocked = blockedBy(checked?.blocked);
