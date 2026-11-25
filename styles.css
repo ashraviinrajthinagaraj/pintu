@@ -1893,7 +1893,13 @@ a { color: inherit; }
 .sea-step.step-end .sea-icon { background: var(--green); color: #fff; }
 .sea-flag { color: var(--ink) !important; font-weight: 600; }
 .sea-fly { display: flex; align-items: center; gap: 12px; padding: 10px 2px; border-top: 1px solid var(--line); }
-#sea-fly-go { margin: 0 0 6px 46px; }
+.sea-fly-actions { display: flex; flex-wrap: wrap; gap: 4px 16px; margin: 0 0 6px 46px; }
+.sea-fly-actions:not(:has(:not([hidden]))) { display: none; }
+#sea-fly-last { display: block; color: var(--mute); }
+.grab-btn { color: #00B14F; }
+.sea-step .grab-btn { justify-self: start; min-height: 40px; }
+.plan-main .plan-actions { display: flex; flex-wrap: wrap; gap: 0 18px; margin-top: 2px; }
+.plan-main .plan-actions .link-btn { padding-left: 0; padding-right: 0; text-align: left; }
 .sea-check { font-size: 13px; color: var(--mute); margin: 2px 0 0; }
 
 /* The back seat, before locking up: hard to miss, but calm. */

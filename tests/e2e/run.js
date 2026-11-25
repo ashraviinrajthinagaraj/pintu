@@ -2049,6 +2049,7 @@ await check('across the sea: KL to Jakarta by the boat to Batam and the ship on,
   assert.ok(!steps.flat().some((x) => /peta terbuka/.test(x)), 'every ferry on the way checked by hand');
   assert.equal(steps[1].at(-1), 'Jadual');
   assert.equal(steps[2][0], 'Teksi atau bas ke Pelabuhan Batu Ampar');
+  assert.equal(steps[2].at(-1), 'Grab', 'without the car: Grab for this bit');
   assert.match(steps[2][1], /^\d km, kira-kira \d+ min$/);
   assert.deepEqual(steps[3].slice(0, 2), ['Feri: Batu Ampar ke Tanjung Priok', 'Kira-kira 32 j di atas air · Kira-kira seminggu sekali']);
   assert.ok(!steps[3].some((x) => /pasport|letak/.test(x)), 'Batam to Jakarta stays in Indonesia, and the car is already parked');
@@ -2095,7 +2096,13 @@ await check('across the sea: no ferry to Kota Kinabalu, said plainly, and the ai
   assert.match(await text(page, '#sea-sum'), /^Tiada feri belayar antara Semenanjung dengan Sabah, Sarawak atau Labuan/);
   assert.equal(await vis(page, '#sea-legs'), false);
   assert.equal(await text(page, '#sea-fly-title'), 'Terbang, KUL ke BKI');
-  assert.equal(await text(page, '#sea-fly-detail'), 'KLIA – Kota Kinabalu International Airport');
+  assert.match(await text(page, '#sea-fly-detail'), /^KLIA – Kota Kinabalu International Airport: kira-kira 2 j( \d+ min)? di udara, \d+ j( \d+ min)? dari pintu ke pintu\.$/);
+  assert.match(await text(page, '#sea-fly-last'), /^Kemudian \d+ km dari lapangan terbang ke Kota Kinabalu\.$/);
+  // Grab from the airport there: the drop-off filled in, and the name copied in case.
+  assert.equal(await page.getAttribute('#sea-fly-grab', 'href'), 'grab://open?screenType=BOOKING&dropOffLatitude=5.980400&dropOffLongitude=116.073500&dropOffKeywords=Kota%20Kinabalu');
+  await page.evaluate(() => window.addEventListener('click', (e) => { if (e.target.closest('a.grab-btn')) e.preventDefault(); }, true));
+  await page.click('#sea-fly-grab');
+  await page.waitForFunction(() => document.getElementById('toast').textContent === 'Destinasi disalin. Jika Grab tidak mengisinya, tampal sahaja.');
   assert.equal(await page.getAttribute('#sea-fly-find', 'href'), 'https://www.google.com/travel/flights?q=Flights%20from%20KUL%20to%20BKI');
   assert.equal(await vis(page, '#sea-fly-go'), false, 'the big button is the drive to the airport');
   assert.equal(await text(page, '#sea-check'), '');
@@ -2114,6 +2121,37 @@ await check('across the sea: no ferry to Kota Kinabalu, said plainly, and the ai
   await page.click('#start');
   await page.waitForSelector('.route-opt');
   assert.equal(await text(page, '#dest-name'), 'KLIA (KUL)');
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
+await check('flying: too far to drive, said so, and the drive to the airport; a long drive offers flying too', async () => {
+  const jb = seaPlace('Johor Bahru', [103.7618, 1.4927], 'MY', 'Johor');
+  // The route server finding the road too long to work out.
+  const far = await newApp(browser, { ...quiet, photonFeatures: [jb], routeResponse: (b) => (b.locations.at(-1).lat < 2 ? { __status: 400, __json: { error_code: 154, error: 'Path distance exceeds the max distance limit' } } : { trip: cityTrip(), alternates: [] }) });
+  await toSea(far.page, 'johor');
+  assert.equal(await text(far.page, '#sea-head'), 'Terbang ke Johor Bahru');
+  assert.equal(await text(far.page, '#sea-sum'), 'Terlalu jauh untuk dipandu. Naik kapal terbang.');
+  assert.equal(await text(far.page, '#sea-fly-title'), 'Terbang, KUL ke JHB');
+  assert.equal(await text(far.page, '#start'), 'Pandu ke lapangan terbang (KUL)');
+  assert.deepEqual(far.log.errors, []);
+  await far.ctx.close();
+  // Nine hours by road: flying door to door is offered alongside.
+  const long = () => { const trip = cityTrip(); trip.summary = { ...(trip.summary || {}), time: 9 * 3600 }; return trip; };
+  const { ctx, page, log } = await newApp(browser, { ...quiet, scale: 2, photonFeatures: [jb], routeResponse: () => ({ trip: long(), alternates: [] }) });
+  await page.evaluate(([lng, lat]) => window.__gps.push(lng, lat, { accuracy: 10 }), P.a);
+  await page.click('#where');
+  await page.fill('#search-input', 'johor');
+  await page.waitForSelector('#search-results .place');
+  await pickPlace(page);
+  await page.waitForSelector('#plan-fly:not([hidden])');
+  assert.equal(await text(page, '#plan-fly-title'), 'Atau terbang: KUL ke JHB');
+  assert.match(await text(page, '#plan-fly-detail'), /^Kira-kira \d+ j( \d+ min)? dari pintu ke pintu, termasuk 2 jam di lapangan terbang\. Memandu: 9 j\.$/);
+  assert.equal(await page.getAttribute('#plan-fly-find', 'href'), 'https://www.google.com/travel/flights?q=Flights%20from%20KUL%20to%20JHB');
+  await page.evaluate(() => document.getElementById('plan-fly').scrollIntoView({ block: 'center' }));
+  await page.screenshot({ path: `${shots}/13i-fly-instead.png` });
+  await page.click('#plan-fly-go');
+  await page.waitForFunction(() => document.getElementById('dest-name').textContent === 'KLIA (KUL)');
   assert.deepEqual(log.errors, []);
   await ctx.close();
 });

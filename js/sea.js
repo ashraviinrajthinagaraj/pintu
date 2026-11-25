@@ -174,6 +174,24 @@ export function nearestAirport(data, p, land) {
 // A flight search, as a link: where to look, not flights Pintu shows.
 export const flightsLink = (a, b) => `https://www.google.com/travel/flights?q=${encodeURIComponent(`Flights from ${a.code} to ${b.code}`)}`;
 
+const AIR_KMH = 750;                 // a jet, airport to airport
+const AIR_SPARE_S = 30 * 60;         // taxiing, climbing, landing
+const AIRPORT_S = 2 * 3600;          // there before, and out after
+const CITY_KMH = 50;                 // from the airport into town
+
+// Flying door to door: the drive to the nearest airport on your side, the
+// flight (a guess from the distance), and on from the airport there.
+export function flyPlan(data, from, to, landFrom, landTo) {
+  const A = nearestAirport(data, from, landFrom), B = nearestAirport(data, to, landTo);
+  if (!A || !B || A.code === B.code) return null;
+  const firstKm = (haversine(at(from), [A.lng, A.lat]) * ROAD) / 1000;
+  const lastKm = (haversine([B.lng, B.lat], at(to)) * ROAD) / 1000;
+  const air = (haversine([A.lng, A.lat], [B.lng, B.lat]) / 1000 / AIR_KMH) * 3600 + AIR_SPARE_S;
+  const first = { km: firstKm, s: (firstKm / ROAD_KMH) * 3600 };
+  const last = { km: lastKm, s: (lastKm / CITY_KMH) * 3600 };
+  return { from: A, to: B, link: flightsLink(A, B), air, first, last, door: first.s + AIRPORT_S + air + last.s };
+}
+
 /* ---------- The way ---------- */
 
 const roadS = (a, b) => (haversine(at(a), at(b)) * ROAD / 1000 / ROAD_KMH) * 3600;
@@ -290,9 +308,7 @@ export function planSea(data, from, to, landFrom, landTo) {
   const hops = none ? null : bestCrossings(data, from, to, landFrom, landTo);
   let legs = hops ? legsBy(from, to, hops) : null;
   const s = legs ? legs.reduce((n, l) => n + l.s, 0) : 0;
-  const fromAir = nearestAirport(data, from, landFrom), toAir = nearestAirport(data, to, landTo);
-  const fly = (!legs || s > FLY_AFTER_S) && fromAir && toAir && fromAir.code !== toAir.code
-    ? { from: fromAir, to: toAir, link: flightsLink(fromAir, toAir) } : null;
+  const fly = !legs || s > FLY_AFTER_S ? flyPlan(data, from, to, landFrom, landTo) : null;
   // Days round by other seas, when a flight goes straight there: that's no way.
   if (legs && fly && s > Math.max(FLY_AFTER_S, DETOUR * roadS(from, to))) return { legs: null, gap: 'seaRoundabout', round: s, fly, note };
   if (legs) return { legs, s, fly, note, checked: legs.every((l) => l.kind !== 'ferry' || l.ferry.checked) };
@@ -301,12 +317,28 @@ export function planSea(data, from, to, landFrom, landTo) {
 
 // All of it: the data loaded, where each place is, and the way. Null when
 // there's nothing to say (a road should go, or the data couldn't be had).
-export async function seaWay(from, to, { load = loadSea } = {}) {
+// `far`: the road was too long to work out; on the same land, then, flying.
+export async function seaWay(from, to, { load = loadSea, far = false } = {}) {
   if (!ok(from) || !ok(to)) return null;
   try {
     const data = await load();
     const [a, b] = await Promise.all([landOf(data, from), landOf(data, to)]);
-    return planSea(data, from, to, a, b);
+    const sea = planSea(data, from, to, a, b);
+    if (sea || !far) return sea;
+    const fly = flyPlan(data, from, to, a, b);
+    return fly ? { legs: null, gap: 'seaTooFar', far: true, fly, note: null } : null;
+  } catch {
+    return null;
+  }
+}
+
+// Flying instead of a long drive: the plan door to door, or null.
+export async function flyWay(from, to, { load = loadSea } = {}) {
+  if (!ok(from) || !ok(to)) return null;
+  try {
+    const data = await load();
+    const [a, b] = await Promise.all([landOf(data, from), landOf(data, to)]);
+    return flyPlan(data, from, to, a, b);
   } catch {
     return null;
   }

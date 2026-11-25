@@ -16,8 +16,9 @@ import { MAX_STOPS, suggestOrder } from './errands.js';
 import { loadWildlife, zoneAhead, zonesOnRoute } from './wildlife.js';
 import { CROSSINGS, crossingOf, fetchCameras as fetchCrossingCameras, throughFor } from './crossings.js';
 import { ferryLegs, timetableSearch } from './ferries.js';
-import { rough, seaFeatures, seaCoords, seaWay } from './sea.js';
+import { flyWay, rough, seaFeatures, seaCoords, seaWay } from './sea.js';
 import { band as hazeBand, hazeAhead, hazeOn, loadHaze } from './haze.js';
+import { grabLink } from './grab.js';
 import { CHARACTER_IDS, characterAbout, characterName, characterTag, characterVoice, dress, pick, sample } from './characters.js';
 import { plainSpeech } from './delivery.js';
 import { DriveWatch, OVER_BY_KMH, RESTED_MS } from './drive-watch.js';
@@ -1418,6 +1419,36 @@ function renderPlanDark(route) {
   $('plan-dark-detail').textContent = t(`${key}Detail`, { sunset: clock(dark.sun.set), sunrise: clock(dark.sun.rise), arrive: dark.end ? clock(dark.end) : '' });
 }
 
+// A long drive: flying instead, when door to door it's clearly quicker.
+const FLY_DRIVE_S = 8 * 3600;
+function renderPlanFly(route) {
+  const row = $('plan-fly');
+  const end = routeEnd();
+  if (!route || onFoot() || S.stops.length || withTraffic(route) < FLY_DRIVE_S || !end) { row.hidden = true; return; }
+  if (S.planFly?.routeId !== route.id) {
+    S.planFly = { routeId: route.id, fly: null };
+    row.hidden = true;
+    flyWay(S.routeFrom, end).then((fly) => {
+      if (S.planFly?.routeId !== route.id) return;
+      S.planFly.fly = fly;
+      if (S.view === 'preview' && S.routes[S.selected]?.id === route.id) renderPlanFly(route);
+    });
+    return;
+  }
+  const fly = S.planFly.fly;
+  const drive = withTraffic(route);
+  row.hidden = !fly || fly.door > drive * 0.75;
+  if (row.hidden) return;
+  const lang = getLang();
+  $('plan-fly-icon').innerHTML = UI.plane;
+  $('plan-fly-title').textContent = t('planFlyTitle', { from: fly.from.code, to: fly.to.code });
+  $('plan-fly-detail').textContent = t('planFlyDetail', { door: fmtDuration(rough(fly.door), lang), drive: fmtDuration(rough(drive), lang) });
+  $('plan-fly-go').textContent = t('seaDriveAirport', { code: fly.from.code });
+  const find = $('plan-fly-find');
+  find.href = fly.link;
+  find.textContent = t('seaFlights');
+}
+
 // Haze: on an unhealthy day, the worst air along the way and where it ends,
 // from DOE's readings as the user's IPU dashboard publishes them. Nothing said
 // on a clear day, or when the readings are old or can't be had.
@@ -2811,7 +2842,7 @@ async function loadRoutes() {
     if (ctrl.signal.aborted || err.code === 'cancelled') return;
     S.startWhenRouted = false;
     // No road goes there: across the sea, by the ferries that sail, or none.
-    if ((err.code === 'no_route' || err.code === 'too_far') && await trySea(from, ctrl)) return;
+    if ((err.code === 'no_route' || err.code === 'too_far') && await trySea(from, ctrl, { far: err.code === 'too_far' })) return;
     if (ctrl.signal.aborted) return;
     S.routeState = 'error';
     S.routeError = routeErrorKey(err);
@@ -2821,10 +2852,10 @@ async function loadRoutes() {
 
 // The way across the sea, when no road or car ferry goes: shown in place of
 // routes, if there's anything to say. True when shown.
-async function trySea(from, ctrl) {
+async function trySea(from, ctrl, { far = false } = {}) {
   const end = routeEnd();
   if (!end || hiking() || S.stops.length) return false;
-  const sea = await seaWay(from, end);
+  const sea = await seaWay(from, end, { far });
   if (ctrl.signal.aborted || !sea) return false;
   S.sea = sea;
   S.routeState = 'sea';
@@ -3598,6 +3629,7 @@ function renderPlan() {
   }));
 
   renderPlanWild(route);
+  renderPlanFly(route);
   renderPlanFerry(route);
   renderPlanCross();
   renderPlanOrder();
@@ -3942,6 +3974,33 @@ const CAMERAS_FRESH_MS = 90e3;   // photos are asked for again after this
 // The trip over each crossing, when it goes between Johor and Singapore.
 /* ---------- Across the sea ---------- */
 
+// A distance worth giving for a guess: to the kilometre, or ten.
+const roughKm = (km) => fmtDistance((km < 20 ? Math.max(1, Math.round(km)) : Math.round(km / 10) * 10) * 1000);
+
+// Grab for a ride on, where Grab runs: a link that opens it with the drop-off,
+// and the place's name copied in case it isn't filled in.
+function setGrab(a, place) {
+  const href = place && Number.isFinite(place.lat) ? grabLink(place) : null;
+  a.hidden = !href;
+  if (!href) return false;
+  a.href = href;
+  a.textContent = t('grabTo');
+  a.dataset.name = place.name || '';
+  return true;
+}
+function grabButton(place) {
+  const a = document.createElement('a');
+  a.className = 'link-btn grab-btn';
+  return setGrab(a, place) ? a : null;
+}
+document.addEventListener('click', (e) => {
+  const a = e.target.closest?.('a.grab-btn');
+  if (!a) return;
+  const name = a.dataset.name;
+  if (name) navigator.clipboard?.writeText(name).catch(() => {});
+  toast(t('grabCopied'));
+});
+
 // Somewhere no road goes: the way by the ferries that sail there, leg by leg,
 // or that none does and the airport instead. See sea.js.
 const seaShown = () => S.routeState === 'sea' && !!S.sea;
@@ -3979,7 +4038,7 @@ function renderSea() {
   if (!sea) return;
   const lang = getLang();
   const dest = routeEnd();
-  $('sea-head').textContent = t(sea.legs ? 'seaHead' : 'seaNone', { to: dest.name });
+  $('sea-head').textContent = t(sea.legs ? 'seaHead' : sea.far ? 'flyHead' : 'seaNone', { to: dest.name });
   $('sea-sum').textContent = sea.legs ? t('seaSum', { time: fmtDuration(rough(sea.s), lang) }) : t(sea.gap, { time: fmtDuration(rough(sea.round || 0), lang) });
 
   const step = (cls, icon, parts) => {
@@ -4004,8 +4063,11 @@ function renderSea() {
     if (l.kind === 'road') {
       const name = l.last ? dest.name : l.to.name || t('seaTheFerry');
       const title = !l.car ? t('seaRide', { to: name }) : withCar() ? t('seaDrive', { to: name }) : t('seaGo', { to: name });
-      return step('step-walk', l.car ? (S.mode === 'motorcycle' ? UI.moto : withCar() ? UI.car : UI.walk) : UI.bus,
-        [line('strong', title), line('p', t('seaAbout', { km: fmtDistance((l.km < 20 ? Math.max(1, Math.round(l.km)) : Math.round(l.km / 10) * 10) * 1000), time: fmtDuration(rough(l.s), lang) }))]);
+      const parts = [line('strong', title), line('p', t('seaAbout', { km: roughKm(l.km), time: fmtDuration(rough(l.s), lang) }))];
+      // Without the car: Grab for this bit, where Grab runs.
+      const grab = !l.car && grabButton(l.last ? { ...dest } : { lng: l.to.lng, lat: l.to.lat, name: l.to.name });
+      if (grab) parts.push(grab);
+      return step('step-walk', l.car ? (S.mode === 'motorcycle' ? UI.moto : withCar() ? UI.car : UI.walk) : UI.bus, parts);
     }
     const f = l.ferry;
     const title = l.from.short && l.to.short ? t('seaCross', { from: l.from.short, to: l.to.short }) : f.name ? t('seaCrossNamed', { name: f.name }) : t('seaCrossAny');
@@ -4042,14 +4104,17 @@ function renderSea() {
   const fly = sea.fly;
   $('sea-fly').hidden = !fly;
   $('sea-fly-go').hidden = !fly || !sea.legs;
+  $('sea-fly-grab').hidden = true;
   if (fly) {
     $('sea-fly-icon').innerHTML = UI.plane;
     $('sea-fly-title').textContent = t(sea.legs ? 'seaOrFly' : 'seaFly', { from: fly.from.code, to: fly.to.code });
-    $('sea-fly-detail').textContent = `${fly.from.name} – ${fly.to.name}`;
+    $('sea-fly-detail').textContent = t('flyDetail', { from: fly.from.name, to: fly.to.name, air: fmtDuration(rough(fly.air), lang), door: fmtDuration(rough(fly.door), lang) });
+    $('sea-fly-last').textContent = t('flyLast', { km: roughKm(fly.last.km), to: dest.name });
     const find = $('sea-fly-find');
     find.href = fly.link;
     find.textContent = t('seaFlights');
     $('sea-fly-go').textContent = t(withCar() ? 'seaDriveAirport' : 'seaGoAirport', { code: fly.from.code });
+    setGrab($('sea-fly-grab'), { ...dest });
   }
   $('sea-check').textContent = sea.legs ? t('seaCheck') : '';
 }
@@ -8853,6 +8918,7 @@ function wire() {
   // Away from a chosen start, the main button shows the route instead of driving it.
   $('start').addEventListener('click', () => (seaFirst() ? seaGo(seaFirst()) : beginTrip({ simulate: awayFromStart() })));
   $('sea-fly-go').addEventListener('click', () => S.sea?.fly && seaGo({ airport: S.sea.fly.from }));
+  $('plan-fly-go').addEventListener('click', () => S.planFly?.fly && seaGo({ airport: S.planFly.fly.from }));
   $('try-sim').addEventListener('click', () => {
     if (awayFromStart()) driveViaStart();
     else beginTrip({ simulate: true });

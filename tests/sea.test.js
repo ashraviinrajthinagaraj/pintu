@@ -171,3 +171,23 @@ test('without the data, nothing is said rather than something wrong', async () =
   assert.equal(await seaWay(P.KL, P.KK, { load: async () => { throw new Error('offline'); } }), null);
   assert.equal(planSea(DATA, P.KL, P.KK, null, 3), null);
 });
+
+test('flying door to door: to the airport, the flight, and on from the airport', async () => {
+  const p = await plan('KL', 'KK');
+  const f = p.fly;
+  assert.ok(f.first.km > 40 && f.first.km < 90, 'KL to KLIA');
+  assert.ok(f.air > 2 * 3600 && f.air < 3.5 * 3600, 'about two and a half hours in the air');
+  assert.ok(f.last.km < 20, 'KKIA into town');
+  assert.ok(f.door > f.first.s + f.air + f.last.s, 'with time at the airport');
+});
+
+test('too far to drive on the same land: flying, said so', async () => {
+  // As if the route server found the road too long to work out.
+  const p = await seaWay(P.KL, P.SINGAPORE, { load, far: true });
+  assert.equal(p.legs, null);
+  assert.equal(p.gap, 'seaTooFar');
+  assert.ok(p.far);
+  assert.deepEqual([p.fly.from.code, p.fly.to.code], ['KUL', 'SIN']);
+  // Otherwise, on the same land, nothing to say: the road goes.
+  assert.equal(await seaWay(P.KL, P.SINGAPORE, { load }), null);
+});

@@ -289,6 +289,25 @@ offers flying: the nearest airport on each side, the drive to it, and a link to 
 flights (Pintu shows no flights itself). Ferries start and stop, so the checked list needs
 looking over each year, as the festival dates do.
 
+### Flying, door to door
+
+Wherever Pintu offers flying (no ferry goes, the way by sea takes most of a day, or the road is
+too long for the route planner to work out: "Terbang ke …"), it's the whole trip: the drive to
+the nearest airport with scheduled flights on your side, about how long in the air (a guess from
+the distance), about how long door to door with two hours at the airports, and the way on from
+the airport at the other end. "Cari penerbangan" searches the flights (Pintu shows none itself);
+the drive to the airport is the big button, and the car parks there come up as at any
+destination. On a long drive (eight hours or more) where flying door to door would be clearly
+quicker, the route screen offers it too: "Atau terbang: KUL ke BKI".
+
+### Grab for the last bit
+
+Where the car stays behind (after a ferry for people only, or a flight) and the way on is in
+Southeast Asia, a "Grab" button opens Grab's booking screen with the drop-off already set
+(`js/grab.js`). Grab doesn't publish a way for other apps to do this: the link is the one its own
+adverts open the booking screen with, with the drop-off as other apps pass it. In case Grab
+doesn't fill it in, the place's name is copied too, ready to paste.
+
 ## By bus, train and on foot
 
 The **Transit** choice next to Kereta, Motor and Jalan plans the trip by public transport,

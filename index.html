@@ -200,12 +200,16 @@
     <p id="sea-sum" class="sea-sum"></p>
     <ol id="sea-legs" class="sea-legs"></ol>
     <p id="sea-note" class="tip tip-note" hidden></p>
+    <!-- Flying, door to door: to the airport, the flight, and on from the airport there -->
     <div id="sea-fly" class="sea-fly" hidden>
       <span id="sea-fly-icon" class="plan-icon"></span>
-      <div class="plan-main"><strong id="sea-fly-title"></strong><span id="sea-fly-detail"></span></div>
+      <div class="plan-main"><strong id="sea-fly-title"></strong><span id="sea-fly-detail"></span><span id="sea-fly-last"></span></div>
       <a id="sea-fly-find" class="link-btn" target="_blank" rel="noopener"></a>
     </div>
-    <button id="sea-fly-go" class="link-btn" type="button" hidden></button>
+    <div class="sea-fly-actions">
+      <button id="sea-fly-go" class="link-btn" type="button" hidden></button>
+      <a id="sea-fly-grab" class="link-btn grab-btn" hidden></a>
+    </div>
     <p id="sea-check" class="sea-check"></p>
   </div>
   <!-- By bus, train and on foot: the trips there, and each one step by step -->
@@ -250,6 +254,14 @@
     <div id="plan-haze" class="plan-row plan-haze" role="note" hidden>
       <span class="plan-icon" id="plan-haze-icon"></span>
       <span class="plan-main"><strong id="plan-haze-title"></strong><span id="plan-haze-detail"></span><span id="plan-haze-credit" class="plan-credit"></span></span>
+    </div>
+    <!-- A long drive: flying instead, door to door -->
+    <div id="plan-fly" class="plan-row plan-other" hidden>
+      <span id="plan-fly-icon" class="plan-icon"></span>
+      <div class="plan-main">
+        <strong id="plan-fly-title"></strong><span id="plan-fly-detail"></span>
+        <span class="plan-actions"><button id="plan-fly-go" class="link-btn" type="button"></button><a id="plan-fly-find" class="link-btn" target="_blank" rel="noopener"></a></span>
+      </div>
     </div>
     <div id="plan-ferry" class="plan-row plan-other" hidden>
       <span id="plan-ferry-icon" class="plan-icon"></span>
