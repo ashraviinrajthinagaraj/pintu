@@ -83,6 +83,7 @@ import { ARRIVED_M, CLEAR_AHEAD_M, CLEAR_M, LEFT_M, LOOK_M, SOON_M, WATCH_MS, pi
 import { Dashcam, clipFiles, deleteClip, getClip, keepClip, listClips } from './dashcam.js';
 import { LONG_KM, festivalNear, isRamadan, planDrive, prayersBetween, restOfStop } from './kampung.js';
 import { DAY_S, planDays } from './roadtrip.js';
+import { FROM_2027, sgCharges, sgTotal } from './sgcost.js';
 import { ANSWER_S, CrashWatch, endGuard, followGuard, guardAlert, guardLink, guardOk, guardStatus, myGuard, startGuard, watchGuard } from './crash.js';
 import { farAs, keepYears, mapOf, yearSummary, yearsToTell } from './wrapped.js';
 import { HikeLog, climbLeft, darkness, downSeconds, heightAt, isDark, profileOf, profileShape, profileStats, sunTimes } from './hike.js';
@@ -1434,7 +1435,7 @@ function renderPlanBorder(route) {
     loadStates().then((states) => {
       if (S.borders?.routeId !== route.id) return;
       S.borders.list = crossingsOn(route, states);
-      if (S.view === 'preview' && S.routes[S.selected]?.id === route.id) { renderPlanBorder(route); renderPlanKampung(route); }
+      if (S.view === 'preview' && S.routes[S.selected]?.id === route.id) { renderPlanBorder(route); renderPlanSg(route); renderPlanKampung(route); }
     }).catch(() => {});
     return;
   }
@@ -1462,6 +1463,31 @@ function renderPlanBorder(route) {
   });
   $('plan-border-papers').replaceChildren(...items);
   $('plan-border-there').textContent = t('borderThere', { country, police: info.police, ambulance: info.ambulance });
+}
+
+// Into Singapore: what a Malaysian car pays that day, VEP and ERP, from the
+// Autopass card. Its own car's rules, not gantry by gantry (sgcost.js).
+function renderPlanSg(route) {
+  const row = $('plan-sg');
+  const c = route && S.borders?.routeId === route.id && !onFoot() ? (S.borders.list || []).find((x) => x.into === 'SG') : null;
+  row.hidden = !c;
+  if (!c) return;
+  const lang = getLang();
+  const at = Date.now() + timeBetween(route, 0, c.s) * 1000;
+  const ch = sgCharges(at);
+  const total = sgTotal(ch);
+  const day = new Date(at).toDateString() === new Date().toDateString() ? t('sgToday') : new Date(at).toLocaleDateString(locale(), { weekday: 'long' });
+  $('plan-sg-icon').innerHTML = UI.card;
+  $('plan-sg-title').textContent = t('sgTitle', { day, total });
+  const lines = [];
+  if (ch.vep === 0) lines.push(t('sgVepFree'));
+  else if (ch.eveningFree) lines.push(t('sgVepEvening', { vep: ch.vep }));
+  else lines.push(t('sgVep', { vep: ch.vep }));
+  lines.push(ch.erp === 0 ? t('sgErpFree') : t(ch.rules === 2026 ? 'sgErp' : 'sgErpObu', { erp: ch.erp }));
+  if (ch.rules === 2026) lines.push(t('sgFreeDays'));
+  if (ch.rules === 2026 && FROM_2027 - Date.now() < 120 * 86400e3) lines.push(t('sg2027'));
+  lines.push(t('sgAutopass'));
+  $('plan-sg-lines').replaceChildren(...lines.map((text) => h('li', '', text)));
 }
 
 // While driving: the border coming up, and the country you're in after it.
@@ -3701,6 +3727,7 @@ function renderPlan() {
 
   renderPlanWild(route);
   renderPlanBorder(route);
+  renderPlanSg(route);
   renderPlanFly(route);
   renderPlanFerry(route);
   renderPlanCross();

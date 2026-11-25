@@ -409,6 +409,23 @@ data.gov.sg to the phone, about once every one and a half minutes at most, with 
 Malaysia's own cameras at the checkpoints aren't open to use. With stops on the way, the card
 isn't shown.
 
+### What a Malaysian car pays in Singapore
+
+When the route goes into Singapore, the route screen says what your car will be charged there
+that day (`js/sgcost.js`): "Di Singapura hari ini: kira-kira S$40". A car registered in Malaysia
+has no Singapore unit to pay ERP gantry by gantry, so it pays ERP as a flat fee for the day,
+with the Vehicle Entry Permit, from the Autopass card on the way out (LTA, OneMotoring):
+
+- Until 31 December 2026: VEP S$35 a day on weekdays (free on weekends and Singapore's public
+  holidays, for the first 10 chargeable days each year, and entering from 5 pm and leaving by
+  2 am); ERP S$5 a day.
+- From 1 January 2027 (LTA, February 2026): VEP S$50 a day on weekdays, with no free days or
+  hours; ERP S$10 for each ERP day (not Sundays or public holidays) for a car without an OBU.
+
+It also says to apply for the Autopass card at least two weeks before, activate it online and
+top it up beforehand, as there are no machines at the checkpoints. Singapore's public holidays
+aren't counted, only said.
+
 ## Over a land border
 
 When a route leaves Malaysia by land for Thailand, Brunei or Indonesian Borneo (`js/borders.js`),

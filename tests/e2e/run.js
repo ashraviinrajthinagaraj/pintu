@@ -3549,6 +3549,26 @@ await check('a land border: into Thailand at Bukit Kayu Hitam, when it\'s open, 
   await ctx.close();
 });
 
+await check('into Singapore: what a Malaysian car pays there that day, VEP and the flat ERP, from the Autopass card', async () => {
+  const start = [103.76, 1.49];
+  const raw = () => buildTrip(start, [{ to: [103.769, 1.4455], kph: 40, street: 'Tambak Johor' }, { to: [103.85, 1.30], kph: 60, street: 'BKE' }]);
+  const { ctx, page, log } = await newApp(browser, { ...quiet, forecast: dryForecast, warnings: () => [], routeResponse: () => ({ trip: raw(), alternates: [] }), photonFeatures: [seaPlace('Orchard', [103.85, 1.30], 'SG', 'Singapore')] });
+  await page.evaluate(([lng, lat]) => window.__gps.push(lng, lat, { accuracy: 10 }), start);
+  await page.click('#where');
+  await page.fill('#search-input', 'orchard');
+  await page.waitForSelector('#search-results .place');
+  await pickPlace(page);
+  await page.waitForSelector('#plan-sg:not([hidden])');
+  assert.match(await text(page, '#plan-sg-title'), /^Di Singapura (hari ini|\S+): kira-kira S\$\d+$/);
+  const lines = await page.$$eval('#plan-sg-lines li', (els) => els.map((el) => el.textContent));
+  assert.ok(lines.some((x) => /^VEP /.test(x)));
+  assert.ok(lines.some((x) => /^ERP /.test(x)));
+  assert.equal(lines.at(-1), 'Dibayar dari kad Autopass bila keluar: mohon 2 minggu awal, aktifkan dalam talian, dan tambah nilai dahulu (tiada mesin di sempadan).');
+  assert.equal(await vis(page, '#plan-border'), false, 'Singapore has its own');
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
 // DOE's readings as the user's IPU dashboard publishes them, read 20 minutes ago.
 const hazeFile = (stations) => {
   const when = new Date(Date.now() - 20 * 60e3).toISOString();
