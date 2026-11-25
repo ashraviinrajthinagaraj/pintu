@@ -18,7 +18,7 @@ export const CONFIG = {
   // until then it refuses and the FOSSGIS public server is used instead.
   routing: [
     { name: 'stadia', url: 'https://api.stadiamaps.com/route/v1', traceUrl: 'https://api.stadiamaps.com/trace_attributes/v1', matrixUrl: 'https://api.stadiamaps.com/matrix/v1', method: 'POST' },
-    { name: 'fossgis', url: 'https://valhalla1.openstreetmap.de/route', traceUrl: 'https://valhalla1.openstreetmap.de/trace_attributes', matrixUrl: 'https://valhalla1.openstreetmap.de/sources_to_targets', method: 'GET' },
+    { name: 'fossgis', url: 'https://valhalla1.openstreetmap.de/route', traceUrl: 'https://valhalla1.openstreetmap.de/trace_attributes', matrixUrl: 'https://valhalla1.openstreetmap.de/sources_to_targets', locateUrl: 'https://valhalla1.openstreetmap.de/locate', method: 'GET' },
   ],
 
   search: {

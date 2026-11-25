@@ -11,7 +11,7 @@ import { built as seaBuilt } from '../helpers/sea-world.js';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import assert from 'node:assert/strict';
-import { altTrip, along, buildTrip, cityTrip, multiLeg, P } from '../helpers/fixtures.js';
+import { altTrip, along, buildTrip, cityTrip, encodePolyline, multiLeg, P } from '../helpers/fixtures.js';
 import { bearing, haversine } from '../../js/geo.js';
 import { prepareTrip } from '../../js/routing.js';
 import { speech } from '../../js/instructions.js';
@@ -3785,6 +3785,52 @@ await check('halal only: food marked halal first, then likely halal, none marked
   await page.click('#explore-cats .cat:nth-child(3)');
   await page.waitForTimeout(300);
   assert.equal(await vis(page, '#explore-halal'), false);
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
+await check('a long drive, too far for the routing server in one go: worked out in parts, broken at Bangkok, joined as one', async () => {
+  const KL = [101.6869, 3.139], WAT = [99.8592, 19.91];
+  const km = ([a, b], [c, d]) => {
+    const r = Math.PI / 180, x = Math.sin(((d - b) * r) / 2) ** 2 + Math.cos(b * r) * Math.cos(d * r) * Math.sin(((c - a) * r) / 2) ** 2;
+    return 12742 * Math.asin(Math.sqrt(x));
+  };
+  // A straight road, a point every 10 km or so, as Valhalla sends it.
+  const road = (a, b) => {
+    const n = Math.max(2, Math.round(km(a, b) / 10));
+    const coords = Array.from({ length: n + 1 }, (_, k) => [a[0] + ((b[0] - a[0]) * k) / n, a[1] + ((b[1] - a[1]) * k) / n]);
+    const length = km(a, b), time = (length / 80) * 3600;
+    const summary = { length, time, has_toll: false, has_highway: true, has_ferry: false };
+    return { summary, legs: [{ summary, shape: encodePolyline(coords), maneuvers: [
+      { type: 1, instruction: 'Drive north on AH2.', street_names: ['AH2'], begin_shape_index: 0, end_shape_index: n, length, time, highway: true },
+      { type: 4, instruction: 'You have arrived.', begin_shape_index: n, end_shape_index: n, length: 0, time: 0 },
+    ] }] };
+  };
+  const routeResponse = (body) => {
+    const pts = body.locations.map((l) => [l.lon, l.lat]);
+    const total = pts.slice(1).reduce((n, p, i) => n + km(pts[i], p), 0);
+    if (total > 1500) return { __status: 400, __json: { error_code: 154, error: 'Path distance exceeds the max distance limit: 1500000 meters', status_code: 400 } };
+    return { trip: road(pts[0], pts.at(-1)) };
+  };
+  const { ctx, page, log } = await newApp(browser, { ...quiet, scale: 2, forecast: dryForecast, warnings: () => [], routeResponse, photonFeatures: [seaPlace('Wat Phra Singh', WAT, 'TH', 'Chiang Rai')] });
+  await page.evaluate(([lng, lat]) => window.__gps.push(lng, lat, { accuracy: 10 }), KL);
+  await page.click('#where');
+  await page.fill('#search-input', 'wat phra singh');
+  await page.waitForSelector('#search-results .place');
+  await pickPlace(page);
+  await page.waitForSelector('.route-opt', { timeout: 30000 });
+  // Asked whole and refused, then KL to Bangkok and Bangkok on, then each again from short of Bangkok.
+  const asked = log.fossgis.filter((b) => b.id !== 'pintu-compare').map((b) => b.locations.map((l) => [l.lon, l.lat]));
+  assert.ok(asked.length >= 3, `${asked.length} asked`);
+  assert.deepEqual(asked[1].at(-1), [100.5018, 13.7563], 'broken at Bangkok');
+  assert.equal(await page.locator('.route-opt').count(), 1);
+  assert.match(await text(page, '.route-opt .route-dist'), /^1[,.]?8\d\d km$/);
+  assert.equal(await text(page, '.route-opt .route-pieces'), 'Dikira dalam 2 bahagian: terlalu jauh untuk sekali gus');
+  assert.equal(await page.$eval('.route-opt .route-pieces', (el) => el.scrollWidth <= el.clientWidth), true, 'not cut short');
+  assert.equal(await page.locator('#plan-stops .stop-row').count(), 0, 'no stop where it was joined');
+  assert.equal(await page.isDisabled('#start'), false);
+  await noOverflow(page, 'long');
+  await page.screenshot({ path: `${shots}/long-trip.png` });
   assert.deepEqual(log.errors, []);
   await ctx.close();
 });

@@ -850,6 +850,29 @@ is than the busiest hour; tapping any other bar says the same for that one. Each
 TomTom request, so nothing is asked until the row is opened, eight at most per day looked at,
 and each day's answers are kept while the plan is open.
 
+## Very long drives
+
+The public routing server (FOSSGIS's Valhalla) won't work out a trip in one go when the straight
+lines between its points add up to more than 1,500 km by car or motorbike, 150 km by bicycle or
+100 km on foot (it said so when asked, November 2026). KL to Chiang Rai is about 1,880 km that way.
+So when it refuses, Pintu asks for the trip in pieces and joins them into one route
+(`js/long-trip.js`), with "Dikira dalam 2 bahagian" on the route:
+
+- **Where to break it.** In Southeast Asia, at a town the main roads go through (Bangkok,
+  Chumphon, Nakhon Ratchasima, and so on), found along a small map of the long roads town to town:
+  the straight line from Singapore to Vientiane is out over the Gulf of Thailand, but the road goes
+  round by Chumphon and Bangkok. Elsewhere, on a road found near the straight line (by the
+  server's `locate`; never a ferry's line out at sea, and main roads first).
+- **Not through the town, not out and back.** Each piece is asked for again from where the way on
+  leaves the way there (a road found off the way: out to it and back), or else from 60 km short
+  of it, so the way on can go round the town; kept if quicker. Those points are asked for facing
+  the way the road goes, so there's no turning round there.
+- **One route.** Where two pieces meet there's no arriving and setting off: the road simply goes
+  on, as it would have if asked for whole. Stops you've added stay stops.
+
+Up to five pieces (about 6,000 km by car); beyond that, or where no road goes, Pintu says so, and
+offers flying. Only one route is offered for such a trip: the server can't offer others in pieces.
+
 ## Balik kampung
 
 On a drive of 150 km or more, by car or motorbike, the plan has **Balik kampung? Rancang hentian**

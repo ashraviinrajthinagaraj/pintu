@@ -5,9 +5,11 @@ import { roadNames } from './instructions.js';
 import { climbOf } from './eco.js';
 import { retimeForHiking } from './hike.js';
 import { CALM_PENALTY } from './calm.js';
+import { LIMIT_M, MAX_PIECES, PIECE_SHARE, candidatesAround, crowAlong, joinTrips, planPieces, pullBack, roadsFound, spurBase } from './long-trip.js';
 
 const MIN_GAP_MS = 1200;   // the public routing servers ask for about one call a second
 const TIMEOUT_MS = 15000;
+const PIECE_TIMEOUT_MS = 45000;   // a piece of a long trip is a lot to work out
 
 export class RouteError extends Error {
   constructor(code, message) { super(message || code); this.code = code; }
@@ -25,7 +27,7 @@ export const takeRouteId = () => nextRouteId++;
 
 const COSTING = { car: 'auto', motorcycle: 'motorcycle', bicycle: 'bicycle', walk: 'pedestrian' };
 
-function buildBody({ from, to, stops = [], through = [], mode, avoidTolls, heading, alternates, id, hiking = false, wheelchair = false, lit = false, calm = false }) {
+function buildBody({ from, to, stops = [], through = [], mode, avoidTolls, heading, arriveHeading, alternates, id, hiking = false, wheelchair = false, lit = false, calm = false }) {
   const start = { lat: from.lat, lon: from.lng, type: 'break' };
   if (heading != null) { start.heading = Math.round(heading); start.heading_tolerance = 45; }
   // Points to pass on the way without stopping, facing the way the road goes,
@@ -36,7 +38,8 @@ function buildBody({ from, to, stops = [], through = [], mode, avoidTolls, headi
       start,
       ...via,
       ...stops.map((p) => ({ lat: p.lat, lon: p.lng, type: 'break' })),
-      { lat: to.lat, lon: to.lng, type: 'break' },
+      // Arriving the way the road goes on (a long trip broken there, see long-trip.js).
+      { lat: to.lat, lon: to.lng, type: 'break', ...(arriveHeading != null ? { heading: Math.round(arriveHeading), heading_tolerance: 45 } : {}) },
     ],
     costing: COSTING[mode] || 'auto',
     units: 'kilometers',
@@ -70,13 +73,13 @@ function buildBody({ from, to, stops = [], through = [], mode, avoidTolls, headi
   return body;
 }
 
-async function call(provider, body, outerSignal, fetchImpl, url = provider.url) {
+async function call(provider, body, outerSignal, fetchImpl, url = provider.url, ms = TIMEOUT_MS) {
   const wait = (lastCall.get(provider.name) || 0) + MIN_GAP_MS - Date.now();
   if (wait > 0) await sleep(wait);
   lastCall.set(provider.name, Date.now());
 
   const ctrl = new AbortController();
-  const timer = setTimeout(() => ctrl.abort(), TIMEOUT_MS);
+  const timer = setTimeout(() => ctrl.abort(), ms);
   const onOuter = () => ctrl.abort();
   outerSignal?.addEventListener('abort', onOuter);
   try {
@@ -126,10 +129,7 @@ export async function fetchRoutes(opts, { fetchImpl = (...a) => fetch(...a), pro
       const data = await res.json();
       const routes = parseResponse(data);
       if (!routes.length) { lastError = new RouteError('no_route'); continue; }
-      for (const r of routes) r.provider = provider.name;
-      if (opts.mode === 'walk' && opts.hiking) routes.forEach(retimeForHiking);
-      else if (opts.mode === 'walk') for (const r of routes) { r.lit = !!opts.lit; r.wheelchair = !!opts.wheelchair; }
-      return routes;
+      return finish(routes, provider, opts);
     }
     // Not set up for this site. Don't ask again until the app next opens.
     if (res.status === 401 || res.status === 403) { skipped.add(provider.name); continue; }
@@ -138,9 +138,138 @@ export async function fetchRoutes(opts, { fetchImpl = (...a) => fetch(...a), pro
     // The server understood but there's no way through. Asking another won't help.
     let info = {};
     try { info = await res.json(); } catch { /* not JSON */ }
-    throw new RouteError(info.error_code === 154 ? 'too_far' : 'no_route', info.error);
+    // Too far to work out in one go: in pieces, joined.
+    if (info.error_code === 154) {
+      const { trip, pieces } = await fetchInPieces(opts, provider, providers, fetchImpl);
+      const routes = parseResponse({ trip });
+      if (!routes.length) throw new RouteError('no_route');
+      routes[0].pieces = pieces;
+      return finish(routes, provider, opts);
+    }
+    throw new RouteError('no_route', info.error);
   }
   throw lastError;
+}
+
+function finish(routes, provider, opts) {
+  for (const r of routes) r.provider = provider.name;
+  if (opts.mode === 'walk' && opts.hiking) routes.forEach(retimeForHiking);
+  else if (opts.mode === 'walk') for (const r of routes) { r.lit = !!opts.lit; r.wheelchair = !!opts.wheelchair; }
+  return routes;
+}
+
+/* ---------- A trip too long to work out in one go ---------- */
+
+// One piece, as the server sends it (not yet made into a route).
+async function pieceTrip(provider, opts, fetchImpl) {
+  let res;
+  try {
+    res = await call(provider, buildBody(opts), opts.signal, fetchImpl, provider.url, PIECE_TIMEOUT_MS);
+  } catch (err) {
+    if (opts.signal?.aborted) throw new RouteError('cancelled');
+    throw new RouteError('offline', err.message);
+  }
+  if (res.ok) {
+    const data = await res.json();
+    if (!data.trip?.legs?.length) throw new RouteError('no_route');
+    return data.trip;
+  }
+  if (res.status === 429 || res.status >= 500 || res.status === 401 || res.status === 403) throw new RouteError('busy');
+  let info = {};
+  try { info = await res.json(); } catch { /* not JSON */ }
+  throw new RouteError(info.error_code === 154 ? 'too_far' : 'no_route', info.error);
+}
+
+// Roads near a point the way is broken at, best first.
+async function roadsNear(locator, point, opts, fetchImpl) {
+  const candidates = candidatesAround(point);
+  const body = { locations: candidates.map((c) => ({ lat: +c.lat.toFixed(6), lon: +c.lng.toFixed(6) })), costing: COSTING[opts.mode] || 'auto', verbose: true };
+  let res;
+  try {
+    res = await call(locator, body, opts.signal, fetchImpl, locator.locateUrl, PIECE_TIMEOUT_MS);
+  } catch (err) {
+    if (opts.signal?.aborted) throw new RouteError('cancelled');
+    throw new RouteError('offline', err.message);
+  }
+  if (!res.ok) throw new RouteError(res.status === 429 || res.status >= 500 ? 'busy' : 'too_far');
+  return roadsFound(candidates, await res.json());
+}
+
+// The trip in pieces, each within the server's limit, from one point on the
+// road to the next, joined (see long-trip.js). → { trip, pieces }.
+async function fetchInPieces(opts, provider, providers, fetchImpl) {
+  const limit = LIMIT_M[opts.mode || 'car'];
+  if (!limit || opts.through?.length) throw new RouteError('too_far');
+  const pieces = planPieces([opts.from, ...(opts.stops || []), opts.to], limit * PIECE_SHARE);
+  if (pieces.length < 2 || pieces.length > MAX_PIECES) throw new RouteError('too_far');
+  const locator = [provider, ...providers].find((p) => p.locateUrl && !skipped.has(p.name));
+  if (!locator) throw new RouteError('too_far');
+  const room = limit * 0.97;
+  const trips = [], split = [], starts = [], middles = [], ends = [];
+  // A piece from `from` (with its heading, if it was a point the way was
+  // broken at) to `to`, arriving the way the road goes on.
+  const ask = (i, from, to) => pieceTrip(provider, {
+    ...opts, from, to, stops: middles[i], through: [], alternates: 0,
+    heading: i === 0 ? opts.heading : from.heading, arriveHeading: to.heading,
+  }, fetchImpl);
+  const fatal = (err) => ['cancelled', 'offline', 'busy'].includes(err.code);
+  starts[0] = opts.from;
+  for (let i = 0; i < pieces.length; i++) {
+    opts.onProgress?.(i + 1, pieces.length);
+    const piece = pieces[i];
+    middles[i] = piece.slice(1, -1);
+    const end = piece.at(-1);
+    const next = pieces[i + 1]?.slice(1) || [];
+    const roads = async () => (await roadsNear(locator, end, opts, fetchImpl))
+      .filter((p) => crowAlong([starts[i], ...middles[i], p]) <= room && crowAlong([p, ...next]) <= room)
+      .slice(0, 4);
+    let failed = null;
+    const attempt = async (tries) => {
+      for (const e of tries) {
+        try {
+          trips[i] = await ask(i, starts[i], e);
+          ends[i] = { lng: e.lng, lat: e.lat };
+          return;
+        } catch (err) {
+          if (fatal(err)) throw err;
+          failed = err;
+        }
+      }
+    };
+    // A town on the way, or else a road near the line; a town that can't be
+    // reached (it happens), a road near it.
+    await attempt(!end.split ? [end] : end.hub ? [end] : await roads());
+    if (!trips[i] && end.hub) await attempt(await roads());
+    if (!trips[i]) throw failed || new RouteError('no_route');
+    if (i < pieces.length - 1) {
+      split.push(!!end.split);
+      starts[i + 1] = ends[i];
+    }
+    // The way broken at a town's centre or a road found near the line may not
+    // be the way at all: through the town, or out to the road and back. Broken
+    // instead where the way on leaves the way there (out and back), or else a
+    // little short of it, so the way on can go round; both pieces asked for
+    // again, and kept if quicker.
+    if (i > 0 && split[i - 1]) {
+      const base = spurBase(trips[i - 1], trips[i]) || pullBack(trips[i - 1]);
+      if (base && crowAlong([starts[i - 1], ...middles[i - 1], base]) <= room && crowAlong([base, ...middles[i], ends[i]]) <= room) {
+        try {
+          const before = await ask(i - 1, starts[i - 1], base);
+          const after = await ask(i, base, ends[i]);
+          const time = (t) => t.summary?.time ?? Infinity;
+          if (time(before) + time(after) < time(trips[i - 1]) + time(trips[i])) {
+            trips[i - 1] = before;
+            trips[i] = after;
+            ends[i - 1] = base;
+            starts[i] = base;
+          }
+        } catch (err) {
+          if (fatal(err)) throw err;
+        }
+      }
+    }
+  }
+  return { trip: joinTrips(trips, split), pieces: pieces.length };
 }
 
 // Seconds of driving from each of `points` to each other one, as rows and

@@ -3069,6 +3069,7 @@ async function loadRoutes() {
 
   S.sea = null;
   S.routeState = 'loading';
+  S.routeProgress = null;
   renderRoutes();
   if (S.mode === 'transit') {
     loadJourneys(from, ctrl);
@@ -3078,6 +3079,12 @@ async function loadRoutes() {
     const fixed = fixedRouteFor(from);
     const routes = fixed ? [fixed] : await fetchRoutes({
       from, to: routeEnd(), stops: S.stops, mode: S.mode, avoidTolls: S.avoidTolls, alternates: 2, signal: ctrl.signal, hiking: hiking(), ...walkOptions(from), calm: newDriver(),
+      // Too long to work out in one go: in pieces, said as they come.
+      onProgress: (n, of) => {
+        if (ctrl.signal.aborted || S.routeState !== 'loading') return;
+        S.routeProgress = { n, of };
+        renderRoutes();
+      },
     });
     if (ctrl.signal.aborted) return;
     S.routes = routes;
@@ -3551,7 +3558,7 @@ function renderRoutes() {
   status.classList.toggle('is-error', S.routeState === 'error');
   status.replaceChildren();
   if (S.routeState === 'locating') status.textContent = t('findingYou');
-  if (S.routeState === 'loading') status.textContent = t('findingRoutes');
+  if (S.routeState === 'loading') status.textContent = S.routeProgress ? t('findingLong', S.routeProgress) : t('findingRoutes');
   if (S.routeState === 'error') {
     const msg = document.createElement('p');
     msg.textContent = t(S.routeError);
@@ -3597,6 +3604,13 @@ function renderRoutes() {
     const clock = arriveClock(withTraffic(r));
     via.textContent = r.via.length ? t('arriveVia', { clock, road: r.via.join(', ') }) : t('arriveOnly', { clock });
     btn.append(via);
+    // Too far for the routing server in one go: worked out in parts and joined.
+    if (r.pieces > 1) {
+      const note = document.createElement('span');
+      note.className = 'route-via route-pieces';
+      note.textContent = t('routePieces', { n: r.pieces });
+      btn.append(note);
+    }
     // Where the traffic is, along the whole way.
     if (r.traffic) {
       const bar = document.createElement('span');
