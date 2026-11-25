@@ -7,6 +7,7 @@ import { createRequire } from 'node:module';
 import { DatabaseSync } from 'node:sqlite';
 import { Hub } from '../../server/hub.js';
 import { compact, serialise } from '../../scripts/along-data.mjs';
+import { built as seaBuilt } from '../helpers/sea-world.js';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import assert from 'node:assert/strict';
@@ -93,7 +94,7 @@ async function pickPlace(page, n = 0) {
 
 async function newApp(browser, { humanVoices = true, realAudio = false, tiles, hangAll = false, forecast, warnings, appServer, photonFeatures, url: startUrl, viewport = { width: 390, height: 844 }, stadia = 401, voices = [{ lang: 'ms-MY', name: 'Malay' }, { lang: 'en-GB', name: 'British' }], routeResponse, storage, mapFail, sw = 'block', scale = 1, locale = 'ms-MY', overpass = OVERPASS, alongData, solat, traffic, tomtom, fuel, init, hub, transit, terrain, radar, radarClock = () => Date.now() } = {}) {
   const ctx = await browser.newContext({ viewport, deviceScaleFactor: scale, hasTouch: true, serviceWorkers: sw, locale, timezoneId: 'Asia/Kuala_Lumpur' });
-  const log = { stadia: 0, alongData: 0, sgCameras: 0, transit: [], fossgis: [], matrix: [], compare: [], photon: [], overpass: [], solat: [], trace: [], tiles: [], forecast: [], warnings: 0, server: [], traffic: [], tomtom: [], fuel: [], hub: [], terrain: [], radar: [], errors: [], external: new Set() };
+  const log = { sea: [], stadia: 0, alongData: 0, sgCameras: 0, transit: [], fossgis: [], matrix: [], compare: [], photon: [], overpass: [], solat: [], trace: [], tiles: [], forecast: [], warnings: 0, server: [], traffic: [], tomtom: [], fuel: [], hub: [], terrain: [], radar: [], errors: [], external: new Set() };
   // Never the real server: a stand-in if the test wants one, and otherwise as if there were none.
   await ctx.route('**/js/config.js', async (route) => {
     const original = await readFile(path.join(root, 'js/config.js'), 'utf8');
@@ -109,6 +110,15 @@ async function newApp(browser, { humanVoices = true, realAudio = false, tiles, h
     const answer = typeof alongData === 'function' ? alongData()
       : typeof overpass === 'function' ? overpass('toll_booth toll_gantry speed_camera services rest_area') : overpass;
     return route.fulfill({ contentType: 'application/json', body: serialise(compact(answer, '2026-11-15')) });
+  });
+  // Land, ferries and airports for the way across the sea: the tests' rough world.
+  await ctx.route('**/data/sea/**', async (route) => {
+    const name = new URL(route.request().url()).pathname.split('/data/sea/')[1];
+    log.sea.push(name);
+    const body = name === 'ferries.json' ? seaBuilt.ferries : name === 'airports.json' ? seaBuilt.airports
+      : name.startsWith('land/') ? seaBuilt.tiles.get(name.slice(5, -5)) : null;
+    if (!body) return route.fulfill({ status: 404, body: 'not found' });
+    return route.fulfill({ contentType: 'application/json', body: JSON.stringify(body) });
   });
   ctx.route(/^https?:\/\/(?!127\.0\.0\.1)/, async (route) => {
     const url = route.request().url();
@@ -256,7 +266,10 @@ async function newApp(browser, { humanVoices = true, realAudio = false, tiles, h
       (body.id === 'pintu-compare' ? log.compare : log.fossgis).push(body);
       if (log.routeFail) return route.abort();
       const fn = routeResponse || ((b) => ({ trip: cityTrip(), alternates: b.alternates ? [{ trip: altTrip() }] : [] }));
-      return route.fulfill({ json: fn(body, log.fossgis.length), headers: CORS });
+      const answer = fn(body, log.fossgis.length);
+      // The server refusing: { __status, __json }, as Valhalla does when no road goes.
+      if (answer?.__status) return route.fulfill({ status: answer.__status, json: answer.__json, headers: CORS });
+      return route.fulfill({ json: answer, headers: CORS });
     }
     if (host === 'photon.komoot.io') {
       log.photon.push(url);
@@ -1998,8 +2011,12 @@ await check('ferries: the car ferry to Langkawi in the plan, with the time on th
 });
 
 const seaPlace = (name, [lng, lat], countrycode, state) => ({ type: 'Feature', geometry: { type: 'Point', coordinates: [lng, lat] }, properties: { name, state, countrycode, type: 'city' } });
-async function toSea(page, q) {
-  await page.evaluate(([lng, lat]) => window.__gps.push(lng, lat, { accuracy: 10 }), P.a);
+// Valhalla's answer where no road goes, for places across the sea from KL.
+const noRoad = { __status: 400, __json: { error_code: 442, error: 'No path could be found for input' } };
+const onPeninsula = (p) => p.lon > 99 && p.lon < 104.5 && p.lat > 1.2 && p.lat < 7;
+const roadOnlyNear = (b) => (b.locations.every(onPeninsula) ? { trip: cityTrip(), alternates: [] } : noRoad);
+async function toSea(page, q, from = P.a) {
+  await page.evaluate(([lng, lat]) => window.__gps.push(lng, lat, { accuracy: 10 }), from);
   await page.click('#where');
   await page.fill('#search-input', q);
   await page.waitForSelector('#search-results .place');
@@ -2009,10 +2026,11 @@ async function toSea(page, q) {
 const seaSteps = (page) => page.$$eval('#sea-legs .sea-step', (els) => els.map((el) => [...el.querySelectorAll('strong, p, a')].map((x) => x.textContent)));
 
 await check('across the sea: KL to Jakarta by the boat to Batam and the ship on, the car left in Johor, and the drive to Stulang Laut', async () => {
-  const { ctx, page, log } = await newApp(browser, { ...quiet, scale: 2, photonFeatures: [seaPlace('Jakarta', [106.8456, -6.2088], 'ID', 'DKI Jakarta')] });
+  const { ctx, page, log } = await newApp(browser, { ...quiet, scale: 2, routeResponse: roadOnlyNear, photonFeatures: [seaPlace('Jakarta', [106.8456, -6.2088], 'ID', 'DKI Jakarta')] });
   await toSea(page, 'jakarta');
-  assert.equal(log.fossgis.length, 0, 'no road goes there to ask for');
-  assert.equal(await text(page, '#sea-head'), 'Merentas laut ke Jawa');
+  assert.equal(log.fossgis.length, 1, 'the road asked for first, and none goes');
+  assert.ok(log.sea.includes('ferries.json') && log.sea.includes('land/28_9.json') && log.sea.includes('land/28_8.json'), 'only the squares of land needed');
+  assert.equal(await text(page, '#sea-head'), 'Merentas laut ke Jakarta');
   assert.match(await text(page, '#sea-sum'), /^Kira-kira \d+ j( \d+ min)? perjalanan, belum termasuk menunggu feri\.$/);
   const steps = await seaSteps(page);
   assert.equal(steps.length, 6);
@@ -2021,6 +2039,7 @@ await check('across the sea: KL to Jakarta by the boat to Batam and the ship on,
   assert.deepEqual(steps[1].slice(0, 2), ['Feri: Stulang Laut ke Batam Centre', 'Kira-kira 2 j di atas air · Beberapa kali sehari']);
   assert.ok(steps[1].includes('Penumpang sahaja: letak kenderaan di Stulang Laut'));
   assert.ok(steps[1].includes('Ke negara lain: bawa pasport'));
+  assert.ok(!steps.flat().some((x) => /peta terbuka/.test(x)), 'every ferry on the way checked by hand');
   assert.equal(steps[1].at(-1), 'Jadual');
   assert.equal(steps[2][0], 'Teksi atau bas ke Pelabuhan Batu Ampar');
   assert.match(steps[2][1], /^\d km, kira-kira \d+ min$/);
@@ -2055,17 +2074,17 @@ await check('across the sea: KL to Jakarta by the boat to Batam and the ship on,
   assert.equal(await text(page, '#dest-name'), 'Terminal Feri Stulang Laut');
   assert.equal(await text(page, '#dest-detail'), 'Feri dalam perjalanan ke Jakarta');
   assert.equal(await vis(page, '#sea'), false);
-  assert.equal(log.fossgis.length, 1);
-  const end = log.fossgis[0].locations.at(-1);
+  assert.equal(log.fossgis.length, 2);
+  const end = log.fossgis[1].locations.at(-1);
   assert.deepEqual([end.lon, end.lat], [103.7885, 1.4697]);
   assert.deepEqual(log.errors, []);
   await ctx.close();
 });
 
 await check('across the sea: no ferry to Kota Kinabalu, said plainly, and the airport instead', async () => {
-  const { ctx, page, log } = await newApp(browser, { ...quiet, photonFeatures: [seaPlace('Kota Kinabalu', [116.0735, 5.9804], 'MY', 'Sabah')] });
+  const { ctx, page, log } = await newApp(browser, { ...quiet, routeResponse: roadOnlyNear, photonFeatures: [seaPlace('Kota Kinabalu', [116.0735, 5.9804], 'MY', 'Sabah')] });
   await toSea(page, 'kota kinabalu');
-  assert.equal(await text(page, '#sea-head'), 'Tiada feri ke Borneo dari sini');
+  assert.equal(await text(page, '#sea-head'), 'Tiada feri ke Kota Kinabalu dari sini');
   assert.match(await text(page, '#sea-sum'), /^Tiada feri belayar antara Semenanjung dengan Sabah, Sarawak atau Labuan/);
   assert.equal(await vis(page, '#sea-legs'), false);
   assert.equal(await text(page, '#sea-fly-title'), 'Terbang, KUL ke BKI');
@@ -2076,17 +2095,38 @@ await check('across the sea: no ferry to Kota Kinabalu, said plainly, and the ai
   assert.equal(await text(page, '#start'), 'Pandu ke lapangan terbang (KUL)');
   assert.equal(await page.evaluate(() => window.__map.getSource('pintu-journey').data.features.length), 0);
   await page.screenshot({ path: `${shots}/13h-sea-none.png` });
-  // On foot or by bus, the same answer, without asking anyone for a route.
+  // By bus and train, the same answer when none goes.
+  const asked = log.fossgis.length;
   await page.click('#mode-transit');
   await page.waitForFunction(() => document.querySelector('#start').textContent === 'Pergi ke lapangan terbang (KUL)');
   assert.equal(await vis(page, '#journey'), false);
   assert.equal(await vis(page, '#sea'), true);
-  assert.equal(log.fossgis.length, 0);
+  assert.equal(log.fossgis.length, asked);
   await page.click('#mode-car');
   await page.waitForFunction(() => document.querySelector('#start').textContent === 'Pandu ke lapangan terbang (KUL)');
   await page.click('#start');
   await page.waitForSelector('.route-opt');
   assert.equal(await text(page, '#dest-name'), 'KLIA (KUL)');
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
+await check('across the sea elsewhere: London to Paris by a ferry from the open map, said to be unchecked, the car coming too', async () => {
+  const { ctx, page, log } = await newApp(browser, { ...quiet, routeResponse: roadOnlyNear, photonFeatures: [seaPlace('Paris', [2.3522, 48.8566], 'FR', 'Île-de-France')] });
+  await toSea(page, 'paris', [-0.1276, 51.5072]);
+  assert.equal(await text(page, '#sea-head'), 'Merentas laut ke Paris');
+  const steps = await seaSteps(page);
+  assert.equal(steps.length, 4);
+  assert.equal(steps[0][0], 'Pandu ke Port of Dover');
+  assert.equal(steps[1][0], 'Feri: Port of Dover ke Calais');
+  assert.equal(steps[1][1], 'Kira-kira 1 j 30 min di atas air');
+  assert.ok(steps[1].includes('Kenderaan anda boleh dibawa sekali'));
+  assert.ok(steps[1].includes('Dari peta terbuka: semak ia masih belayar'));
+  assert.ok(!steps[1].some((x) => /letak|pasport/.test(x)));
+  assert.equal(steps[1].at(-1), 'Jadual');
+  assert.equal(steps[2][0], 'Pandu ke Paris', 'the car came across');
+  assert.equal(await vis(page, '#sea-fly'), false, 'a few hours by road and ferry: no flight to offer');
+  assert.equal(await text(page, '#start'), 'Pandu ke Port of Dover');
   assert.deepEqual(log.errors, []);
   await ctx.close();
 });

@@ -236,35 +236,56 @@ The plan now has a line for each crossing (`js/ferries.js`): its name and the ti
 the ferry, and a "Jadual" link that searches the web for when it sails. No open timetable for
 Malaysia's ferries exists to read the times from.
 
-**Across the sea**, where no road and no ferry on the map goes (`js/sea.js`): Kota Kinabalu,
-Labuan, Batam or Jakarta from KL. Pintu knows which side of the sea each place is on
-(Peninsular Malaysia with Singapore and southern Thailand, Borneo, Labuan, Batam, Sumatra and
-Java) and the ferries that really sail between them, checked in November 2026:
+**Across the sea, anywhere** (`js/sea.js`): when the route planner finds no way by road or
+car ferry (Kota Kinabalu, Labuan, Batam, Tioman or Jakarta from KL, or an island anywhere in
+the world), Pintu looks for a way by the ferries that sail there, up to three crossings, and
+shows it in place of routes, leg by leg: the drive to the terminal, each crossing (how long,
+how often, whether your car can come or has to be parked, a passport if it's another country,
+and where to find the times), the taxi or bus on from the other side, and the rest of the way.
+The roads are dotted on the map, as rough lines (the real route comes when you go), and the
+crossings are in sea blue. The big button is the first part of the way: "Pandu ke Stulang
+Laut" plans the route to the terminal like any other. KL to Jakarta is the drive to Stulang
+Laut, the boat to Batam and the PELNI ship to Jakarta, about 40 hours.
+
+What it knows is in `data/sea/`, rebuilt each month by `scripts/sea-data.mjs` through
+`.github/workflows/sea-data.yml`:
+
+- Which island or continent a place is on, from Natural Earth's land (public domain), joined
+  where a long road bridge or tunnel joins two pieces (OpenStreetMap), cut into 10° squares so
+  the app loads only the one or two it needs.
+- The ferries between different pieces of land. In Southeast Asia, the crossings between
+  Malaysia, Singapore, Thailand, Indonesia and Brunei, and to Malaysia's islands, were checked
+  by hand that they sail (`data/sea/checked.json`, each with where that was seen), and Pintu
+  takes those first. Everywhere else, and where nothing checked goes, the ferries are
+  OpenStreetMap's, and Pintu says "Dari peta terbuka: semak ia masih belayar".
+- The airports with scheduled flights, from OurAirports (public domain).
+
+Checked in November 2026:
 
 | Crossing | Cars? | How long | How often |
 |---|---|---|---|
 | Stulang Laut (JB) – Batam Centre | No | about 2 h | several a day |
-| HarbourFront (Singapore) – Batam Centre | No | about 1 h | several a day |
+| HarbourFront – Batam Centre, HarbourFront – Sekupang, Tanah Merah – Batam Centre | No | about 1 h | several a day |
+| Tanah Merah – Tanjung Pinang; Tanah Merah – Bandar Bentan Telani (Bintan) | No | 2 h; 1 h | several a day |
+| Telaga Punggur (Batam) – Tanjung Uban (Bintan) | Yes | about 1 h | several a day |
 | Batu Ampar (Batam) – Tanjung Priok (Jakarta), PELNI's KM Kelud | No | about 32 h | about once a week |
 | Menumbok – Labuan | Yes | about 1 h | several a day |
 | Bakauheni (Sumatra) – Merak (Java) | Yes | about 2 h | day and night |
-
-For somewhere across the sea, instead of routes the preview shows the way leg by leg: the
-drive to the terminal, each crossing (how long, how often, whether your car can come or has
-to be parked, a passport if it's another country, and where to find the times), the taxi or
-bus on from the other side, and the rest of the way. Up to two crossings; KL to Jakarta is
-the drive to Stulang Laut, the boat to Batam and the ship to Jakarta, about 40 hours. The
-roads are dotted on the map, as rough lines (the real route comes when you go), and the
-crossings are in sea blue. The big button is the first part of the way: "Pandu ke Stulang
-Laut" plans the route to the terminal like any other.
+| Mersing – Tioman; Lumut – Pangkor | No | 2 h; 40 min | several a day |
+| Kuala Besut – Perhentian; Merang – Redang | No | 40 min; 1 h | mostly March to October |
+| Kuah (Langkawi) – Tammalang (Satun) | No | about 1 h 15 | once a day |
+| Tawau – Nunukan; Tawau – Tarakan | No | 1 h; 3 h 30 | daily |
 
 Where no ferry goes, it says so plainly rather than inventing one. No ferry has sailed between
-the peninsula and Sabah, Sarawak or Labuan for decades; the Melaka – Dumai car ferry to
-Sumatra is still only planned; the KK – Labuan ferry from Jesselton Point is suspended for now,
-so Labuan from KK goes by Menumbok. Then, or when the way by sea takes more than eight hours,
-Pintu offers flying: the nearest airport on each side, the drive to the airport, and a link
-to search the flights (Pintu shows no flights itself). Ferries start and stop, so the list
-needs looking over each year, as the festival dates do.
+the peninsula and Sabah, Sarawak or Labuan for decades (none of the map's are taken there
+either); the Melaka – Dumai car ferry to Sumatra is still only planned; the KK – Labuan ferry
+from Jesselton Point has been suspended since April 2026, so Labuan from KK goes by Menumbok;
+and the Sandakan – Zamboanga ferry was stopped after a sinking in January 2026 (both left out of
+the map's ferries too). A way round by other seas that takes days, when a flight goes straight
+there, isn't offered as a way. Then, or when the way by sea takes more than eight hours, Pintu
+offers flying: the nearest airport on each side, the drive to it, and a link to search the
+flights (Pintu shows no flights itself). Ferries start and stop, so the checked list needs
+looking over each year, as the festival dates do.
 
 ## By bus, train and on foot
 

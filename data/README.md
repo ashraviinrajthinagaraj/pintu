@@ -25,3 +25,15 @@ and train feed the area it covers and its routes' numbers, names and colours. Bu
 by `scripts/transit-data.mjs` from the GTFS timetables Prasarana, KTMB and BAS.MY publish on
 [data.gov.my](https://developer.data.gov.my/realtime-api/gtfs-static), under
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+`sea/`: what the way across the sea is planned with (see the README's Ferries section), built
+each month by `scripts/sea-data.mjs` through `.github/workflows/sea-data.yml`.
+`sea/land/<x>_<y>.json` is the world's land in 10° squares, each piece with the number of the
+land it's part of: from [Natural Earth](https://www.naturalearthdata.com/) (public domain),
+with pieces joined by a long road bridge or tunnel counted as one, from OpenStreetMap.
+`sea/ferries.json` is the ferries between different pieces of land: first the ones checked by
+hand in Southeast Asia (`sea/checked.json`, kept by hand, with where each was seen sailing),
+then every one OpenStreetMap has, except where it's known none sails. `sea/airports.json` is
+the airports with scheduled flights, from [OurAirports](https://ourairports.com/data/) (public
+domain). The ferries, terminals and bridges are © OpenStreetMap contributors, under the same
+licence as above.

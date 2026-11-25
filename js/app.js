@@ -16,7 +16,7 @@ import { MAX_STOPS, suggestOrder } from './errands.js';
 import { loadWildlife, zoneAhead, zonesOnRoute } from './wildlife.js';
 import { CROSSINGS, crossingOf, fetchCameras as fetchCrossingCameras, throughFor } from './crossings.js';
 import { ferryLegs, timetableSearch } from './ferries.js';
-import { rough, seaFeatures, seaCoords, seaPlan } from './sea.js';
+import { rough, seaFeatures, seaCoords, seaWay } from './sea.js';
 import { CHARACTER_IDS, characterAbout, characterName, characterTag, characterVoice, dress, pick, sample } from './characters.js';
 import { plainSpeech } from './delivery.js';
 import { DriveWatch, OVER_BY_KMH, RESTED_MS } from './drive-watch.js';
@@ -2717,19 +2717,7 @@ async function loadRoutes() {
     return;
   }
 
-  // Across the sea, where no road goes: the ferries that sail there, or none.
-  const end = routeEnd();
-  S.sea = !end || hiking() || S.stops.length ? null : seaPlan(from, end);
-  if (S.sea) {
-    S.startWhenRouted = false;
-    S.routeState = 'sea';
-    mapView?.clearRoutes();
-    mapView?.setJourney(seaFeatures(S.sea));
-    renderRoutes();
-    mapView?.fit([S.sea.legs ? seaCoords(S.sea) : [[from.lng, from.lat], [end.lng, end.lat]]], mapPadding());
-    return;
-  }
-
+  S.sea = null;
   S.routeState = 'loading';
   renderRoutes();
   if (S.mode === 'transit') {
@@ -2765,10 +2753,29 @@ async function loadRoutes() {
   } catch (err) {
     if (ctrl.signal.aborted || err.code === 'cancelled') return;
     S.startWhenRouted = false;
+    // No road goes there: across the sea, by the ferries that sail, or none.
+    if ((err.code === 'no_route' || err.code === 'too_far') && await trySea(from, ctrl)) return;
+    if (ctrl.signal.aborted) return;
     S.routeState = 'error';
     S.routeError = routeErrorKey(err);
     renderRoutes();
   }
+}
+
+// The way across the sea, when no road or car ferry goes: shown in place of
+// routes, if there's anything to say. True when shown.
+async function trySea(from, ctrl) {
+  const end = routeEnd();
+  if (!end || hiking() || S.stops.length) return false;
+  const sea = await seaWay(from, end);
+  if (ctrl.signal.aborted || !sea) return false;
+  S.sea = sea;
+  S.routeState = 'sea';
+  mapView?.clearRoutes();
+  mapView?.setJourney(seaFeatures(sea));
+  renderRoutes();
+  mapView?.fit([sea.legs ? seaCoords(sea) : [[from.lng, from.lat], [end.lng, end.lat]]], mapPadding());
+  return true;
 }
 
 /* ---------- On the bus or the train: when to get off ---------- */
@@ -2879,6 +2886,9 @@ async function loadJourneys(from, ctrl, { cursor = null, dir = null } = {}) {
     if (ctrl.signal.aborted) return;
     const got = prepareTrips(json, journeyEnds());
     const before = dir && S.journey ? S.journey : null;
+    // Nothing by bus or train: across the sea, perhaps.
+    if (!before && !got.trips.length && await trySea(from, ctrl)) return;
+    if (ctrl.signal.aborted) return;
     S.journey = before ? {
       ...before,
       trips: mergeTrips(before.trips, got.trips),
@@ -2899,6 +2909,8 @@ async function loadJourneys(from, ctrl, { cursor = null, dir = null } = {}) {
       toast(t(err instanceof JourneyError && err.code === 'busy' ? 'journeyBusy' : 'journeyFailed'));
       return;
     }
+    if (!(err instanceof JourneyError && err.code === 'busy') && err?.code !== 'offline' && await trySea(from, ctrl)) return;
+    if (ctrl.signal.aborted) return;
     S.routeState = 'error';
     S.routeError = err instanceof JourneyError && err.code === 'busy' ? 'journeyBusy' : err?.code === 'offline' ? 'errOffline' : 'journeyFailed';
     renderRoutes();
@@ -3890,7 +3902,7 @@ function seaFirst() {
 }
 function seaGoText(first) {
   if (first.airport) return t(withCar() ? 'seaDriveAirport' : 'seaGoAirport', { code: first.airport.code });
-  return t(withCar() ? 'seaDrive' : 'seaGo', { to: first.terminal.short });
+  return t(withCar() ? 'seaDrive' : 'seaGo', { to: first.terminal.short || t('seaTheFerry') });
 }
 
 // Off to the first part: a route there, as to anywhere.
@@ -3898,12 +3910,10 @@ function seaGo(first) {
   const p = first.airport || first.terminal;
   const place = first.airport
     ? { name: `${p.name} (${p.code})`, detail: '', lng: p.lng, lat: p.lat, country: '' }
-    : { name: p.name, detail: t('seaFerryFor', { to: S.dest?.name || '' }), lng: p.lng, lat: p.lat, country: p.country };
+    : { name: p.name || t('seaTheFerry'), detail: t('seaFerryFor', { to: S.dest?.name || '' }), lng: p.lng, lat: p.lat, country: p.country };
   S.stops = [];
   openPreview(place);
 }
-
-const REGION_NAMES = { peninsula: 'seaPeninsula', borneo: 'seaBorneo', labuan: 'seaLabuan', batam: 'seaBatam', sumatra: 'seaSumatra', java: 'seaJava' };
 
 function renderSea() {
   const sea = seaShown() ? S.sea : null;
@@ -3911,9 +3921,8 @@ function renderSea() {
   if (!sea) return;
   const lang = getLang();
   const dest = routeEnd();
-  const to = t(REGION_NAMES[sea.to]);
-  $('sea-head').textContent = sea.legs ? t('seaHead', { to }) : t('seaNone', { to });
-  $('sea-sum').textContent = sea.legs ? t('seaSum', { time: fmtDuration(rough(sea.s), lang) }) : t(sea.gap, { from: t(REGION_NAMES[sea.from]), to });
+  $('sea-head').textContent = t(sea.legs ? 'seaHead' : 'seaNone', { to: dest.name });
+  $('sea-sum').textContent = sea.legs ? t('seaSum', { time: fmtDuration(rough(sea.s), lang) }) : t(sea.gap, { time: fmtDuration(rough(sea.round || 0), lang) });
 
   const step = (cls, icon, parts) => {
     const li = document.createElement('li');
@@ -3935,24 +3944,30 @@ function renderSea() {
   };
   const items = (sea.legs || []).map((l) => {
     if (l.kind === 'road') {
-      const name = l.last ? dest.name : l.to.name;
+      const name = l.last ? dest.name : l.to.name || t('seaTheFerry');
       const title = !l.car ? t('seaRide', { to: name }) : withCar() ? t('seaDrive', { to: name }) : t('seaGo', { to: name });
       return step('step-walk', l.car ? (S.mode === 'motorcycle' ? UI.moto : withCar() ? UI.car : UI.walk) : UI.bus,
         [line('strong', title), line('p', t('seaAbout', { km: fmtDistance((l.km < 20 ? Math.max(1, Math.round(l.km)) : Math.round(l.km / 10) * 10) * 1000), time: fmtDuration(rough(l.s), lang) }))]);
     }
     const f = l.ferry;
+    const title = l.from.short && l.to.short ? t('seaCross', { from: l.from.short, to: l.to.short }) : f.name ? t('seaCrossNamed', { name: f.name }) : t('seaCrossAny');
+    const time = t(f.mins != null ? 'seaOnWater' : 'seaOnWaterGuess', { time: fmtDuration(f.mins != null ? l.s : rough(l.s), lang) });
     const parts = [
-      line('strong', t('seaCross', { from: l.from.short, to: l.to.short })),
-      line('p', [t('seaOnWater', { time: fmtDuration(l.s, lang) }), t(`seaOften_${f.often}`)].join(' · ')),
+      line('strong', title),
+      line('p', [time, f.often ? t(`seaOften_${f.often}`) : ''].filter(Boolean).join(' · ')),
     ];
-    if (f.cars && withCar()) parts.push(line('p', t('seaCars')));
-    if (l.park) parts.push(line('p', t('seaPark', { at: l.from.short }), 'sea-flag'));
+    const at = l.from.short || t('seaTheTerminal');
+    if (f.cars === true && withCar()) parts.push(line('p', t('seaCars')));
+    if (l.park) parts.push(line('p', t('seaPark', { at }), 'sea-flag'));
+    if (l.ask) parts.push(line('p', t('seaAsk', { at }), 'sea-flag'));
     if (l.abroad) parts.push(line('p', t('seaPassport'), 'sea-flag'));
+    // From the map, not checked by anyone: said so.
+    if (!f.checked) parts.push(line('p', t('seaUnchecked'), 'sea-flag'));
     const times = document.createElement('a');
     times.className = 'link-btn';
     times.target = '_blank';
     times.rel = 'noopener';
-    times.href = f.link || timetableSearch(f.by, t('ferryTimesWords'));
+    times.href = f.link || timetableSearch(f.name || [l.from.short, l.to.short].filter(Boolean).join(' – '), t('ferryTimesWords'));
     times.textContent = f.link ? t('seaTimesAt', { site: new URL(f.link).hostname.replace(/^www\./, '') }) : t('ferryTimes');
     parts.push(times);
     return step('sea-ferry', UI.boat, parts);
