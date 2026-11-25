@@ -978,6 +978,8 @@ each of you would really drive to each one (Valhalla's drive-time matrix, from y
 other end). The fairest come first: whoever drives longer drives as little as can be, then the
 least driving between you. With "Halal only" on, those marked or likely halal come first and those
 marked not halal are left out. Each place can be shared (a map link anyone can open) or gone to.
+It's offered when the two ends are up to about 280 km apart: the public routing server gives drive
+times only between places up to 150 km apart in a straight line.
 
 ## Places on the map, and nearby
 

@@ -74,7 +74,7 @@ import { makeMove, MoveError, readCode, showCode, takeMove } from './move.js';
 import { halalFirst } from './halal.js';
 import { phrasesFor } from './phrases.js';
 import { JB_SENTRAL, KTMB_URL, SRT_URL, trainToThailand } from './trains.js';
-import { MEET_ASKED, MEET_ENOUGH, MEET_MAX_S, MEET_MIN_S, dedupe, fairest, middles } from './halfway.js';
+import { MEET_ASKED, MEET_ENOUGH, MEET_MAX_M, MEET_MIN_S, dedupe, fairest, middles } from './halfway.js';
 import { fetchFrame, RADAR_CREDIT, RADAR_EVERY_MS, RadarReader, radarTiles, rainOnRoute } from './radar.js';
 import { carActive, carDistance as distanceOnCard, carSeenAt, carStep, HEARTBEAT_MS as CAR_BEAT_MS, onCarScreen, sendIcon, sendPlaces, sendResults, sendState, startCar } from './car.js';
 import { fetchDepartures, isStop, REFRESH_MS as DEPS_REFRESH_MS, SHOWN as DEPS_SHOWN, stillToGo, whenLeaves } from './departures.js';
@@ -5635,7 +5635,7 @@ function renderNearby(center) {
 // for each of you by drive time, near the middle. See halfway.js.
 function meetShown(route) {
   return !!route && withCar() && !S.stops.length && !S.parkAt && !!S.dest && !!S.routeFrom
-    && route.time >= MEET_MIN_S && route.time <= MEET_MAX_S;
+    && route.time >= MEET_MIN_S && haversine([S.routeFrom.lng, S.routeFrom.lat], [S.dest.lng, S.dest.lat]) <= MEET_MAX_M;
 }
 
 function renderPlanMeet(route) {

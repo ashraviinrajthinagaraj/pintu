@@ -7,7 +7,10 @@ import { pointAt } from './motion.js';
 import { haversine } from './geo.js';
 
 export const MEET_MIN_S = 20 * 60;    // a shorter way: just meet at one end
-export const MEET_MAX_S = 8 * 3600;   // longer: more a trip than a meeting
+// The public routing server gives drive times only between places up to
+// 150 km apart in a straight line (asked of it, November 2026): each of you
+// to a place near the middle, so ends up to about twice that apart.
+export const MEET_MAX_M = 280000;
 export const MEET_SHOWN = 4;
 export const MEET_ASKED = 12;         // places whose drive times are asked for
 export const MEET_ENOUGH = 3;         // fewer at the middle: look a bit either side too
