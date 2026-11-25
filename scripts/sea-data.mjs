@@ -519,26 +519,29 @@ async function fetchText(url, opts = {}, ms = 600000) {
   }
 }
 
+// A modest question, asked patiently: the public servers turn away ones that
+// ask for a lot of memory or time, and are busy at times.
 async function overpass(query) {
-  for (let attempt = 0; attempt < 2; attempt++) {
+  const waits = [20, 60, 120, 240];
+  for (let round = 0; round <= waits.length; round++) {
     for (const server of SERVERS) {
       const started = Date.now();
       try {
-        const json = JSON.parse(await fetchText(server, { method: 'POST', body: new URLSearchParams({ data: query }) }, 960000));
+        const json = JSON.parse(await fetchText(server, { method: 'POST', body: new URLSearchParams({ data: query }) }, 330000));
         if (json.remark && /error|timed out|out of memory/i.test(json.remark)) throw new Error(json.remark);
         console.log(`  ${new URL(server).host}: ${json.elements?.length ?? 0} in ${Math.round((Date.now() - started) / 1000)} s`);
         return json.elements || [];
       } catch (err) {
-        console.log(`  ${new URL(server).host}: ${err.message.slice(0, 200)}`);
+        console.log(`  ${new URL(server).host}: ${err.message.slice(0, 160)}`);
       }
     }
-    await new Promise((r) => setTimeout(r, 60000));
+    if (round < waits.length) await new Promise((r) => setTimeout(r, waits[round] * 1000));
   }
   throw new Error('no Overpass server answered');
 }
 
-// The world in strips, so no one question is too big.
-const STRIPS = Array.from({ length: 12 }, (_, i) => [-180 + i * 30, -180 + (i + 1) * 30]);
+// The world in strips of 10°, so no one question is too big.
+const STRIPS = Array.from({ length: 36 }, (_, i) => [-180 + i * 10, -180 + (i + 1) * 10]);
 const bbox = ([w, e]) => `(-90,${w},90,${e})`;
 
 async function fetchAll() {
@@ -553,7 +556,7 @@ async function fetchAll() {
   const ferryWays = new Map(), terminals = new Map(), links = new Map();
   for (const strip of STRIPS) {
     console.log(`ferries ${strip.join('..')}`);
-    const els = await overpass(`[out:json][timeout:900][maxsize:1073741824];way["route"="ferry"]${bbox(strip)};out tags geom;nwr["amenity"="ferry_terminal"]["name"]${bbox(strip)};out tags center;`);
+    const els = await overpass(`[out:json][timeout:300];way["route"="ferry"]${bbox(strip)};out tags geom;nwr["amenity"="ferry_terminal"]["name"]${bbox(strip)};out tags center;`);
     for (const el of els) {
       if (el.type === 'way' && el.tags?.route === 'ferry') ferryWays.set(el.id, el);
       else if (el.tags?.amenity === 'ferry_terminal') {
@@ -562,8 +565,8 @@ async function fetchAll() {
       }
     }
     console.log(`bridges and tunnels ${strip.join('..')}`);
-    const roads = '["highway"~"^(motorway|trunk|primary|secondary|tertiary|unclassified|motorway_link|trunk_link)$"]';
-    const joins = await overpass(`[out:json][timeout:900][maxsize:1073741824];(way${roads}["bridge"]${bbox(strip)}(if:length()>300);way${roads}["tunnel"]${bbox(strip)}(if:length()>300););out skel geom;`);
+    const roads = '["highway"~"^(motorway|trunk|primary|secondary)$"]';
+    const joins = await overpass(`[out:json][timeout:300];(way${roads}["bridge"]${bbox(strip)}(if:length()>400);way${roads}["tunnel"]${bbox(strip)}(if:length()>400););out skel geom;`);
     for (const el of joins) {
       const g = el.geometry || [];
       if (g.length >= 2) links.set(el.id, [[g[0].lon, g[0].lat], [g.at(-1).lon, g.at(-1).lat]]);
