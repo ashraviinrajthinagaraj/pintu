@@ -1,20 +1,18 @@
 # Keeps data/sea/ up to date: the land, the ferries and the airports Pintu
-# plans with where no road goes (scripts/sea-data.mjs). Runs once a month, and
-# whenever the hand-checked Southeast Asian ferries change. The world is asked
-# for in six parts at once (each from its own machine, so the map servers share
-# the load), then put together.
+# plans with where no road goes (scripts/sea-data.mjs). The world is asked for
+# in six parts at once (each from its own machine, so the map servers share the
+# load), then put together. When the map servers are slow a part can run out of
+# time; what it fetched is kept, so it runs three nights in a row at the start
+# of each month and each night carries on from the last (a night with nothing
+# left to fetch only puts it together again). Started by hand after the
+# hand-checked ferries change. Not on a push: a push would start the whole world
+# again from nothing and stop a run part way through.
 name: Sea crossings data
 
 on:
   schedule:
-    - cron: '41 18 3 * *'    # the 4th of each month, 02:41 in Malaysia
+    - cron: '41 18 3,4,5 * *'    # the 4th, 5th and 6th of each month, 02:41 in Malaysia
   workflow_dispatch:
-  push:
-    branches: [main, sea-data]
-    paths:
-      - 'scripts/sea-data.mjs'
-      - 'data/sea/checked.json'
-      - '.github/workflows/sea-data.yml'
 
 permissions:
   contents: write

@@ -251,7 +251,8 @@ Laut" plans the route to the terminal like any other. KL to Jakarta is the drive
 Laut, the boat to Batam and the PELNI ship to Jakarta, about 40 hours.
 
 What it knows is in `data/sea/`, rebuilt each month by `scripts/sea-data.mjs` through
-`.github/workflows/sea-data.yml`:
+`.github/workflows/sea-data.yml` (three nights in a row, each carrying on from the last when the
+map servers are slow; start it by hand after changing `checked.json`):
 
 - Which island or continent a place is on, from Natural Earth's land (public domain), joined
   where a long road bridge or tunnel joins two pieces (OpenStreetMap), cut into 10° squares so
