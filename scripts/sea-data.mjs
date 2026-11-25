@@ -292,15 +292,18 @@ const gone = (tags) => ['disused', 'abandoned', 'proposed', 'construction', 'raz
 // OpenStreetMap's ferry ways as crossings between two pieces of land. A long
 // crossing is often drawn as several ways meeting at sea: those are joined. An
 // end off the land map that no other way meets is a landing on an island too
-// small for it (`islandAt` gives it a number).
-// `ways`: [{ id, nodes, geometry: [{lat, lon}], tags }]. → [{ a, b, la, lb, km, mins, car, name, op, link, via }]
+// small for it (`islandAt` gives it a number). Ways meet where they end at
+// the same place: Overpass gives each way's shape (`out tags geom`), not its
+// nodes, and a node shared by two ways is at the same place in both.
+// `ways`: [{ id, geometry: [{lat, lon}], tags }]. → [{ a, b, la, lb, km, mins, car, name, op, link, via }]
 export function crossingsFrom(ways, landAt, islandAt = () => -1) {
-  const usable = ways.filter((w) => w.nodes?.length >= 2 && w.geometry?.length >= 2 && !gone(w.tags || {}));
+  const usable = ways.filter((w) => w.geometry?.length >= 2 && !gone(w.tags || {}));
   const pts = usable.map((w) => w.geometry.map((g) => [g.lon, g.lat]));
+  const place = (pt) => `${pt[0]},${pt[1]}`;
   const degree = new Map();
-  usable.forEach((w) => [w.nodes[0], w.nodes.at(-1)].forEach((n) => degree.set(n, (degree.get(n) || 0) + 1)));
+  pts.forEach((p) => [p[0], p.at(-1)].forEach((pt) => degree.set(place(pt), (degree.get(place(pt)) || 0) + 1)));
   const ends = usable.map((w, i) => [0, pts[i].length - 1].map((k) => {
-    const node = w.nodes[k], pt = pts[i][k];
+    const pt = pts[i][k], node = place(pt);
     let land = landAt(pt);
     if (land < 0 && degree.get(node) === 1) land = islandAt(pt);
     return { node, pt, land };
@@ -574,7 +577,7 @@ async function fetchFerries(strip, until) {
   console.log(`ferries ${strip.join('..')}`);
   const els = await overpass(`[out:json][timeout:300];way["route"="ferry"]${bbox(strip)};out tags geom;nwr["amenity"="ferry_terminal"]["name"]${bbox(strip)};out tags center;`, undefined, { until });
   for (const el of els) {
-    if (el.type === 'way' && el.tags?.route === 'ferry') ferryWays.push({ id: el.id, tags: el.tags, nodes: el.nodes, geometry: el.geometry });
+    if (el.type === 'way' && el.tags?.route === 'ferry') ferryWays.push({ id: el.id, tags: el.tags, geometry: el.geometry });
     else if (el.tags?.amenity === 'ferry_terminal') {
       const lat = el.lat ?? el.center?.lat, lon = el.lon ?? el.center?.lon;
       if (Number.isFinite(lat) && Number.isFinite(lon)) terminals.push({ key: `${el.type}${el.id}`, pt: [lon, lat], name: el.tags.name });

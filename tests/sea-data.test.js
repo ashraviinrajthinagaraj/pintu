@@ -57,6 +57,19 @@ test('a ferry drawn in two halves meeting at sea is one crossing', () => {
   assert.ok(Math.abs(c.km - 111) < 2);
 });
 
+test('ways as Overpass gives them, their shape and not their nodes, still meet at sea', () => {
+  const land = new Land(landPolygons(WORLD));
+  const bare = (id, coords, tags) => ({ id, tags, geometry: coords.map(([lon, lat]) => ({ lon, lat })) });
+  const out = crossingsFrom([
+    bare(1, [[1.0, 0.5], [1.5, 0.5]], { route: 'ferry', name: 'East Ferry' }),
+    bare(2, [[1.5, 0.5], [2.0, 0.5]], { route: 'ferry' }),
+  ], (pt) => land.at(pt));
+  assert.equal(out.length, 1);
+  assert.equal(out[0].name, 'East Ferry');
+  assert.deepEqual([out[0].la, out[0].lb].sort(), [0, 1]);
+  assert.ok(Math.abs(out[0].km - 111) < 2);
+});
+
 test('a ferry to an island too small for the map still lands', () => {
   const land = new Land(landPolygons(WORLD));
   let n = 100;
