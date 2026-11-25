@@ -72,6 +72,7 @@ import { schoolTime } from './school.js';
 import { rideState } from './ride.js';
 import { makeMove, MoveError, readCode, showCode, takeMove } from './move.js';
 import { halalFirst } from './halal.js';
+import { MEET_ASKED, MEET_ENOUGH, MEET_MAX_S, MEET_MIN_S, dedupe, fairest, middles } from './halfway.js';
 import { fetchFrame, RADAR_CREDIT, RADAR_EVERY_MS, RadarReader, radarTiles, rainOnRoute } from './radar.js';
 import { carActive, carDistance as distanceOnCard, carSeenAt, carStep, HEARTBEAT_MS as CAR_BEAT_MS, onCarScreen, sendIcon, sendPlaces, sendResults, sendState, startCar } from './car.js';
 import { fetchDepartures, isStop, REFRESH_MS as DEPS_REFRESH_MS, SHOWN as DEPS_SHOWN, stillToGo, whenLeaves } from './departures.js';
@@ -3817,6 +3818,7 @@ function renderPlan() {
   renderPlanFerry(route);
   renderPlanCross();
   renderPlanOrder();
+  renderPlanMeet(route);
   renderPlanAlong(route);
   renderPlanFuel(route);
   renderPlanToll(route);
@@ -5546,6 +5548,97 @@ function renderNearby(center) {
     mapView?.fit([[[center.lng, center.lat], ...list.shown.slice(0, 12).map((p) => [p.lng, p.lat])]], pad);
   }
   if (list.on && !list.shown.length && !list.unknown) $('explore-status').textContent = t('halalNone');
+}
+
+/* ---------- Meeting halfway ---------- */
+
+// Meeting someone at the other end of the way: a place to eat about as far
+// for each of you by drive time, near the middle. See halfway.js.
+function meetShown(route) {
+  return !!route && withCar() && !S.stops.length && !S.parkAt && !!S.dest && !!S.routeFrom
+    && route.time >= MEET_MIN_S && route.time <= MEET_MAX_S;
+}
+
+function renderPlanMeet(route) {
+  const row = $('plan-meet');
+  row.hidden = !meetShown(route);
+  if (row.hidden) return;
+  if (S.meet?.routeId !== route.id) {
+    S.meetCtrl?.abort();
+    S.meet = { routeId: route.id, state: 'idle', found: [] };
+  }
+  const m = S.meet;
+  $('plan-meet-icon').innerHTML = UI.people;
+  $('plan-meet-title').textContent = t('meetTitle');
+  $('plan-meet-detail').textContent = t({ idle: 'meetDetail', searching: 'meetSearching', none: 'meetNone', failed: 'meetFailed', done: 'meetFound' }[m.state]);
+  const go = $('plan-meet-go');
+  go.hidden = m.state === 'searching' || m.state === 'done';
+  go.textContent = t(m.state === 'failed' ? 'retry' : 'meetGo');
+  const lang = getLang();
+  $('plan-meet-list').replaceChildren(...(m.state === 'done' ? m.found : []).map((p) => {
+    const li = document.createElement('li');
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'place';
+    const strong = document.createElement('strong');
+    strong.textContent = p.name;
+    const span = document.createElement('span');
+    span.textContent = [t('meetTimes', { you: fmtDuration(Math.max(60, p.a), lang), them: fmtDuration(Math.max(60, p.b), lang) }), kindLabel(p.kind, lang)].filter(Boolean).join(' · ');
+    btn.append(strong, span);
+    halalMark(btn, p, m.halal);
+    btn.addEventListener('click', () => {
+      S.stops = [];
+      openPreview({ name: p.name, detail: kindLabel(p.kind, lang), lng: p.lng, lat: p.lat, country: '' });
+    });
+    const share = document.createElement('button');
+    share.type = 'button';
+    share.className = 'icon-btn';
+    label(share, t('meetShare', { name: p.name }), UI.share);
+    share.addEventListener('click', () => {
+      const url = `https://www.google.com/maps/search/?api=1&query=${p.lat.toFixed(6)},${p.lng.toFixed(6)}`;
+      shareLink(url, t('meetShareText', { name: p.name }), p.name);
+    });
+    li.append(btn, share);
+    return li;
+  }));
+}
+
+async function findMeet() {
+  const route = S.routes[S.selected];
+  if (!meetShown(route)) return;
+  S.meetCtrl?.abort();
+  const ctrl = new AbortController();
+  S.meetCtrl = ctrl;
+  const id = route.id;
+  const from = S.routeFrom, to = routeEnd();
+  const halal = !!S.settings.halal;
+  S.meet = { routeId: id, state: 'searching', found: [], halal };
+  renderPlanMeet(route);
+  const done = (patch) => {
+    if (ctrl.signal.aborted || S.meet?.routeId !== id) return;
+    Object.assign(S.meet, patch);
+    const now = S.routes[S.selected];
+    if (S.view === 'preview' && now?.id === id) renderPlanMeet(now);
+  };
+  try {
+    let places = [];
+    for (const mid of middles(route)) {
+      const found = await findNearby(mid, 'food', { signal: ctrl.signal, tileUrl: mapView?.tileUrl(), tags: halal }).catch(() => []);
+      places = dedupe([...places, ...found.filter((p) => p.name)]);
+      if (places.length >= MEET_ENOUGH) break;
+    }
+    if (halal) {
+      const { shown, unknown } = halalFirst(places);
+      places = [...shown, ...unknown];
+    }
+    places = places.slice(0, MEET_ASKED);
+    if (!places.length) { done({ state: 'none' }); return; }
+    const [mine, theirs] = await fetchDriveTimes([from, to], { targets: places, signal: ctrl.signal, mode: S.mode, avoidTolls: S.avoidTolls });
+    const found = fairest(places, places.map((_, j) => ({ a: mine[j], b: theirs[j] })));
+    done({ state: found.length ? 'done' : 'none', found });
+  } catch {
+    done({ state: 'failed' });
+  }
 }
 
 /* ---------- Halal food ---------- */
@@ -9108,6 +9201,7 @@ function wire() {
   $('sea-fly-go').addEventListener('click', () => S.sea?.fly && seaGo({ airport: S.sea.fly.from }));
   $('plan-fly-go').addEventListener('click', () => S.planFly?.fly && seaGo({ airport: S.planFly.fly.from }));
   $('plan-sg-rts-go').addEventListener('click', goRts);
+  $('plan-meet-go').addEventListener('click', findMeet);
   $('try-sim').addEventListener('click', () => {
     if (awayFromStart()) driveViaStart();
     else beginTrip({ simulate: true });

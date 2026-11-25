@@ -427,6 +427,15 @@ It also says to apply for the Autopass card at least two weeks before, activate 
 top it up beforehand, as there are no machines at the checkpoints. Singapore's public holidays
 aren't counted, only said.
 
+### The RTS Link
+
+Driving into Singapore from Johor Bahru and around, the same row offers the RTS Link: the train
+over the strait from Bukit Chagar to Woodlands North, about five minutes, with both countries'
+immigration at Bukit Chagar and no VEP or ERP to pay. "Pandu ke stesen RTS Bukit Chagar" routes
+there (the station as the map finds it, or where it's known to be). Before February 2027 it says
+the service is due to start then (it was put back from the end of 2026); from then it also says
+the hours, 6 am to midnight. Fares weren't set when this was written, so none is shown.
+
 ## Over a land border
 
 When a route leaves Malaysia by land for Thailand, Brunei or Indonesian Borneo (`js/borders.js`),
@@ -938,6 +947,17 @@ written to its cache a piece at a time and shared with `@capacitor/filesystem` a
 no share sheet). Past 20 clips the oldest go, except a crash's. It records as MP4 where the phone
 can, WebM otherwise. The camera stops if another app takes it, and Pintu says so. The Android app
 asks for the camera (`android.permission.CAMERA`, with the camera not required to install).
+
+## Meeting halfway
+
+Driving or riding to someone more than 20 minutes away, the route screen offers to find a place
+to meet in between (`js/halfway.js`): "Berjumpa seseorang di sana? Cari tempat jumpa". Pintu takes
+the middle of the way by drive time, not distance (half an hour in town isn't half an hour on the
+highway), finds places to eat there (and a little either side if there are few), and asks how long
+each of you would really drive to each one (Valhalla's drive-time matrix, from you and from the
+other end). The fairest come first: whoever drives longer drives as little as can be, then the
+least driving between you. With "Halal only" on, those marked or likely halal come first and those
+marked not halal are left out. Each place can be shared (a map link anyone can open) or gone to.
 
 ## Places on the map, and nearby
 

@@ -144,10 +144,12 @@ export async function fetchRoutes(opts, { fetchImpl = (...a) => fetch(...a), pro
 }
 
 // Seconds of driving from each of `points` to each other one, as rows and
-// columns in the same order: null where there's no way through.
-export async function fetchDriveTimes(points, { fetchImpl = (...a) => fetch(...a), providers = CONFIG.routing, signal, mode = 'car', avoidTolls = false } = {}) {
+// columns in the same order (or, given `targets`, from each of `points` to
+// each of those): null where there's no way through.
+export async function fetchDriveTimes(points, { fetchImpl = (...a) => fetch(...a), providers = CONFIG.routing, signal, mode = 'car', avoidTolls = false, targets } = {}) {
   const locations = points.map((p) => ({ lat: p.lat, lon: p.lng }));
-  const body = { sources: locations, targets: locations, costing: COSTING[mode] || 'auto' };
+  const columns = targets || points;
+  const body = { sources: locations, targets: columns.map((p) => ({ lat: p.lat, lon: p.lng })), costing: COSTING[mode] || 'auto' };
   if (mode === 'car' && avoidTolls) body.costing_options = { auto: { use_tolls: 0 } };
   for (const provider of providers) {
     if (skipped.has(provider.name) || !provider.matrixUrl) continue;
@@ -163,7 +165,7 @@ export async function fetchDriveTimes(points, { fetchImpl = (...a) => fetch(...a
     const json = await res.json();
     const rows = json.sources_to_targets;
     if (!Array.isArray(rows) || rows.length !== points.length) continue;
-    return rows.map((row) => points.map((_, j) => {
+    return rows.map((row) => columns.map((_, j) => {
       const t = (row.find((c) => c.to_index === j) ?? row[j])?.time;
       return Number.isFinite(t) ? t : null;
     }));

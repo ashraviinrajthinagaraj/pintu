@@ -1898,6 +1898,11 @@ a { color: inherit; }
 #sea-fly-last { display: block; color: var(--mute); }
 .grab-btn { color: #00B14F; }
 .sea-step .grab-btn { justify-self: start; min-height: 40px; }
+.plan-meet-list { list-style: none; margin: 6px 0 0; padding: 0; }
+.plan-meet-list li { display: flex; align-items: center; gap: 4px; border-top: 1px solid var(--line); }
+.plan-meet-list li:first-child { border-top: 0; }
+.plan-meet-list .place { flex: 1; min-height: 52px; padding: 8px 0; }
+.plan-meet-list .place strong, .plan-meet-list .place span { display: block; }
 .plan-main .plan-actions { display: flex; flex-wrap: wrap; gap: 0 18px; margin-top: 2px; }
 .plan-main .plan-actions .link-btn { padding-left: 0; padding-right: 0; text-align: left; }
 .sea-check { font-size: 13px; color: var(--mute); margin: 2px 0 0; }

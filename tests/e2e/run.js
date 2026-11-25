@@ -262,7 +262,8 @@ async function newApp(browser, { humanVoices = true, realAudio = false, tiles, h
       log.matrix.push(body);
       const at = log.matrixAt || ((p) => [p.lon * 111, p.lat * 111]);
       const where = body.sources.map((p, i) => [].concat(at(p, i, body)));
-      const rows = where.map((a) => where.map((b, j) => ({ to_index: j, time: Math.hypot(...a.map((v, k) => v - (b[k] ?? 0))) * 60 })));
+      const to = body.targets === undefined ? where : body.targets.map((p, i) => [].concat(at(p, i, body)));
+      const rows = where.map((a) => to.map((b, j) => ({ to_index: j, time: Math.hypot(...a.map((v, k) => v - (b[k] ?? 0))) * 60 })));
       return route.fulfill({ json: { sources_to_targets: rows }, headers: CORS });
     }
     if (host === 'valhalla1.openstreetmap.de') {
@@ -3745,6 +3746,53 @@ await check('halal only: food marked halal first, then likely halal, none marked
   await page.click('#explore-cats .cat:nth-child(3)');
   await page.waitForTimeout(300);
   assert.equal(await vis(page, '#explore-halal'), false);
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
+await check('meeting someone: a place to eat about as far for both by drive time, fairest first, shared or gone to', async () => {
+  // Me 40 km west, my friend at Suria KLCC, about 40 minutes apart.
+  const trip = buildTrip([P.d[0] - 0.4, P.d[1]], [{ to: P.d, type: 1, street: 'Lebuhraya', kph: 66 }]);
+  const food = (id, name, lng, tags = {}) => ({ type: 'node', id, lat: P.d[1] + 0.002, lon: lng, tags: { amenity: 'restaurant', name, ...tags } });
+  const places = { elements: [
+    food(21, 'Restoran Barat', P.d[0] - 0.21),
+    food(22, 'Mamak Tengah', P.d[0] - 0.2, { cuisine: 'indian' }),
+    food(23, 'Kopitiam Timur', P.d[0] - 0.18, { amenity: 'cafe' }),
+    food(24, '', P.d[0] - 0.2),
+  ] };
+  const { ctx, page, log } = await newApp(browser, { ...quiet, scale: 2, routeResponse: () => ({ trip }), overpass: (q) => (/restaurant/.test(q) ? places : { elements: [] }) });
+  await page.evaluate(([lng, lat]) => window.__gps.push(lng, lat, { accuracy: 10 }), [P.d[0] - 0.4, P.d[1]]);
+  await page.click('#where');
+  await page.fill('#search-input', 'klcc');
+  await page.waitForSelector('#search-results .place');
+  await pickPlace(page);
+  await page.waitForSelector('.route-opt');
+  await page.waitForSelector('#plan-meet:not([hidden])');
+  assert.equal(await text(page, '#plan-meet-title'), 'Berjumpa seseorang di sana?');
+  assert.equal(await text(page, '#plan-meet-go'), 'Cari tempat jumpa');
+  assert.equal(log.matrix.length, 0, 'nothing asked till asked');
+  await page.click('#plan-meet-go');
+  await page.waitForSelector('#plan-meet-list .place');
+  const rows = await page.$$eval('#plan-meet-list .place', (els) => els.map((b) => [b.querySelector('strong').textContent, b.querySelector('span').textContent]));
+  // Mamak Tengah is the same for both (22 minutes); the others make one of you drive longer.
+  assert.deepEqual(rows.map(([n]) => n), ['Mamak Tengah', 'Restoran Barat', 'Kopitiam Timur']);
+  assert.match(rows[0][1], /^Anda 22 min, mereka 22 min · /);
+  assert.equal(await text(page, '#plan-meet-detail'), 'Paling adil dahulu: yang memandu lebih lama memandu paling sedikit.');
+  assert.equal(await vis(page, '#plan-meet-go'), false);
+  const asked = log.matrix.at(-1);
+  assert.equal(asked.sources.length, 2, 'from me and from them');
+  assert.equal(asked.targets.length, 3, 'to each named place');
+  await page.locator('#plan-meet').scrollIntoViewIfNeeded();
+  await page.screenshot({ path: `${shots}/meet-halfway.png` });
+  // Share one: the phone's share sheet, or the clipboard.
+  await page.evaluate(() => { window.__shared = null; navigator.share = async (d) => { window.__shared = d; }; });
+  await page.click('#plan-meet-list li:first-child .icon-btn');
+  const shared = await page.evaluate(() => window.__shared);
+  assert.equal(shared.text, 'Jumpa di Mamak Tengah?');
+  assert.match(shared.url, /^https:\/\/www\.google\.com\/maps\/search\/\?api=1&query=3\.162000,101\.518000$/);
+  // Going there: the place becomes where the route goes.
+  await page.click('#plan-meet-list li:first-child .place');
+  await page.waitForFunction(() => document.getElementById('dest-name').textContent === 'Mamak Tengah');
   assert.deepEqual(log.errors, []);
   await ctx.close();
 });
