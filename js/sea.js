@@ -57,6 +57,7 @@ function inside([x, y], poly) {
 
 const at = (p) => (Array.isArray(p) ? p : [p.lng, p.lat]);
 export function regionOf(p) {
+  if (!p) return null;
   const pt = at(p);
   if (!pt.every(Number.isFinite)) return null;
   return REGIONS.find((r) => inside(pt, r.poly))?.id || null;
@@ -196,7 +197,7 @@ function legsBy(from, to, hops) {
 // there (or Pintu doesn't know the place's island). Either
 // { legs, s, fly, note } with the ferries in it, or { gap, fly } with none.
 export function seaPlan(from, to) {
-  const a = regionOf(from), b = regionOf(to);
+  const a = regionOf(from), b = regionOf(to);   // nowhere, or somewhere unknown: no plan
   if (!a || !b || a === b) return null;
   const ways = crossings(a, b).map((hops) => legsBy(from, to, hops)).sort((x, y) => x.score - y.score);
   const best = ways[0];

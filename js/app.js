@@ -2718,14 +2718,14 @@ async function loadRoutes() {
   }
 
   // Across the sea, where no road goes: the ferries that sail there, or none.
-  S.sea = hiking() || S.stops.length ? null : seaPlan(from, routeEnd());
+  const end = routeEnd();
+  S.sea = !end || hiking() || S.stops.length ? null : seaPlan(from, end);
   if (S.sea) {
     S.startWhenRouted = false;
     S.routeState = 'sea';
     mapView?.clearRoutes();
     mapView?.setJourney(seaFeatures(S.sea));
     renderRoutes();
-    const end = routeEnd();
     mapView?.fit([S.sea.legs ? seaCoords(S.sea) : [[from.lng, from.lat], [end.lng, end.lat]]], mapPadding());
     return;
   }

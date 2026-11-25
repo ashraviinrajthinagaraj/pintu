@@ -140,3 +140,9 @@ test('a guess of a time, given as one', () => {
   assert.equal(rough(2 * 3600 + 14 * 60), 2 * 3600 + 10 * 60);
   assert.equal(rough(39 * 3600 + 53 * 60), 40 * 3600);
 });
+
+test('no place, no plan', () => {
+  assert.equal(regionOf(null), null);
+  assert.equal(seaPlan(KL, null), null);
+  assert.equal(seaPlan(undefined, KK), null);
+});
