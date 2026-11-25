@@ -148,6 +148,8 @@ export const UI = {
   // The end of a hike: a flag planted.
   flag: line('<path d="M5 21V4"/><path d="M5 4h11l-2 4 2 4H5"/>'),
   // Darkness coming: the moon.
+  // A low sun through haze.
+  haze: line('<path d="M7.5 11a4.5 4.5 0 0 1 9 0"/><path d="M3 14h18M5 17.5h14M8 21h8M12 3v2M5.6 5.6l1.4 1.4M18.4 5.6 17 7"/>'),
   moon: line('<path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5Z"/>'),
   // Fetch again, and throw away: for saved maps.
   refresh: line('<path d="M19.5 12a7.5 7.5 0 1 1-2.2-5.3M19.5 4v4.5H15"/>'),

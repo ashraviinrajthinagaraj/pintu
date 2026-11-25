@@ -92,9 +92,9 @@ async function pickPlace(page, n = 0) {
   if (await page.locator('#placecard').isVisible()) await page.click('#placecard-go');
 }
 
-async function newApp(browser, { humanVoices = true, realAudio = false, tiles, hangAll = false, forecast, warnings, appServer, photonFeatures, url: startUrl, viewport = { width: 390, height: 844 }, stadia = 401, voices = [{ lang: 'ms-MY', name: 'Malay' }, { lang: 'en-GB', name: 'British' }], routeResponse, storage, mapFail, sw = 'block', scale = 1, locale = 'ms-MY', overpass = OVERPASS, alongData, solat, traffic, tomtom, fuel, init, hub, transit, terrain, radar, radarClock = () => Date.now() } = {}) {
+async function newApp(browser, { humanVoices = true, realAudio = false, tiles, hangAll = false, forecast, warnings, appServer, photonFeatures, url: startUrl, viewport = { width: 390, height: 844 }, stadia = 401, voices = [{ lang: 'ms-MY', name: 'Malay' }, { lang: 'en-GB', name: 'British' }], routeResponse, storage, mapFail, sw = 'block', scale = 1, locale = 'ms-MY', overpass = OVERPASS, alongData, solat, traffic, tomtom, fuel, init, hub, transit, terrain, radar, radarClock = () => Date.now(), haze } = {}) {
   const ctx = await browser.newContext({ viewport, deviceScaleFactor: scale, hasTouch: true, serviceWorkers: sw, locale, timezoneId: 'Asia/Kuala_Lumpur' });
-  const log = { sea: [], stadia: 0, alongData: 0, sgCameras: 0, transit: [], fossgis: [], matrix: [], compare: [], photon: [], overpass: [], solat: [], trace: [], tiles: [], forecast: [], warnings: 0, server: [], traffic: [], tomtom: [], fuel: [], hub: [], terrain: [], radar: [], errors: [], external: new Set() };
+  const log = { haze: 0, sea: [], stadia: 0, alongData: 0, sgCameras: 0, transit: [], fossgis: [], matrix: [], compare: [], photon: [], overpass: [], solat: [], trace: [], tiles: [], forecast: [], warnings: 0, server: [], traffic: [], tomtom: [], fuel: [], hub: [], terrain: [], radar: [], errors: [], external: new Set() };
   // Never the real server: a stand-in if the test wants one, and otherwise as if there were none.
   await ctx.route('**/js/config.js', async (route) => {
     const original = await readFile(path.join(root, 'js/config.js'), 'utf8');
@@ -269,6 +269,13 @@ async function newApp(browser, { humanVoices = true, realAudio = false, tiles, h
       const answer = fn(body, log.fossgis.length);
       // The server refusing: { __status, __json }, as Valhalla does when no road goes.
       if (answer?.__status) return route.fulfill({ status: answer.__status, json: answer.__json, headers: CORS });
+      return route.fulfill({ json: answer, headers: CORS });
+    }
+    if (host === 'ashraviinrajthinagaraj.github.io' && url.includes('/malaysia-ipu/data/readings.json')) {
+      // The air: DOE's readings as the user's IPU dashboard publishes them.
+      log.haze++;
+      const answer = typeof haze === 'function' ? haze() : haze;
+      if (!answer) return route.fulfill({ status: 404, body: 'not found', headers: CORS });
       return route.fulfill({ json: answer, headers: CORS });
     }
     if (host === 'photon.komoot.io') {
@@ -3438,6 +3445,58 @@ await check('rain radar: rain falling now on the road ahead beats the forecast, 
   assert.equal(await vis(car.page, '#hud-rain'), false);
   assert.deepEqual(car.log.errors, []);
   await car.ctx.close();
+});
+
+// DOE's readings as the user's IPU dashboard publishes them, read 20 minutes ago.
+const hazeFile = (stations) => {
+  const when = new Date(Date.now() - 20 * 60e3).toISOString();
+  return { schema: 1, kind: 'official_readings', observation_time: when, built_at: when, status: 'ok', source: { credit: 'DOE APIMS' },
+    stations: stations.map(([id, name, [lng, lat], api]) => ({ id, name, state: 'Selangor', lat, lon: lng, api, time: when })) };
+};
+
+await check('haze: on an unhealthy day, the worst on the way and where you end, what to do, and said before you reach it', async () => {
+  const trip = prepareTrip(cityTrip());
+  const { ctx, page, log } = await newApp(browser, {
+    ...quiet, scale: 2, forecast: dryForecast, warnings: () => [],
+    haze: () => hazeFile([['S1', 'Shah Alam', pointAt(trip, trip.length * 0.5), 152], ['S2', 'Petaling Jaya', trip.coords.at(-1), 98], ['S3', 'Far away', [104.5, 5.5], 400]]),
+  });
+  await toPreview(page);
+  await page.waitForSelector('#plan-haze:not([hidden])');
+  assert.equal(log.haze, 1);
+  assert.equal(await text(page, '#plan-haze-title'), 'Jerebu: IPU 152 (Tidak sihat) di Shah Alam');
+  assert.match(await text(page, '#plan-haze-detail'), /^(Bermula kira-kira .+ lagi\. )?Di destinasi: IPU 98 \(Sederhana\)\. Tutup tingkap dan guna udara dalaman \(kitar semula\)\.$/);
+  assert.match(await text(page, '#plan-haze-credit'), /^Bacaan pukul .+: Jabatan Alam Sekitar \(APIMS\), melalui papan pemuka Malaysia IPU\.$/);
+  assert.equal(await page.evaluate(() => document.getElementById('plan-haze').classList.contains('is-very')), false);
+  await noOverflow(page, 'haze');
+  await page.evaluate(() => document.getElementById('plan-haze').scrollIntoView({ block: 'center' }));
+  await page.screenshot({ path: `${shots}/119-haze.png` });
+  // Driving: said a few kilometres before, once.
+  await page.click('#start');
+  await page.waitForSelector('#nav-bar');
+  await roll(page, trip, 0, trip.length * 0.45, 40);
+  await page.waitForFunction(() => (window.__said || []).some((x) => x.text === 'Jerebu di depan tidak sihat, IPU 152. Tutup tingkap dan guna udara dalaman (kitar semula).'), null, { timeout: 15000 });
+  await roll(page, trip, trip.length * 0.45, trip.length * 0.55, 40);
+  assert.equal((await said(page)).filter((x) => /^Jerebu di depan/.test(x.text)).length, 1);
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
+await check('haze: a clear day, or readings too old, and nothing is said', async () => {
+  const trip = prepareTrip(cityTrip());
+  const { ctx, page, log } = await newApp(browser, { ...quiet, forecast: dryForecast, warnings: () => [], haze: () => hazeFile([['S1', 'Shah Alam', pointAt(trip, trip.length * 0.5), 45]]) });
+  await toPreview(page);
+  for (let i = 0; i < 50 && !log.haze; i++) await page.waitForTimeout(100);
+  await page.waitForTimeout(300);
+  assert.equal(log.haze, 1);
+  assert.equal(await vis(page, '#plan-haze'), false);
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+  const old = await newApp(browser, { ...quiet, forecast: dryForecast, warnings: () => [], haze: () => ({ ...hazeFile([['S1', 'Shah Alam', pointAt(trip, trip.length * 0.5), 250]]), observation_time: new Date(Date.now() - 5 * 3600e3).toISOString() }) });
+  await toPreview(old.page);
+  for (let i = 0; i < 50 && !old.log.haze; i++) await old.page.waitForTimeout(100);
+  await old.page.waitForTimeout(300);
+  assert.equal(await vis(old.page, '#plan-haze'), false, 'five hours old: not gone by');
+  await old.ctx.close();
 });
 
 await check('rain shelter: on a motorbike with heavy rain ahead, a petrol station on your side before it is offered and said, taken as a stop, and the rain\'s end said while you wait', async () => {

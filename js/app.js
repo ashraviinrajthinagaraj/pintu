@@ -17,6 +17,7 @@ import { loadWildlife, zoneAhead, zonesOnRoute } from './wildlife.js';
 import { CROSSINGS, crossingOf, fetchCameras as fetchCrossingCameras, throughFor } from './crossings.js';
 import { ferryLegs, timetableSearch } from './ferries.js';
 import { rough, seaFeatures, seaCoords, seaWay } from './sea.js';
+import { band as hazeBand, hazeAhead, hazeOn, loadHaze } from './haze.js';
 import { CHARACTER_IDS, characterAbout, characterName, characterTag, characterVoice, dress, pick, sample } from './characters.js';
 import { plainSpeech } from './delivery.js';
 import { DriveWatch, OVER_BY_KMH, RESTED_MS } from './drive-watch.js';
@@ -1415,6 +1416,62 @@ function renderPlanDark(route) {
   const key = { dark: 'darkNow', after: 'darkAfter', close: 'darkClose' }[dark.kind];
   $('plan-dark-title').textContent = t(key);
   $('plan-dark-detail').textContent = t(`${key}Detail`, { sunset: clock(dark.sun.set), sunrise: clock(dark.sun.rise), arrive: dark.end ? clock(dark.end) : '' });
+}
+
+// Haze: on an unhealthy day, the worst air along the way and where it ends,
+// from DOE's readings as the user's IPU dashboard publishes them. Nothing said
+// on a clear day, or when the readings are old or can't be had.
+function hazeAdvice() {
+  return driveMode() === 'car' && !onFoot() ? t('hazeCar') : t('hazeMask');
+}
+function renderPlanHaze(route) {
+  const row = $('plan-haze');
+  if (!route) { row.hidden = true; return; }
+  if (S.haze?.routeId !== route.id) {
+    S.haze = { routeId: route.id, state: 'loading' };
+    row.hidden = true;
+    loadHaze().then((stations) => {
+      if (S.haze?.routeId !== route.id) return;
+      S.haze = { routeId: route.id, state: 'ready', on: hazeOn(route, stations) };
+      if (S.view === 'preview' && S.routes[S.selected]?.id === route.id) renderPlanHaze(route);
+    }).catch(() => { if (S.haze?.routeId === route.id) S.haze = { routeId: route.id, state: 'error' }; });
+    return;
+  }
+  const on = S.haze.state === 'ready' ? S.haze.on : null;
+  row.hidden = !on?.bad;
+  if (!on?.bad) return;
+  const lang = getLang();
+  const worst = on.worst && on.worst.station.api >= (on.end?.api ?? 0) ? on.worst.station : on.end;
+  const level = hazeBand(worst.api);
+  row.classList.toggle('is-very', level === 'veryUnhealthy' || level === 'hazardous');
+  $('plan-haze-icon').innerHTML = UI.haze;
+  $('plan-haze-title').textContent = t('hazeTitle', { api: worst.api, band: t(`haze_${level}`), where: worst.name });
+  const parts = [];
+  if (on.inS != null && on.inS > 60) parts.push(t('hazeIn', { time: fmtDuration(on.inS, lang) }));
+  if (on.end && on.end !== worst) parts.push(t('hazeEnd', { api: on.end.api, band: t(`haze_${hazeBand(on.end.api)}`) }));
+  parts.push(hazeAdvice());
+  $('plan-haze-detail').textContent = parts.join(' ');
+  $('plan-haze-credit').textContent = t('hazeCredit', { clock: fmtClock(new Date(worst.at), lang) });
+}
+
+// The air along the route you're on: what the preview found, or asked for now.
+function watchHaze() {
+  const route = S.route;
+  if (!route) return;
+  S.navHaze = { routeId: route.id, on: S.haze?.routeId === route.id && S.haze.state === 'ready' ? S.haze.on : null, said: new Set() };
+  if (S.navHaze.on) return;
+  loadHaze().then((stations) => { if (S.navHaze?.routeId === route.id) S.navHaze.on = hazeOn(route, stations); }).catch(() => {});
+}
+
+// While driving: unhealthy air coming up, said once for each place.
+function sayHaze(st) {
+  if (S.settings.voiceLevel !== 'full' || S.simScrub || (S.sim && S.sim.factor >= SIM_FAST) || !S.route) return;
+  if (S.navHaze?.routeId !== S.route.id) { watchHaze(); return; }
+  const near = hazeAhead(S.navHaze.on, st.s);
+  if (!near || S.navHaze.said.has(near.station.id) || st.distanceToNext < 400) return;
+  S.navHaze.said.add(near.station.id);
+  const lang = getLang();
+  speakText(t('hazeSay', { band: t(`haze_${hazeBand(near.station.api)}`).toLocaleLowerCase(lang), api: near.station.api, advice: hazeAdvice() }), { wait: voice.WAIT_TURN_MS });
 }
 
 // Thunderstorms: when the next is due where the hike goes highest, and so
@@ -3554,6 +3611,7 @@ function renderPlan() {
   renderPlanProfile(route);
   renderPlanDark(route);
   renderPlanStorm(route);
+  renderPlanHaze(route);
   renderPlanOffline(route);
   renderPlanArrive(route);
   renderPlanBest(route);
@@ -5722,6 +5780,7 @@ function startGuidance({ simulate }) {
   }
   S.guidance = new Guidance(S.route, { walking: S.mode === 'walk', newDriver: newDriver() });
   S.greeted = false;
+  watchHaze();
   // Driving time carries on into the next trip unless there was a proper rest.
   const before = load('driveTime', null);
   const carried = !simulate && before && Date.now() - before.at < RESTED_MS ? before.ms : 0;
@@ -5898,6 +5957,7 @@ function onNavFix(fix, takenAt) {
   renderJam(st);
   flushSpeech();
   if (!st.prompts.length) sayWeather(st);
+  if (!st.prompts.length) sayHaze(st);
   checkShelter(st, fix);
   watchDrive(fix, st);
   prepareAhead(st, fix);

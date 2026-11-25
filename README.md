@@ -31,6 +31,8 @@ folder as it is.
 | Trips by bus and train | [Transitous](https://transitous.org/sources/), a free community journey planner fed with the operators' timetables (Prasarana, KTMB, BAS.MY, Rapid Penang, Singapore's LTA and more) and OpenStreetMap, asked through Pintu's server | For open-source, non-commercial apps; each request names Pintu and links here; no more than 600 searches a day from the server. Credited under the trips |
 | Buses and trains (if shown) | Lines, stations and route names in `data/transit.json`, from the [GTFS timetables](https://developer.data.gov.my/realtime-api/gtfs-static) on data.gov.my, refreshed every Monday (`scripts/transit-data.mjs`); live positions from the [GTFS Realtime feeds](https://developer.data.gov.my/realtime-api/gtfs-realtime), asked for by the phone | Prasarana, KTMB and BAS.MY, CC BY 4.0, credited on the map. 4 requests a minute, so no more than one every 16 s |
 | Solat times | [Waktu Solat API](https://api.waktusolat.app/), from JAKIM e-Solat | Not run by JAKIM. If it's down, Pintu shows no times |
+| Haze (the API) | The Department of Environment's [APIMS](https://eqms.doe.gov.my/APIMS/main) readings, as the [Malaysia IPU](https://github.com/ashraviinrajthinagaraj/malaysia-ipu) dashboard publishes them each hour (`data/readings.json` there) | The latest reading at each of 68 stations; nothing is said from readings over three hours old |
+| Ways across the sea | `data/sea/`: land from Natural Earth, ferries from OpenStreetMap and checked by hand in Southeast Asia, airports from OurAirports, rebuilt monthly (`scripts/sea-data.mjs`) | See Ferries |
 
 ### Routing
 
@@ -891,6 +893,22 @@ close to the place, pointing towards it, recent, and never two from the same spo
 the place's position, from the server, not who asked; the phone then loads the photos themselves
 from Mapillary's servers. They can be switched off in settings, under Place photos. With no key on
 the server, the card simply has no photos.
+
+## Haze
+
+On an unhealthy day, the route screen says how bad the air is on the way (`js/haze.js`): the
+worst reading near the road, where it starts, and where you're going, with what to do: "Jerebu:
+IPU 152 (Tidak sihat) di Shah Alam. Bermula kira-kira 20 min lagi. Di destinasi: IPU 98
+(Sederhana). Tutup tingkap dan guna udara dalaman (kitar semula)." On a motorbike, a bicycle or
+on foot it says to wear a mask instead. While driving, it's said once a few kilometres before
+each place where the air is unhealthy. Nothing is said on a clear or moderate day (DOE's bands:
+up to 50 good, 51 to 100 moderate, 101 to 200 unhealthy, 201 to 300 very unhealthy, above 300
+hazardous).
+
+The readings are DOE's own, from APIMS, as the user's own Malaysia IPU dashboard publishes them
+each hour: a small file of the latest reading at each station, with where the station is. A
+station within 15 km of the road counts for it, and the nearest within 30 km for where you're
+going. Readings more than three hours old aren't gone by.
 
 ## Rain and floods
 
