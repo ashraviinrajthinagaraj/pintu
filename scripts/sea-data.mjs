@@ -521,8 +521,7 @@ async function fetchText(url, opts = {}, ms = 600000) {
 
 // A modest question, asked patiently: the public servers turn away ones that
 // ask for a lot of memory or time, and are busy at times.
-async function overpass(query) {
-  const waits = [20, 60, 120, 240];
+async function overpass(query, waits = [20, 60, 120, 240]) {
   for (let round = 0; round <= waits.length; round++) {
     for (const server of SERVERS) {
       const started = Date.now();
@@ -557,14 +556,27 @@ async function fetchStrip(strip) {
       if (Number.isFinite(lat) && Number.isFinite(lon)) terminals.push({ key: `${el.type}${el.id}`, pt: [lon, lat], name: el.tags.name });
     }
   }
-  console.log(`bridges and tunnels ${strip.join('..')}`);
-  const roads = '["highway"~"^(motorway|trunk|primary|secondary)$"]';
-  const joins = await overpass(`[out:json][timeout:300];(way${roads}["bridge"]${bbox(strip)}(if:length()>400);way${roads}["tunnel"]${bbox(strip)}(if:length()>400););out skel geom;`);
-  for (const el of joins) {
-    const g = el.geometry || [];
-    if (g.length >= 2) links.push({ id: el.id, ends: [[g[0].lon, g[0].lat], [g.at(-1).lon, g.at(-1).lat]] });
+  // Long bridges and tunnels on main roads, in boxes of 15° so no question is
+  // too big. A box no server will answer is left out (its islands stay apart)
+  // rather than losing the month's data.
+  const roads = '["highway"~"^(motorway|trunk|primary)$"]';
+  const skipped = [];
+  for (let south = -60; south < 75; south += 15) {
+    const box = `(${south},${strip[0]},${south + 15},${strip[1]})`;
+    console.log(`bridges and tunnels ${strip.join('..')} ${south}..${south + 15}`);
+    let joins = [];
+    try {
+      joins = await overpass(`[out:json][timeout:240];(way${roads}["bridge"]${box}(if:length()>500);way${roads}["tunnel"]${box}(if:length()>500););out skel geom;`, [30, 90]);
+    } catch {
+      skipped.push(box);
+      console.log(`  left out: ${box}`);
+    }
+    for (const el of joins) {
+      const g = el.geometry || [];
+      if (g.length >= 2) links.push({ id: el.id, ends: [[g[0].lon, g[0].lat], [g.at(-1).lon, g.at(-1).lat]] });
+    }
   }
-  return { ferryWays, terminals, links };
+  return { ferryWays, terminals, links, skipped };
 }
 
 // Strips fetched apart (each a file), put together: the same way crossing two
@@ -618,7 +630,12 @@ async function main([mode, ...args]) {
   if (mode === 'strips') {
     const [from, to, dir] = [+args[0], +args[1], args[2]];
     await mkdir(dir, { recursive: true });
-    for (let i = from; i < to && i < STRIPS.length; i++) await writeFile(`${dir.replace(/\/?$/, '/')}strip-${i}.json`, JSON.stringify(await fetchStrip(STRIPS[i])));
+    for (let i = from; i < to && i < STRIPS.length; i++) {
+      const file = `${dir.replace(/\/?$/, '/')}strip-${i}.json`;
+      // Fetched already this month (kept from a run that stopped): not again.
+      try { JSON.parse(await readFile(file, 'utf8')); console.log(`strip ${i}: kept`); continue; } catch { /* fetch it */ }
+      await writeFile(file, JSON.stringify(await fetchStrip(STRIPS[i])));
+    }
     return;
   }
   if (mode === 'build') {

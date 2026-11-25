@@ -26,9 +26,9 @@ concurrency:
 jobs:
   strips:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 150
     strategy:
-      fail-fast: true
+      fail-fast: false
       matrix:
         part: [0, 1, 2, 3, 4, 5]
     steps:
@@ -36,8 +36,22 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - id: month
+        run: echo "m=$(date -u +%Y-%m)" >> "$GITHUB_OUTPUT"
+      # Strips fetched by an earlier run this month are kept, so a run that
+      # stopped part way only fetches the rest.
+      - uses: actions/cache/restore@v4
+        with:
+          path: strips
+          key: sea-strips-${{ matrix.part }}-${{ steps.month.outputs.m }}-${{ github.run_id }}
+          restore-keys: sea-strips-${{ matrix.part }}-${{ steps.month.outputs.m }}-
       - name: Ferries, terminals, bridges and tunnels from OpenStreetMap
         run: node scripts/sea-data.mjs strips $(( ${{ matrix.part }} * 6 )) $(( ${{ matrix.part }} * 6 + 6 )) strips
+      - uses: actions/cache/save@v4
+        if: always()
+        with:
+          path: strips
+          key: sea-strips-${{ matrix.part }}-${{ steps.month.outputs.m }}-${{ github.run_id }}
       - uses: actions/upload-artifact@v4
         with:
           name: strips-${{ matrix.part }}
