@@ -2015,6 +2015,13 @@ a { color: inherit; }
 .plan-haze.is-very .plan-icon { background: #8A3B12; color: #fff; }
 .plan-haze.is-very .plan-main strong { color: #FFB07A; }
 .plan-credit { display: block; font-size: 12px; color: var(--mute); margin-top: 2px; }
+/* A land border: the papers to bring, as a list to tick off in your head */
+.plan-border .plan-icon { background: #1E3A2E; color: #7ED6A2; }
+.plan-border.is-shut .plan-icon { background: #E5483B; color: #fff; }
+.plan-border.is-shut #plan-border-detail { color: #FF8A80; }
+.plan-papers { margin: 6px 0 4px; padding-left: 18px; font-size: 14px; color: var(--ink); list-style: disc; }
+.plan-papers li { margin: 2px 0; }
+.plan-papers li.is-note { list-style: none; margin-left: -18px; color: var(--yellow); }
 .plan-storm.is-danger .plan-icon { background: #E5483B; color: #fff; }
 .plan-storm.is-danger .plan-main strong { color: #FF8A80; }
 .hike-storm { display: flex; align-items: center; gap: 6px; margin: -2px 0 10px; font-size: 14px; font-weight: 600; color: var(--yellow); }

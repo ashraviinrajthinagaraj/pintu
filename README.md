@@ -409,6 +409,39 @@ data.gov.sg to the phone, about once every one and a half minutes at most, with 
 Malaysia's own cameras at the checkpoints aren't open to use. With stops on the way, the card
 isn't shown.
 
+## Over a land border
+
+When a route leaves Malaysia by land for Thailand, Brunei or Indonesian Borneo (`js/borders.js`),
+the route screen says at which checkpoint ("Ke Thailand di Bukit Kayu Hitam"), when it's open,
+whether you'd get there in time (and if not, when it opens again), the papers to bring, and
+what's different on the other side. While driving it's said about 20 km before ("Sempadan
+Thailand di Bukit Kayu Hitam, 20 kilometer lagi. Sediakan pasport dan dokumen kereta."), and
+just after, the country you're in, which side to drive on and the number for the police.
+Singapore has its own section, below.
+
+Where the route leaves Malaysia is told by Malaysia's states (`data/states.json`): a stretch
+outside them that's long, and near a checkpoint, is abroad; a bridge or a simplified coast isn't.
+
+| Into | Checkpoints | Hours |
+|---|---|---|
+| Thailand | Bukit Kayu Hitam (6 am to midnight), Durian Burung (8 am to 6 pm), Pengkalan Hulu (6 am to 11 pm), Padang Besar (6 am to 10 pm), Wang Kelian (8 am to 7 pm), Rantau Panjang (6 am to 10 pm), Pengkalan Kubor and Bukit Bunga (6 am to 7 pm) | As published in 2025; the new Bukit Kayu Hitam–Sadao road opened on 11 July 2026 |
+| Brunei | Sungai Tujoh, Tedungan, Pandaruan, Mengkalap | 6 am to 10 pm (Brunei's control posts, March 2026) |
+| Indonesia | Tebedu (Entikong), Biawak (Aruk), Lubok Antu (Badau) | Not known: Pintu says to check |
+
+What each asks of a Malaysian car:
+
+- **Thailand** (Motorist's guide, August 2026): passports; the Thailand Digital Arrival Card,
+  filled in within three days before; Thai compulsory car insurance; the car's registration; a
+  letter from the owner if it isn't yours. Thai customs give a temporary import paper at the
+  border, to keep until you leave. Police 191, ambulance 1669.
+- **Brunei**: the tank at least three-quarters full, or no entry (from 1 April 2026); third-party
+  insurance valid in Brunei, as for every car there (BDCB). Police 993, ambulance 991.
+- **Indonesia** (BNPP): passports, IC, the car's papers, and a vehicle declaration to customs;
+  foreign cars may only be driven within West Kalimantan. Police 110, ambulance 119.
+
+All three drive on the left, as Malaysia does. The hours change at festive times, so Pintu
+always says to check before you go.
+
 ## Wild elephants
 
 Some roads run through forest where wild elephants cross, and hitting one is deadly for both.

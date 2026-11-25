@@ -3485,6 +3485,49 @@ await check('rain radar: rain falling now on the road ahead beats the forecast, 
   await car.ctx.close();
 });
 
+await check('a land border: into Thailand at Bukit Kayu Hitam, when it\'s open, the papers to bring, what\'s different there, and said on the way', async () => {
+  const start = [100.37, 6.12];
+  const raw = () => buildTrip(start, [
+    { to: [100.40, 6.35], kph: 100, street: 'Lebuhraya Utara–Selatan' },
+    { to: [100.417, 6.513], kph: 90, street: 'Lebuhraya Utara–Selatan' },
+    { to: [100.43, 6.62], kph: 60, street: 'Jalan Sadao' },
+    { to: [100.47, 7.0], kph: 80, street: 'Route 4' },
+  ]);
+  const trip = prepareTrip(raw());
+  const { ctx, page, log } = await newApp(browser, { ...quiet, scale: 2, forecast: dryForecast, warnings: () => [], routeResponse: () => ({ trip: raw(), alternates: [] }), photonFeatures: [seaPlace('Hat Yai', [100.47, 7.0], 'TH', 'Songkhla')] });
+  await page.evaluate(([lng, lat]) => window.__gps.push(lng, lat, { accuracy: 10 }), start);
+  await page.click('#where');
+  await page.fill('#search-input', 'hat yai');
+  await page.waitForSelector('#search-results .place');
+  await pickPlace(page);
+  await page.waitForSelector('#plan-border:not([hidden])');
+  assert.equal(await text(page, '#plan-border-title'), 'Ke Thailand di Bukit Kayu Hitam');
+  assert.match(await text(page, '#plan-border-detail'), /^(Buka 6:00 PG hingga tengah malam; anda sampai kira-kira .+\. Semak waktu sebelum pergi: ia berubah pada musim perayaan\.|Ditutup bila anda sampai kira-kira .+: dibuka semula 6:00 PG\.)$/);
+  const papers = await page.$$eval('#plan-border-papers li', (els) => els.map((el) => el.textContent));
+  assert.deepEqual(papers, [
+    'Pasport, untuk semua dalam kereta',
+    'Kad Ketibaan Digital Thailand (TDAC), diisi dalam 3 hari sebelum',
+    'Insurans kereta wajib Thailand (boleh dibeli dalam talian lebih awal)',
+    'Geran atau dokumen pendaftaran kereta',
+    'Surat kebenaran pemilik, jika kereta bukan milik anda',
+    'Kastam Thailand memberi dokumen import sementara di sempadan: simpan sehingga anda keluar.',
+  ]);
+  assert.equal(await text(page, '#plan-border-there'), 'Di Thailand: pandu di sebelah kiri, seperti di Malaysia. Kecemasan: polis 191, ambulans 1669.');
+  await noOverflow(page, 'border');
+  await page.evaluate(() => document.getElementById('plan-border').scrollIntoView({ block: 'center' }));
+  await page.screenshot({ path: `${shots}/119b-border.png` });
+  // Driving: said about 20 km before, and welcomed just after.
+  await page.click('#start');
+  await page.waitForSelector('#nav-bar');
+  await roll(page, trip, 0, 400, 60);
+  await roll(page, trip, 26000, 26600, 60);
+  await page.waitForFunction(() => (window.__said || []).some((x) => /^Sempadan Thailand di Bukit Kayu Hitam, .+ lagi\. Sediakan pasport dan dokumen kereta\.$/.test(x.text)), null, { timeout: 15000 });
+  await roll(page, trip, 44000, 46000, 60);
+  await page.waitForFunction(() => (window.__said || []).some((x) => x.text === 'Selamat datang ke Thailand. Pandu di sebelah kiri, seperti di Malaysia. Polis: 191.'), null, { timeout: 15000 });
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
 // DOE's readings as the user's IPU dashboard publishes them, read 20 minutes ago.
 const hazeFile = (stations) => {
   const when = new Date(Date.now() - 20 * 60e3).toISOString();

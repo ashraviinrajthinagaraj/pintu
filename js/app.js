@@ -19,6 +19,7 @@ import { ferryLegs, timetableSearch } from './ferries.js';
 import { flyWay, rough, seaFeatures, seaCoords, seaWay } from './sea.js';
 import { band as hazeBand, hazeAhead, hazeOn, loadHaze } from './haze.js';
 import { grabLink } from './grab.js';
+import { COUNTRIES, borderAhead, crossingsOn, openAt, opensNext } from './borders.js';
 import { CHARACTER_IDS, characterAbout, characterName, characterTag, characterVoice, dress, pick, sample } from './characters.js';
 import { plainSpeech } from './delivery.js';
 import { DriveWatch, OVER_BY_KMH, RESTED_MS } from './drive-watch.js';
@@ -1417,6 +1418,73 @@ function renderPlanDark(route) {
   const key = { dark: 'darkNow', after: 'darkAfter', close: 'darkClose' }[dark.kind];
   $('plan-dark-title').textContent = t(key);
   $('plan-dark-detail').textContent = t(`${key}Detail`, { sunset: clock(dark.sun.set), sunrise: clock(dark.sun.rise), arrive: dark.end ? clock(dark.end) : '' });
+}
+
+// Over a land border: where, when it's open and whether you'd get there in
+// time, what to bring, and what's different there. Singapore has its own.
+function renderPlanBorder(route) {
+  const row = $('plan-border');
+  if (!route || S.mode === 'transit') { row.hidden = true; return; }
+  if (S.borders?.routeId !== route.id) {
+    S.borders = { routeId: route.id, list: null };
+    row.hidden = true;
+    loadStates().then((states) => {
+      if (S.borders?.routeId !== route.id) return;
+      S.borders.list = crossingsOn(route, states);
+      if (S.view === 'preview' && S.routes[S.selected]?.id === route.id) renderPlanBorder(route);
+    }).catch(() => {});
+    return;
+  }
+  const c = (S.borders.list || []).find((x) => x.into !== 'MY' && x.into !== 'SG');
+  row.hidden = !c;
+  if (!c) return;
+  const lang = getLang();
+  const clock = (ms) => fmtClock(new Date(ms), lang);
+  const hour = (h) => (h === 24 ? t('borderMidnight') : fmtClock(new Date(2026, 0, 1, h), lang));
+  const country = t(`country_${c.into}`);
+  const arrive = Date.now() + (timeBetween(route, 0, c.s) + (route.traffic?.delay || 0) * (c.s / route.length)) * 1000;
+  const open = openAt(c.border, arrive);
+  row.classList.toggle('is-shut', open === false);
+  $('plan-border-icon').innerHTML = UI.card;
+  $('plan-border-title').textContent = t('borderTitle', { country, name: c.border.name });
+  $('plan-border-detail').textContent = open === false
+    ? t('borderShut', { arrive: clock(arrive), opens: clock(opensNext(c.border, arrive)) })
+    : c.border.hours ? t('borderHours', { opens: hour(c.border.hours[0]), closes: hour(c.border.hours[1]), arrive: clock(arrive) }) : t('borderHoursUnknown');
+  const info = COUNTRIES[c.into];
+  const items = [...info.papers.map((k) => [t(`paper_${k}`), '']), ...info.notes.map((k) => [t(`borderNote_${k}`), 'is-note'])].map(([text, cls]) => {
+    const li = document.createElement('li');
+    li.textContent = text;
+    if (cls) li.className = cls;
+    return li;
+  });
+  $('plan-border-papers').replaceChildren(...items);
+  $('plan-border-there').textContent = t('borderThere', { country, police: info.police, ambulance: info.ambulance });
+}
+
+// While driving: the border coming up, and the country you're in after it.
+function watchBorders() {
+  const route = S.route;
+  if (!route) return;
+  S.navBorders = { routeId: route.id, list: S.borders?.routeId === route.id ? S.borders.list : null, said: new Set() };
+  if (S.navBorders.list) return;
+  loadStates().then((states) => { if (S.navBorders?.routeId === route.id) S.navBorders.list = crossingsOn(route, states); }).catch(() => {});
+}
+function sayBorder(st) {
+  if (S.settings.voiceLevel === 'off' || S.simScrub || (S.sim && S.sim.factor >= SIM_FAST) || !S.route) return;
+  if (S.navBorders?.routeId !== S.route.id) { watchBorders(); return; }
+  const near = borderAhead(S.navBorders.list, st.s);
+  if (!near || st.distanceToNext < 400) return;
+  const key = `${near.crossing.s}:${near.kind}`;
+  if (S.navBorders.said.has(key)) return;
+  S.navBorders.said.add(key);
+  const lang = getLang();
+  const { border, into } = near.crossing;
+  const info = COUNTRIES[into];
+  const country = t(`country_${into}`);
+  const text = near.kind === 'before'
+    ? t('borderSay', { country, name: border.name, distance: sayDistance(near.ahead, lang) })
+    : t('borderWelcome', { country, police: info.police });
+  speakText(text, { wait: voice.WAIT_TURN_MS });
 }
 
 // A long drive: flying instead, when door to door it's clearly quicker.
@@ -3629,6 +3697,7 @@ function renderPlan() {
   }));
 
   renderPlanWild(route);
+  renderPlanBorder(route);
   renderPlanFly(route);
   renderPlanFerry(route);
   renderPlanCross();
@@ -5846,6 +5915,7 @@ function startGuidance({ simulate }) {
   S.guidance = new Guidance(S.route, { walking: S.mode === 'walk', newDriver: newDriver() });
   S.greeted = false;
   watchHaze();
+  watchBorders();
   // Driving time carries on into the next trip unless there was a proper rest.
   const before = load('driveTime', null);
   const carried = !simulate && before && Date.now() - before.at < RESTED_MS ? before.ms : 0;
@@ -6023,6 +6093,7 @@ function onNavFix(fix, takenAt) {
   flushSpeech();
   if (!st.prompts.length) sayWeather(st);
   if (!st.prompts.length) sayHaze(st);
+  if (!st.prompts.length) sayBorder(st);
   checkShelter(st, fix);
   watchDrive(fix, st);
   prepareAhead(st, fix);
