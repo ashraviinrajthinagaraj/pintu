@@ -10,7 +10,7 @@ import { Gps, SimulatedDrive } from './location.js';
 import { MapView } from './map.js';
 import { Motion, pointAt } from './motion.js';
 import { findAlongRoute, placeOnRoute, thinAlong, overpass } from './places.js';
-import { hoursQuery, pickHours, atArrival, othersQuery, parseOthers, openOnes, parseHours } from './hours.js';
+import { hoursQuery, pickHours, atArrival, othersQuery, parseOthers, openOnes, parseHours, isOpenAt } from './hours.js';
 import { noteFor, withNote } from './notes.js';
 import { pickupDue, sendMessage } from './message.js';
 import { bendAhead, bendSeries, bendsOn } from './bends.js';
@@ -21,8 +21,9 @@ import { descentAhead, descentsOn } from './hills.js';
 import { PARK_S, compareParkRide, loadParkRide, parkRideOn, toAsk, verdict } from './parkride.js';
 import { SIGHTS_FROM_KM, articleUrl, detourOf, parseSights, pickSights, shortSummary, sightsQuery, summaryUrl } from './sights.js';
 import { dayOf, dayOff, holidayName, holidayOnTrip, loadHolidays, noSchool, publicHoliday, schoolBreak } from './holidays.js';
-import { fetchWash, washDay } from './wash.js';
-import { DARK_PLAN_M, DARK_SAY_M, NARROW_PLAN_M, fetchRoadways, inTheDark, isNarrow, isUnlit, jumaatWindow, mayMeetJumaat, metresOf, mosquesAtPrayers, mosquesOn, stretchesOn, summarise } from './roadways.js';
+import { fetchWash, isWet, washDay } from './wash.js';
+import { fetchShade, shadeOf, shadiest, sunHigh, worthSwitching } from './shade.js';
+import { DARK_PLAN_M, DARK_SAY_M, NARROW_PLAN_M, fetchRoadways, inTheDark, isNarrow, isUnlit, jumaatWindow, marketsOnWay, mayMeetJumaat, mayMeetMarket, metresOf, mosquesAtPrayers, mosquesOn, stretchesOn, summarise } from './roadways.js';
 import { fetchCorners } from './corners.js';
 import { avoidPointsOf, cleanAvoid, pointsAlong, roadsOf, stillOn, withRoad, withoutRoad } from './avoid.js';
 import { NAMES, PrayerTimes, closePrayer, parseMonth, prayerDuringTrip } from './prayer.js';
@@ -60,7 +61,7 @@ import { findParking } from './parking.js';
 import { leaveBy } from './leaveby.js';
 import { JUNCTION_RANGE, junctionFor, junctionSvg } from './junction.js';
 import { kindLabel } from './kinds.js';
-import { NEARBY_ORDER, findNearby } from './nearby.js';
+import { NEARBY_ORDER, findNearby, marketsTonight, pickIdeas } from './nearby.js';
 import { parseLocationText, readResolved, resolveShortLink } from './links.js';
 import { fetchShops, mallFor, searchShops } from './malls.js';
 import { parseCoordinates, reversePlace, searchPlaces } from './search.js';
@@ -68,7 +69,7 @@ import { load, remove, save } from './store.js';
 import { DEFAULT_LOOKS, levelAfter, rangeLeft, rangeWarning, reserveKm, tripPlan } from './vehicle.js';
 import { initVehicleUI } from './vehicle-ui.js';
 import { GRADES, fetchFuelPrices, isStale, keptFuelPrices, priced } from './fuel-price.js';
-import { canListen, listen, understand } from './voice-search.js';
+import { canListen, listen, understand, understandAsk } from './voice-search.js';
 import { CrawlClock, forgetTrips, keptTrips, markLastTrip, monthSummary, recordTrip, tripMonths } from './trips.js';
 import { DriveReport, MIN_KM as REPORT_MIN_KM, monthDriving } from './drive-report.js';
 import { BUDI_GRADE, budiAfter, budiUsed, cleanBudi } from './budi.js';
@@ -2535,7 +2536,55 @@ function renderSearch(results) {
   $('search-paste').hidden = !navigator.clipboard?.readText || (!S.backFromGoogle && (!empty || savingPlace()));
   $('search-paste-label').textContent = t(S.backFromGoogle ? 'googleBack' : 'pasteLink');
   renderGoogleRow();
+  renderAskRow();
   $('search-quick').hidden = !empty || !choosingSpot;
+}
+
+/* ---------- Search like you talk ---------- */
+
+// "nasi lemak dekat KLCC yang buka sekarang": understood (see voice-search.js),
+// and offered at the top of the results as what it is.
+function askText(ask) {
+  const what = ask.term || t(`askKind_${ask.category}`);
+  const bits = [ask.halal && ask.category === 'food' ? `${what} ${t('askHalal')}` : what];
+  bits.push(ask.where === 'place' ? t('askNear', { place: ask.place }) : ask.where === 'route' && tripRoute() ? t('askRoute') : t('askHere'));
+  if (ask.open) bits.push(t('askOpen'));
+  return bits.join(' · ');
+}
+
+function renderAskRow() {
+  const row = $('search-ask');
+  const ask = S.searchFor === 'destination' || !S.searchFor ? understandAsk($('search-input').value) : null;
+  S.searchAsk = ask;
+  row.hidden = !ask;
+  if (!ask) return;
+  $('search-ask-icon').innerHTML = CATEGORY_ICONS[ask.category] || UI.pin;
+  $('search-ask-label').textContent = t('askRow', { what: askText(ask) });
+}
+
+async function runAsk(ask) {
+  if (!ask) return;
+  const status = $('search-status');
+  // On the way: the stops along the route, when there's a route.
+  if (ask.where === 'route' && tripRoute() && CATEGORY_ORDER.includes(ask.category)) {
+    S.afterBack = () => openStops(ask.category);
+    history.back();
+    return;
+  }
+  let center = null, place = '';
+  if (ask.where === 'place') {
+    status.textContent = t('searching');
+    const found = await searchPlaces(ask.place, { near: S.fix }).catch(() => []);
+    const first = found[0];
+    if (!first) { status.textContent = t('askNotFound', { place: ask.place }); return; }
+    center = { lng: first.lng, lat: first.lat };
+    place = first.name || ask.place;
+    status.textContent = '';
+  }
+  if (ask.halal && ask.category === 'food' && !S.settings.halal) setSetting('halal', true);
+  $('search-input').blur();
+  S.afterBack = () => openExplore(ask.category, { term: ask.term, open: ask.open, center, place });
+  history.back();
 }
 
 // Google Maps finds places the open map data doesn't. Its results can't be shown
@@ -2572,6 +2621,7 @@ function onSearchInput(raw) {
     return;
   }
   $('search-status').textContent = t('searching');
+  renderAskRow();
   S.searchTimer = setTimeout(() => runSearch(q), 350);
 }
 
@@ -3635,7 +3685,7 @@ function renderRoutes() {
     // When you'd get there, and the main roads on the way.
     const via = document.createElement('span');
     via.className = 'route-via';
-    const clock = arriveClock(withTraffic(r));
+    const clock = arriveClock(withTraffic(r) + stayTotal());
     via.textContent = r.via.length ? t('arriveVia', { clock, road: r.via.join(', ') }) : t('arriveOnly', { clock });
     btn.append(via);
     // Too far for the routing server in one go: worked out in parts and joined.
@@ -3658,6 +3708,8 @@ function renderRoutes() {
     // Motorcycles don't pay tolls in Malaysia, so the tag would only mislead.
     if (r.hasToll && S.mode !== 'motorcycle') tags.append(tag(tollTag(r)));
     if (r.hasFerry) tags.append(tag(t('ferry')));
+    const shades = S.mode === 'walk' && S.shade?.ready && S.shade.key === S.routes.map((x) => x.id).join(',') ? S.shade.list : null;
+    if (shades && S.routes.length > 1 && shadiest(S.routes, shades) === i && shades[i].metres >= 100) tags.append(tag(t('tagShade'), 'tag-clear'));
     const cost = pv ? tripPlan(pv, r.distanceKm, fuelOf(r))?.cost : null;
     if (cost != null) tags.append(tag(t(pv.kind === 'ev' ? 'costEv' : 'costFuel', { cost: money(cost) }), 'tag-cost'));
     const lights = !onFoot() && alongOf(r) ? countLights(alongOf(r).features) : 0;
@@ -3924,6 +3976,17 @@ function renderPlan() {
       more.textContent = t('evStopDetail', { time: c.minutes ? fmtDuration(c.minutes * 60, getLang()) : '?', to: c.to ?? '?', arrive: c.arrive ?? '?' });
       main.append(more);
     }
+    // A day out: when you'd get there, and how long you'll stay.
+    const when = dayPlan(route)?.stops[i];
+    if (when) {
+      const line = document.createElement('span');
+      line.className = `stop-when${when.shut ? ' is-shut' : ''}`;
+      const lang = getLang();
+      line.textContent = when.stay ? t('stopWhenStay', { arrive: fmtClock(new Date(when.arrive), lang), leave: fmtClock(new Date(when.leave), lang) }) : t('stopWhen', { arrive: fmtClock(new Date(when.arrive), lang) });
+      if (when.shut) line.textContent += ` · ${t('dayShut')}`;
+      main.append(line);
+    }
+    if (!stop.charge) main.append(staySelect(stop));
     // Picking someone up here: their number, to tell them when you're close.
     if (stop.phone != null) {
       const phone = document.createElement('input');
@@ -3961,6 +4024,8 @@ function renderPlan() {
     return row;
   }));
 
+  renderPlanDay(route);
+  renderPlanShade(route);
   renderPlanWild(route);
   renderPlanSun(route);
   renderPlanBorder(route);
@@ -3986,6 +4051,7 @@ function renderPlan() {
   renderPlanUnlit(route);
   renderPlanNarrow(route);
   renderPlanJumaat(route);
+  renderPlanMarket(route);
   renderPlanAvoid(route);
   renderPlanKnown(route);
   renderPlanWalk(route);
@@ -4799,6 +4865,123 @@ function renderPlanKnown(route) {
   $('plan-known-go').textContent = t(S.quietOff ? 'knownQuiet' : 'knownLoud');
 }
 
+/* ---------- A day out ---------- */
+
+// How long you'll stay at each stop (none by default; a charge takes its own
+// time), and so when you'd get to each and leave it, and to the end.
+const STAYS = [0, 15, 30, 45, 60, 90, 120, 180, 240];
+const stayOf = (stop) => (stop.charge ? stop.charge.minutes || 0 : stop.stay || 0);
+const stayTotal = () => S.stops.reduce((sum, st) => sum + stayOf(st), 0) * 60;
+
+function staySelect(stop) {
+  const sel = document.createElement('select');
+  sel.className = 'stop-stay';
+  sel.setAttribute('aria-label', t('stayAria', { name: stop.name }));
+  const lang = getLang();
+  for (const m of STAYS) {
+    const o = document.createElement('option');
+    o.value = String(m);
+    o.textContent = m ? t('stayFor', { time: fmtDuration(m * 60, lang) }) : t('stayQuick');
+    sel.append(o);
+  }
+  sel.value = String(stop.stay || 0);
+  sel.addEventListener('change', () => {
+    stop.stay = Number(sel.value) || 0;
+    renderPlan();
+    renderRoutes();
+  });
+  return sel;
+}
+
+// { leave, stops: [{ arrive, leave, stay, shut }], arrive } in ms, or null.
+function dayPlan(route) {
+  if (!route || !S.stops.length) return null;
+  const ends = (route.maneuvers || []).filter((m) => m.isStop).map((m) => m.beginDist);
+  if (ends.length !== S.stops.length) return null;
+  const k = route.time > 0 ? withTraffic(route) / route.time : 1;
+  const { leave } = tripTimes(route);
+  let waited = 0;
+  const stops = S.stops.map((stop, i) => {
+    const arrive = leave + (timeBetween(route, 0, ends[i]) * k + waited) * 1000;
+    const stay = stayOf(stop) * 60;
+    waited += stay;
+    const info = stop.hours ? { hours: parseHours(stop.hours) } : hoursOf(stop);
+    const at = info?.hours ? atArrival(info.hours, arrive, holidayThere(stop)) : null;
+    return { arrive, leave: arrive + stay * 1000, stay, shut: at?.state === 'shut' };
+  });
+  return { leave, stops, arrive: leave + (withTraffic(route) + waited) * 1000, stays: waited };
+}
+
+function renderPlanDay(route) {
+  const row = $('plan-day');
+  const plan = dayPlan(route);
+  row.hidden = !plan || !plan.stays;
+  if (row.hidden) return;
+  const lang = getLang();
+  const clock = (ms) => fmtClock(new Date(ms), lang);
+  $('plan-day-icon').innerHTML = UI.clock;
+  $('plan-day-title').textContent = t('dayTitle');
+  const items = [t('dayLeave', { clock: clock(plan.leave) })];
+  const shut = [];
+  S.stops.forEach((stop, i) => {
+    const w = plan.stops[i];
+    items.push(w.stay ? t('dayAt', { name: stop.name, from: clock(w.arrive), to: clock(w.leave) }) : t('dayAtQuick', { name: stop.name, from: clock(w.arrive) }));
+    shut.push(w.shut);
+  });
+  items.push(t('dayEnd', { name: S.dest?.name || '', clock: clock(plan.arrive) }));
+  shut.push(false);
+  $('plan-day-list').replaceChildren(...items.map((text, i) => {
+    const li = document.createElement('li');
+    li.textContent = i > 0 && shut[i - 1] ? `${text} · ${t('dayShut')}` : text;
+    if (i > 0 && shut[i - 1]) li.className = 'is-shut';
+    return li;
+  }));
+  $('plan-day-detail').textContent = t('dayTotal', { time: fmtDuration((plan.arrive - plan.leave) / 1000, lang), stay: fmtDuration(plan.stays, lang) });
+}
+
+/* ---------- Shady walks ---------- */
+
+// On foot with the sun high: how much of each way shown is in shade (see shade.js).
+function shadeWanted() {
+  const from = S.routeFrom || S.fix;
+  return S.mode === 'walk' && !hiking() && !!from && sunHigh(Date.now(), from.lat, from.lng);
+}
+
+function shadesFor(routes) {
+  if (!shadeWanted() || !routes.length) return null;
+  const key = routes.map((r) => r.id).join(',');
+  if (S.shade?.key === key) return S.shade.ready ? S.shade.list : null;
+  const mine = { key, ready: false };
+  S.shade = mine;
+  fetchShade(routes).then((data) => {
+    mine.list = routes.map((r) => shadeOf(r, data));
+    mine.ready = true;
+    if (S.shade === mine && S.view === 'preview') { renderRoutes(); renderPlanShade(S.routes[S.selected]); }
+  }).catch(() => { if (S.shade === mine) S.shade = null; });
+  return null;
+}
+
+function renderPlanShade(route) {
+  const row = $('plan-shade');
+  const shades = route ? shadesFor(S.routes) : null;
+  const i = shades ? S.routes.indexOf(route) : -1;
+  const mine = i >= 0 ? shades[i] : null;
+  row.hidden = !mine;
+  if (!mine) return;
+  const lang = getLang();
+  $('plan-shade-icon').innerHTML = UI.tree;
+  $('plan-shade-title').textContent = mine.metres < 20 ? t('shadeNone', { total: fmtDistance(route.length) }) : t('shadeTitle', { shaded: fmtDistance(mine.metres), total: fmtDistance(route.length) });
+  const better = worthSwitching(S.routes, shades, i);
+  const go = $('plan-shade-go');
+  go.hidden = better < 0;
+  if (better >= 0) {
+    const more = Math.max(60, withTraffic(S.routes[better]) - withTraffic(route));
+    $('plan-shade-detail').textContent = `${t('shadeDetail')} ${t('shadeBetter', { shaded: fmtDistance(shades[better].metres), more: fmtDuration(more, lang) })}`;
+    go.textContent = t('shadeUse');
+    go.onclick = () => selectRoute(better);
+  } else $('plan-shade-detail').textContent = t('shadeDetail');
+}
+
 /* ---------- Unlit and narrow roads, and Friday prayers ---------- */
 
 // What the roads along a route are like, from OpenStreetMap (see roadways.js):
@@ -4827,17 +5010,20 @@ function roadwaysFor(route) {
   while (S.roadwaysBy.size > 8) S.roadwaysBy.delete(S.roadwaysBy.keys().next().value);
   const { leave, arrive } = tripTimes(route);
   const mosques = mayMeetJumaat(leave, arrive, (ms) => zohorOn(ms));
-  fetchRoadways(route, { mosques }).then(({ roads, mosques: list }) => {
+  const markets = mayMeetMarket(leave, arrive);
+  fetchRoadways(route, { mosques, markets }).then(({ roads, mosques: list, markets: stalls }) => {
     Object.assign(entry, {
       ready: true,
       unlit: stretchesOn(route, roads, isUnlit, { least: 200 }),
       narrow: stretchesOn(route, roads, isNarrow, { least: 60 }),
       mosques: mosquesOn(route, list),
+      markets: stalls,
     });
     if (S.view === 'preview' && S.routes[S.selected]?.id === route.id) {
       renderPlanUnlit(route);
       renderPlanNarrow(route);
       renderPlanJumaat(route);
+      renderPlanMarket(route);
     }
   }).catch(() => { S.roadwaysBy.delete(route.id); });
   return null;
@@ -4885,6 +5071,21 @@ function renderPlanJumaat(route) {
   $('plan-jumaat-icon').innerHTML = UI.mosque;
   $('plan-jumaat-title').textContent = t('jumaatTitle');
   $('plan-jumaat-detail').textContent = `${said} ${t('jumaatAfter', { clock: fmtClock(new Date(quiet), lang) })}`;
+}
+
+// A pasar malam on the road while it's on: the road may be part closed, and slow.
+function renderPlanMarket(route) {
+  const row = $('plan-market');
+  const r = roadwaysFor(route);
+  const openAt = (hours, ms) => { const h = parseHours(hours); return !!h && isOpenAt(h, ms); };
+  const list = r?.markets?.length ? marketsOnWay(route, r.markets, tripTimes(route).leave, openAt) : [];
+  row.hidden = !list.length;
+  if (!list.length) return;
+  const first = list[0];
+  const clock = fmtClock(new Date(first.at), getLang());
+  $('plan-market-icon').innerHTML = UI.market;
+  $('plan-market-title').textContent = t('marketOnWay', { name: first.name || t('unnamed_market') });
+  $('plan-market-detail').textContent = t(first.road ? 'marketOnWayDetail' : 'marketOnWayDetailNoRoad', { road: first.road, clock });
 }
 
 const NARROW_WARN_M = 300;
@@ -6125,9 +6326,10 @@ function sharePlace() {
   shareLink(url, [p.name, p.detail].filter(Boolean).join(', '), p.name);
 }
 
-function openExplore(category) {
+function openExplore(category, ask = null) {
   gps.start();
   S.exploreCat = category;
+  S.exploreAsk = ask;
   if (S.overlay !== 'explore') openOverlay('explore');
   renderExploreCats();
   loadNearby();
@@ -6146,6 +6348,8 @@ function renderExploreCats() {
     b.addEventListener('click', () => {
       if (c === S.exploreCat) return;
       S.exploreCat = c;
+      // Another kind of place: what was asked for (one food, open now) no longer applies.
+      if (S.exploreAsk?.term || c !== 'food') S.exploreAsk = S.exploreAsk?.center ? { center: S.exploreAsk.center, place: S.exploreAsk.place } : null;
       renderExploreCats();
       loadNearby();
     });
@@ -6158,9 +6362,11 @@ async function loadNearby() {
   const ctrl = new AbortController();
   S.nearbyCtrl = ctrl;
   const category = S.exploreCat;
+  const ask = S.exploreAsk;
   const home = CONFIG.home.center;
-  const center = S.fix ? { lng: S.fix.lng, lat: S.fix.lat } : mapView?.center() || { lng: home[0], lat: home[1] };
-  $('explore-where').textContent = t(S.fix ? 'nearYou' : 'nearMap');
+  const center = ask?.center || (S.fix ? { lng: S.fix.lng, lat: S.fix.lat } : mapView?.center() || { lng: home[0], lat: home[1] });
+  $('explore-where').textContent = ask?.place ? t('exploreNear', { place: ask.place }) : t(S.fix ? 'nearYou' : 'nearMap');
+  $('explore-ask').hidden = true;
   S.halalMore = false;
   renderHalalBar('explore', category);
   const status = $('explore-status');
@@ -6169,11 +6375,20 @@ async function loadNearby() {
   $('explore-list').replaceChildren();
   mapView?.setPins([], pickNearby);
   try {
-    const found = await findNearby(center, category, { signal: ctrl.signal, tileUrl: mapView?.tileUrl(), tags: category === 'food' && S.settings.halal });
+    const found = await findNearby(center, category, { signal: ctrl.signal, tileUrl: mapView?.tileUrl(), tags: category === 'food' && S.settings.halal, term: ask?.term || '' });
     if (ctrl.signal.aborted) return;
-    S.nearby = found.map((p) => ({ ...p, name: p.name || t(`unnamed_${category}`), category, label: p.name || t(`unnamed_${category}`) }));
+    let list = found;
+    // Pasar malam: tonight's first. Weekend ideas: a few of each, with the weekend's weather.
+    if (category === 'market') list = marketsTonight(found, Date.now(), { parseHours, isOpenAt });
+    if (category === 'ideas') {
+      const wet = await weekendWet(center).catch(() => null);
+      if (ctrl.signal.aborted) return;
+      S.ideasWeather = wet;
+      list = pickIdeas(found, { wet: !!wet?.both });
+    }
+    S.nearby = list.map((p) => ({ ...p, name: p.name || t(`unnamed_${category}`), category, label: p.name || t(`unnamed_${category}`) }));
     renderNearby(center);
-    status.textContent = S.nearby.length ? '' : t('nearbyNone');
+    status.textContent = S.nearby.length ? '' : t(category === 'market' ? 'marketNone' : 'nearbyNone');
   } catch {
     if (ctrl.signal.aborted) return;
     status.classList.add('is-error');
@@ -6188,9 +6403,58 @@ async function loadNearby() {
   }
 }
 
+// What was asked for, and how the list is narrowed: "Nasi lemak · buka sekarang".
+function renderExploreAsk(openUnknown) {
+  const ask = S.exploreAsk;
+  const bits = [];
+  if (ask?.term) bits.push(ask.term.charAt(0).toUpperCase() + ask.term.slice(1));
+  if (ask?.open) bits.push(t('exploreOpenOnly'));
+  if (ask?.open && openUnknown) bits.push(t('exploreOpenUnknown', { n: openUnknown }));
+  if (S.exploreCat === 'ideas' && S.ideasWeather) {
+    const w = S.ideasWeather;
+    bits.push(t('ideasWeekend', { days: w.days.map((d) => `${d.name} ${t(d.wet ? 'weekendWet' : 'weekendDry')}`).join(', ') }));
+    if (w.both) bits.push(t('ideasIndoor'));
+  }
+  $('explore-ask').textContent = bits.join(' · ');
+  $('explore-ask').hidden = !bits.length;
+}
+
+// What a place in the list says under its name.
+function nearbyLine(p, lang) {
+  if (p.category === 'market' && p.market) {
+    const m = p.market;
+    const nights = m.nights.map((d) => new Date(Date.UTC(2026, 10, 1 + d)).toLocaleDateString(localeOf(lang), { weekday: 'short', timeZone: 'UTC' })).join(', ');
+    const when = m.tonight ? [t('marketTonight'), openLine(p.hours, Date.now(), p)?.text].filter(Boolean).join(', ') : m.known ? t('marketNights', { days: nights }) : t('marketUnknown');
+    return [fmtDistance(p.distance), when].join(' · ');
+  }
+  return [fmtDistance(p.distance), kindLabel(p.kind, lang), openLine(p.hours, Date.now(), p)?.text].filter(Boolean).join(' · ');
+}
+
+// The weekend's weather where you are: { days: [{ name, wet }], both }.
+async function weekendWet(center) {
+  const days = await fetchWash(center.lat, center.lng);
+  const now = Date.now();
+  const ahead = days.filter((d) => d.date >= dayOf(now)).filter((d) => {
+    const wd = new Date(`${d.date}T12:00:00+08:00`).getUTCDay();
+    return wd === 6 || wd === 0;
+  }).slice(0, 2);
+  if (!ahead.length) return null;
+  const lang = getLang();
+  const list = ahead.map((d) => ({ name: new Date(`${d.date}T12:00:00+08:00`).toLocaleDateString(localeOf(lang), { weekday: 'long', timeZone: 'Asia/Kuala_Lumpur' }), wet: isWet(d) }));
+  return { days: list, both: list.every((d) => d.wet) };
+}
+
 function renderNearby(center) {
   const lang = getLang();
-  const list = halalFilter(S.nearby, S.exploreCat);
+  const all = halalFilter(S.nearby, S.exploreCat);
+  // Open now, when asked: those known to be open; how many more aren't known.
+  let openUnknown = 0;
+  const list = { ...all };
+  if (S.exploreAsk?.open) {
+    openUnknown = all.shown.filter((p) => !p.hours).length;
+    list.shown = all.shown.filter((p) => { const o = openLine(p.hours, Date.now(), p); return o && o.kind !== 'shut'; });
+  }
+  renderExploreAsk(openUnknown);
   $('explore-list').replaceChildren(...list.shown.map((p) => {
     const li = document.createElement('li');
     const btn = document.createElement('button');
@@ -6199,7 +6463,7 @@ function renderNearby(center) {
     const strong = document.createElement('strong');
     strong.textContent = p.name;
     const span = document.createElement('span');
-    span.textContent = [fmtDistance(p.distance), kindLabel(p.kind, lang), openLine(p.hours, Date.now(), p)?.text].filter(Boolean).join(' · ');
+    span.textContent = nearbyLine(p, lang);
     btn.append(strong, span);
     halalMark(btn, p, list.on);
     btn.addEventListener('click', () => pickNearby(p));
@@ -6404,8 +6668,9 @@ function holidayThere(place) {
 // When you'd leave and get there: as the arrive-by time asks, or leaving now.
 function tripTimes(route) {
   const now = Date.now();
-  const plan = leaveBy(now, $('plan-arrive-time').value, withTraffic(route));
-  if (!plan) return { leave: now, arrive: now + withTraffic(route) * 1000 };
+  const total = withTraffic(route) + stayTotal();
+  const plan = leaveBy(now, $('plan-arrive-time').value, total);
+  if (!plan) return { leave: now, arrive: now + total * 1000 };
   return plan.late ? { leave: now, arrive: plan.arriveIfNow.getTime() } : { leave: plan.leave.getTime(), arrive: plan.arrive.getTime() };
 }
 
@@ -10415,6 +10680,7 @@ function wire() {
   $('journey-later').addEventListener('click', () => moreJourneys('later'));
   $('journey-back').addEventListener('click', () => openJourneyTrip(null));
   $('search-paste').addEventListener('click', pasteLink);
+  $('search-ask').addEventListener('click', () => runAsk(S.searchAsk));
   $('search-google').addEventListener('click', () => { S.googleAt = Date.now(); });
   $('plan-weather').addEventListener('click', openWeather);
   $('plan-mall').addEventListener('click', openMall);
@@ -11410,6 +11676,10 @@ function heard(words, forWhat) {
     S.stops = [];
     S.start = null;
     openPreview({ ...place, name: place.name || t(asked.which) });
+    return;
+  }
+  if (asked.kind === 'ask') {
+    runAsk(asked);
     return;
   }
   S.afterBack = asked.kind === 'car' ? () => openCar() : () => openExplore(asked.category);

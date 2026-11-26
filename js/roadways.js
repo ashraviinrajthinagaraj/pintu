@@ -14,14 +14,16 @@ import { CONFIG } from './config.js';
 
 const NEAR_M = 30;             // asked for generously, then matched properly here
 const MOSQUE_NEAR_M = 80;      // a mosque this close, its cars are on your road
+const MARKET_NEAR_M = 60;      // a market this close is on the road, or its cars are
 const DRIVEN = '^(motorway|trunk|primary|secondary|tertiary|unclassified|residential|living_street|service|track|road)(_link)?$';
 
-export function roadwaysQuery(points, { mosques = false } = {}) {
+export function roadwaysQuery(points, { mosques = false, markets = false } = {}) {
   const line = points.map(([lng, lat]) => `${lat.toFixed(5)},${lng.toFixed(5)}`).join(',');
   const way = (filter) => `way["highway"~"${DRIVEN}"]${filter}(around:${NEAR_M},${line});`;
   const ways = [way('["lit"="no"]'), way('["width"]'), way('["lanes"="1"]'), way('["narrow"="yes"]'), `way["highway"="track"](around:${NEAR_M},${line});`].join('');
   let q = `[out:json][timeout:25];(${ways})->.w;.w out tags geom 3000;`;
   if (mosques) q += `nwr["amenity"="place_of_worship"]["religion"="muslim"](around:${MOSQUE_NEAR_M},${line});out tags center 300;`;
+  if (markets) q += `nwr["amenity"="marketplace"](around:${MARKET_NEAR_M},${line});out tags center 100;`;
   return q;
 }
 
@@ -44,11 +46,16 @@ export function isNarrow(tags = {}) {
 
 export const isUnlit = (tags = {}) => tags.lit === 'no';
 
-// { roads: [{ id, name, tags, lines }], mosques: [{ id, lng, lat, name }] }
+// { roads: [{ id, name, tags, lines }], mosques: [{ id, lng, lat, name }], markets: [{ id, lng, lat, name, hours }] }
 export function parseRoadways(json) {
-  const roads = [], mosques = [];
+  const roads = [], mosques = [], markets = [];
   for (const el of json?.elements || []) {
     const tags = el.tags || {};
+    if (tags.amenity === 'marketplace') {
+      const lat = el.lat ?? el.center?.lat, lng = el.lon ?? el.center?.lon;
+      if (Number.isFinite(lat) && Number.isFinite(lng) && tags.opening_hours) markets.push({ id: `${el.type}/${el.id}`, lng, lat, name: tags.name || '', hours: tags.opening_hours });
+      continue;
+    }
     if (tags.amenity === 'place_of_worship') {
       const lat = el.lat ?? el.center?.lat, lng = el.lon ?? el.center?.lon;
       if (Number.isFinite(lat) && Number.isFinite(lng)) mosques.push({ id: `${el.type}/${el.id}`, lng, lat, name: tags.name || '' });
@@ -58,7 +65,7 @@ export function parseRoadways(json) {
     const line = el.geometry.filter((g) => Number.isFinite(g?.lat) && Number.isFinite(g?.lon)).map((g) => [g.lon, g.lat]);
     if (line.length >= 2) roads.push({ id: `way/${el.id}`, name: tags.name || tags.ref || '', tags, lines: [line] });
   }
-  return { roads, mosques };
+  return { roads, mosques, markets };
 }
 
 /* ---------- The stretches of route along such roads ---------- */
@@ -199,10 +206,36 @@ export function mayMeetJumaat(leave, arrive, zohorOn) {
   return false;
 }
 
+/* ---------- Pasar malam on the way ---------- */
+
+// Whether a trip is in the evening at all, when night markets are on.
+export function mayMeetMarket(leave, arrive) {
+  for (let t = leave; t <= arrive + 60000; t += 15 * 60000) {
+    const h = new Date(Math.min(t, arrive) + MYT).getUTCHours();
+    if (h >= 16) return true;
+  }
+  return false;
+}
+
+// The markets beside the route that are on when you'd pass: [{ along, name, at }].
+// `openAt(hours, ms)` says whether its hours have it open then.
+export function marketsOnWay(route, markets, leave, openAt) {
+  const out = [];
+  for (const m of markets || []) {
+    const where = placeOnRoute(route, m, 0);
+    if (!where || where.off > MARKET_NEAR_M) continue;
+    const at = leave + timeBetween(route, 0, where.along) * 1000;
+    if (!openAt(m.hours, at)) continue;
+    if (out.some((x) => Math.abs(x.along - where.along) < 200)) continue;
+    out.push({ along: where.along, name: m.name, at, road: roadOver(route, Math.max(0, where.along - 300), Math.min(route.length, where.along + 300)) });
+  }
+  return out.sort((a, b) => a.along - b.along);
+}
+
 /* ---------- Asking ---------- */
 
-export async function fetchRoadways(route, { mosques = false, signal, fetchImpl, servers = CONFIG.overpass } = {}) {
-  const json = await overpass(roadwaysQuery(samplePoints(route), { mosques }), { signal, fetchImpl, servers });
+export async function fetchRoadways(route, { mosques = false, markets = false, signal, fetchImpl, servers = CONFIG.overpass } = {}) {
+  const json = await overpass(roadwaysQuery(samplePoints(route), { mosques, markets }), { signal, fetchImpl, servers });
   if (!json) throw new Error('no server answered');
   return parseRoadways(json);
 }

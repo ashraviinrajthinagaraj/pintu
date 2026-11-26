@@ -1062,6 +1062,45 @@ said, nor the turns before it; one somewhere new is said as ever, and so are the
 and every warning. The plan says so, with "Beri arah seperti biasa" to have them said this time; settings,
 "Senyap di jalan biasa", turns it off. Kept on the phone only (with "Simpan ringkasan perjalanan" on).
 
+## Search like you talk
+
+`js/voice-search.js` (`understandAsk`). Typed or said, an ask with a kind of place or food in it is
+understood: what (a kind of place, or one food by name: nasi lemak, roti canai, kopi, and so on),
+where (near you, near a named place, or on the way), open now, halal. "nasi lemak dekat KLCC yang
+buka sekarang" is offered at the top of the results as "Cari nasi lemak · dekat KLCC · buka
+sekarang": the place is found, and Explore lists the nasi lemak near it (by name, or what
+OpenStreetMap says it serves), only those open now, with how many more have no hours known. "On
+the way" opens the stops along the route. A name with a kind word in it ("Restoran Rebung", "Nasi
+Lemak Wanjo") is searched for as a name.
+
+## Pasar malam
+
+In Explore, "Pasar malam": markets from OpenStreetMap within 15 km, tonight's first (from their
+opening hours: on at some hour of the evening), then the others with the nights they're on, then
+those named "pasar malam" whose nights aren't known; day markets are left out. On an evening drive,
+a market on the road while it's on is in the plan: the road may be slow or part closed.
+
+## Weekend ideas
+
+In Explore, "Hujung minggu": somewhere further out, each kind as far as it's worth driving
+(waterfalls and forests 60 km, beaches 90 km, the zoo and theme parks 60 km, viewpoints 40 km,
+museums 20 km, well-known parks 25 km), three of each at most, taken in turn so the list isn't all
+one thing, with the weekend's forecast where you are; when it's wet both days, indoor places first.
+
+## Shady walks
+
+`js/shade.js`. Walking (not hiking) with the sun 25° up or more, one question to OpenStreetMap for
+the ways shown: covered walkways, arcades and passages through buildings, rows of trees, and trees
+beside the path. The plan says how much of the way is in shade; another way with a quarter more
+shade (150 m at least), no more than a third longer, is offered, and marked "Paling teduh".
+
+## A day out
+
+Each stop in the plan has how long you'll stay ("Singgah sekejap" by default, up to four hours; a
+charge takes its own time), and says when you'd get there and leave, and whether it's shut then.
+With a stay, "Jadual hari ini" lays out the day: leaving, each stop, getting there, and how long in
+all. The arrival times, and "arrive by", take the stays in.
+
 ## Unlit and narrow roads
 
 `js/roadways.js`. One question to OpenStreetMap per route, along it, for the roads mapped as unlit

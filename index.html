@@ -129,6 +129,8 @@
       <button id="quick-here" class="quick" type="button"><span id="quick-here-icon"></span><span id="quick-here-label"></span></button>
       <button id="quick-map" class="quick" type="button"><span id="quick-map-icon"></span><span id="quick-map-label"></span></button>
     </div>
+    <!-- Asked like you'd say it: "nasi lemak dekat KLCC yang buka sekarang" -->
+    <button id="search-ask" class="paste-row ask-row" type="button" hidden><span id="search-ask-icon"></span><span id="search-ask-label"></span></button>
     <div id="search-status" class="search-status" role="status"></div>
     <ul id="search-results" class="place-list"></ul>
     <!-- Google Maps finds more: it opens there, and the place comes back by Share or a pasted link -->
@@ -282,6 +284,11 @@
       <span id="plan-jumaat-icon" class="plan-icon"></span>
       <div class="plan-main"><strong id="plan-jumaat-title"></strong><span id="plan-jumaat-detail"></span></div>
     </div>
+    <!-- A pasar malam on the road while it's on -->
+    <div id="plan-market" class="plan-row plan-other plan-market" hidden>
+      <span id="plan-market-icon" class="plan-icon"></span>
+      <div class="plan-main"><strong id="plan-market-title"></strong><span id="plan-market-detail"></span></div>
+    </div>
     <!-- Roads you never want to take: the ones kept off, and adding one from this route -->
     <div id="plan-avoid" class="plan-row plan-other plan-avoid" hidden>
       <span id="plan-avoid-icon" class="plan-icon"></span>
@@ -413,6 +420,19 @@
       </div>
     </div>
     <div id="plan-stops" class="plan-stops"></div>
+    <!-- A day out: when you'd be at each stop, with how long you stay -->
+    <div id="plan-day" class="plan-row plan-other plan-day" hidden>
+      <span id="plan-day-icon" class="plan-icon"></span>
+      <div class="plan-main"><strong id="plan-day-title"></strong><ol id="plan-day-list" class="day-list"></ol><span id="plan-day-detail"></span></div>
+    </div>
+    <!-- Walking in the heat of the day: how much of the way is in shade -->
+    <div id="plan-shade" class="plan-row plan-other plan-shade" hidden>
+      <span id="plan-shade-icon" class="plan-icon"></span>
+      <div class="plan-main">
+        <strong id="plan-shade-title"></strong><span id="plan-shade-detail"></span>
+        <span class="plan-actions"><button id="plan-shade-go" class="link-btn" type="button" hidden></button></span>
+      </div>
+    </div>
     <!-- R&Rs and cameras along the way, like the services signs on an expressway -->
     <div id="plan-along" class="plan-along" hidden>
       <p class="along-head"><strong id="plan-along-title"></strong><span id="plan-along-status"></span></p>
@@ -749,6 +769,7 @@
   </div>
   <div id="explore-cats" class="cats" role="radiogroup"></div>
   <div id="explore-halal" class="halal-bar" hidden><button id="explore-halal-btn" class="halal-btn" type="button" aria-pressed="false"></button><span class="halal-note"></span></div>
+  <p id="explore-ask" class="explore-ask" hidden></p>
   <ul id="explore-list" class="place-list stops-list"></ul>
   <div id="explore-status" class="route-status" role="status"></div>
 </section>

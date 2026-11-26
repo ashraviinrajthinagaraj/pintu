@@ -708,7 +708,9 @@ a { color: inherit; }
   font-weight: 600;
   font-size: 13.5px;
   line-height: 1.15;
-  white-space: nowrap;
+  text-align: center;
+  /* Two words to a label ("Pasar malam") can take two lines. */
+  white-space: normal;
 }
 .cat svg { width: 22px; height: 22px; color: var(--sky); }
 .cat[aria-checked="true"] { background: var(--ink); color: var(--bg); }
@@ -2051,12 +2053,21 @@ a { color: inherit; }
 .plan-narrow .plan-icon, .plan-avoid .plan-icon, .plan-jumaat .plan-icon { align-self: flex-start; margin-top: 2px; }
 .plan-narrow .plan-icon { background: #3A2E0A; color: var(--yellow); }
 .plan-jumaat .plan-icon { background: #12332A; color: #6FD6A8; }
+.plan-market .plan-icon { background: #3A2A12; color: #F2B45A; }
 .avoid-list { list-style: none; margin: 6px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
 .avoid-list button { min-height: 44px; padding: 0 14px; border-radius: 22px; border: 1px solid color-mix(in srgb, currentColor 35%, transparent); background: transparent; color: inherit; font: inherit; font-size: 15px; }
 .avoid-list .avoid-kept { display: inline-flex; align-items: center; gap: 8px; }
 .avoid-list .avoid-kept::after { content: "\00d7"; font-size: 18px; opacity: .7; }
 .avoid-pick { margin-top: 8px; color: var(--mute); font-size: 15px; }
 .road-alert[data-kind="narrow"] { background: var(--yellow); color: var(--on-yellow); }
+.explore-ask { margin: 0 16px 8px; color: var(--mute); font-size: 15px; }
+.ask-row strong { font-weight: 600; }
+.plan-day .plan-icon, .plan-shade .plan-icon { align-self: flex-start; margin-top: 2px; }
+.plan-shade .plan-icon { background: #12331E; color: #7FD69A; }
+.day-list { margin: 6px 0 4px; padding: 0 0 0 18px; font-size: 15px; line-height: 1.5; color: var(--ink); }
+.day-list .is-shut { color: var(--red); }
+.stop-when { display: block; font-size: 14px; color: var(--mute); }
+.stop-stay { margin-top: 6px; min-height: 40px; padding: 0 10px; border: 1px solid var(--line); border-radius: 10px; background: var(--panel-2); color: var(--ink); font: inherit; font-size: 15px; }
 .plan-open.is-shut .plan-icon { background: #E5483B; color: #fff; }
 .plan-open.is-closing .plan-icon { background: #F2A33A; color: #1A1206; }
 .plan-border.is-shut #plan-border-detail { color: #FF8A80; }

@@ -24,8 +24,8 @@ function tileServer(features) {
   return fetchImpl;
 }
 
-test('seven kinds of place, each with what to look for', () => {
-  assert.deepEqual(NEARBY_ORDER, ['sights', 'food', 'drivethru', 'fuel', 'ev', 'hotel', 'hospital']);
+test('nine kinds of place, each with what to look for', () => {
+  assert.deepEqual(NEARBY_ORDER, ['sights', 'food', 'market', 'ideas', 'drivethru', 'fuel', 'ev', 'hotel', 'hospital']);
   assert.match(nearbyQuery('drivethru', here), /\["drive_through"="yes"\]\(around:10000,/);
   assert.equal(NEARBY.drivethru.tile({ name: 'McDonald\'s', class: 'fast_food' }), false, 'the tiles don\'t say which have one');
   for (const c of NEARBY_ORDER) {
@@ -110,4 +110,43 @@ test('what a place is, in both languages', () => {
   assert.equal(kindLabel('dentist', 'ms'), '', 'rather than an English word in Malay');
   assert.equal(kindLabel('', 'en'), '');
   assert.equal(kindLabel(undefined, 'ms'), '');
+});
+
+import { marketsTonight, marketNights, pickIdeas, termQuery, isIndoor } from '../js/nearby.js';
+import { parseHours, isOpenAt } from '../js/hours.js';
+
+test('pasar malam: tonight\'s first, then the other nights, then those with no hours; day markets left out', () => {
+  const thu = Date.parse('2026-11-26T17:00:00+08:00');   // a Thursday
+  const fns = { parseHours, isOpenAt };
+  const m = (name, hours, distance) => ({ name, hours, distance, lng: 101.7, lat: 3.15 });
+  const out = marketsTonight([
+    m('Pasar Malam Taman Sri Gombak', 'Th 17:00-23:00', 900),
+    m('Pasar Malam Setapak', 'We,Sa 17:00-23:00', 400),
+    m('Pasar Pagi Wangsa', 'Su 06:00-12:00', 100),
+    m('Pasar Malam Kampung Baru', undefined, 1200),
+    m('Pasar Borong', undefined, 300),
+  ], thu, fns);
+  assert.deepEqual(out.map((p) => p.name), ['Pasar Malam Taman Sri Gombak', 'Pasar Malam Setapak', 'Pasar Malam Kampung Baru']);
+  assert.equal(out[0].market.tonight, true);
+  assert.deepEqual(out[1].market.nights, [3, 6], 'Wednesday and Saturday');
+  assert.equal(marketNights({ name: 'Pasar Malam X' }, thu, fns).known, false);
+});
+
+test('weekend ideas: a few of each kind, taken in turn; indoors first when it\'s wet', () => {
+  const p = (name, kind) => ({ name, kind });
+  const places = [p('Air Terjun A', 'waterfall'), p('Air Terjun B', 'waterfall'), p('Air Terjun C', 'waterfall'), p('Air Terjun D', 'waterfall'),
+    p('Muzium Negara', 'museum'), p('Zoo Negara', 'zoo'), p('Bukit Lanjan', 'viewpoint'), p('Pantai Morib', 'beach'), p('', 'park')];
+  const dry = pickIdeas(places);
+  assert.deepEqual(dry.slice(0, 4).map((x) => x.name), ['Air Terjun A', 'Bukit Lanjan', 'Zoo Negara', 'Muzium Negara']);
+  assert.equal(dry.filter((x) => x.kind === 'waterfall').length + dry.filter((x) => x.kind === 'beach').length, 3, 'three of the water kind');
+  assert.equal(pickIdeas(places, { wet: true })[0].name, 'Muzium Negara');
+  assert.equal(isIndoor({ kind: 'aquarium' }), true);
+  assert.match(nearbyQuery('ideas', here), /natural"="waterfall".*around:60000/);
+});
+
+test('one kind of food, by name or what it serves', () => {
+  const q = termQuery('nasi lemak', here);
+  assert.match(q, /\["name"~"nasi lemak",i\]/);
+  assert.match(q, /\["cuisine"~"nasi_lemak",i\]/);
+  assert.doesNotMatch(termQuery('kopi" (x)', here), /\(x\)|kopi"/);
 });

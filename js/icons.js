@@ -110,6 +110,9 @@ export const UI = {
   driveThru: line('<path d="M3 15.5l1.6-4.4A2 2 0 0 1 6.5 9.8h6.6a2 2 0 0 1 1.9 1.3l1.5 4.4"/><path d="M2.5 15.5h15v3.2h-15z"/><circle cx="6" cy="18.7" r="1.4"/><circle cx="14" cy="18.7" r="1.4"/><path d="M18.5 4.5h3v8h-3z"/><path d="M20 12.5v8"/>'),
   bendLeft: line('<path d="M15 21v-6.5a6 6 0 0 0-6-6H5"/><path d="M8.5 5 5 8.5 8.5 12"/>'),
   bendRight: line('<path d="M9 21v-6.5a6 6 0 0 1 6-6h4"/><path d="M15.5 5 19 8.5 15.5 12"/>'),
+  market: line('<path d="M3.5 9.5 5 4.5h14l1.5 5"/><path d="M3.5 9.5a2.1 2.1 0 0 0 4.25 0 2.1 2.1 0 0 0 4.25 0 2.1 2.1 0 0 0 4.25 0 2.1 2.1 0 0 0 4.25 0"/><path d="M5 12v8h14v-8M10 20v-4.5h4V20"/>'),
+  ideas: line('<circle cx="12" cy="12" r="8.5"/><path d="m15.5 8.5-2 5-5 2 2-5Z"/>'),
+  tree: line('<path d="M12 21v-6"/><path d="M12 15c-4.5 0-7-2.2-7-5.3C5 6.3 8 3.5 12 3.5s7 2.8 7 6.2c0 3.1-2.5 5.3-7 5.3Z"/>'),
   unlit: line('<path d="M12 3v2.5M8 5.5h8l-1.5 5h-5Z"/><path d="M12 10.5V21M4 4l16 16"/>'),
   narrow: line('<path d="M6 3v5l3.5 4v9M18 3v5l-3.5 4v9"/>'),
   mosque: line('<path d="M5 21v-8.5h14V21M7.5 12.5a4.5 4.5 0 0 1 9 0M12 4.5V8M3.5 21h17M10 21v-3.5a2 2 0 0 1 4 0V21"/>'),
@@ -177,7 +180,7 @@ export const UI = {
   route: line('<circle cx="6" cy="19" r="2"/><circle cx="18" cy="5" r="2"/><path d="M6 17V12a4 4 0 0 1 4-4h6M8 19h6a4 4 0 0 0 4-4V7"/>'),
 };
 
-export const CATEGORY_ICONS = { hospital: UI.hospital, sights: UI.star, hotel: UI.bed, parking: UI.parking, fuel: UI.fuel, ev: UI.ev, rest: UI.rest, surau: UI.surau, food: UI.food, drivethru: UI.driveThru, night: UI.moon };
+export const CATEGORY_ICONS = { hospital: UI.hospital, sights: UI.star, hotel: UI.bed, parking: UI.parking, fuel: UI.fuel, ev: UI.ev, rest: UI.rest, surau: UI.surau, food: UI.food, drivethru: UI.driveThru, night: UI.moon, market: UI.market, ideas: UI.ideas };
 
 export const puckSvg = `<svg viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="pk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#A9D2FF"/><stop offset="1" stop-color="#2B7BF0"/></linearGradient></defs><circle class="puck-halo" cx="32" cy="32" r="30" fill="#4A9BFF" fill-opacity=".2"/><path d="M32 8 50 52 32 42 14 52Z" fill="url(#pk)" stroke="#fff" stroke-width="3.5" stroke-linejoin="round"/></svg>`;
 

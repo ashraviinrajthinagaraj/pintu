@@ -3764,6 +3764,156 @@ await check('roads to avoid: one picked from the route is kept off from then on,
   await ctx.close();
 });
 
+await check('pasar malam: tonight\'s nearby first, the other nights after, and one on the road while it\'s on', async () => {
+  const markets = { elements: [
+    { type: 'node', id: 91, lat: 3.152, lon: 101.702, tags: { amenity: 'marketplace', name: 'Pasar Malam Setapak', opening_hours: 'We,Sa 17:00-23:00' } },
+    { type: 'node', id: 92, lat: 3.158, lon: 101.712, tags: { amenity: 'marketplace', name: 'Pasar Malam Taman Melati', opening_hours: 'Th 17:00-23:00' } },
+    { type: 'node', id: 93, lat: 3.151, lon: 101.701, tags: { amenity: 'marketplace', name: 'Pasar Pagi Wangsa', opening_hours: 'Su 06:00-12:00' } },
+  ] };
+  const overpass = (q) => (/marketplace/.test(q) ? markets : OVERPASS);
+  // On the road: a pasar malam on Jalan Ampang, on Thursdays.
+  const roadways = (q) => (/marketplace/.test(q) ? { elements: [{ type: 'node', id: 94, lat: 3.1502, lon: 101.705, tags: { amenity: 'marketplace', name: 'Pasar Malam Jalan Ampang', opening_hours: 'Th 16:00-23:00' } }] } : { elements: [] });
+  const { ctx, page, log } = await newApp(browser, { ...quiet, scale: 2, overpass, roadways });
+  await page.clock.setFixedTime(new Date('2026-11-26T17:30:00+08:00'));
+  await page.evaluate(([lng, lat]) => window.__gps.push(lng, lat, { accuracy: 10 }), P.a);
+  await page.click('.explore-chip[data-cat="food"]');
+  await page.waitForSelector('#explore:not([hidden])');
+  await page.locator('#explore-cats .cat', { hasText: 'Pasar malam' }).click();
+  await page.waitForFunction(() => document.querySelectorAll('#explore-list .place').length === 2);
+  const rows = await page.$$eval('#explore-list .place', (b) => b.map((x) => x.textContent));
+  assert.match(rows[0], /^Pasar Malam Taman Melati.*Malam ini, Buka hingga 11:00 PTG$/);
+  assert.match(rows[1], /^Pasar Malam Setapak.*Malam Rab, Sab/);
+  await page.screenshot({ path: `${shots}/pasar-malam.png` });
+  await page.click('#explore-back');
+  await toPreview(page);
+  await page.waitForSelector('#plan-market:not([hidden])');
+  assert.equal(await text(page, '#plan-market-title'), 'Pasar Malam Jalan Ampang di laluan');
+  assert.match(await text(page, '#plan-market-detail'), /^Di Jalan Ampang, sekitar 5:3\d PTG bila anda lalu: jalan mungkin sesak atau ditutup sebahagian/);
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
+await check('search like you talk: "nasi lemak dekat KLCC yang buka sekarang" finds just that', async () => {
+  const shops = { elements: [
+    { type: 'node', id: 95, lat: 3.1581, lon: 101.7121, tags: { amenity: 'restaurant', name: 'Nasi Lemak Antarabangsa', opening_hours: 'Mo-Su 06:00-23:00' } },
+    { type: 'node', id: 96, lat: 3.1575, lon: 101.7118, tags: { amenity: 'restaurant', name: 'Warung Nasi Lemak Pagi', opening_hours: 'Mo-Su 06:00-10:00' } },
+    { type: 'node', id: 97, lat: 3.1579, lon: 101.7110, tags: { amenity: 'restaurant', name: 'Nasi Lemak Bumbung', cuisine: 'nasi_lemak' } },
+  ] };
+  const asked = [];
+  const overpass = (q) => { asked.push(q); return /nasi lemak/.test(q) ? shops : OVERPASS; };
+  const { ctx, page, log } = await newApp(browser, { ...quiet, scale: 2, overpass });
+  await page.clock.setFixedTime(new Date('2026-11-26T12:00:00+08:00'));
+  await page.evaluate(([lng, lat]) => window.__gps.push(lng, lat, { accuracy: 10 }), P.a);
+  await page.click('#where');
+  await page.fill('#search-input', 'nasi lemak dekat KLCC yang buka sekarang');
+  await page.waitForSelector('#search-ask:not([hidden])');
+  assert.equal(await text(page, '#search-ask-label'), 'Cari nasi lemak · dekat KLCC · buka sekarang');
+  await page.screenshot({ path: `${shots}/ask-row.png` });
+  await page.click('#search-ask');
+  await page.waitForSelector('#explore:not([hidden])');
+  await page.waitForFunction(() => document.querySelectorAll('#explore-list .place').length === 1);
+  assert.match(await text(page, '#explore-where'), /^Dekat /);
+  assert.match(await text(page, '#explore-list'), /Nasi Lemak Antarabangsa/);
+  assert.equal(await text(page, '#explore-ask'), 'Nasi lemak · Yang buka sekarang sahaja. · 1 lagi tanpa waktu buka yang diketahui.');
+  assert.ok(asked.some((q) => /\["name"~"nasi lemak",i\]/.test(q) && /\["cuisine"~"nasi_lemak",i\]/.test(q)));
+  assert.ok(log.photon.some((u) => /q=KLCC/.test(u)), 'where KLCC is, asked');
+  await page.screenshot({ path: `${shots}/ask-results.png` });
+  // A name with a kind word in it is still a name.
+  await page.click('#explore-back');
+  await page.click('#where');
+  await page.fill('#search-input', 'Restoran Rebung');
+  await page.waitForTimeout(500);
+  assert.equal(await vis(page, '#search-ask'), false);
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
+await check('weekend ideas: a few of each kind, with the weekend\'s weather, indoors first when it\'s wet', async () => {
+  const ideas = { elements: [
+    { type: 'node', id: 101, lat: 3.30, lon: 101.75, tags: { natural: 'waterfall', name: 'Air Terjun Sungai Gabai' } },
+    { type: 'node', id: 102, lat: 3.14, lon: 101.69, tags: { tourism: 'museum', name: 'Muzium Negara' } },
+    { type: 'node', id: 103, lat: 3.21, lon: 101.76, tags: { tourism: 'zoo', name: 'Zoo Negara' } },
+    { type: 'node', id: 104, lat: 2.83, lon: 101.44, tags: { natural: 'beach', name: 'Pantai Morib' } },
+  ] };
+  const overpass = (q) => (/waterfall/.test(q) ? ideas : OVERPASS);
+  const sat = Date.parse('2026-11-28T09:00:00+08:00');
+  const forecast = (url) => {
+    const q = new URL(url).searchParams;
+    if (!q.get('daily')) return [];
+    const day = (i) => new Date(sat + (i - 2) * 86400e3 + 8 * 3600e3).toISOString().slice(0, 10);
+    return { daily: { time: [0, 1, 2, 3, 4, 5, 6].map(day), precipitation_sum: [0, 0, 9, 12, 0, 0, 0], precipitation_probability_max: [10, 10, 80, 80, 10, 10, 10] } };
+  };
+  const { ctx, page, log } = await newApp(browser, { ...quiet, scale: 2, overpass, forecast, warnings: () => [] });
+  await page.clock.setFixedTime(new Date('2026-11-26T19:00:00+08:00'));
+  await page.evaluate(([lng, lat]) => window.__gps.push(lng, lat, { accuracy: 10 }), P.a);
+  await page.click('.explore-chip[data-cat="sights"]');
+  await page.locator('#explore-cats .cat', { hasText: 'Hujung minggu' }).click();
+  await page.waitForFunction(() => document.querySelectorAll('#explore-list .place').length === 4);
+  const names = await page.$$eval('#explore-list .place strong', (b) => b.map((x) => x.textContent));
+  assert.deepEqual(names, ['Muzium Negara', 'Zoo Negara', 'Air Terjun Sungai Gabai', 'Pantai Morib']);
+  assert.match(await text(page, '#explore-list'), /Air terjun/);
+  assert.equal(await text(page, '#explore-ask'), 'Hujung minggu ini: Sabtu mungkin hujan, Ahad mungkin hujan. · Tempat dalam bangunan dahulu.');
+  await page.screenshot({ path: `${shots}/weekend-ideas.png` });
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
+await check('a shady walk: how much is in shade, and the shadier way offered when the sun is high', async () => {
+  const sunny = buildTrip(P.a, [{ to: [101.703, 3.15], type: 1, street: 'Jalan Panas', kph: 5 }]);
+  const shady = buildTrip(P.a, [{ to: [101.7, 3.1504], type: 1, street: 'Jalan Teduh', kph: 5 }, { to: [101.703, 3.1504], type: 10, street: 'Lorong Pokok', kph: 5 }, { to: [101.703, 3.15], type: 10, street: 'Jalan Panas', kph: 5 }]);
+  const routeResponse = () => ({ trip: sunny, alternates: [{ trip: shady }] });
+  const cover = { elements: [{ type: 'way', id: 111, tags: { highway: 'footway', covered: 'yes' }, geometry: [{ lat: 3.1504, lon: 101.7 }, { lat: 3.1504, lon: 101.703 }] }] };
+  const overpass = (q) => (/tree_row/.test(q) ? cover : OVERPASS);
+  const { ctx, page, log } = await newApp(browser, { ...quiet, scale: 2, overpass, routeResponse, storage: { 'pintu.safetySeen': 'true', 'pintu.mode': JSON.stringify('walk') } });
+  await page.clock.setFixedTime(new Date('2026-11-26T12:30:00+08:00'));
+  await toPreview(page);
+  await page.waitForSelector('#plan-shade:not([hidden])');
+  assert.match(await text(page, '#plan-shade-title'), /^Tiada teduh dipetakan sepanjang [34]\d0 m$/);
+  assert.match(await text(page, '#plan-shade-detail'), /Laluan lain lebih teduh: 3\d\d m teduh/);
+  assert.match(await page.locator('.route-opt').nth(1).innerText(), /Paling teduh/);
+  await page.evaluate(() => document.getElementById('plan-shade').scrollIntoView({ block: 'center' }));
+  await page.waitForTimeout(200);
+  await page.screenshot({ path: `${shots}/shady-walk.png` });
+  await page.click('#plan-shade-go');
+  await page.waitForFunction(() => /Teduh: 3\d\d m daripada/.test(document.getElementById('plan-shade-title').textContent));
+  assert.equal(await vis(page, '#plan-shade-go'), false);
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
+await check('a day out: how long at each stop, when you\'d be there, and the day laid out', async () => {
+  const { ctx, page, log } = await newApp(browser, {
+    ...quiet, scale: 2,
+    routeResponse: (b) => (b.locations.length > 2 ? { trip: multiLeg() } : { trip: cityTrip(), alternates: b.alternates ? [{ trip: altTrip() }] : [] }),
+  });
+  await page.clock.setFixedTime(new Date('2026-11-26T09:00:00+08:00'));
+  await toPreview(page);
+  await page.click('#add-stop');
+  await page.waitForSelector('#stops-list .place');
+  await page.locator('#stops-list .place').first().click();
+  await page.waitForFunction(() => document.querySelectorAll('.stop-row').length === 1);
+  await page.waitForSelector('.route-opt');
+  await page.waitForSelector('.stop-row .stop-when');
+  assert.match(await text(page, '.stop-row .stop-when'), /^Sampai 9:0\d PG$/);
+  assert.equal(await vis(page, '#plan-day'), false, 'a quick stop: no day to lay out');
+  const before = await text(page, '.route-opt .route-via');
+  await page.selectOption('.stop-row .stop-stay', '90');
+  await page.waitForSelector('#plan-day:not([hidden])');
+  assert.match(await text(page, '.stop-row .stop-when'), /^Sampai 9:0\d PG, pergi 10:3\d PG$/);
+  const items = await page.$$eval('#plan-day-list li', (l) => l.map((x) => x.textContent));
+  assert.equal(items.length, 3);
+  assert.equal(items[0], 'Bertolak 9:00 PG');
+  assert.match(items[1], /: 9:0\d PG–10:3\d PG$/);
+  assert.match(items[2], /^Sampai di Suria KLCC 10:3\d PG$/);
+  assert.match(await text(page, '#plan-day-detail'), /^Semuanya 1 j 3\d min, dengan 1 j 30 min singgah\.$/);
+  assert.notEqual(await text(page, '.route-opt .route-via'), before, 'the arrival time takes the stay in');
+  await page.evaluate(() => document.getElementById('plan-day').scrollIntoView({ block: 'center' }));
+  await page.waitForTimeout(200);
+  await page.screenshot({ path: `${shots}/day-out.png` });
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
 await check('rain radar: rain falling now on the road ahead beats the forecast, on the map when asked, said with a word for riders, and near you on a motorbike', async () => {
   const trip = prepareTrip(cityTrip());
   // Heavy rain over the last stretch, near Suria KLCC.

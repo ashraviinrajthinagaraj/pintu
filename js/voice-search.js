@@ -104,9 +104,74 @@ export function understand(said) {
   for (const [category, re] of NEAR) {
     if (re.test(bare)) return { kind: 'nearby', category };
   }
+  // "nasi lemak dekat KLCC", "petrol on the way": an ask, not a name.
+  const ask = understandAsk(place.join(' '));
+  if (ask && (ask.term || ask.open || ask.halal || ask.where !== 'here' || ask.category === 'market' || ask.category === 'ideas')) return ask;
   // A place name keeps its own words, only without "take me to".
   if (!place.length) return null;
   return { kind: 'search', query: place.join(' '), nearest };
+}
+
+/* ---------- Search like you talk ---------- */
+
+// "nasi lemak dekat KLCC yang buka sekarang", "petrol on the way", "halal food
+// near me", "pasar malam malam ni": what's wanted, where, and how. Typed or
+// said. Only asks with a kind of place or food in them; anything else is a
+// place's name, searched for as ever.
+
+const KINDS = [
+  ['market', /\b(pasar malam|night markets?)\b/],
+  ['ideas', /\b(idea hujung minggu|hujung minggu|weekend ideas?|things to do this weekend|weekend|day out)\b/],
+  ['sights', /\b(tempat menarik|tempat best|tarikan|things to do|places to visit|attractions?|sightseeing)\b/],
+  ['drivethru', /\b(drive[- ]?thru|drive[- ]?through|pandu lalu)\b/],
+  ['hospital', /\b(hospital|klinik|clinic|emergency|kecemasan)\b/],
+  ['fuel', /\b(stesen minyak|pam minyak|isi minyak|minyak|petrol station|petrol|gas station|fuel)\b/],
+  ['ev', /\b(pengecas|stesen cas|ev charger|charging station|charger|charging)\b/],
+  ['hotel', /\b(hotel|hotels|penginapan|homestay|somewhere to stay|place to stay)\b/],
+  ['food', /\b(tempat makan|kedai makan|makan|restoran|restaurants?|food|eat|breakfast|lunch|dinner|sarapan|makan tengah hari|makan malam|supper)\b/],
+];
+// One kind of food, said by name.
+const FOODS = ['nasi lemak', 'roti canai', 'nasi kandar', 'mamak', 'char kuey teow', 'char kway teow', 'satay', 'sate', 'laksa', 'dim sum',
+  'bak kut teh', 'burger', 'pizza', 'sushi', 'kopi', 'coffee', 'cendol', 'ayam penyet', 'nasi ayam', 'chicken rice', 'durian',
+  'tom yam', 'tomyam', 'banana leaf', 'thosai', 'tosai', 'capati', 'chapati', 'mee goreng', 'nasi goreng', 'steamboat', 'seafood',
+  'bubble tea', 'teh tarik', 'nasi campur', 'yong tau foo', 'wantan mee', 'pan mee', 'ikan bakar', 'western'];
+const OPEN = /\b(yang masih buka|yang buka sekarang|masih buka|buka sekarang|yang buka|still open|open now|open late|buka lewat|24 jam|24 hours|open)\b/;
+const HALAL = /\bhalal\b/;
+const ALONG = /\b(dalam perjalanan|sepanjang jalan|di laluan|on the way|along the way|on my way|on the route|along the route)\b/;
+const HERE = /\b(dekat sini|kat sini|di sini|sini|terdekat|paling dekat|berdekatan|near me|nearby|around here|close by|closest|nearest)\b/;
+const NEAR_PLACE = /\b(?:dekat dengan|berhampiran dengan|berhampiran|dekat|kat|near|around|close to|di sekitar|sekitar|in|di)\s+(.+)$/i;
+const FILLER = /\b(yang|ada|tak|mana|cari|carikan|find|me|a|an|the|some|any|good|sedap|best|murah|cheap|place|places|kedai|tempat|where|is|are|there|i want|nak|saya|tolong|please|malam ni|malam ini|tonight|this)\b/g;
+
+export function understandAsk(text) {
+  const raw = String(text || '').normalize('NFKC').replace(/[.,!?;:"“”]+/g, ' ').replace(/\s+/g, ' ').trim();
+  if (raw.length < 3 || HAN.test(raw)) return null;
+  let low = raw.toLowerCase();
+  const open = OPEN.test(low);
+  const halal = HALAL.test(low);
+  const along = ALONG.test(low);
+  low = low.replace(OPEN, ' ').replace(HALAL, ' ').replace(ALONG, ' ');
+  const here = HERE.test(low);
+  low = low.replace(HERE, ' ');
+  // "… dekat KLCC": the place's own words, with their capitals.
+  let where = along ? 'route' : 'here';
+  let place = '';
+  const near = NEAR_PLACE.exec(low);
+  if (near && !along) {
+    const words = near[1].trim();
+    const at = raw.toLowerCase().lastIndexOf(words);
+    place = (at >= 0 ? raw.slice(at, at + words.length) : words).trim();
+    if (place) where = 'place';
+    low = low.slice(0, near.index);
+  }
+  const food = FOODS.find((f) => new RegExp(`\\b${f}\\b`).test(low));
+  const kind = food ? ['food'] : KINDS.find(([, re]) => re.test(low));
+  if (!kind) return null;
+  const category = kind[0];
+  // Words left over make it a name with a kind word in it ("Nasi Lemak Wanjo",
+  // "Restoran Rebung"): searched for as a name.
+  const rest = (food ? low.replace(new RegExp(`\\b${food}\\b`), ' ') : low.replace(kind[1], ' ')).replace(FILLER, ' ').trim();
+  if (rest) return null;
+  return { kind: 'ask', category, term: food || '', where, place, open, halal: halal || undefined, here: here || undefined };
 }
 
 // Listens once. `onWords` hears the words as they come, for showing in the box.

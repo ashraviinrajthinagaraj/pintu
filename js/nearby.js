@@ -33,17 +33,43 @@ export const NEARBY = {
     query: '["tourism"~"^(hotel|motel|guest_house|hostel|resort)$"]["name"]',
     radius: 10000,
   },
+  // Pasar malam: markets, with the nights they're on from their hours (see marketNights).
+  market: { tile: () => false, query: '["amenity"="marketplace"]', radius: 15000 },
+  // Somewhere for the weekend, further out: waterfalls, beaches, forests, the
+  // zoo, a viewpoint, a museum. Each kind asked as far as it's worth driving.
+  ideas: {
+    tile: () => false,
+    queries: [
+      ['["natural"="waterfall"]["name"]', 60000], ['["natural"="beach"]["name"]', 90000],
+      ['["leisure"="nature_reserve"]["name"]', 60000], ['["tourism"~"^(theme_park|zoo|aquarium)$"]["name"]', 60000],
+      ['["tourism"="viewpoint"]["name"]', 40000], ['["tourism"="museum"]["name"]', 20000], ['["leisure"="park"]["name"]["wikidata"]', 25000],
+    ],
+    radius: 90000,
+  },
 };
-export const NEARBY_ORDER = ['sights', 'food', 'drivethru', 'fuel', 'ev', 'hotel', 'hospital'];
+export const NEARBY_ORDER = ['sights', 'food', 'market', 'ideas', 'drivethru', 'fuel', 'ev', 'hotel', 'hospital'];
 
 const TILE_RADIUS = 2500;
 const TILE_WAIT_MS = 6000;
 const ENOUGH = 8;
 const MAX_SHOWN = 30;
 
+const at = (center) => `${center.lat.toFixed(5)},${center.lng.toFixed(5)}`;
+
 export function nearbyQuery(category, center) {
-  const { query, radius } = NEARBY[category];
-  return `[out:json][timeout:15];nwr${query}(around:${radius},${center.lat.toFixed(5)},${center.lng.toFixed(5)});out center tags 120;`;
+  const { query, queries, radius } = NEARBY[category];
+  if (queries) return `[out:json][timeout:25];(${queries.map(([q, r]) => `nwr${q}(around:${r},${at(center)});`).join('')});out center tags 400;`;
+  return `[out:json][timeout:15];nwr${query}(around:${radius},${at(center)});out center tags 120;`;
+}
+
+// Food of one kind ("nasi lemak", "roti canai", "kopi"): by its name, or what
+// OpenStreetMap says it serves.
+const FOOD_PLACES = '["amenity"~"^(restaurant|fast_food|cafe|food_court)$"]';
+const regexSafe = (s) => s.replace(/[\\^$.*+?()[\]{}|"]/g, '').trim();
+export function termQuery(term, center, radius = 5000) {
+  const name = regexSafe(term);
+  const cuisine = name.toLowerCase().replace(/\s+/g, '_');
+  return `[out:json][timeout:15];(nwr${FOOD_PLACES}["name"~"${name}",i](around:${radius},${at(center)});nwr${FOOD_PLACES}["cuisine"~"${cuisine}",i](around:${radius},${at(center)}););out center tags 120;`;
 }
 
 export function parseNearby(json) {
@@ -56,7 +82,7 @@ export function parseNearby(json) {
     out.push({
       id: `${el.type}/${el.id}`,
       name: tags.name || tags['name:ms'] || tags['name:en'] || tags.brand || tags.operator || '',
-      kind: tags.tourism || tags.amenity || '',
+      kind: tags.tourism || tags.amenity || tags.natural || tags.leisure || '',
       lng,
       lat,
       ...(tags.opening_hours ? { hours: tags.opening_hours } : {}),
@@ -67,7 +93,7 @@ export function parseNearby(json) {
 }
 
 // Closest first, each place once, never more than a screenful or two.
-export function rankNearby(places, center, radius) {
+export function rankNearby(places, center, radius, most = MAX_SHOWN) {
   const near = places
     .map((p) => ({ ...p, distance: haversine([center.lng, center.lat], [p.lng, p.lat]) }))
     .filter((p) => p.distance <= radius)
@@ -78,7 +104,7 @@ export function rankNearby(places, center, radius) {
     if (!twin) out.push(p);
     // What one source knew about halal food, the other may not have.
     else if (twin.halal == null && p.halal != null) twin.halal = p.halal;
-    if (out.length === MAX_SHOWN) break;
+    if (out.length === most) break;
   }
   return out;
 }
@@ -111,8 +137,20 @@ export async function findNearby(center, category, {
   tileUrl = CONFIG.poiTiles,
   servers = CONFIG.overpass,
   tags = false,     // what OpenStreetMap says about each place is wanted (halal food), not only where
+  term = '',        // one kind of food, by name
 } = {}) {
+  if (term && category === 'food') {
+    const json = await overpass(termQuery(term, center), { signal, fetchImpl, servers });
+    if (!json) throw new Error('nothing answered');
+    return rankNearby(parseNearby(json), center, 5000);
+  }
   const { radius } = NEARBY[category];
+  // Nothing in the map's tiles says which nights a market is on, or where the waterfalls are.
+  if (NEARBY[category].queries || category === 'market') {
+    const json = await overpass(nearbyQuery(category, center), { signal, fetchImpl, servers });
+    if (!json) throw new Error('nothing answered');
+    return rankNearby(parseNearby(json), center, radius, category === 'ideas' ? 400 : MAX_SHOWN);
+  }
   const tiles = await fromTiles(center, category, { signal, fetchImpl, tileUrl });
   let ranked = rankNearby(tiles.found, center, radius);
   if (ranked.length >= ENOUGH && !tags) return ranked;
@@ -122,4 +160,69 @@ export async function findNearby(center, category, {
   if (json) ranked = rankNearby([...parseNearby(json), ...tiles.found], center, radius);
   else if (!tiles.ok) throw new Error('nothing answered');
   return ranked;
+}
+
+/* ---------- Pasar malam ---------- */
+
+const DAY = 86400e3;
+const MYT = 8 * 3600e3;
+const EVENING = [18, 19, 20, 21];   // hours of the evening a night market is on
+const midnightMyt = (ms) => Math.floor((ms + MYT) / DAY) * DAY - MYT;
+
+// The evenings a market is on, from its opening hours: { tonight, nights: [0..6
+// (Sunday first)], known }. Without hours, a "pasar malam" by name is a night
+// market on nights unknown.
+export function marketNights(place, now, { parseHours, isOpenAt }) {
+  const h = place.hours ? parseHours(place.hours) : null;
+  const named = /pasar\s*malam|night\s*market/i.test(place.name || '');
+  if (!h) return { known: false, named, tonight: false, nights: [] };
+  const today = midnightMyt(now);
+  const nights = [];
+  let tonight = false;
+  for (let d = 0; d < 7; d++) {
+    const day = today + d * DAY;
+    const on = EVENING.some((hr) => isOpenAt(h, day + hr * 3600e3));
+    if (!on) continue;
+    nights.push(new Date(day + MYT).getUTCDay());
+    if (d === 0) tonight = true;
+  }
+  return { known: true, named, tonight, nights: nights.sort((a, b) => a - b) };
+}
+
+// Tonight's first (nearest first), then the others on some evening, then
+// those named "pasar malam" with no hours; daytime markets left out.
+export function marketsTonight(places, now, fns) {
+  const all = places.map((p) => ({ ...p, market: marketNights(p, now, fns) }));
+  const tonight = all.filter((p) => p.market.tonight);
+  const others = all.filter((p) => p.market.known && !p.market.tonight && p.market.nights.length);
+  const unknown = all.filter((p) => !p.market.known && p.market.named);
+  return [...tonight, ...others, ...unknown];
+}
+
+/* ---------- Weekend ideas ---------- */
+
+const IDEA_GROUP = { waterfall: 'water', beach: 'water', nature_reserve: 'green', park: 'green', viewpoint: 'view', theme_park: 'fun', zoo: 'fun', aquarium: 'fun', museum: 'indoor' };
+const INDOOR = new Set(['museum', 'aquarium']);
+export const isIndoor = (p) => INDOOR.has(p.kind);
+
+// A few of each kind, nearest first within each, taken in turn so the list
+// isn't all one thing; indoor places first when the weekend's wet.
+export function pickIdeas(places, { wet = false, most = 15, each = 3 } = {}) {
+  const groups = new Map();
+  for (const p of places) {
+    const g = IDEA_GROUP[p.kind];
+    if (!g || !p.name) continue;
+    if (!groups.has(g)) groups.set(g, []);
+    const list = groups.get(g);
+    if (list.length < each) list.push(p);
+  }
+  const order = wet ? ['indoor', 'fun', 'view', 'water', 'green'] : ['water', 'green', 'view', 'fun', 'indoor'];
+  const out = [];
+  for (let round = 0; round < each; round++) {
+    for (const g of order) {
+      const p = groups.get(g)?.[round];
+      if (p) out.push(p);
+    }
+  }
+  return out.slice(0, most);
 }
