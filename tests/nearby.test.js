@@ -24,8 +24,10 @@ function tileServer(features) {
   return fetchImpl;
 }
 
-test('six kinds of place, each with what to look for', () => {
-  assert.deepEqual(NEARBY_ORDER, ['sights', 'food', 'fuel', 'ev', 'hotel', 'hospital']);
+test('seven kinds of place, each with what to look for', () => {
+  assert.deepEqual(NEARBY_ORDER, ['sights', 'food', 'drivethru', 'fuel', 'ev', 'hotel', 'hospital']);
+  assert.match(nearbyQuery('drivethru', here), /\["drive_through"="yes"\]\(around:10000,/);
+  assert.equal(NEARBY.drivethru.tile({ name: 'McDonald\'s', class: 'fast_food' }), false, 'the tiles don\'t say which have one');
   for (const c of NEARBY_ORDER) {
     assert.match(nearbyQuery(c, here), /around:\d+,3\.15000,101\.70000\)/);
     assert.equal(typeof NEARBY[c].tile, 'function');

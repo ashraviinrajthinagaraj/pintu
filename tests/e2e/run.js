@@ -2412,7 +2412,7 @@ await check('stops: searches along the route, adds one, routes through it', asyn
   await page.waitForSelector('#stops-list .place');
   assert.match(decodeURIComponent(notAlong(log)[0]), /"amenity"="fuel"/);
   assert.match(decodeURIComponent(notAlong(log)[0].replace(/\+/g, ' ')), /around:1500,3\.15000,101\.70000/);
-  assert.equal(await page.locator('.cat').count(), 5);
+  assert.equal(await page.locator('.cat').count(), 7);
   const first = await page.locator('#stops-list .place').first().innerText();
   assert.match(first, /Petronas Ampang/);
   assert.match(first, /lagi, sampai \d+:\d\d/);
@@ -3913,6 +3913,123 @@ await check('a long drive, too far for the routing server in one go: worked out 
   assert.equal(await page.isDisabled('#start'), false);
   await noOverflow(page, 'long');
   await page.screenshot({ path: `${shots}/long-trip.png` });
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
+await check('notes on places, and arrived safely: a gate code kept for the place and shown on arrival, then "dah sampai" by WhatsApp in one tap', async () => {
+  const { ctx, page, log } = await newApp(browser, { ...quiet, scale: 2 });
+  // Who to tell, in settings.
+  await page.click('#btn-settings');
+  await page.fill('#safe-name', 'Mak');
+  await page.press('#safe-name', 'Tab');
+  await page.fill('#safe-phone', '012-345 6789');
+  await page.press('#safe-phone', 'Tab');
+  await page.evaluate(() => history.back());
+  await page.waitForSelector('#settings', { state: 'hidden' });
+  await toPreview(page);
+  await page.waitForSelector('#plan-note:not([hidden])');
+  assert.equal(await text(page, '#plan-note-title'), 'Nota untuk tempat ini');
+  await page.click('#plan-note-go');
+  await page.fill('#plan-note-input', 'Kod pagar 1234, masuk ikut pintu B');
+  await page.press('#plan-note-input', 'Enter');
+  await page.waitForFunction(() => document.getElementById('plan-note-title').textContent === 'Nota anda');
+  assert.equal(await text(page, '#plan-note-text'), 'Kod pagar 1234, masuk ikut pintu B');
+  assert.equal(JSON.parse(await page.evaluate(() => localStorage.getItem('pintu.notes')))[0].text, 'Kod pagar 1234, masuk ikut pintu B');
+  await page.locator('#plan-note').scrollIntoViewIfNeeded();
+  await page.screenshot({ path: `${shots}/note-on-place.png` });
+  // There: the note, and telling Mak.
+  await page.click('#start');
+  if (await page.locator('#safety').isVisible()) await page.click('#safety-ok');
+  await page.waitForSelector('#nav-bar');
+  await driveTo(page, cityTrip());
+  await page.waitForSelector('#arrival:not([hidden])');
+  assert.equal(await text(page, '#arrival-note'), 'Nota anda: Kod pagar 1234, masuk ikut pintu B');
+  assert.equal(await text(page, '#arrival-safe-send'), 'Beritahu Mak: dah sampai');
+  await page.evaluate(() => { window.__opened = []; window.open = (u) => { window.__opened.push(u); return null; }; });
+  await page.click('#arrival-safe-send');
+  const opened = await page.evaluate(() => window.__opened);
+  assert.equal(opened.length, 1);
+  assert.match(opened[0], /^https:\/\/wa\.me\/60123456789\?text=Dah%20sampai%20di%20Suria%20KLCC%2C%20\d{1,2}%3A\d\d%20(PG|PTG)\.$/);
+  assert.equal(await text(page, '#arrival-safe-send'), 'Dihantar');
+  await page.screenshot({ path: `${shots}/arrived-safely.png` });
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
+await check('picking someone up: their number on the stop, and "5 minit lagi" in one tap as you get close', async () => {
+  const { ctx, page, log } = await newApp(browser, {
+    ...quiet, scale: 2,
+    routeResponse: (b) => (b.locations.length === 3 ? { trip: multiLeg() } : { trip: cityTrip() }),
+  });
+  await toPreview(page);
+  await page.click('#add-stop');
+  await page.waitForSelector('#stops-list .place');
+  await page.locator('#stops-list .place').nth(1).click();
+  await page.waitForFunction(() => document.querySelectorAll('.stop-row').length === 1);
+  await page.click('.stop-row .stop-pickup');
+  await page.waitForSelector('.stop-row .stop-phone');
+  await page.fill('.stop-row .stop-phone', '019-876 5432');
+  await page.press('.stop-row .stop-phone', 'Tab');
+  assert.equal(await page.getAttribute('.stop-row .stop-pickup', 'aria-pressed'), 'true');
+  assert.equal(await page.inputValue('.stop-row .stop-phone'), '019-876 5432');
+  await page.screenshot({ path: `${shots}/pickup-stop.png` });
+  await page.click('#start');
+  if (await page.locator('#safety').isVisible()) await page.click('#safety-ok');
+  await page.waitForSelector('#nav-bar');
+  await driveTo(page, multiLeg(), { to: 200 });
+  await page.waitForSelector('#pickup-offer:not([hidden])');
+  assert.equal(await text(page, '#pickup-title'), 'Hampir sampai di Shell');
+  assert.match(await text(page, '#pickup-detail'), /^“Saya [1-5] minit lagi sampai\.”$/);
+  await page.evaluate(() => { window.__opened = []; window.open = (u) => { window.__opened.push(u); return null; }; });
+  await page.click('#pickup-yes');
+  const opened = await page.evaluate(() => window.__opened);
+  assert.match(opened[0], /^https:\/\/wa\.me\/60198765432\?text=Saya%20[1-5]%20minit%20lagi%20sampai\.$/);
+  assert.equal(await vis(page, '#pickup-offer'), false);
+  // Once only.
+  await driveTo(page, multiLeg(), { from: 200, to: 400 });
+  await page.waitForTimeout(200);
+  assert.equal(await vis(page, '#pickup-offer'), false);
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
+await check('simple mode: bigger writing, the extras left out, and it\'s kept', async () => {
+  const { ctx, page } = await newApp(browser, { ...quiet, scale: 2 });
+  await page.click('#btn-settings');
+  assert.equal(await text(page, '#set-simple-title'), 'Mod mudah');
+  await page.locator('#simple-on').evaluate((e) => e.click());
+  assert.equal(await page.evaluate(() => document.body.classList.contains('simple')), true);
+  assert.equal(JSON.parse(await page.evaluate(() => localStorage.getItem('pintu.settings'))).simple, true);
+  await page.evaluate(() => history.back());
+  await page.waitForSelector('#settings', { state: 'hidden' });
+  await toNav(page);
+  assert.equal(await vis(page, '#btn-3d'), false, 'fewer buttons');
+  assert.ok(await page.$eval('#sign-road', (el) => parseFloat(getComputedStyle(el).fontSize)) >= 27, 'bigger writing');
+  await page.screenshot({ path: `${shots}/simple-mode.png` });
+  await page.reload();
+  await page.waitForFunction(() => document.body.classList.contains('simple'));
+  await ctx.close();
+});
+
+await check('drive-thrus and places open all night: on the way, and near you, with whether each is open then', async () => {
+  const overpass = (q) => {
+    if (/drive_through/.test(q)) return { elements: [{ type: 'node', id: 41, lat: 3.1502, lon: 101.7055, tags: { amenity: 'fast_food', name: 'McDonald\'s Ampang', drive_through: 'yes', opening_hours: '24/7' } }] };
+    if (/24\/7/.test(q)) return { elements: [{ type: 'node', id: 42, lat: 3.1548, lon: 101.7102, tags: { amenity: 'fuel', name: 'Petronas 24 Jam', opening_hours: '24/7' } }, { type: 'node', id: 43, lat: 3.1502, lon: 101.7056, tags: { amenity: 'fast_food', name: 'Nasi Kandar Pelita', opening_hours: '24/7' } }] };
+    return OVERPASS;
+  };
+  const { ctx, page, log } = await newApp(browser, { ...quiet, scale: 2, overpass });
+  await toPreview(page);
+  await page.click('#add-stop');
+  await page.waitForSelector('#stops-list .place');
+  assert.deepEqual(await page.$$eval('.cat', (els) => els.map((e) => e.textContent.trim())).then((x) => x.slice(-2)), ['Pandu lalu', 'Buka 24 jam']);
+  await page.locator('.cat', { hasText: 'Buka 24 jam' }).click();
+  await page.waitForFunction(() => /Petronas 24 Jam/.test(document.getElementById('stops-list').textContent));
+  assert.match(await page.locator('#stops-list .place').first().innerText(), /Buka 24 jam/);
+  await page.screenshot({ path: `${shots}/open-all-night.png` });
+  await page.locator('.cat', { hasText: 'Pandu lalu' }).click();
+  await page.waitForFunction(() => /McDonald/.test(document.getElementById('stops-list').textContent));
+  assert.ok(log.overpass.some((q) => /drive_through/.test(decodeURIComponent(q))));
   assert.deepEqual(log.errors, []);
   await ctx.close();
 });

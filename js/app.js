@@ -10,7 +10,9 @@ import { Gps, SimulatedDrive } from './location.js';
 import { MapView } from './map.js';
 import { Motion, pointAt } from './motion.js';
 import { findAlongRoute, placeOnRoute, thinAlong, overpass } from './places.js';
-import { hoursQuery, pickHours, atArrival, othersQuery, parseOthers, openOnes } from './hours.js';
+import { hoursQuery, pickHours, atArrival, othersQuery, parseOthers, openOnes, parseHours } from './hours.js';
+import { noteFor, withNote } from './notes.js';
+import { pickupDue, sendMessage } from './message.js';
 import { GLARE_SAY_M, betterLeave, glareAlong, glareMetres } from './glare.js';
 import { descentAhead, descentsOn } from './hills.js';
 import { PARK_S, compareParkRide, loadParkRide, parkRideOn, toAsk, verdict } from './parkride.js';
@@ -546,6 +548,13 @@ function applyStaticText() {
   $('limit-text').textContent = t('limitText');
   $('limit-on-label').textContent = t('limitOn');
   $('set-backseat-title').textContent = t('setBackSeat');
+  $('set-simple-title').textContent = t('setSimple');
+  $('simple-text').textContent = t('simpleText');
+  $('simple-on-label').textContent = t('simpleOn');
+  $('set-safe-title').textContent = t('setSafe');
+  $('safe-text').textContent = t('safeSetText');
+  $('safe-name-label').textContent = t('safeNameLabel');
+  $('safe-phone-label').textContent = t('safePhoneLabel');
   $('backseat-text').textContent = t('backSeatText');
   $('backseat-on-label').textContent = t('backSeatOn');
   $('set-photos-title').textContent = t('setPhotos');
@@ -810,6 +819,9 @@ function renderSegments() {
   $('radar-map-on').checked = S.settings.radarMap;
   $('weather-radar-map').checked = S.settings.radarMap;
   $('backseat-on').checked = S.settings.backSeat;
+  $('simple-on').checked = !!S.settings.simple;
+  $('safe-name').value = S.settings.safeName || '';
+  $('safe-phone').value = S.settings.safePhone || '';
   $('photos-on').checked = S.settings.photos;
   $('lit-on').checked = S.settings.litAtNight !== false;
   $('wheelchair-on').checked = !!S.settings.wheelchair;
@@ -3870,7 +3882,7 @@ const amountText = (n) => (n < 10 ? n.toFixed(1) : String(Math.round(n)));
 const money = (n) => n.toFixed(2);
 const locale = () => localeOf(getLang());
 const dateText = (iso) => (iso ? new Date(`${iso}T12:00:00+08:00`).toLocaleDateString(locale(), { day: 'numeric', month: 'short' }) : '');
-const categoryName = (c) => ({ fuel: 'nameFuel', ev: 'nameEv', rest: 'nameRest', surau: 'nameSurau', food: 'nameFood' }[c]);
+const categoryName = (c) => ({ fuel: 'nameFuel', ev: 'nameEv', rest: 'nameRest', surau: 'nameSurau', food: 'nameFood', drivethru: 'nameDriveThru', night: 'nameNight' }[c]);
 
 function renderPlan() {
   const route = S.routes[S.selected];
@@ -3896,6 +3908,18 @@ function renderPlan() {
       more.textContent = t('evStopDetail', { time: c.minutes ? fmtDuration(c.minutes * 60, getLang()) : '?', to: c.to ?? '?', arrive: c.arrive ?? '?' });
       main.append(more);
     }
+    // Picking someone up here: their number, to tell them when you're close.
+    if (stop.phone != null) {
+      const phone = document.createElement('input');
+      phone.type = 'tel';
+      phone.className = 'text-input stop-phone';
+      phone.value = stop.phone;
+      phone.placeholder = t('pickupPhone');
+      phone.setAttribute('aria-label', t('pickupPhoneAria', { name: stop.name }));
+      phone.autocomplete = 'tel';
+      phone.addEventListener('change', () => setStopPhone(stop, phone.value));
+      main.append(phone);
+    }
     const removeBtn = document.createElement('button');
     removeBtn.type = 'button';
     removeBtn.className = 'icon-btn';
@@ -3906,7 +3930,18 @@ function renderPlan() {
       mapView?.setStopPins(stopPins());
       loadRoutes();
     });
-    row.append(icon, main, removeBtn);
+    const pickBtn = document.createElement('button');
+    pickBtn.type = 'button';
+    pickBtn.className = 'icon-btn stop-pickup';
+    pickBtn.setAttribute('aria-pressed', String(stop.phone != null));
+    label(pickBtn, t('pickupToggle', { name: stop.name }), UI.phone);
+    pickBtn.addEventListener('click', () => {
+      if (stop.phone != null) delete stop.phone;
+      else stop.phone = '';
+      renderPlan();
+      if (stop.phone != null) setTimeout(() => $('plan-stops').querySelectorAll('.stop-phone')[S.stops.filter((x) => x.phone != null).indexOf(stop)]?.focus(), 0);
+    });
+    row.append(icon, main, pickBtn, removeBtn);
     return row;
   }));
 
@@ -3918,6 +3953,7 @@ function renderPlan() {
   renderPlanFerry(route);
   renderPlanCross();
   renderPlanOrder();
+  renderPlanNote();
   renderPlanHoliday(route);
   renderPlanOpen(route);
   renderPlanPnr(route);
@@ -5758,7 +5794,7 @@ function renderNearby(center) {
     const strong = document.createElement('strong');
     strong.textContent = p.name;
     const span = document.createElement('span');
-    span.textContent = [fmtDistance(p.distance), kindLabel(p.kind, lang)].filter(Boolean).join(' · ');
+    span.textContent = [fmtDistance(p.distance), kindLabel(p.kind, lang), openLine(p.hours, Date.now(), p)?.text].filter(Boolean).join(' · ');
     btn.append(strong, span);
     halalMark(btn, p, list.on);
     btn.addEventListener('click', () => pickNearby(p));
@@ -5797,6 +5833,129 @@ function renderPlanHoliday(route) {
   if (split) bits.push(t('holTraffic'));
   if (schoolBreak(data, times.arrive, to)) bits.push(t('holSchool'));
   $('plan-holiday-detail').textContent = bits.join(' ');
+}
+
+/* ---------- Open then? ---------- */
+
+// "Buka 24 jam", "Buka hingga 10:00 mlm", "Tutup · buka 7:00 pg" for a place
+// with opening hours, at the time you'd be there; null when not known.
+function openLine(text, at, place) {
+  const h = text ? parseHours(text) : null;
+  const now = h ? atArrival(h, at, place ? holidayThere(place) : null) : null;
+  if (!now) return null;
+  if (h.always) return { kind: 'always', text: t('openAlways') };
+  if (now.state === 'shut') return { kind: 'shut', text: now.opens ? t('openShutThen', { opens: whenText(now.opens) }) : t('openShutNow') };
+  return now.closes ? { kind: now.state, text: t('openTill', { closes: whenText(now.closes) }) } : { kind: 'always', text: t('openAlways') };
+}
+
+/* ---------- Notes on places ---------- */
+
+// A note of your own on a place, kept on the phone: a gate code, which block.
+// See notes.js.
+const notesKept = () => load('notes', []);
+
+function renderPlanNote() {
+  const row = $('plan-note');
+  const place = S.dest;
+  row.hidden = !place;
+  if (!place) return;
+  const note = noteFor(notesKept(), place);
+  const editing = S.noteEditing === hoursKey(place);
+  $('plan-note-icon').innerHTML = UI.note;
+  $('plan-note-title').textContent = t(note ? 'noteTitle' : 'noteAdd');
+  $('plan-note-text').textContent = note && !editing ? note.text : '';
+  $('plan-note-text').hidden = !note || editing;
+  const input = $('plan-note-input');
+  input.hidden = !editing;
+  if (editing && document.activeElement !== input) input.value = note?.text || '';
+  input.placeholder = t('notePlaceholder');
+  const go = $('plan-note-go');
+  go.hidden = editing;
+  go.textContent = t(note ? 'noteChange' : 'noteWrite');
+}
+
+function editNote() {
+  if (!S.dest) return;
+  S.noteEditing = hoursKey(S.dest);
+  renderPlanNote();
+  $('plan-note-input').focus();
+}
+
+function saveNote() {
+  const place = S.dest;
+  if (!place) return;
+  save('notes', withNote(notesKept(), place, $('plan-note-input').value));
+  S.noteEditing = null;
+  renderPlanNote();
+}
+
+/* ---------- Arrived safely ---------- */
+
+// One tap on arrival: "Dah sampai" to someone you choose, by WhatsApp with
+// their number saved in settings, or by the phone's share sheet. See message.js.
+function renderArrivedSafe(place, shown) {
+  const box = $('arrival-safe');
+  box.hidden = !shown || !place;
+  if (box.hidden) return;
+  const who = (S.settings.safeName || '').trim();
+  $('arrival-safe-send').textContent = who ? t('safeSendTo', { name: who }) : t('safeSend');
+}
+
+async function sendArrivedSafe() {
+  const place = S.arrivedAt;
+  const text = t('safeText', { place: place?.name || t('safeThere'), clock: fmtClock(new Date(), getLang()) });
+  const how = await sendMessage({ phone: S.settings.safePhone, text });
+  if (how === 'copy') toast(t('safeCopied'));
+  if (how) $('arrival-safe-send').textContent = t('safeSent');
+}
+
+/* ---------- Picking people up ---------- */
+
+// A stop with someone's number: as you get close, one tap tells them how long.
+function setStopPhone(stop, phone) {
+  stop.phone = String(phone || '').trim();
+  renderPlan();
+}
+
+function checkPickup(st) {
+  if (!S.route || S.sim || $('pickup-offer').hidden === false) return;
+  const stop = S.stops.find((x) => x.phone && Number.isFinite(x.along) && x.along > st.s && !S.pickupSaid?.has(`${x.id}|${x.lat}`));
+  if (!stop) return;
+  const slow = slowness(S.route);
+  const secs = timeBetween(S.route, st.s, stop.along) * slow;
+  if (!pickupDue(secs)) return;
+  S.pickupSaid ??= new Set();
+  S.pickupSaid.add(`${stop.id}|${stop.lat}`);
+  const mins = Math.max(1, Math.round(secs / 60));
+  S.pickupNow = { stop, text: t('pickupText', { min: mins }) };
+  $('pickup-title').textContent = t('pickupTitle', { name: stop.name });
+  $('pickup-detail').textContent = `“${S.pickupNow.text}”`;
+  $('pickup-yes').textContent = t('pickupSend');
+  $('pickup-no').textContent = t('pickupNo');
+  $('pickup-offer').hidden = false;
+  clearTimeout(S.pickupTimer);
+  S.pickupTimer = setTimeout(hidePickup, 60000);
+}
+
+function hidePickup() {
+  clearTimeout(S.pickupTimer);
+  $('pickup-offer').hidden = true;
+}
+
+async function sendPickup() {
+  const now = S.pickupNow;
+  hidePickup();
+  if (now) await sendMessage({ phone: now.stop.phone, text: now.text });
+}
+
+/* ---------- Simple mode ---------- */
+
+// Bigger, fewer, slower: for parents and grandparents. The extras in the plan
+// are left out, the buttons are bigger, and the voice speaks more slowly.
+function applySimple() {
+  const on = !!S.settings.simple;
+  document.body.classList.toggle('simple', on);
+  voice.setSlower?.(on);
 }
 
 /* ---------- Open when you get there ---------- */
@@ -6545,8 +6704,8 @@ function setStripProgress(el, f) {
 
 /* ---------- Choosing a stop ---------- */
 
-const CATEGORY_ORDER = ['fuel', 'ev', 'rest', 'surau', 'food'];
-const CATEGORY_LABELS = { fuel: 'catFuel', ev: 'catEv', rest: 'catRest', surau: 'catSurau', food: 'catFood' };
+const CATEGORY_ORDER = ['fuel', 'ev', 'rest', 'surau', 'food', 'drivethru', 'night'];
+const CATEGORY_LABELS = { fuel: 'catFuel', ev: 'catEv', rest: 'catRest', surau: 'catSurau', food: 'catFood', drivethru: 'catDriveThru', night: 'catNight' };
 
 function tripRoute() { return S.route || S.routes[S.selected]; }
 function tripFromS() { return S.view === 'nav' ? (S.lastState?.s ?? 0) : 0; }
@@ -6649,6 +6808,14 @@ function renderStopResults(route, fromS) {
     const b = document.createElement('span');
     b.textContent = p.side ? t(p.side === 'left' ? 'sideLeft' : 'sideRight', { distance: fmtDistance(p.off) }) : t('onRoute');
     btn.append(strong, a, b);
+    // Open then? From its hours on OpenStreetMap, when they're known.
+    const open = openLine(p.hours, Date.now() + timeBetween(route, fromS, p.along) * 1000, p);
+    if (open) {
+      const o = document.createElement('span');
+      o.className = `stop-open${/^shut/.test(open.kind) ? ' is-shut' : ''}`;
+      o.textContent = open.text;
+      btn.append(o);
+    }
     if (left != null && p.ahead / 1000 > left) {
       const far = document.createElement('span');
       far.className = 'stop-far';
@@ -6916,6 +7083,7 @@ function onNavFix(fix, takenAt) {
   if (!st.prompts.length) sayBorder(st);
   if (!st.prompts.length) sayFill(st);
   checkShelter(st, fix);
+  checkPickup(st);
   watchDrive(fix, st);
   prepareAhead(st, fix);
   if (st.stopReached != null) onStopReached();
@@ -8359,6 +8527,11 @@ function finishTrip() {
     $('arrival-car-note').value = '';
   }
   $('arrival-car').hidden = !drove;
+  // Your own note on the place: the gate code, now that you're at the gate.
+  const note = place ? noteFor(notesKept(), place) : null;
+  $('arrival-note').hidden = !note;
+  if (note) $('arrival-note').textContent = t('noteArrive', { text: note.text });
+  renderArrivedSafe(place, !simulated);
   const backSeat = $('arrival-backseat');
   backSeat.hidden = !(drove && S.settings.backSeat && driveMode() !== 'motorcycle');
   backSeat.replaceChildren();
@@ -9635,6 +9808,17 @@ function wire() {
   });
   $('tng-balance').addEventListener('keydown', (e) => { if (e.key === 'Enter') $('tng-save').click(); });
   $('rest-yes').addEventListener('click', takeRest);
+  $('pickup-yes').addEventListener('click', sendPickup);
+  $('pickup-no').addEventListener('click', hidePickup);
+  $('plan-note-go').addEventListener('click', editNote);
+  $('plan-note-text').addEventListener('click', editNote);
+  $('plan-note-input').addEventListener('change', saveNote);
+  $('plan-note-input').addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); $('plan-note-input').blur(); } });
+  $('plan-note-input').addEventListener('blur', saveNote);
+  $('arrival-safe-send').addEventListener('click', sendArrivedSafe);
+  $('simple-on').addEventListener('change', (e) => { setSetting('simple', e.target.checked); applySimple(); });
+  $('safe-name').addEventListener('change', (e) => setSetting('safeName', e.target.value.trim()));
+  $('safe-phone').addEventListener('change', (e) => setSetting('safePhone', e.target.value.trim()));
   $('shelter-yes').addEventListener('click', takeShelter);
   $('shelter-no').addEventListener('click', hideShelter);
   $('road-alert').addEventListener('click', () => askNotHere(S.roadNear?.kind, S.roadNear));
@@ -12062,6 +12246,7 @@ async function main() {
   voice.setVoiceCharacter(S.settings.voiceCharacter);
   voice.checkHumanVoice();
   applyTheme();
+  applySimple();
   // A hike carries on after a reload: on foot, with the way you've come.
   if (hiking()) {
     S.hikeReturnMode = load('mode', 'car');

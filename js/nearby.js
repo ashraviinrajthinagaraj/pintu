@@ -24,6 +24,7 @@ export const NEARBY = {
     query: '["amenity"~"^(restaurant|fast_food|cafe|food_court)$"]["name"]',
     radius: 3000,
   },
+  drivethru: { tile: () => false, query: '["drive_through"="yes"]', radius: 10000 },
   fuel: { tile: (p) => p.class === 'fuel' || p.subclass === 'fuel', query: '["amenity"="fuel"]', radius: 6000 },
   ev: { tile: (p) => p.subclass === 'charging_station', query: '["amenity"="charging_station"]', radius: 15000 },
   hospital: { tile: (p) => p.subclass === 'hospital', query: '["amenity"="hospital"]', radius: 30000 },
@@ -33,7 +34,7 @@ export const NEARBY = {
     radius: 10000,
   },
 };
-export const NEARBY_ORDER = ['sights', 'food', 'fuel', 'ev', 'hotel', 'hospital'];
+export const NEARBY_ORDER = ['sights', 'food', 'drivethru', 'fuel', 'ev', 'hotel', 'hospital'];
 
 const TILE_RADIUS = 2500;
 const TILE_WAIT_MS = 6000;
@@ -58,6 +59,7 @@ export function parseNearby(json) {
       kind: tags.tourism || tags.amenity || '',
       lng,
       lat,
+      ...(tags.opening_hours ? { hours: tags.opening_hours } : {}),
       ...(FOOD.has(tags.amenity) ? { halal: halalOf({ name: tags.name || '', brand: tags.brand || '', tags }) } : {}),
     });
   }

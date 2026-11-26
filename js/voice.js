@@ -44,6 +44,9 @@ let muteCount = 0;
 export const setVoiceLang = (l) => { lang = l; };
 // How the current character sounds on the phone's voice, and who they are on the server.
 export const setVoiceStyle = (s) => { style = s; };
+// Simple mode: everything said a little more slowly.
+let slower = 1;
+export const setSlower = (on) => { slower = on ? 0.85 : 1; };
 export const setVoiceCharacter = (id) => { character = id; };
 
 export function setMuted(v) {
@@ -102,7 +105,7 @@ function phoneSpeak(text) {
   if (!s && text && appVoice()) {
     const { tag } = chooseVoice([], lang);
     appSpeaking = true;
-    Promise.resolve(appVoice().speak({ text, lang: tag, rate: style.rate, pitch: style.pitch, queueStrategy: 0 }))
+    Promise.resolve(appVoice().speak({ text, lang: tag, rate: style.rate * slower, pitch: style.pitch, queueStrategy: 0 }))
       .catch(() => {})
       .finally(() => { appSpeaking = false; });
     return;
@@ -112,7 +115,7 @@ function phoneSpeak(text) {
   const u = new SpeechSynthesisUtterance(text);
   u.lang = tag;
   if (voice) u.voice = voice;
-  u.rate = style.rate;
+  u.rate = style.rate * slower;
   u.pitch = style.pitch;
   s.cancel();
   const mutes = muteCount;

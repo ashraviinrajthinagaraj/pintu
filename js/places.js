@@ -35,6 +35,13 @@ export const CATEGORIES = {
     filter: '["amenity"~"^(restaurant|fast_food|cafe|food_court)$"]["name"]', radius: 700, photon: ['osm.amenity.restaurant', 'osm.amenity.fast_food'],
     tile: (p) => !!p.name && (FOOD.has(p.subclass) || FOOD.has(p.class)),
   },
+  // Drive-thrus: the map's tiles don't say which, so OpenStreetMap is asked.
+  drivethru: { filter: '["drive_through"="yes"]', radius: 1500, photon: [], tile: () => false, partial: true },
+  // Open all night, so lit and busy late: petrol stations and places to eat.
+  night: {
+    filter: '["opening_hours"="24/7"]["amenity"~"^(fuel|fast_food|restaurant|cafe)$"]', radius: 1500, photon: [],
+    tile: () => false, partial: true,
+  },
 };
 
 const MAX_AHEAD = 200000;   // look this far along the route
@@ -87,6 +94,7 @@ export function parseElements(json, category) {
       brand: tags.brand || '',
       lat,
       lng,
+      ...(tags.opening_hours ? { hours: tags.opening_hours } : {}),
       ...(category === 'food' ? { halal: halalOf({ name: tags.name || '', brand: tags.brand || '', tags }) } : {}),
     });
   }
@@ -306,6 +314,7 @@ async function fromOverpass(route, category, fromS, { signal, fetchImpl, servers
 // The search service, asked what it knows around a few points along the way.
 async function fromPhoton(route, category, fromS, { signal, fetchImpl, waits }) {
   const { photon } = CATEGORIES[category];
+  if (!photon?.length) return null;
   const toS = Math.min(route.length, fromS + MAX_AHEAD);
   const points = [];
   for (const part of [0.08, 0.36, 0.64, 0.92]) {

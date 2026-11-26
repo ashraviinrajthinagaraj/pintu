@@ -320,6 +320,16 @@
       <button id="plan-order-go" class="link-btn" type="button"></button>
     </div>
     <!-- Meeting someone at the other end: a place to eat about as far for both, by drive time -->
+    <!-- Your own note on the place: a gate code, which block -->
+    <div id="plan-note" class="plan-row plan-other plan-note" hidden>
+      <span id="plan-note-icon" class="plan-icon"></span>
+      <div class="plan-main">
+        <strong id="plan-note-title"></strong>
+        <button id="plan-note-text" class="note-text" type="button" hidden></button>
+        <input id="plan-note-input" class="text-input" type="text" maxlength="200" autocomplete="off" enterkeyhint="done" hidden>
+        <span class="plan-actions"><button id="plan-note-go" class="link-btn" type="button"></button></span>
+      </div>
+    </div>
     <!-- A public holiday at either end of the drive, perhaps only in one of the two states -->
     <div id="plan-holiday" class="plan-row plan-other plan-holiday" hidden>
       <span id="plan-holiday-icon" class="plan-icon"></span>
@@ -592,6 +602,14 @@
       <button id="rest-yes" class="plate plate-btn plate-small" type="button"></button>
     </div>
   </div>
+  <!-- Picking someone up: "5 minit lagi", in one tap -->
+  <div id="pickup-offer" class="refill faster rest-offer pickup-offer" role="alert" hidden>
+    <p><strong id="pickup-title"></strong><span id="pickup-detail"></span></p>
+    <div class="resume-actions">
+      <button id="pickup-no" class="link-btn" type="button"></button>
+      <button id="pickup-yes" class="plate plate-btn plate-small" type="button"></button>
+    </div>
+  </div>
   <!-- On a motorbike, rain ahead: somewhere safe to wait it out -->
   <div id="shelter-offer" class="refill faster rest-offer shelter-offer" role="alert" hidden>
     <p><strong id="shelter-title"></strong><span id="shelter-detail"></span></p>
@@ -838,6 +856,12 @@
   <!-- How the drive went: a mark, hard brakes, sharp starts, time over the limit -->
   <div id="arrival-report" class="arrival-tolls arrival-report" hidden>
     <p><strong id="arrival-report-title"></strong><span id="arrival-report-text"></span></p>
+  </div>
+  <!-- Your note on this place: now's when it's wanted -->
+  <p id="arrival-note" class="arrival-note" role="note" hidden></p>
+  <!-- "Dah sampai" to someone, in one tap -->
+  <div id="arrival-safe" class="arrival-safe" hidden>
+    <button id="arrival-safe-send" class="outline-btn" type="button"></button>
   </div>
   <!-- Before locking up: anyone, or anything, still in the back? -->
   <p id="arrival-backseat" class="arrival-backseat" role="note" hidden></p>
@@ -1234,6 +1258,21 @@
       <p id="areas-text" class="tip"></p>
       <ul id="areas-list" class="areas-list"></ul>
       <button id="area-new" class="outline-btn" type="button"></button>
+    </div>
+    <div class="setting">
+      <h3 id="set-simple-title"></h3>
+      <p id="simple-text" class="tip"></p>
+      <label class="switch switch-block">
+        <input id="simple-on" type="checkbox">
+        <span class="switch-track" aria-hidden="true"></span>
+        <span id="simple-on-label"></span>
+      </label>
+    </div>
+    <div class="setting">
+      <h3 id="set-safe-title"></h3>
+      <p id="safe-text" class="tip"></p>
+      <label class="field"><span id="safe-name-label"></span><input id="safe-name" class="text-input" type="text" maxlength="40" autocomplete="off"></label>
+      <label class="field"><span id="safe-phone-label"></span><input id="safe-phone" class="text-input" type="tel" maxlength="20" autocomplete="tel"></label>
     </div>
     <div class="setting">
       <h3 id="set-backseat-title"></h3>

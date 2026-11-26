@@ -1027,6 +1027,41 @@ On the road, the stretches are worked out again each minute from where the sun i
 2 km or more is shown and said once, a kilometre before it starts ("Matahari rendah di depan untuk 8
 kilometer seterusnya"), when no light, bump, crossing or elephants need the space.
 
+## Notes on places
+
+`js/notes.js`. A note of your own on any place you go to ("Kod pagar 1234", "rumah ketiga selepas
+surau", which block): written under "Nota untuk tempat ini" in the plan, kept on the phone only, by
+where the place is (found again within 40 m, whichever way, it's the same place), up to 200
+characters and 300 places. It's shown again in the plan, and on the arrival screen, when it's
+wanted.
+
+## Arrived safely, and picking people up
+
+`js/message.js`. Pintu sends nothing itself: it opens WhatsApp with the words written (`wa.me`,
+with a Malaysian number turned into +60), and you press send; with no number, the phone's share
+sheet; failing that, the words are copied.
+
+- **Dah sampai**: a name and number under "Beritahu bila sampai" in settings; on the arrival screen
+  "Beritahu Mak: dah sampai" sends "Dah sampai di Suria KLCC, 9:20 pg." Not after a simulated drive.
+- **Picking someone up**: the phone button on a stop takes their number. Driving, between five
+  minutes and one minute away (as slowed by traffic), "Hampir sampai di …" offers "Saya 4 minit lagi
+  sampai." in one tap, once.
+
+## Simple mode
+
+For parents and grandparents (settings, "Mod mudah"): bigger writing in the plan and on the road,
+the extras left out of the plan (meeting halfway, park and ride, worth a stop, along the way, the
+train, Touch 'n Go, holidays, notes, phrases) and the 3D, dashcam, HUD and report buttons, and
+everything said at 85% of the usual speed. The warnings stay.
+
+## Drive-thrus, and open all night
+
+Two more kinds of stop, asked of OpenStreetMap as the map's tiles don't say: **Pandu lalu**
+(`drive_through=yes`; near you too, in Explore) and **Buka 24 jam** (petrol stations and places to
+eat open 24/7: lit and busy late at night). Every stop or place found with opening hours now says
+whether it's open when you'd get there: "Buka 24 jam", "Buka hingga 11:00 mlm", or "Tutup · buka
+7:00 pg" (see Open when you get there).
+
 ## Holidays by state
 
 `js/holidays.js`, `data/holidays.json`: the public holidays in each state, and the schools' term
