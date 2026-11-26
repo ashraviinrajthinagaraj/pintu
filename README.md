@@ -1026,6 +1026,20 @@ On the road, the stretches are worked out again each minute from where the sun i
 2 km or more is shown and said once, a kilometre before it starts ("Matahari rendah di depan untuk 8
 kilometer seterusnya"), when no light, bump, crossing or elephants need the space.
 
+## Worth a stop
+
+`js/sights.js`. On a drive of 60 km or more (by car, motorbike or bicycle), **Cari** under
+"Berbaloi singgah" asks OpenStreetMap, once, for what's within 4 km of the road all the way: named
+waterfalls, viewpoints, caves and hot springs, and attractions, museums and historic places that
+have a Wikipedia or Wikidata entry (so ones worth knowing about). Up to six are shown, not in the
+first or last 8 km: the best known and nearest the road first, spread along the way, then in the
+order you'd reach them, each with how far from the start and what it adds there and back from
+where you'd turn off (asked of the routing server in one go). Opening one shows the first sentence
+or two of its Wikipedia article, when it has one (in the language OpenStreetMap names, asked for
+then and credited with a link), and **Singgah di sini** makes it a stop.
+
+Towns known for their food aren't in: there's no open list of them to check one by one.
+
 ## Park and ride
 
 `js/parkride.js`, `data/parkride.json`. Driving into KL by car or motorbike, to somewhere within a

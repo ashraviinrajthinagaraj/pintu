@@ -92,9 +92,9 @@ async function pickPlace(page, n = 0) {
   if (await page.locator('#placecard').isVisible()) await page.click('#placecard-go');
 }
 
-async function newApp(browser, { humanVoices = true, realAudio = false, tiles, hangAll = false, forecast, warnings, appServer, photonFeatures, url: startUrl, viewport = { width: 390, height: 844 }, stadia = 401, voices = [{ lang: 'ms-MY', name: 'Malay' }, { lang: 'en-GB', name: 'British' }], routeResponse, storage, mapFail, sw = 'block', scale = 1, locale = 'ms-MY', overpass = OVERPASS, alongData, solat, traffic, tomtom, fuel, init, hub, transit, terrain, radar, radarClock = () => Date.now(), haze } = {}) {
+async function newApp(browser, { humanVoices = true, realAudio = false, tiles, hangAll = false, forecast, warnings, appServer, photonFeatures, url: startUrl, viewport = { width: 390, height: 844 }, stadia = 401, voices = [{ lang: 'ms-MY', name: 'Malay' }, { lang: 'en-GB', name: 'British' }], routeResponse, storage, mapFail, sw = 'block', scale = 1, locale = 'ms-MY', overpass = OVERPASS, alongData, solat, traffic, tomtom, fuel, init, hub, transit, terrain, radar, radarClock = () => Date.now(), haze, wiki } = {}) {
   const ctx = await browser.newContext({ viewport, deviceScaleFactor: scale, hasTouch: true, serviceWorkers: sw, locale, timezoneId: 'Asia/Kuala_Lumpur' });
-  const log = { hours: [], haze: 0, sea: [], stadia: 0, alongData: 0, sgCameras: 0, transit: [], fossgis: [], matrix: [], compare: [], photon: [], overpass: [], solat: [], trace: [], tiles: [], forecast: [], warnings: 0, server: [], traffic: [], tomtom: [], fuel: [], hub: [], terrain: [], radar: [], errors: [], external: new Set() };
+  const log = { hours: [], wiki: [], haze: 0, sea: [], stadia: 0, alongData: 0, sgCameras: 0, transit: [], fossgis: [], matrix: [], compare: [], photon: [], overpass: [], solat: [], trace: [], tiles: [], forecast: [], warnings: 0, server: [], traffic: [], tomtom: [], fuel: [], hub: [], terrain: [], radar: [], errors: [], external: new Set() };
   // Never the real server: a stand-in if the test wants one, and otherwise as if there were none.
   await ctx.route('**/js/config.js', async (route) => {
     const original = await readFile(path.join(root, 'js/config.js'), 'utf8');
@@ -124,6 +124,11 @@ async function newApp(browser, { humanVoices = true, realAudio = false, tiles, h
     const url = route.request().url();
     const host = new URL(url).hostname;
     log.external.add(host);
+    if (host.endsWith('.wikipedia.org')) {
+      log.wiki.push(url);
+      const body = wiki ? wiki(url) : null;
+      return body ? route.fulfill({ json: body, headers: CORS }) : route.fulfill({ status: 404, body: 'not found' });
+    }
     if (/maplibre-gl\.js$/.test(url)) {
       if (mapFail) return route.abort();
       return route.fulfill({ contentType: 'text/javascript', headers: CORS, body: stub });
@@ -3908,6 +3913,49 @@ await check('a long drive, too far for the routing server in one go: worked out 
   assert.equal(await page.isDisabled('#start'), false);
   await noOverflow(page, 'long');
   await page.screenshot({ path: `${shots}/long-trip.png` });
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
+await check('worth a stop: on a long drive, sights a few minutes off the road when asked, with Wikipedia\'s word on one, and stopping there', async () => {
+  // About 150 km north.
+  const far = [P.a[0], P.a[1] + 1.35];
+  const trip = () => buildTrip(P.a, [{ to: far, type: 1, street: 'Lebuhraya Utara–Selatan', kph: 100 }]);
+  const sights = { elements: [
+    { type: 'node', id: 11, lat: P.a[1] + 0.5, lon: P.a[0] + 0.02, tags: { waterway: 'waterfall', name: 'Lata Kinjang', wikipedia: 'ms:Air Terjun Lata Kinjang', wikidata: 'Q1' } },
+    { type: 'node', id: 12, lat: P.a[1] + 0.9, lon: P.a[0] + 0.01, tags: { natural: 'cave_entrance', name: 'Gua Tempurung', wikidata: 'Q2' } },
+    { type: 'node', id: 13, lat: P.a[1] + 0.7, lon: P.a[0] + 0.3, tags: { waterway: 'waterfall', name: 'Jauh Sangat' } },
+  ] };
+  const { ctx, page, log } = await newApp(browser, {
+    ...quiet,
+    scale: 2,
+    routeResponse: () => ({ trip: trip() }),
+    overpass: (q) => (/waterfall/.test(q) ? sights : { elements: [] }),
+    wiki: (url) => (/Air_Terjun_Lata_Kinjang/.test(url) ? { extract: 'Lata Kinjang ialah air terjun di Perak. Ia boleh dilihat dari Lebuhraya Utara–Selatan. Air terjun ini setinggi 850 m.' } : null),
+  });
+  await toPreview(page);
+  await page.waitForSelector('#plan-sights:not([hidden])');
+  assert.equal(await text(page, '#plan-sights-title'), 'Berbaloi singgah');
+  assert.equal(await text(page, '#plan-sights-detail'), 'Air terjun, tempat peninjau, gua dan tempat menarik tak jauh dari jalan.');
+  assert.ok(!log.overpass.some((q) => /waterfall/.test(decodeURIComponent(q))), 'nothing asked till asked');
+  await page.click('#plan-sights-go');
+  await page.waitForSelector('#plan-sights-list .place');
+  const rows = await page.$$eval('#plan-sights-list .place', (els) => els.map((b) => [b.querySelector('strong').textContent, b.querySelector('span').textContent]));
+  assert.deepEqual(rows.map(([n]) => n), ['Lata Kinjang', 'Gua Tempurung'], 'not the one 30 km off the road');
+  assert.match(rows[0][1], /^Air terjun · 5\d(\.\d)? km dari mula · \+\d+ min pergi balik$/);
+  assert.match(rows[1][1], /^Gua · 1\d\d km dari mula · \+\d+ min pergi balik$/);
+  // What Wikipedia says, read when opened.
+  await page.click('#plan-sights-list li:first-child .place');
+  await page.waitForFunction(() => /Lata Kinjang ialah/.test(document.querySelector('.sight-more p')?.textContent || ''));
+  assert.equal(await text(page, '.sight-more p'), 'Lata Kinjang ialah air terjun di Perak. Ia boleh dilihat dari Lebuhraya Utara–Selatan.');
+  assert.equal(await page.getAttribute('.sight-more a', 'href'), 'https://ms.wikipedia.org/wiki/Air_Terjun_Lata_Kinjang');
+  assert.equal(log.wiki.length, 1);
+  await page.locator('#plan-sights').scrollIntoViewIfNeeded();
+  await page.screenshot({ path: `${shots}/worth-a-stop.png` });
+  // Stopping there: a stop on the route.
+  await page.click('.sight-more .link-btn');
+  await page.waitForFunction(() => document.querySelectorAll('#plan-stops .stop-row').length === 1);
+  assert.match(await text(page, '#plan-stops .stop-row'), /Lata Kinjang/);
   assert.deepEqual(log.errors, []);
   await ctx.close();
 });

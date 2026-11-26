@@ -14,6 +14,7 @@ import { hoursQuery, pickHours, atArrival, othersQuery, parseOthers, openOnes } 
 import { GLARE_SAY_M, betterLeave, glareAlong, glareMetres } from './glare.js';
 import { descentAhead, descentsOn } from './hills.js';
 import { PARK_S, compareParkRide, loadParkRide, parkRideOn, toAsk, verdict } from './parkride.js';
+import { SIGHTS_FROM_KM, articleUrl, detourOf, parseSights, pickSights, shortSummary, sightsQuery, summaryUrl } from './sights.js';
 import { NAMES, PrayerTimes, closePrayer, parseMonth, prayerDuringTrip } from './prayer.js';
 import { RouteError, distanceAfter, fetchDriveTimes, fetchRoadDetails, fetchRoutes, limitAt, routeProviders, timeBetween } from './routing.js';
 import { MAX_STOPS, suggestOrder } from './errands.js';
@@ -3920,6 +3921,7 @@ function renderPlan() {
   renderPlanPnr(route);
   renderPlanMeet(route);
   renderPlanAlong(route);
+  renderPlanSights(route);
   renderPlanFuel(route);
   renderPlanToll(route);
   renderPlanTng(route);
@@ -5894,6 +5896,122 @@ async function findOpen() {
     const [row] = await fetchDriveTimes([from || dest], { targets: places, signal: ctrl.signal, mode, avoidTolls: S.avoidTolls });
     const found = openOnes(places, row, from ? times.leave : times.arrive);
     done({ state: found.length ? 'done' : 'none', found });
+  } catch {
+    done({ state: 'failed' });
+  }
+}
+
+/* ---------- Worth a stop ---------- */
+
+// On a long drive, waterfalls, viewpoints, caves, hot springs and places with
+// a Wikipedia article a few minutes off the road; found when asked, as it's a
+// big question for OpenStreetMap. See sights.js.
+const sightsShown = (route) => !!route && ['car', 'motorcycle', 'bicycle'].includes(S.mode) && route.distanceKm >= SIGHTS_FROM_KM;
+
+function renderPlanSights(route) {
+  const row = $('plan-sights');
+  row.hidden = !sightsShown(route);
+  if (row.hidden) return;
+  if (S.sights?.routeId !== route.id) {
+    S.sightsCtrl?.abort();
+    S.sights = { routeId: route.id, state: 'idle', found: [], open: null, about: {} };
+  }
+  const f = S.sights;
+  const lang = getLang();
+  $('plan-sights-icon').innerHTML = UI.star;
+  $('plan-sights-title').textContent = t('sightsTitle');
+  $('plan-sights-detail').textContent = t({ idle: 'sightsDetail', searching: 'sightsSearching', none: 'sightsNone', failed: 'sightsFailed', done: 'sightsFound' }[f.state]);
+  const go = $('plan-sights-go');
+  go.hidden = f.state === 'searching' || f.state === 'done';
+  go.textContent = t(f.state === 'failed' ? 'retry' : 'sightsGo');
+  $('plan-sights-list').replaceChildren(...(f.state === 'done' ? f.found : []).map((p) => {
+    const li = document.createElement('li');
+    li.className = 'sight';
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'place';
+    btn.setAttribute('aria-expanded', String(f.open === p.id));
+    const strong = document.createElement('strong');
+    strong.textContent = p.name;
+    const span = document.createElement('span');
+    const bits = [t(`sightKind_${p.kind}`), t('sightAt', { at: fmtDistance(p.along) })];
+    if (p.detour != null) bits.push(t('sightAdds', { time: fmtDuration(Math.max(60, p.detour), lang) }));
+    span.textContent = bits.join(' · ');
+    btn.append(strong, span);
+    btn.addEventListener('click', () => openSight(p));
+    li.append(btn);
+    if (f.open === p.id) {
+      const more = document.createElement('div');
+      more.className = 'sight-more';
+      const about = f.about[p.id];
+      if (p.wiki) {
+        const text = document.createElement('p');
+        text.textContent = about == null ? t('sightReading') : about || t('sightNoText');
+        more.append(text);
+        if (about) {
+          const credit = document.createElement('a');
+          credit.href = articleUrl(p.wiki);
+          credit.target = '_blank';
+          credit.rel = 'noopener';
+          credit.textContent = t('sightWiki');
+          more.append(credit);
+        }
+      }
+      const add = document.createElement('button');
+      add.type = 'button';
+      add.className = 'link-btn';
+      add.textContent = t('sightStop');
+      add.addEventListener('click', () => {
+        addStop({ id: p.id, name: p.name, lat: p.lat, lng: p.lng, category: 'sights' });
+      });
+      more.append(add);
+      li.append(more);
+    }
+    return li;
+  }));
+}
+
+// Open one: what Wikipedia says about it, asked for the first time it's opened.
+function openSight(p) {
+  const f = S.sights;
+  if (!f) return;
+  f.open = f.open === p.id ? null : p.id;
+  const route = S.routes[S.selected];
+  if (f.open && p.wiki && !(p.id in f.about)) {
+    f.about[p.id] = null;
+    fetch(summaryUrl(p.wiki))
+      .then((res) => (res.ok ? res.json() : null))
+      .then((json) => { f.about[p.id] = shortSummary(json); })
+      .catch(() => { f.about[p.id] = ''; })
+      .finally(() => { const now = S.routes[S.selected]; if (S.sights === f && S.view === 'preview' && now) renderPlanSights(now); });
+  }
+  if (route) renderPlanSights(route);
+}
+
+async function findSights() {
+  const route = S.routes[S.selected];
+  if (!sightsShown(route) || !S.sights) return;
+  S.sightsCtrl?.abort();
+  const ctrl = new AbortController();
+  S.sightsCtrl = ctrl;
+  const id = route.id;
+  Object.assign(S.sights, { state: 'searching', found: [], open: null });
+  renderPlanSights(route);
+  const done = (patch) => {
+    if (ctrl.signal.aborted || S.sights?.routeId !== id) return;
+    Object.assign(S.sights, patch);
+    const now = S.routes[S.selected];
+    if (S.view === 'preview' && now?.id === id) renderPlanSights(now);
+  };
+  try {
+    const json = await overpass(sightsQuery(route), { signal: ctrl.signal });
+    if (!json) throw new Error('no answer');
+    const picked = pickSights(route, parseSights(json));
+    if (!picked.length) { done({ state: 'none' }); return; }
+    // How long each is there and back, from where you'd turn off the road.
+    const joins = picked.map((p) => { const [lng, lat] = pointAt(route, p.along); return { lng, lat }; });
+    const rows = await fetchDriveTimes(joins, { targets: picked, signal: ctrl.signal, mode: S.mode, avoidTolls: S.avoidTolls }).catch(() => null);
+    done({ state: 'done', found: picked.map((p, i) => ({ ...p, detour: detourOf(rows?.[i]?.[i]) })) });
   } catch {
     done({ state: 'failed' });
   }
@@ -9662,6 +9780,7 @@ function wire() {
   $('plan-meet-go').addEventListener('click', findMeet);
   $('plan-open-go').addEventListener('click', findOpen);
   $('plan-pnr-go').addEventListener('click', findPnr);
+  $('plan-sights-go').addEventListener('click', findSights);
   $('plan-border-phrases-btn').addEventListener('click', () => {
     S.phrasesOpen = S.phrasesOpen === S.borderInto ? null : S.borderInto;
     renderPhrases(S.borderInto);
