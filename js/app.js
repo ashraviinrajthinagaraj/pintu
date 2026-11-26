@@ -7154,7 +7154,7 @@ const NO_HOURS = new Set(['place', 'highway', 'boundary', 'landuse', 'natural', 
 const hoursKey = (p) => p.osm || (/^(node|way|relation)\//.test(p.id || '') ? p.id : `${p.name}|${p.lat?.toFixed(5)}|${p.lng?.toFixed(5)}`);
 
 function hoursOf(place) {
-  if (!place || place.unnamed || (place.kind || []).some((k) => NO_HOURS.has(k))) return null;
+  if (!place || place.unnamed || [].concat(place.kind || []).some((k) => NO_HOURS.has(k))) return null;
   const query = hoursQuery(place);
   if (!query) return null;
   const key = hoursKey(place);
