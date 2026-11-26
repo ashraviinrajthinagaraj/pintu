@@ -1,6 +1,6 @@
 import { CONFIG } from './config.js';
 import { sayDuration, fmtClock, fmtDistance, fmtDuration, localeOf, sayDistance } from './format.js';
-import { clamp, haversine } from './geo.js';
+import { bearing, clamp, haversine } from './geo.js';
 import { Guidance } from './guidance.js';
 import { getLang, setLang, t } from './i18n.js';
 import { CATEGORY_ICONS, UI, doorSvg, laneIcon, turnIcon } from './icons.js';
@@ -13,7 +13,10 @@ import { findAlongRoute, placeOnRoute, thinAlong, overpass } from './places.js';
 import { hoursQuery, pickHours, atArrival, othersQuery, parseOthers, openOnes, parseHours } from './hours.js';
 import { noteFor, withNote } from './notes.js';
 import { pickupDue, sendMessage } from './message.js';
-import { GLARE_SAY_M, betterLeave, glareAlong, glareMetres } from './glare.js';
+import { bendAhead, bendSeries, bendsOn } from './bends.js';
+import { WrongWayWatch, againstTraffic, roadsAround, tunnelsOn } from './roadlines.js';
+import { QUIET_KINDS, QUIET_SHARE, TripCells, knownAt, knownShare, withTrip } from './familiar.js';
+import { GLARE_SAY_M, betterLeave, glareAlong, glareMetres, sunPosition } from './glare.js';
 import { descentAhead, descentsOn } from './hills.js';
 import { PARK_S, compareParkRide, loadParkRide, parkRideOn, toAsk, verdict } from './parkride.js';
 import { SIGHTS_FROM_KM, articleUrl, detourOf, parseSights, pickSights, shortSummary, sightsQuery, summaryUrl } from './sights.js';
@@ -167,7 +170,7 @@ const S = {
   routeError: null,
   mode: load('mode', 'car'),
   avoidTolls: load('avoidTolls', false),
-  settings: { lang: 'ms', theme: 'auto', muted: false, view3d: true, solat: true, simSpeed: 4, voiceLevel: 'full', voiceCharacter: 'standard', speedLimit: true, newDriver: false, crashDetect: true, dashcam: false, weather: true, radarMap: false, halal: false, hudMirror: true, hudInk: 'white', speedCameras: true, camerasMap: true, satellite: false, transit: false, hiking: false, backSeat: true, photos: true, litAtNight: true, wheelchair: false, roadWarnings: true, sayLights: false, traffic: true, trafficMap: true, offlineMap: true, keepDrive: true, keepTrips: true, saver: 'auto', name: '', commute: { ...COMMUTE_DEFAULTS }, ...load('settings', {}) },
+  settings: { lang: 'ms', theme: 'auto', muted: false, view3d: true, solat: true, simSpeed: 4, voiceLevel: 'full', voiceCharacter: 'standard', speedLimit: true, newDriver: false, crashDetect: true, dashcam: false, weather: true, radarMap: false, halal: false, hudMirror: true, hudInk: 'white', speedCameras: true, camerasMap: true, satellite: false, transit: false, hiking: false, backSeat: true, quietKnown: true, photos: true, litAtNight: true, wheelchair: false, roadWarnings: true, sayLights: false, traffic: true, trafficMap: true, offlineMap: true, keepDrive: true, keepTrips: true, saver: 'auto', name: '', commute: { ...COMMUTE_DEFAULTS }, ...load('settings', {}) },
   vehicles: load('vehicles', {}),
   looks: { ...DEFAULT_LOOKS, ...load('looks', {}) },
   scene: null,
@@ -549,6 +552,10 @@ function applyStaticText() {
   $('limit-on-label').textContent = t('limitOn');
   $('set-backseat-title').textContent = t('setBackSeat');
   $('set-simple-title').textContent = t('setSimple');
+  $('set-known-title').textContent = t('setKnown');
+  $('quiet-known-text').textContent = t('knownSetText');
+  $('quiet-known-label').textContent = t('knownOn');
+  $('wrongway-ok').textContent = t('wrongOk');
   $('simple-text').textContent = t('simpleText');
   $('simple-on-label').textContent = t('simpleOn');
   $('set-safe-title').textContent = t('setSafe');
@@ -820,6 +827,7 @@ function renderSegments() {
   $('weather-radar-map').checked = S.settings.radarMap;
   $('backseat-on').checked = S.settings.backSeat;
   $('simple-on').checked = !!S.settings.simple;
+  $('quiet-known-on').checked = !!S.settings.quietKnown;
   $('safe-name').value = S.settings.safeName || '';
   $('safe-phone').value = S.settings.safePhone || '';
   $('photos-on').checked = S.settings.photos;
@@ -3922,7 +3930,7 @@ function renderPlan() {
     }
     const removeBtn = document.createElement('button');
     removeBtn.type = 'button';
-    removeBtn.className = 'icon-btn';
+    removeBtn.className = 'icon-btn stop-remove';
     label(removeBtn, t('removeStop', { name: stop.name }), UI.close);
     removeBtn.addEventListener('click', () => {
       S.stops.splice(i, 1);
@@ -3966,6 +3974,8 @@ function renderPlan() {
   renderPlanOtherWay(route);
   renderPlanClimb(route);
   renderPlanHill(route);
+  renderPlanBends(route);
+  renderPlanKnown(route);
   renderPlanWalk(route);
   renderPlanProfile(route);
   renderPlanDark(route);
@@ -4608,6 +4618,173 @@ function renderCamView() {
     return fig;
   }));
   $('camview-credit').textContent = t('crossCredit');
+}
+
+/* ---------- Sharp bends ---------- */
+
+// Tight bends on hill and kampung roads, slower than the road: in the plan,
+// and said 250 m before each series. See bends.js.
+const bendsShown = () => ['car', 'motorcycle', 'bicycle'].includes(S.mode);
+const bendsOf = (route) => (route && bendsShown() ? (route.bendSeries ??= bendSeries(bendsOn(route))) : []);
+
+function renderPlanBends(route) {
+  const row = $('plan-bends');
+  const series = bendsOf(route);
+  const all = series.flatMap((g) => g.bends);
+  const slowest = all.reduce((m, b) => Math.min(m, b.speed), Infinity);
+  row.hidden = !(all.length >= 3 || slowest <= 30);
+  if (row.hidden) return;
+  const roads = new Map();
+  for (const b of all) if (b.road) roads.set(b.road, (roads.get(b.road) || 0) + 1);
+  const road = [...roads.entries()].sort((a, b) => b[1] - a[1])[0]?.[0];
+  $('plan-bends-icon').innerHTML = UI.bendLeft;
+  $('plan-bends-title').textContent = t(all.length > 1 ? 'bendsTitle' : 'bendsTitleOne', { n: all.length });
+  $('plan-bends-detail').textContent = t(road ? 'bendsDetail' : 'bendsDetailNoRoad', { road, speed: slowest });
+}
+
+function renderBendAhead(st, fix) {
+  const near = bendAhead(bendsOf(S.route), st.s);
+  if (!near) return false;
+  const { series, ahead } = near;
+  // Already slow enough: nothing to say.
+  const kmh = (fix.speed ?? 0) * 3.6;
+  if (kmh > 0 && kmh <= series.speed + 5) return false;
+  const box = $('road-alert');
+  const first = series.bends[0];
+  S.roadNear = null;
+  box.hidden = false;
+  box.dataset.kind = 'bend';
+  $('road-alert-icon').innerHTML = first.side === 'right' ? UI.bendRight : UI.bendLeft;
+  $('road-alert-distance').textContent = ahead > 0 ? fmtDistance(Math.max(ahead, 10)) : t('bendSpeed', { speed: series.speed });
+  box.setAttribute('aria-label', t('roadAria_bend', { distance: fmtDistance(Math.max(ahead, 10)), speed: series.speed }));
+  const key = `bend:${S.route.id}:${Math.round(series.from)}`;
+  if (S.featuresSaid.has(key)) return true;
+  if (!st.prompts.length && voice.busy()) return true;
+  S.featuresSaid.add(key);
+  if (S.settings.voiceLevel === 'full' && !(S.sim && S.sim.factor >= SIM_FAST)) {
+    const what = series.bends.length > 1 ? 'roadSay_bends' : `roadSay_bend_${first.side}`;
+    speakText(t(what, { speed: series.speed }), { wait: voice.WAIT_TURN_MS });
+  }
+  return true;
+}
+
+/* ---------- The wrong way ---------- */
+
+// Going against the traffic on a one-way main road or ramp, from the map's own
+// roads: only off the route (on it, the route is the right way), sure after a
+// few readings, then said loud even when muted. See roadlines.js.
+async function checkWrongWay(st, fix) {
+  if (S.sim || onFoot() || S.mode === 'bicycle' || st.onRoute) { if (S.wrongWay) clearWrongWay(); return; }
+  const speed = fix.speed ?? 0;
+  if (speed < 4 || !Number.isFinite(fix.heading) || (fix.accuracy ?? 0) > 20) return;
+  S.wrongWatch ??= new WrongWayWatch();
+  let roads;
+  try { roads = await roadsAround(fix.lng, fix.lat, { tileUrl: mapView?.tileUrl() }); } catch { return; }
+  const against = againstTraffic(roads, [fix.lng, fix.lat], fix.heading);
+  if (S.wrongWatch.push({ against, lng: fix.lng, lat: fix.lat })) {
+    S.wrongWay = true;
+    $('wrongway').hidden = false;
+    $('wrongway-title').textContent = t('wrongTitle');
+    $('wrongway-detail').textContent = t('wrongDetail');
+    voice.speak(t('wrongSay'), { evenIfMuted: true, wait: voice.WAIT_TURN_MS });
+    navigator.vibrate?.([400, 200, 400]);
+  } else if (!against && S.wrongWay) clearWrongWay();
+}
+
+function clearWrongWay() {
+  S.wrongWay = false;
+  $('wrongway').hidden = true;
+}
+
+/* ---------- Lights on ---------- */
+
+// A word to put the headlights on: as the sun goes down, before a tunnel by
+// day, and with the rain (said with it, in sayWeather).
+async function checkLights(st, fix) {
+  if (!S.settings.roadWarnings || S.settings.voiceLevel !== 'full' || onFoot() || S.mode === 'bicycle' || (S.sim && S.sim.factor >= SIM_FAST)) return;
+  S.lightsSaid ??= new Set();
+  const now = Date.now();
+  const sun = sunPosition(now, fix.lat, fix.lng).elevation;
+  const before = S.lastSunUp;
+  S.lastSunUp = sun;
+  // A motorbike's lights are on all the time; a car's go on as it gets dark.
+  if (S.mode !== 'motorcycle' && !S.lightsSaid.has('dusk') && ((before != null && before > 0 && sun <= 0) || (before == null && sun <= 0 && sun > -6))) S.lightsDue = true;
+  // Said when nothing else is being said.
+  if (S.lightsDue) {
+    if (!st.prompts.length && voice.busy()) return;
+    S.lightsDue = false;
+    S.lightsSaid.add('dusk');
+    speakText(t('lightsDusk'), { wait: voice.WAIT_NORMAL_MS });
+    return;
+  }
+  if (sun <= 0 || !S.route || !st.onRoute) return;
+  // Tunnels in the next kilometre and a half, from the map's roads; looked for
+  // again every half kilometre.
+  const tileUrl = mapView?.tileUrl();
+  if (tileUrl && (!S.tunnelLook || Math.abs(st.s - S.tunnelLook.s) > 500 || S.tunnelLook.route !== S.route.id)) {
+    const look = { s: st.s, route: S.route.id, list: S.tunnelLook?.route === S.route.id ? S.tunnelLook.list : [] };
+    S.tunnelLook = look;
+    const route = S.route;
+    const points = [300, 800, 1300].map((d) => pointAt(route, Math.min(route.length, st.s + d)));
+    Promise.all(points.map(([lng, lat]) => roadsAround(lng, lat, { tileUrl, margin: 200 }).catch(() => [])))
+      .then((all) => {
+        const found = tunnelsOn(route, all.flat(), st.s, st.s + 1500);
+        look.list = [...look.list.filter((x) => !found.some((y) => Math.abs(y.from - x.from) < 60)), ...found];
+      });
+  }
+  const tunnel = S.tunnelLook?.list.find((x) => x.from > st.s && x.from - st.s <= 300);
+  if (!tunnel) return;
+  const key = `tunnel:${S.route.id}:${Math.round(tunnel.from / 50)}`;
+  if (S.lightsSaid.has(key) || (!st.prompts.length && voice.busy())) return;
+  S.lightsSaid.add(key);
+  speakText(t(tunnel.name ? 'lightsTunnelName' : 'lightsTunnel', { name: tunnel.name }), { wait: voice.WAIT_NORMAL_MS });
+}
+
+/* ---------- Roads you know ---------- */
+
+// See familiar.js. Each real drive notes the roads it went along; on a drive
+// mostly along roads you've driven three times, turns there go unsaid.
+const knownRoads = () => (S.knownCache ??= load('known', {}));
+
+function noteKnown(st, fix) {
+  if (S.sim || onFoot() || !S.settings.keepTrips) return;
+  S.tripCells ??= new TripCells();
+  const heading = st.onRoute ? bearing(pointAt(S.route, Math.max(0, st.s - 30)), pointAt(S.route, st.s)) : fix.heading;
+  S.tripCells.add(fix.lng, fix.lat, heading);
+}
+
+function keepKnown() {
+  const cells = S.tripCells;
+  S.tripCells = null;
+  S.quietCache = null;
+  if (!cells || cells.keys.size < 5) return;
+  const known = withTrip(load('known', {}), cells.keys);
+  save('known', known);
+  S.knownCache = known;
+}
+
+// Quiet on this route? Most of it known, the setting on, and not turned off for this drive.
+function quietRoute(route) {
+  if (!route || !S.settings.quietKnown || onFoot() || S.mode === 'transit') return false;
+  if (S.quietCache?.id !== route.id) S.quietCache = { id: route.id, share: knownShare(knownRoads(), route) };
+  return S.quietCache.share >= QUIET_SHARE;
+}
+
+function quietHere(prompt) {
+  if (S.quietOff || !QUIET_KINDS.has(prompt.kind) || !quietRoute(S.route)) return false;
+  const m = S.route.maneuvers[prompt.index];
+  return !!m && knownAt(knownRoads(), S.route, m.beginDist ?? 0);
+}
+
+function renderPlanKnown(route) {
+  const row = $('plan-known');
+  const quiet = quietRoute(route);
+  row.hidden = !quiet;
+  if (!quiet) return;
+  $('plan-known-icon').innerHTML = UI.soundOff;
+  $('plan-known-title').textContent = t('knownTitle');
+  $('plan-known-detail').textContent = t(S.quietOff ? 'knownTalk' : 'knownDetail');
+  $('plan-known-go').textContent = t(S.quietOff ? 'knownQuiet' : 'knownLoud');
 }
 
 /* ---------- Long, steep ways down ---------- */
@@ -7084,6 +7261,9 @@ function onNavFix(fix, takenAt) {
   if (!st.prompts.length) sayFill(st);
   checkShelter(st, fix);
   checkPickup(st);
+  checkWrongWay(st, fix);
+  checkLights(st, fix);
+  noteKnown(st, fix);
   watchDrive(fix, st);
   prepareAhead(st, fix);
   if (st.stopReached != null) onStopReached();
@@ -7097,6 +7277,8 @@ function say(prompt) {
   // Too quick to talk over, except to say you've arrived.
   if (S.sim && S.sim.factor >= SIM_FAST && prompt.kind !== 'arrive') return;
   if (S.settings.voiceLevel === 'turns' && !TURNS_ONLY.has(prompt.kind)) return;
+  // A turn on a road you know, on a drive you make often: no need to say it.
+  if (quietHere(prompt)) return;
   const lang = getLang();
   const who = S.settings.voiceCharacter;
   const base = speech(prompt, S.route.maneuvers, lang);
@@ -7668,7 +7850,7 @@ function renderRoadFeature(st, fix) {
   const near = on ? featureAhead(S.features, st.s, fix.speed ?? 0, { light: true, bump: true, rail: true, school: schoolHours(fix) }) : null;
   box.hidden = !near;
   if (!near) {
-    if (on && !renderWildAhead(st, fix) && !renderHillAhead(st)) renderSunAhead(st);
+    if (on && !renderWildAhead(st, fix) && !renderBendAhead(st, fix) && !renderHillAhead(st)) renderSunAhead(st);
     return;
   }
   const { feature, ahead } = near;
@@ -8407,6 +8589,7 @@ function noteTripStates(route) {
 // The trip's over one way or another: put everything back.
 function stopGuidance() {
   keepTripSummary();
+  keepKnown();
   S.crashWatch = null;
   listenMotion(false);
   stopDashcam();
@@ -8993,6 +9176,8 @@ function sayWeather(st) {
   let text = rain.radar ? t('radarSay', { what: t(`radar_${rain.kind}`), distance }) : t(`${rain.kind}Say`, { distance });
   // On a motorbike: where to put the raincoat on, and where not to.
   if (driveMode() === 'motorcycle') text += ` ${t('riderSay')}`;
+  // In a car, lights on in the rain (a motorbike's are on all the time).
+  else if (driveMode() === 'car' && S.settings.roadWarnings) text += ` ${t('lightsRain')}`;
   speakText(dress(S.settings.voiceCharacter, 'rain', text, lang), { wait: voice.WAIT_JOKE_MS });
 }
 
@@ -9809,6 +9994,9 @@ function wire() {
   $('tng-balance').addEventListener('keydown', (e) => { if (e.key === 'Enter') $('tng-save').click(); });
   $('rest-yes').addEventListener('click', takeRest);
   $('pickup-yes').addEventListener('click', sendPickup);
+  $('plan-known-go').addEventListener('click', () => { S.quietOff = !S.quietOff; renderPlanKnown(S.routes[S.selected]); });
+  $('wrongway-ok').addEventListener('click', clearWrongWay);
+  $('quiet-known-on').addEventListener('change', (e) => { setSetting('quietKnown', e.target.checked); S.quietCache = null; });
   $('pickup-no').addEventListener('click', hidePickup);
   $('plan-note-go').addEventListener('click', editNote);
   $('plan-note-text').addEventListener('click', editNote);

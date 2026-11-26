@@ -21,6 +21,14 @@ function valueBytes(v) {
     const b = new Uint8Array(new Float64Array([v]).buffer);
     return [...tag(3, 1), ...b];
   }
+  // A negative whole number as an int64, as real tiles write a road's "oneway: -1".
+  if (typeof v === 'number' && v < 0) {
+    const out = [];
+    let n = BigInt.asUintN(64, BigInt(v));
+    while (n >= 128n) { out.push(Number(n & 127n) | 128); n >>= 7n; }
+    out.push(Number(n));
+    return [...tag(4, 0), ...out];
+  }
   if (typeof v === 'number') return [...tag(5, 0), ...varint(v)];
   return text(1, v);
 }

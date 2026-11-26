@@ -1027,6 +1027,41 @@ On the road, the stretches are worked out again each minute from where the sun i
 2 km or more is shown and said once, a kilometre before it starts ("Matahari rendah di depan untuk 8
 kilometer seterusnya"), when no light, bump, crossing or elephants need the space.
 
+## Sharp bends
+
+`js/bends.js`. From the route's own shape, looked at every 10 m: a bend whose circle through points
+25 m either side is 90 m across or less, that turns you 40° or more in all, and is 20 km/h or more
+slower than the road there (from the routing server's times) is a sharp bend, with a safe speed for
+it (2.6 m/s² sideways, rounded down to the nearest 10 km/h). Within 45 m of a junction it's a turn,
+said as one already, not a bend. Bends 300 m apart or less are one series ("selekoh
+berturut-turut"). The plan says how many, on which road, and the slowest; on the road each is shown
+250 m before and said once ("Selekoh tajam ke kiri di hadapan. Perlahan ke 30.").
+
+## The wrong way
+
+`js/roadlines.js`, from the roads in the map's own tiles (already on the phone to draw the map).
+Going 150° or more against a one-way motorway, trunk or main road (or its ramp) within 12 m, with
+nothing within 25 m going your way (the other side of a dual carriageway, a GPS a little off), on
+three readings in a row over 40 m or more: a red banner, and "Arah bertentangan!" said at once,
+whatever else is being said. Once, and again only after it's been put right. Small one-way roads
+are left out: GPS isn't sure enough there.
+
+## Lights on
+
+For a car (a motorbike's are on all the time): "Hari mula gelap. Hidupkan lampu." as the sun goes
+down where you are, once a drive; "Terowong di hadapan" 300 m before a tunnel by day (Menora, SMART,
+Genting Sempah), found in the map's roads 1.5 km ahead, looked for again every 500 m; and "Hidupkan
+lampu" after a rain warning. Said when nothing else is.
+
+## Roads you know
+
+`js/familiar.js`. Each real drive (not simulated) notes the roads it went along, and which way:
+patches about 200 m across, in eight directions, noted every 100 m, once a drive. A patch driven on
+three different drives is known. On a route that's 80% known or more, a turn on a known patch isn't
+said, nor the turns before it; one somewhere new is said as ever, and so are the stops, the arrival
+and every warning. The plan says so, with "Beri arah seperti biasa" to have them said this time; settings,
+"Senyap di jalan biasa", turns it off. Kept on the phone only (with "Simpan ringkasan perjalanan" on).
+
 ## Notes on places
 
 `js/notes.js`. A note of your own on any place you go to ("Kod pagar 1234", "rumah ketiga selepas

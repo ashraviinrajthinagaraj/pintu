@@ -30,6 +30,17 @@ class Pb {
     return out;
   }
 
+  // A 64-bit number exactly (a negative int64 takes ten bytes).
+  bigVarint() {
+    let out = 0n, shift = 0n, byte;
+    do {
+      byte = this.b[this.i++];
+      out |= BigInt(byte & 0x7f) << shift;
+      shift += 7n;
+    } while (byte >= 0x80 && this.i < this.end);
+    return out;
+  }
+
   // A run of bytes with its length in front, as a reader of its own.
   sub() {
     const n = this.varint();
@@ -56,20 +67,25 @@ class Pb {
 
 const zigzag = (n) => (n % 2 ? -(n + 1) / 2 : n / 2);
 
-// Only text matters here. Numbers keep their place in the list, as null.
+// Text, and whole numbers (a road's "oneway" is 1 or -1); others as null.
 function readValue(pb) {
   let value = null;
   while (pb.more) {
     const tag = pb.varint();
-    if (tag >> 3 === 1) value = pb.text();
+    const field = tag >> 3;
+    if (field === 1) value = pb.text();
+    else if (field === 4) value = Number(BigInt.asIntN(64, pb.bigVarint()));   // int64
+    else if (field === 5) value = pb.varint();                    // uint64 (small ones)
+    else if (field === 6) value = zigzag(pb.varint());            // sint64
+    else if (field === 7) value = pb.varint() === 1;              // bool
     else pb.skip(tag & 7);
   }
   return value;
 }
 
-function readFeature(pb, keys, values) {
+function readFeature(pb, keys, values, lines = false) {
   const props = {};
-  let id = null, x = null, y = null;
+  let id = null, x = null, y = null, parts = null;
   while (pb.more) {
     const tag = pb.varint();
     const field = tag >> 3;
@@ -83,17 +99,35 @@ function readFeature(pb, keys, values) {
       }
     } else if (field === 4) {
       const geom = pb.sub();
+      if (lines) parts = readLines(geom);
       // The first move gives the point, or the first corner of anything bigger.
-      if ((geom.varint() & 7) === 1) {
+      else if ((geom.varint() & 7) === 1) {
         x = zigzag(geom.varint());
         y = zigzag(geom.varint());
       }
     } else pb.skip(tag & 7);
   }
-  return { id, props, x, y };
+  return { id, props, x, y, parts };
 }
 
-function readLayer(pb, wanted) {
+// A line's points, in tile units: each MoveTo starts a part, LineTo adds.
+function readLines(geom) {
+  const parts = [];
+  let cx = 0, cy = 0, part = null;
+  while (geom.more) {
+    const cmd = geom.varint();
+    const id = cmd & 7, count = cmd >> 3;
+    if (id === 7) continue;
+    for (let k = 0; k < count; k++) {
+      cx += zigzag(geom.varint());
+      cy += zigzag(geom.varint());
+      if (id === 1) { part = [[cx, cy]]; parts.push(part); } else if (part) part.push([cx, cy]);
+    }
+  }
+  return parts;
+}
+
+function readLayer(pb, wanted, lines = false) {
   let name = null, extent = 4096;
   const keys = [], values = [], raw = [];
   while (pb.more) {
@@ -110,7 +144,7 @@ function readLayer(pb, wanted) {
   }
   if (name !== wanted) return null;
   // Features can come before the words they refer to, so they're read last.
-  return { extent, features: raw.map((f) => readFeature(f, keys, values)) };
+  return { extent, features: raw.map((f) => readFeature(f, keys, values, lines)) };
 }
 
 export function tileToLngLat(x, y, z = TILE_Z) {
@@ -145,6 +179,38 @@ export function readPlaces(buffer, tile, layerName = 'poi') {
         name: p.name || p['name:latin'] || p.name_en || p['name:en'] || '',
         class: p.class || '',
         subclass: p.subclass || '',
+      });
+    }
+    return out;
+  }
+  return [];
+}
+
+// The roads in a tile, as lines on the Earth: [{ cls, oneway (1, -1 or 0),
+// tunnel, bridge, ramp, name, lines: [[[lng, lat], …], …] }].
+export function readRoads(buffer, tile, layerName = 'transportation') {
+  const bytes = buffer instanceof Uint8Array ? buffer : new Uint8Array(buffer);
+  const pb = new Pb(bytes);
+  while (pb.more) {
+    const tag = pb.varint();
+    if (tag >> 3 !== 3) { pb.skip(tag & 7); continue; }
+    const layer = readLayer(pb.sub(), layerName, true);
+    if (!layer) continue;
+    const out = [];
+    for (const f of layer.features) {
+      if (!f.parts?.length) continue;
+      const p = f.props;
+      const lines = f.parts.filter((part) => part.length >= 2)
+        .map((part) => part.map(([x, y]) => tileToLngLat(tile.x + x / layer.extent, tile.y + y / layer.extent, tile.z)));
+      if (!lines.length) continue;
+      out.push({
+        cls: p.class || '',
+        oneway: p.oneway === 1 || p.oneway === -1 ? p.oneway : 0,
+        tunnel: p.brunnel === 'tunnel',
+        bridge: p.brunnel === 'bridge',
+        ramp: p.ramp === 1 || p.ramp === true,
+        name: p.name || '',
+        lines,
       });
     }
     return out;

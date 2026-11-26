@@ -60,3 +60,24 @@ test('a very long route asks for a limited number of tiles', () => {
   const near = tilesAlongRoute(r, 0, 30000, 1000);
   assert.ok(near.length < 60, String(near.length));
 });
+
+test('roads read as lines, with which way a one-way goes, and tunnels', async () => {
+  const { readRoads, lngLatToTile } = await import('../js/tiles.js');
+  const { encodeTile } = await import('./helpers/mvt.js');
+  const [tx, ty] = lngLatToTile(101.7, 3.15);
+  const tile = { x: Math.floor(tx), y: Math.floor(ty), z: 14 };
+  const bytes = encodeTile(tile, { transportation: [
+    { line: [[101.7, 3.15], [101.701, 3.15]], props: { class: 'motorway', oneway: 1, ramp: 1 } },
+    { line: [[101.7, 3.151], [101.701, 3.151]], props: { class: 'primary', oneway: -1, brunnel: 'tunnel', name: 'Terowong SMART' } },
+    { line: [[101.7, 3.152], [101.701, 3.152]], props: { class: 'minor' } },
+  ] });
+  const roads = readRoads(bytes, tile);
+  assert.deepEqual(roads.map((r) => [r.cls, r.oneway, r.tunnel, r.ramp, r.name]), [
+    ['motorway', 1, false, true, ''],
+    ['primary', -1, true, false, 'Terowong SMART'],
+    ['minor', 0, false, false, ''],
+  ]);
+  const [a, b] = roads[0].lines[0];
+  assert.ok(Math.abs(a[0] - 101.7) < 1e-4 && Math.abs(a[1] - 3.15) < 1e-4);
+  assert.ok(b[0] > a[0], 'in the order drawn');
+});

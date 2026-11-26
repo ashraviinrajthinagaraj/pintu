@@ -108,6 +108,8 @@ export const UI = {
   clock: line('<circle cx="12" cy="12" r="8.5"/><path d="M12 7v5.5l3.5 2"/>'),
   calendar: line('<rect x="4" y="5.5" width="16" height="14.5" rx="2.5"/><path d="M4 10.5h16M8.5 3.5v4M15.5 3.5v4"/>'),
   driveThru: line('<path d="M3 15.5l1.6-4.4A2 2 0 0 1 6.5 9.8h6.6a2 2 0 0 1 1.9 1.3l1.5 4.4"/><path d="M2.5 15.5h15v3.2h-15z"/><circle cx="6" cy="18.7" r="1.4"/><circle cx="14" cy="18.7" r="1.4"/><path d="M18.5 4.5h3v8h-3z"/><path d="M20 12.5v8"/>'),
+  bendLeft: line('<path d="M15 21v-6.5a6 6 0 0 0-6-6H5"/><path d="M8.5 5 5 8.5 8.5 12"/>'),
+  bendRight: line('<path d="M9 21v-6.5a6 6 0 0 1 6-6h4"/><path d="M15.5 5 19 8.5 15.5 12"/>'),
   moon: line('<path d="M19.5 14.6A8 8 0 0 1 9.4 4.5a8 8 0 1 0 10.1 10.1z"/>'),
   note: line('<path d="M5 4h10l4 4v12H5z"/><path d="M15 4v4h4M8.5 12h7M8.5 15.5h5"/>'),
   phone: line('<path d="M7 3.5h3l1.5 4-2 1.3a10 10 0 0 0 5.7 5.7l1.3-2 4 1.5v3A2 2 0 0 1 18.4 19 15.5 15.5 0 0 1 5 5.6 2 2 0 0 1 7 3.5z"/>'),

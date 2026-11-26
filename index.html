@@ -254,6 +254,19 @@
       <span id="plan-hill-icon" class="plan-icon"></span>
       <div class="plan-main"><strong id="plan-hill-title"></strong><span id="plan-hill-detail"></span></div>
     </div>
+    <!-- Sharp bends on the way, slower than the road -->
+    <div id="plan-bends" class="plan-row plan-other plan-bends" hidden>
+      <span id="plan-bends-icon" class="plan-icon"></span>
+      <div class="plan-main"><strong id="plan-bends-title"></strong><span id="plan-bends-detail"></span></div>
+    </div>
+    <!-- A drive you know: turns on roads you know go unsaid -->
+    <div id="plan-known" class="plan-row plan-other plan-known" hidden>
+      <span id="plan-known-icon" class="plan-icon"></span>
+      <div class="plan-main">
+        <strong id="plan-known-title"></strong><span id="plan-known-detail"></span>
+        <span class="plan-actions"><button id="plan-known-go" class="link-btn" type="button"></button></span>
+      </div>
+    </div>
     <!-- The low sun straight ahead on the way, at the time you'd be there -->
     <div id="plan-sun" class="plan-row plan-other plan-sun" hidden>
       <span id="plan-sun-icon" class="plan-icon"></span>
@@ -601,6 +614,11 @@
       <button id="rest-no" class="link-btn" type="button"></button>
       <button id="rest-yes" class="plate plate-btn plate-small" type="button"></button>
     </div>
+  </div>
+  <!-- Going against the traffic on a one-way road -->
+  <div id="wrongway" class="wrongway" role="alert" hidden>
+    <p><strong id="wrongway-title"></strong><span id="wrongway-detail"></span></p>
+    <button id="wrongway-ok" class="link-btn" type="button"></button>
   </div>
   <!-- Picking someone up: "5 minit lagi", in one tap -->
   <div id="pickup-offer" class="refill faster rest-offer pickup-offer" role="alert" hidden>
@@ -1266,6 +1284,15 @@
         <input id="simple-on" type="checkbox">
         <span class="switch-track" aria-hidden="true"></span>
         <span id="simple-on-label"></span>
+      </label>
+    </div>
+    <div class="setting">
+      <h3 id="set-known-title"></h3>
+      <p id="quiet-known-text" class="tip"></p>
+      <label class="switch switch-block">
+        <input id="quiet-known-on" type="checkbox">
+        <span class="switch-track" aria-hidden="true"></span>
+        <span id="quiet-known-label"></span>
       </label>
     </div>
     <div class="setting">

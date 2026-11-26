@@ -16,6 +16,8 @@ import { bearing, haversine } from '../../js/geo.js';
 import { prepareTrip } from '../../js/routing.js';
 import { speech } from '../../js/instructions.js';
 import { pointAt } from '../../js/motion.js';
+import { TripCells, withTrip } from '../../js/familiar.js';
+const pointAtS = (route, s) => pointAt(route, s);
 import { lngLatToTile } from '../../js/tiles.js';
 import { encodeTile } from '../helpers/mvt.js';
 import { feed as feedRT, vehicle as vehicleRT } from '../helpers/gtfs-rt.js';
@@ -92,7 +94,7 @@ async function pickPlace(page, n = 0) {
   if (await page.locator('#placecard').isVisible()) await page.click('#placecard-go');
 }
 
-async function newApp(browser, { humanVoices = true, realAudio = false, tiles, hangAll = false, forecast, warnings, appServer, photonFeatures, url: startUrl, viewport = { width: 390, height: 844 }, stadia = 401, voices = [{ lang: 'ms-MY', name: 'Malay' }, { lang: 'en-GB', name: 'British' }], routeResponse, storage, mapFail, sw = 'block', scale = 1, locale = 'ms-MY', overpass = OVERPASS, alongData, solat, traffic, tomtom, fuel, init, hub, transit, terrain, radar, radarClock = () => Date.now(), haze, wiki } = {}) {
+async function newApp(browser, { humanVoices = true, realAudio = false, tiles, hangAll = false, forecast, warnings, appServer, photonFeatures, url: startUrl, viewport = { width: 390, height: 844 }, stadia = 401, voices = [{ lang: 'ms-MY', name: 'Malay' }, { lang: 'en-GB', name: 'British' }], routeResponse, storage, mapFail, sw = 'block', scale = 1, locale = 'ms-MY', overpass = OVERPASS, alongData, solat, traffic, tomtom, fuel, init, hub, transit, terrain, radar, radarClock = () => Date.now(), haze, wiki, roads } = {}) {
   const ctx = await browser.newContext({ viewport, deviceScaleFactor: scale, hasTouch: true, serviceWorkers: sw, locale, timezoneId: 'Asia/Kuala_Lumpur' });
   const log = { hours: [], wiki: [], haze: 0, sea: [], stadia: 0, alongData: 0, sgCameras: 0, transit: [], fossgis: [], matrix: [], compare: [], photon: [], overpass: [], solat: [], trace: [], tiles: [], forecast: [], warnings: 0, server: [], traffic: [], tomtom: [], fuel: [], hub: [], terrain: [], radar: [], errors: [], external: new Set() };
   // Never the real server: a stand-in if the test wants one, and otherwise as if there were none.
@@ -230,14 +232,19 @@ async function newApp(browser, { humanVoices = true, realAudio = false, tiles, h
     // Everything a stop search asks goes silent, and stays silent.
     if (hangAll && (url.endsWith('.pbf') || host.includes('overpass') || url.includes('include='))) return undefined;
     const tile = url.match(/\/(\d+)\/(\d+)\/(\d+)\.pbf$/);
-    if (tile && tiles) {
+    if (tile && (tiles || roads)) {
       log.tiles.push(url);
       const [z, x, y] = tile.slice(1).map(Number);
-      const poi = tiles.filter((p) => {
+      const poi = (tiles || []).filter((p) => {
         const [tx, ty] = lngLatToTile(p.lng, p.lat, z);
         return Math.floor(tx) === x && Math.floor(ty) === y;
       });
-      return route.fulfill({ body: Buffer.from(encodeTile({ z, x, y }, { poi })), headers: CORS, contentType: 'application/x-protobuf' });
+      // Roads: in each tile any part of them crosses.
+      const transportation = (roads || []).filter((r) => r.line.some(([lng, lat]) => {
+        const [tx, ty] = lngLatToTile(lng, lat, z);
+        return Math.abs(tx - (x + 0.5)) <= 0.6 && Math.abs(ty - (y + 0.5)) <= 0.6;
+      }));
+      return route.fulfill({ body: Buffer.from(encodeTile({ z, x, y }, { poi, transportation })), headers: CORS, contentType: 'application/x-protobuf' });
     }
     if (host === 'overpass-api.de' || host === 'overpass.private.coffee' || host === 'overpass.kumi.systems') {
       // Opening hours (asked for every place gone to) are kept apart from what the other tests count.
@@ -2560,7 +2567,7 @@ await check('stops: another place can be searched for, and back closes the panel
   await page.waitForTimeout(100);
   assert.equal(await vis(page, '#search'), false);
   assert.equal(await vis(page, '#preview'), true);
-  await page.locator('.stop-row button').click();
+  await page.locator('.stop-row .stop-remove').click();
   await page.waitForFunction(() => document.querySelectorAll('.stop-row').length === 0);
   assert.deepEqual(log.errors, []);
   await ctx.close();
@@ -3915,6 +3922,143 @@ await check('a long drive, too far for the routing server in one go: worked out 
   await page.screenshot({ path: `${shots}/long-trip.png` });
   assert.deepEqual(log.errors, []);
   await ctx.close();
+});
+
+// A hill road going east, then a hairpin to the left (radius 35 m), then on: one step, as the routing server draws it.
+function hairpinTrip() {
+  const start = P.a;
+  const mLat = 110574, mLng = 111320 * Math.cos((start[1] * Math.PI) / 180);
+  const pts = [[start[0] + 900 / mLng, start[1]]];
+  const cx = pts[0][0], cy = start[1] + 35 / mLat;
+  for (let a = 5; a <= 170; a += 5) {
+    const th = ((-90 + a) * Math.PI) / 180;
+    pts.push([cx + (35 * Math.cos(th)) / mLng, cy + (35 * Math.sin(th)) / mLat]);
+  }
+  const last = pts[pts.length - 1];
+  pts.push([last[0] - 900 / mLng * Math.cos((10 * Math.PI) / 180), last[1] + 900 / mLat * Math.sin((10 * Math.PI) / 180)]);
+  const trip = buildTrip(start, pts.map((to) => ({ to, type: 8, street: 'Jalan Bukit Fraser', kph: 60 })));
+  const ms = trip.legs[0].maneuvers;
+  const arrive = ms[ms.length - 1];
+  trip.legs[0].maneuvers = [{ ...ms[0], type: 1, end_shape_index: arrive.begin_shape_index, length: ms.reduce((a, m) => a + m.length, 0), time: ms.reduce((a, m) => a + m.time, 0) }, arrive];
+  return trip;
+}
+
+await check('sharp bends: a hairpin on a hill road in the plan, and said 250 m before with a safe speed', async () => {
+  const { ctx, page, log } = await newApp(browser, { ...quiet, scale: 2, routeResponse: () => ({ trip: hairpinTrip() }) });
+  await page.clock.setFixedTime(new Date('2026-11-27T12:00:00+08:00'));
+  await toPreview(page);
+  await page.waitForSelector('#plan-bends:not([hidden])');
+  assert.equal(await text(page, '#plan-bends-title'), 'Selekoh tajam');
+  assert.equal(await text(page, '#plan-bends-detail'), 'Kebanyakannya di Jalan Bukit Fraser. Yang paling tajam, perlahan hingga 30 km/j.');
+  await page.locator('#plan-bends').scrollIntoViewIfNeeded();
+  await page.screenshot({ path: `${shots}/sharp-bends.png` });
+  await page.click('#start');
+  if (await page.locator('#safety').isVisible()) await page.click('#safety-ok');
+  await page.waitForSelector('#nav-bar');
+  // 700 m in at 60 km/h: 200 m before the bend.
+  const route = prepareTrip(hairpinTrip());
+  const at = pointAtS(route, 700);
+  await page.evaluate(([lng, lat]) => window.__gps.push(lng, lat, { speed: 16.7, heading: 90, accuracy: 8 }), at);
+  await page.waitForFunction(() => document.getElementById('road-alert').dataset.kind === 'bend' && !document.getElementById('road-alert').hidden);
+  assert.match(await text(page, '#road-alert-distance'), /^\d+ m$/);
+  await page.waitForFunction(() => (window.__said || []).some((x) => /Selekoh tajam ke kiri di hadapan\. Perlahan ke 30\./.test(x.text)));
+  await page.screenshot({ path: `${shots}/sharp-bend-ahead.png` });
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
+await check('the wrong way: going against a one-way trunk road off the route, said loud even when muted, and cleared when put right', async () => {
+  // A one-way road eastbound, 400 m south of the route.
+  const y = P.a[1] - 0.0036;
+  const roads = [{ line: [[P.a[0] - 0.01, y], [P.a[0] + 0.02, y]], props: { class: 'trunk', oneway: 1 } }];
+  const { ctx, page, log } = await newApp(browser, { ...quiet, scale: 2, roads, tiles: [] });
+  await toNav(page);
+  await page.evaluate(() => { window.__map.sources.openmaptiles.tiles = ['https://tiles.openfreemap.org/planet/20251112_001001_pt/{z}/{x}/{y}.pbf']; });
+  await page.click('#btn-mute');
+  // Heading west along it, against the traffic.
+  for (let k = 0; k < 6; k++) {
+    await page.evaluate(([lng, lat]) => window.__gps.push(lng, lat, { speed: 12, heading: 270, accuracy: 8 }), [P.a[0] + 0.01 - k * 0.00025, y]);
+    await page.waitForTimeout(250);
+  }
+  await page.waitForSelector('#wrongway:not([hidden])');
+  assert.equal(await text(page, '#wrongway-title'), 'Arah bertentangan!');
+  await page.waitForFunction(() => (window.__said || []).some((x) => /^Awas! Anda memandu melawan arus\./.test(x.text)));
+  await page.screenshot({ path: `${shots}/wrong-way.png` });
+  // Turned round: going the right way.
+  for (let k = 0; k < 3; k++) {
+    await page.evaluate(([lng, lat]) => window.__gps.push(lng, lat, { speed: 12, heading: 90, accuracy: 8 }), [P.a[0] + 0.008 + k * 0.00025, y]);
+    await page.waitForTimeout(250);
+  }
+  await page.waitForSelector('#wrongway', { state: 'hidden' });
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
+await check('lights on: before a tunnel by day, and as the sun goes down', async () => {
+  // The route runs east from P.a; a tunnel from 600 m to 900 m along it.
+  const trip = () => buildTrip(P.a, [{ to: [P.a[0] + 0.02, P.a[1]], type: 1, street: 'Lebuhraya Timur', kph: 80 }]);
+  const mLng = 111320 * Math.cos((P.a[1] * Math.PI) / 180);
+  const roads = [{ line: [[P.a[0] + 600 / mLng, P.a[1]], [P.a[0] + 900 / mLng, P.a[1]]], props: { class: 'motorway', oneway: 1, brunnel: 'tunnel', name: 'Terowong Ampang' } }];
+  const day = await newApp(browser, { ...quiet, roads, tiles: [], routeResponse: () => ({ trip: trip() }) });
+  await day.page.clock.setFixedTime(new Date('2026-11-27T12:00:00+08:00'));
+  await toNav(day.page);
+  await day.page.evaluate(() => { window.__map.sources.openmaptiles.tiles = ['https://tiles.openfreemap.org/planet/20251112_001001_pt/{z}/{x}/{y}.pbf']; });
+  for (const m of [100, 250, 350, 400, 450, 500]) {
+    await day.page.evaluate(([lng, lat]) => window.__gps.push(lng, lat, { speed: 20, heading: 90, accuracy: 8 }), [P.a[0] + m / mLng, P.a[1]]);
+    await day.page.waitForTimeout(400);
+  }
+  await day.page.waitForFunction(() => (window.__said || []).some((x) => /^Terowong Ampang di hadapan\. Hidupkan lampu\.$/.test(x.text)));
+  await day.ctx.close();
+  const dusk = await newApp(browser, { ...quiet, routeResponse: () => ({ trip: trip() }) });
+  await dusk.page.clock.setFixedTime(new Date('2026-11-27T19:10:00+08:00'));
+  await toNav(dusk.page);
+  for (const m of [100, 200, 300, 400]) {
+    await dusk.page.evaluate(([lng, lat]) => window.__gps.push(lng, lat, { speed: 20, heading: 90, accuracy: 8 }), [P.a[0] + m / mLng, P.a[1]]);
+    await dusk.page.waitForTimeout(400);
+  }
+  await dusk.page.waitForFunction(() => (window.__said || []).some((x) => /Hari mula gelap\. Hidupkan lampu\./.test(x.text)));
+  await dusk.ctx.close();
+});
+
+await check('quiet on roads you know: a drive made three times gives no turns, but says the way when asked to', async () => {
+  // Three drives along the usual route, as the phone would have noted them.
+  const route = prepareTrip(cityTrip());
+  let known = {};
+  for (let n = 0; n < 3; n++) {
+    const cells = new TripCells();
+    for (let s = 0; s <= route.length; s += 25) {
+      const a = pointAtS(route, Math.max(0, s - 30)), b = pointAtS(route, s);
+      if (a[0] !== b[0] || a[1] !== b[1]) cells.add(b[0], b[1], bearing(a, b));
+    }
+    known = withTrip(known, cells.keys);
+  }
+  const { ctx, page, log } = await newApp(browser, { ...quiet, scale: 2, storage: { ...quiet.storage, 'pintu.known': JSON.stringify(known) } });
+  await toPreview(page);
+  await page.waitForSelector('#plan-known:not([hidden])');
+  assert.equal(await text(page, '#plan-known-title'), 'Jalan biasa anda');
+  await page.locator('#plan-known').scrollIntoViewIfNeeded();
+  await page.screenshot({ path: `${shots}/roads-you-know.png` });
+  await page.click('#start');
+  if (await page.locator('#safety').isVisible()) await page.click('#safety-ok');
+  await page.waitForSelector('#nav-bar');
+  await driveTo(page, cityTrip(), { to: 1500 });
+  await page.waitForTimeout(200);
+  const words = (await said(page)).map((x) => x.text);
+  assert.ok(!words.some((w) => /Belok|Terus sejauh/.test(w)), words.join(' | '));
+  await ctx.close();
+  // Asked to give the way as usual: it does.
+  const loud = await newApp(browser, { ...quiet, storage: { ...quiet.storage, 'pintu.known': JSON.stringify(known) } });
+  await toPreview(loud.page);
+  await loud.page.waitForSelector('#plan-known:not([hidden])');
+  await loud.page.click('#plan-known-go');
+  assert.equal(await text(loud.page, '#plan-known-go'), 'Senyap di jalan biasa');
+  await loud.page.click('#start');
+  if (await loud.page.locator('#safety').isVisible()) await loud.page.click('#safety-ok');
+  await loud.page.waitForSelector('#nav-bar');
+  await driveTo(loud.page, cityTrip(), { to: 1500 });
+  await loud.page.waitForFunction(() => (window.__said || []).some((x) => /Belok|Terus sejauh/.test(x.text)));
+  assert.deepEqual(log.errors, []);
+  await loud.ctx.close();
 });
 
 await check('notes on places, and arrived safely: a gate code kept for the place and shown on arrival, then "dah sampai" by WhatsApp in one tap', async () => {
