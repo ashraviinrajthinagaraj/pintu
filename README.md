@@ -1062,6 +1062,46 @@ said, nor the turns before it; one somewhere new is said as ever, and so are the
 and every warning. The plan says so, with "Beri arah seperti biasa" to have them said this time; settings,
 "Senyap di jalan biasa", turns it off. Kept on the phone only (with "Simpan ringkasan perjalanan" on).
 
+## Tour guide
+
+`js/tour.js`. With "Pemandu pelancong" on in settings (off by default), on a drive of 30 km or
+more: the towns, sights, peaks, caves and waterfalls near the route with a Wikipedia article in the
+language Pintu speaks (from their `wikipedia` tags in OpenStreetMap), at least 8 km apart. Coming
+up to one, when nothing else needs saying and no more than every 8 minutes, the first sentence of
+its article is said ("Di sebelah kanan, Rawang. Rawang ialah sebuah bandar di daerah Gombak,
+Selangor."), credited on screen to Wikipedia (CC BY-SA).
+
+## The road sign quiz
+
+`js/quiz.js`. In settings, ten questions at a time on Malaysia's road signs (the shapes and colours
+of warning, prohibition, mandatory, expressway and tourist signs, drawn plainly) and road rules
+(the national speed limits, the alcohol limit, child seats, PLUSLine), each answered with why and
+a link to where it's written: Wikipedia's "Road signs in Malaysia" and "National Speed Limits
+(Malaysia)", paultan.org on the 2020 law and child seats, PLUS on PLUSRonda. Written for Pintu,
+not taken from JPJ's question bank. The best score is kept.
+
+## Road rules over the border
+
+Into Thailand or Singapore, the plan lists the road rules that differ there, with where they're
+from; crossing, they're said with the welcome. Thailand: 90 km/h outside towns, 80 in towns (many
+provinces 50 or less), 120 on motorways where signed; a Malaysian (ASEAN) licence accepted, with an
+IDP for Customs; seat belts, helmets (TAT; Wikipedia, "Speed limits in Thailand"; motorist.my).
+Singapore: 50 km/h unless signed, 30 or 40 in Silver Zones (LTA).
+
+## Directions to your house
+
+In settings, "Arah ke rumah anda": for visitors, from a place they know (a toll plaza, a petrol
+station, a mosque): the drive from there to your home, each turn with what's at its corner (see
+Landmarks at the turns), how far to the next, which side the house is on, and your own note on the
+place, sent by WhatsApp or the share sheet with a map link.
+
+## The road trip diary
+
+`js/diary.js`. Each real drive of 80 km or more is kept as a page (on the phone only, with the trip
+summaries, and forgotten with them): the day, where from and to, how far and how long, the states,
+the stops made and when, the towns the tour guide told about, the highest point. In settings,
+"Diari perjalanan": open one, share it as words, or take it out.
+
 ## Drive or take the ETS
 
 `js/rail.js`. On a drive of 80 km or more (with Pintu's server), the same trip is asked of

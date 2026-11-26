@@ -291,6 +291,11 @@
       <span id="plan-jumaat-icon" class="plan-icon"></span>
       <div class="plan-main"><strong id="plan-jumaat-title"></strong><span id="plan-jumaat-detail"></span></div>
     </div>
+    <!-- Over the border: the road rules that differ there -->
+    <div id="plan-rules" class="plan-row plan-other plan-rules" hidden>
+      <span id="plan-rules-icon" class="plan-icon"></span>
+      <div class="plan-main"><strong id="plan-rules-title"></strong><ul id="plan-rules-list" class="plan-papers"></ul><span id="plan-rules-credit" class="plan-credit"></span></div>
+    </div>
     <!-- A long drive: or the ETS, door to door -->
     <div id="plan-ets" class="plan-row plan-other plan-ets" hidden>
       <span id="plan-ets-icon" class="plan-icon"></span>
@@ -879,6 +884,43 @@
   <ol id="bd-shops" class="sos-hospitals"></ol>
 </section>
 
+<!-- The road sign quiz: a question at a time, with the answer and where it's written -->
+<section id="quiz" class="sheet sheet-auto sheet-over" hidden>
+  <div class="sheet-grip" aria-hidden="true"></div>
+  <div class="sheet-head">
+    <button id="quiz-back" class="icon-btn" type="button"></button>
+    <div class="dest-title"><h2 id="quiz-title"></h2><p id="quiz-count"></p></div>
+  </div>
+  <div id="quiz-sign" class="quiz-sign" hidden></div>
+  <p id="quiz-q" class="quiz-q"></p>
+  <ol id="quiz-options" class="quiz-options"></ol>
+  <div id="quiz-after" class="quiz-after" hidden>
+    <p id="quiz-verdict" class="quiz-verdict" role="status"></p>
+    <p id="quiz-why" class="tip"></p>
+    <a id="quiz-src" class="plan-credit" target="_blank" rel="noopener"></a>
+  </div>
+  <button id="quiz-next" class="plate plate-btn sheet-action" type="button" hidden></button>
+</section>
+
+<!-- Directions to your house, for visitors: from somewhere they know -->
+<section id="homeway" class="sheet sheet-auto sheet-over" hidden>
+  <div class="sheet-grip" aria-hidden="true"></div>
+  <div class="sheet-head">
+    <button id="homeway-back" class="icon-btn" type="button"></button>
+    <div class="dest-title"><h2 id="homeway-title"></h2></div>
+  </div>
+  <label id="homeway-from-label" class="field-label" for="homeway-from"></label>
+  <input id="homeway-from" class="text-input" type="search" autocomplete="off" enterkeyhint="search">
+  <ul id="homeway-results" class="place-list"></ul>
+  <p id="homeway-status" class="tip" role="status"></p>
+  <div id="homeway-out" hidden>
+    <p id="homeway-head" class="field-label"></p>
+    <ol id="homeway-steps" class="bd-steps"></ol>
+    <p id="homeway-note" class="tip"></p>
+    <button id="homeway-send" class="plate plate-btn sheet-action" type="button"></button>
+  </div>
+</section>
+
 <!-- Choose where a simulated drive jumps to -->
 <section id="steps" class="sheet sheet-stops" hidden>
   <div class="sheet-grip" aria-hidden="true"></div>
@@ -1382,6 +1424,31 @@
         <span class="switch-track" aria-hidden="true"></span>
         <span id="simple-on-label"></span>
       </label>
+    </div>
+    <div class="setting">
+      <h3 id="set-tour-title"></h3>
+      <p id="tour-text" class="tip"></p>
+      <label class="switch switch-block">
+        <input id="tour-on" type="checkbox">
+        <span class="switch-track" aria-hidden="true"></span>
+        <span id="tour-label"></span>
+      </label>
+    </div>
+    <div class="setting">
+      <h3 id="set-quiz-title"></h3>
+      <p id="quiz-text" class="tip"></p>
+      <p id="quiz-best" class="tip" hidden></p>
+      <button id="quiz-open" class="outline-btn" type="button"></button>
+    </div>
+    <div class="setting">
+      <h3 id="set-homeway-title"></h3>
+      <p id="homeway-text" class="tip"></p>
+      <button id="homeway-open" class="outline-btn" type="button"></button>
+    </div>
+    <div class="setting">
+      <h3 id="set-diary-title"></h3>
+      <p id="diary-text" class="tip"></p>
+      <ul id="diary-list" class="diary-list"></ul>
     </div>
     <div class="setting">
       <h3 id="set-known-title"></h3>

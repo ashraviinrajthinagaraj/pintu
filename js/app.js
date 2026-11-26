@@ -4,7 +4,7 @@ import { bearing, clamp, haversine } from './geo.js';
 import { Guidance } from './guidance.js';
 import { getLang, setLang, t } from './i18n.js';
 import { CATEGORY_ICONS, UI, doorSvg, laneIcon, turnIcon } from './icons.js';
-import { describe, laneView, roadNames, speech } from './instructions.js';
+import { describe, laneView, phrase, roadNames, speech } from './instructions.js';
 import { LaneScene, NO_LANES } from './lanes.js';
 import { Gps, SimulatedDrive } from './location.js';
 import { MapView } from './map.js';
@@ -25,6 +25,9 @@ import { fetchWash, isWet, washDay } from './wash.js';
 import { fetchShade, shadeOf, shadiest, sunHigh, worthSwitching } from './shade.js';
 import { ETS_MIN_M, lastHome, lateEvening, nightEnd, trainOption } from './rail.js';
 import { PLUS_LINE, isPlusRoad, milestoneQuery, nearestMilestone, parseWorkshops, rankWorkshops, telOf, workshopQuery } from './breakdown.js';
+import { QUIZ_LENGTH, SIGN_SVG, newQuiz, said as quizSaid } from './quiz.js';
+import { TOUR_EVERY_MS, TOUR_FROM_M, oneSentence, parseTour, tourNext, tourQuery, tourStops } from './tour.js';
+import { diaryKept, diaryLines, forgetDiary, keepEntry } from './diary.js';
 import { DARK_PLAN_M, DARK_SAY_M, NARROW_PLAN_M, fetchRoadways, inTheDark, isNarrow, isUnlit, jumaatWindow, marketsOnWay, mayMeetJumaat, mayMeetMarket, metresOf, mosquesAtPrayers, mosquesOn, stretchesOn, summarise } from './roadways.js';
 import { fetchCorners } from './corners.js';
 import { avoidPointsOf, cleanAvoid, pointsAlong, roadsOf, stillOn, withRoad, withoutRoad } from './avoid.js';
@@ -37,7 +40,7 @@ import { ferryLegs, timetableSearch } from './ferries.js';
 import { flyWay, rough, seaFeatures, seaCoords, seaWay } from './sea.js';
 import { band as hazeBand, hazeAhead, hazeOn, loadHaze } from './haze.js';
 import { grabLink } from './grab.js';
-import { COUNTRIES, borderAhead, crossingsOn, openAt, opensNext } from './borders.js';
+import { COUNTRIES, RULES, borderAhead, crossingsOn, openAt, opensNext } from './borders.js';
 import { CHARACTER_IDS, characterAbout, characterName, characterTag, characterVoice, dress, pick, sample } from './characters.js';
 import { plainSpeech } from './delivery.js';
 import { DriveWatch, OVER_BY_KMH, RESTED_MS } from './drive-watch.js';
@@ -177,7 +180,7 @@ const S = {
   routeError: null,
   mode: load('mode', 'car'),
   avoidTolls: load('avoidTolls', false),
-  settings: { lang: 'ms', theme: 'auto', muted: false, view3d: true, solat: true, simSpeed: 4, voiceLevel: 'full', voiceCharacter: 'standard', speedLimit: true, newDriver: false, crashDetect: true, dashcam: false, weather: true, radarMap: false, halal: false, hudMirror: true, hudInk: 'white', speedCameras: true, camerasMap: true, satellite: false, transit: false, hiking: false, backSeat: true, quietKnown: true, corners: true, photos: true, litAtNight: true, wheelchair: false, roadWarnings: true, sayLights: false, traffic: true, trafficMap: true, offlineMap: true, keepDrive: true, keepTrips: true, saver: 'auto', name: '', commute: { ...COMMUTE_DEFAULTS }, ...load('settings', {}) },
+  settings: { lang: 'ms', theme: 'auto', muted: false, view3d: true, solat: true, simSpeed: 4, voiceLevel: 'full', voiceCharacter: 'standard', speedLimit: true, newDriver: false, crashDetect: true, dashcam: false, weather: true, radarMap: false, halal: false, hudMirror: true, hudInk: 'white', speedCameras: true, camerasMap: true, satellite: false, transit: false, hiking: false, backSeat: true, quietKnown: true, corners: true, tour: false, photos: true, litAtNight: true, wheelchair: false, roadWarnings: true, sayLights: false, traffic: true, trafficMap: true, offlineMap: true, keepDrive: true, keepTrips: true, saver: 'auto', name: '', commute: { ...COMMUTE_DEFAULTS }, ...load('settings', {}) },
   vehicles: load('vehicles', {}),
   looks: { ...DEFAULT_LOOKS, ...load('looks', {}) },
   scene: null,
@@ -564,6 +567,26 @@ function applyStaticText() {
   $('set-simple-title').textContent = t('setSimple');
   $('set-known-title').textContent = t('setKnown');
   $('set-corners-title').textContent = t('setCorners');
+  $('set-tour-title').textContent = t('setTour');
+  $('tour-text').textContent = t('tourText');
+  $('tour-label').textContent = t('tourOn');
+  $('set-quiz-title').textContent = t('setQuiz');
+  $('quiz-text').textContent = t('quizText');
+  $('quiz-open').textContent = t('quizStart');
+  $('quiz-title').textContent = t('quizTitle');
+  $('quiz-back').innerHTML = UI.back;
+  $('quiz-back').setAttribute('aria-label', t('back'));
+  $('set-homeway-title').textContent = t('setHomeway');
+  $('homeway-text').textContent = t('homewayText');
+  $('homeway-open').textContent = t('homewayStart');
+  $('homeway-title').textContent = t('setHomeway');
+  $('homeway-back').innerHTML = UI.back;
+  $('homeway-back').setAttribute('aria-label', t('back'));
+  $('homeway-from-label').textContent = t('homewayFrom');
+  $('homeway-from').placeholder = t('homewayFromHint');
+  $('homeway-send').textContent = t('homewaySend');
+  $('set-diary-title').textContent = t('setDiary');
+  $('diary-text').textContent = t('diaryText');
   $('corners-text').textContent = t('cornersText');
   $('corners-label').textContent = t('cornersOn');
   $('quiet-known-text').textContent = t('knownSetText');
@@ -842,6 +865,9 @@ function renderSegments() {
   $('simple-on').checked = !!S.settings.simple;
   $('quiet-known-on').checked = !!S.settings.quietKnown;
   $('corners-on').checked = S.settings.corners !== false;
+  $('tour-on').checked = !!S.settings.tour;
+  renderQuizBest();
+  renderDiary();
   $('safe-name').value = S.settings.safeName || '';
   $('safe-phone').value = S.settings.safePhone || '';
   $('photos-on').checked = S.settings.photos;
@@ -906,7 +932,7 @@ function applyTheme() {
 /* ---------- Views ---------- */
 
 // Sheets that open over the main screen, in place of its buttons.
-const IDLE_SHEETS = new Set(['explore', 'placecard', 'car', 'watch', 'hikewatch', 'guardwatch', 'sos', 'breakdown']);
+const IDLE_SHEETS = new Set(['explore', 'placecard', 'car', 'watch', 'hikewatch', 'guardwatch', 'sos', 'breakdown', 'quiz', 'homeway']);
 
 function show(view) {
   S.view = view;
@@ -1481,7 +1507,7 @@ function renderPlanBorder(route) {
     loadStates().then((states) => {
       if (S.borders?.routeId !== route.id) return;
       S.borders.list = crossingsOn(route, states);
-      if (S.view === 'preview' && S.routes[S.selected]?.id === route.id) { renderPlanBorder(route); renderPlanSg(route); renderPlanKampung(route); }
+      if (S.view === 'preview' && S.routes[S.selected]?.id === route.id) { renderPlanBorder(route); renderPlanSg(route); renderPlanKampung(route); renderPlanRules(route); }
     }).catch(() => {});
     return;
   }
@@ -1717,7 +1743,7 @@ function sayBorder(st) {
   const country = t(`country_${into}`);
   const text = near.kind === 'before'
     ? t('borderSay', { country, name: border.name, distance: sayDistance(near.ahead, lang) })
-    : t('borderWelcome', { country, police: info.police });
+    : `${t('borderWelcome', { country, police: info.police })}${RULES[into] ? ` ${t(`speedSay_${into}`)}` : ''}`;
   speakText(text, { wait: voice.WAIT_TURN_MS });
 }
 
@@ -2079,6 +2105,8 @@ function render() {
   $('settings').hidden = overlay !== 'settings';
   $('sos').hidden = overlay !== 'sos';
   $('breakdown').hidden = overlay !== 'breakdown';
+  $('quiz').hidden = overlay !== 'quiz';
+  $('homeway').hidden = overlay !== 'homeway';
   $('vehicle').hidden = overlay !== 'vehicle';
   $('summary').hidden = overlay !== 'summary';
   $('wrapped').hidden = overlay !== 'wrapped';
@@ -4061,6 +4089,7 @@ function renderPlan() {
   renderPlanJumaat(route);
   renderPlanMarket(route);
   renderPlanEts(route);
+  renderPlanRules(route);
   renderPlanAvoid(route);
   renderPlanKnown(route);
   renderPlanWalk(route);
@@ -5092,6 +5121,262 @@ function nearestRoad(roads, at) {
     }
   }
   return best;
+}
+
+/* ---------- Road rules over the border ---------- */
+
+// Into Thailand or Singapore: the road rules that differ there (see borders.js).
+function renderPlanRules(route) {
+  const row = $('plan-rules');
+  const c = route && !onFoot() && S.borders?.routeId === route.id ? (S.borders.list || []).find((x) => RULES[x.into]) : null;
+  row.hidden = !c;
+  if (!c) return;
+  $('plan-rules-icon').innerHTML = UI.card;
+  $('plan-rules-title').textContent = t('rulesTitle', { country: t(`country_${c.into}`) });
+  $('plan-rules-list').replaceChildren(...RULES[c.into].list.map((k) => {
+    const li = document.createElement('li');
+    li.textContent = t(`rule_${k}`);
+    return li;
+  }));
+  $('plan-rules-credit').textContent = t(`rulesSource_${c.into}`);
+}
+
+/* ---------- Tour guide ---------- */
+
+// On a longer drive, with the setting on: the towns and places with a
+// Wikipedia article in the language spoken, said as you pass, now and then.
+function loadTour(route) {
+  if (!S.settings.tour || !route?.coords || onFoot() || S.mode === 'transit' || route.length < TOUR_FROM_M || route.tourAsked) return;
+  route.tourAsked = true;
+  overpass(tourQuery(route)).then((json) => {
+    route.tourStops = json ? tourStops(route, parseTour(json), getLang()) : [];
+  }).catch(() => { route.tourAsked = false; });
+}
+
+async function sayTour(st) {
+  if (!S.settings.tour || S.settings.voiceLevel !== 'full' || (S.sim && S.sim.factor >= SIM_FAST) || S.tourBusy) return;
+  const stops = S.route?.tourStops;
+  if (!stops?.length || Date.now() - (S.tourAt || 0) < TOUR_EVERY_MS || voice.busy() || st.distanceToNext < 1500) return;
+  S.tourTold ??= new Set();
+  const next = tourNext(stops, st.s, S.tourTold);
+  if (!next) return;
+  S.tourTold.add(next.id);
+  S.tourBusy = true;
+  try {
+    const res = await fetch(summaryUrl(next.wiki));
+    const text = res.ok ? oneSentence(await res.json()) : '';
+    if (!text || S.view !== 'nav') return;
+    S.tourAt = Date.now();
+    (S.tourNames ??= []).push(next.name);
+    const key = next.side === 'left' ? 'tourSayLeft' : next.side === 'right' ? 'tourSayRight' : 'tourSayHere';
+    speakText(t(key, { name: next.name, text }), { wait: voice.WAIT_NORMAL_MS });
+    toast(t('tourCredit', { name: next.name }), 6000);
+  } catch { /* nothing said */ } finally {
+    S.tourBusy = false;
+  }
+}
+
+/* ---------- The road sign quiz ---------- */
+
+// Ten questions at a time (see quiz.js), the best score kept.
+function renderQuizBest() {
+  const best = load('quizBest', null);
+  $('quiz-best').hidden = best == null;
+  if (best != null) $('quiz-best').textContent = t('quizBest', { n: best });
+}
+
+function openQuiz() {
+  S.quiz = { list: newQuiz(), i: 0, right: 0, answered: false };
+  openOverlay('quiz');
+  renderQuiz();
+}
+
+function renderQuiz() {
+  const q = S.quiz;
+  if (!q) return;
+  const lang = getLang();
+  const done = q.i >= q.list.length;
+  $('quiz-count').textContent = done ? '' : t('quizCount', { n: q.i + 1, of: q.list.length });
+  const next = $('quiz-next');
+  if (done) {
+    $('quiz-sign').hidden = true;
+    $('quiz-q').textContent = t('quizDone', { n: q.right, of: q.list.length });
+    $('quiz-options').replaceChildren();
+    $('quiz-after').hidden = true;
+    next.hidden = false;
+    next.textContent = t('quizAgain');
+    return;
+  }
+  const item = q.list[q.i];
+  $('quiz-sign').hidden = !item.sign;
+  $('quiz-sign').innerHTML = item.sign ? SIGN_SVG[item.sign] : '';
+  $('quiz-q').textContent = quizSaid(item.text, lang);
+  $('quiz-options').replaceChildren(...item.options.map((o, k) => {
+    const li = document.createElement('li');
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.textContent = quizSaid(o, lang);
+    b.disabled = q.answered;
+    if (q.answered && k === item.answer) b.classList.add('is-right');
+    if (q.answered && k === q.picked && k !== item.answer) b.classList.add('is-wrong');
+    b.addEventListener('click', () => answerQuiz(k));
+    li.append(b);
+    return li;
+  }));
+  $('quiz-after').hidden = !q.answered;
+  if (q.answered) {
+    $('quiz-verdict').textContent = q.picked === item.answer ? t('quizRight') : t('quizWrong', { answer: quizSaid(item.options[item.answer], lang) });
+    $('quiz-why').textContent = quizSaid(item.why, lang);
+    $('quiz-src').textContent = t('quizSource', { name: item.source.name });
+    $('quiz-src').href = item.source.url;
+  }
+  next.hidden = !q.answered;
+  next.textContent = t('quizNext');
+}
+
+function answerQuiz(k) {
+  const q = S.quiz;
+  if (!q || q.answered) return;
+  q.answered = true;
+  q.picked = k;
+  if (k === q.list[q.i].answer) q.right++;
+  renderQuiz();
+  $('quiz-verdict').focus?.();
+}
+
+function nextQuiz() {
+  const q = S.quiz;
+  if (!q) return;
+  if (q.i >= q.list.length) { S.quiz = { list: newQuiz(), i: 0, right: 0, answered: false }; renderQuiz(); return; }
+  q.i++;
+  q.answered = false;
+  q.picked = null;
+  if (q.i >= q.list.length) {
+    const best = load('quizBest', null);
+    if (best == null || q.right > best) save('quizBest', Math.min(QUIZ_LENGTH, q.right));
+    renderQuizBest();
+  }
+  renderQuiz();
+}
+
+/* ---------- Directions to your house ---------- */
+
+// For visitors: from a place they know to your door, each turn with what's at
+// its corner, and your own note about the place; sent as a message.
+function openHomeway() {
+  const home = savedPlaces().home;
+  if (!home) { toast(t('homewayNoHome')); return; }
+  openOverlay('homeway');
+  $('homeway-from').value = '';
+  $('homeway-results').replaceChildren();
+  $('homeway-status').textContent = '';
+  $('homeway-out').hidden = true;
+}
+
+async function findHomewayFrom() {
+  const q = $('homeway-from').value.trim();
+  const list = $('homeway-results');
+  if (q.length < 3) { list.replaceChildren(); return; }
+  const home = savedPlaces().home;
+  const found = await searchPlaces(q, { near: home }).catch(() => []);
+  if ($('homeway-from').value.trim() !== q) return;
+  list.replaceChildren(...found.slice(0, 5).map((p) => placeButton(p, () => buildHomeway(p))));
+}
+
+async function buildHomeway(from) {
+  const home = savedPlaces().home;
+  $('homeway-results').replaceChildren();
+  $('homeway-from').value = from.name;
+  const status = $('homeway-status');
+  status.textContent = t('homewayWorking');
+  $('homeway-out').hidden = true;
+  let route;
+  try {
+    [route] = await fetchRoutes({ from, to: home, mode: 'car', avoidTolls: false, exclude: avoidPoints() });
+    const corners = await fetchCorners(route).catch(() => new Map());
+    for (const [i, name] of corners) if (route.maneuvers[i]) route.maneuvers[i].landmark = name;
+  } catch {
+    status.textContent = t('homewayFailed');
+    return;
+  }
+  status.textContent = '';
+  const lang = getLang();
+  const ms = route.maneuvers;
+  const steps = [];
+  ms.forEach((m, i) => {
+    if (i === 0 || [4, 5, 6].includes(m.type)) return;
+    const len = (ms[i + 1]?.beginDist ?? route.length) - (m.beginDist ?? 0);
+    steps.push(`${phrase(m, lang)} (${fmtDistance(len)})`);
+  });
+  const first = ms[0];
+  const start = first ? `${phrase(first, lang)} (${fmtDistance((ms[1]?.beginDist ?? route.length) - (first.beginDist ?? 0))})` : '';
+  const end = ms.at(-1);
+  const last = end?.type === 6 ? t('homewayEndLeft') : end?.type === 5 ? t('homewayEndRight') : t('homewayEnd');
+  const note = noteFor(notesKept(), home);
+  S.homeway = { from, lines: [start, ...steps, last].filter(Boolean), note: note?.text || '', home };
+  $('homeway-head').textContent = t('homewayHead', { from: from.name });
+  $('homeway-steps').replaceChildren(...S.homeway.lines.map((text) => {
+    const li = document.createElement('li');
+    li.textContent = text;
+    return li;
+  }));
+  $('homeway-note').textContent = S.homeway.note;
+  $('homeway-note').hidden = !S.homeway.note;
+  $('homeway-out').hidden = false;
+}
+
+async function sendHomeway() {
+  const h = S.homeway;
+  if (!h) return;
+  const url = `https://www.google.com/maps/search/?api=1&query=${h.home.lat.toFixed(6)},${h.home.lng.toFixed(6)}`;
+  const text = [t('homewayHead', { from: h.from.name }), ...h.lines.map((l, i) => `${i + 1}. ${l}`), h.note, t('homewayMap', { url })].filter(Boolean).join('\n');
+  const how = await sendMessage({ text });
+  if (how === 'copy') toast(t('safeCopied'));
+}
+
+/* ---------- The road trip diary ---------- */
+
+function renderDiary() {
+  const list = diaryKept().slice().reverse();
+  const lang = getLang();
+  const fmt = {
+    t,
+    date: (ms) => new Date(ms).toLocaleDateString(localeOf(lang), { day: 'numeric', month: 'short', year: 'numeric' }),
+    clock: (ms) => fmtClock(new Date(ms), lang),
+    distance: fmtDistance,
+    duration: (s) => fmtDuration(s, lang),
+  };
+  if (!list.length) {
+    const li = document.createElement('li');
+    li.className = 'tip';
+    li.textContent = t('diaryNone');
+    $('diary-list').replaceChildren(li);
+    return;
+  }
+  $('diary-list').replaceChildren(...list.map((e) => {
+    const lines = diaryLines(e, fmt);
+    const li = document.createElement('li');
+    const d = document.createElement('details');
+    const sum = document.createElement('summary');
+    sum.textContent = lines[0];
+    d.append(sum, ...lines.slice(1).map((l) => { const p = document.createElement('p'); p.textContent = l; return p; }));
+    const actions = document.createElement('div');
+    actions.className = 'diary-actions';
+    const share = document.createElement('button');
+    share.type = 'button';
+    share.className = 'link-btn';
+    share.textContent = t('diaryShare');
+    share.addEventListener('click', () => sendMessage({ text: lines.join('\n') }));
+    const forget = document.createElement('button');
+    forget.type = 'button';
+    forget.className = 'link-btn';
+    forget.textContent = t('diaryForget');
+    forget.addEventListener('click', () => { forgetDiary(e.at); renderDiary(); });
+    actions.append(share, forget);
+    d.append(actions);
+    li.append(d);
+    return li;
+  }));
 }
 
 /* ---------- A day out ---------- */
@@ -7802,6 +8087,10 @@ function startGuidance({ simulate }) {
   S.greeted = false;
   roadwaysFor(S.route);
   loadCorners(S.route);
+  loadTour(S.route);
+  S.tripStops = [];
+  S.tourTold = new Set();
+  S.tourNames = [];
   watchHaze();
   watchBorders();
   // Driving time carries on into the next trip unless there was a proper rest.
@@ -7983,6 +8272,7 @@ function onNavFix(fix, takenAt) {
   if (!st.prompts.length) sayFog(st);
   if (!st.prompts.length) sayUnlit(st, fix);
   if (!st.prompts.length) sayJumaat(st);
+  if (!st.prompts.length) sayTour(st);
   if (!st.prompts.length) sayHaze(st);
   if (!st.prompts.length) sayBorder(st);
   if (!st.prompts.length) sayFill(st);
@@ -8131,6 +8421,7 @@ function momentLine(key, limit) {
 
 function onStopReached() {
   const stop = S.stops.shift();
+  if (stop && !S.sim) (S.tripStops ??= []).push({ name: stop.name, at: Date.now() });
   mapView?.setStopPins(stopPins());
   saveTrip();
   if (stop && (stop.category === 'fuel' || stop.category === 'ev') && vehicle()?.range) {
@@ -9179,6 +9470,7 @@ function useRoute(route) {
   S.route = route;
   roadwaysFor(route);
   loadCorners(route);
+  loadTour(route);
   noteTripStates(route);
   S.guidance = new Guidance(route, { walking: S.mode === 'walk', newDriver: newDriver() });
   motion.setRoute(route);
@@ -9303,6 +9595,12 @@ function keepTripSummary() {
     // For the year: where it ended, the states on the way, the town.
     e: S.fix ? [S.fix.lng, S.fix.lat] : S.dest ? [S.dest.lng, S.dest.lat] : null,
     st: [...(S.tripStates || [])], tw: S.dest?.town || '',
+  });
+  // A long one: a page in the diary.
+  const heights = S.route?.heights?.filter(Number.isFinite) || [];
+  keepEntry({
+    at: Date.now(), from: S.tripFrom || S.start?.name || '', to: S.dest?.name || '', km: S.tripKm, s: S.crawl?.span || (Date.now() - S.tripStart) / 1000,
+    states: [...(S.tripStates || [])], stops: S.tripStops || [], towns: S.tourNames || [], high: heights.length ? Math.max(...heights) : null,
   });
 }
 
@@ -10798,6 +11096,14 @@ function wire() {
   $('wrongway-ok').addEventListener('click', clearWrongWay);
   $('quiet-known-on').addEventListener('change', (e) => { setSetting('quietKnown', e.target.checked); S.quietCache = null; });
   $('corners-on').addEventListener('change', (e) => setCorners(e.target.checked));
+  $('tour-on').addEventListener('change', (e) => { setSetting('tour', e.target.checked); if (e.target.checked && S.view === 'nav') loadTour(S.route); });
+  $('quiz-open').addEventListener('click', openQuiz);
+  $('quiz-back').addEventListener('click', () => history.back());
+  $('quiz-next').addEventListener('click', nextQuiz);
+  $('homeway-open').addEventListener('click', openHomeway);
+  $('homeway-back').addEventListener('click', () => history.back());
+  $('homeway-from').addEventListener('input', () => { clearTimeout(S.homewayTimer); S.homewayTimer = setTimeout(findHomewayFrom, 400); });
+  $('homeway-send').addEventListener('click', sendHomeway);
   $('plan-avoid-go').addEventListener('click', () => { S.avoidPicking = !S.avoidPicking; renderPlanAvoid(S.routes[S.selected]); });
   $('pickup-no').addEventListener('click', hidePickup);
   $('plan-note-go').addEventListener('click', editNote);
@@ -13229,6 +13535,7 @@ function forgetMonths() {
   }
   S.forgetArmed = false;
   forgetTrips();
+  remove('diary');
   toast(t('monthForgotten'));
   renderSummary();
 }

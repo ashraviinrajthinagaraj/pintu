@@ -55,6 +55,17 @@ export const COUNTRIES = {
   SG: { side: 'left', police: '999', ambulance: '995', papers: [], notes: [] },
 };
 
+// The road rules that differ, for a Malaysian driver, where they're known well
+// enough to say. Thailand: the Tourism Authority of Thailand's "Driving in
+// Thailand" (2024) (on the left, seat belts, helmets, an ASEAN licence
+// accepted); motorist.my's 2026 guide (an IDP for Customs); the speed limits as
+// Wikipedia's "Speed limits in Thailand" sets them out. Singapore: LTA, "Driving
+// rules and regulations" (50 km/h unless signed; 30 or 40 in Silver Zones).
+export const RULES = {
+  TH: { list: ['thSpeed', 'thTowns', 'thLicence', 'thBelts'] },
+  SG: { list: ['sgSpeed', 'sgSilver'] },
+};
+
 // Where the route leaves Malaysia, and where it comes back: [{ border, s, into }]
 // (`into` the country, or 'MY' coming home). A stretch outside the states that's
 // short (a bridge, a simplified coast) or nowhere near a checkpoint isn't one.

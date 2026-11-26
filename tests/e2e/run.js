@@ -3995,6 +3995,94 @@ await check('broken down: where you are for PLUSRonda, PLUSLine on a PLUS road, 
   await ctx.close();
 });
 
+await check('the road sign quiz: ten questions, each answered with why and where it\'s written, and the best score kept', async () => {
+  const { ctx, page, log } = await newApp(browser, { ...quiet, scale: 2 });
+  await page.click('#btn-settings');
+  assert.equal(await text(page, '#quiz-open'), 'Mula kuiz');
+  assert.equal(await vis(page, '#quiz-best'), false);
+  await page.locator('#quiz-open').evaluate((e) => e.click());
+  await page.waitForSelector('#quiz:not([hidden])');
+  assert.equal(await text(page, '#quiz-count'), 'Soalan 1 daripada 10');
+  assert.equal(await page.locator('#quiz-options button').count(), 4);
+  await page.screenshot({ path: `${shots}/quiz-question.png` });
+  for (let i = 0; i < 10; i++) {
+    await page.locator('#quiz-options button').first().click();
+    await page.waitForSelector('#quiz-after:not([hidden])');
+    assert.match(await text(page, '#quiz-verdict'), /^(Betul!|Bukan: .+\.)$/);
+    assert.match(await page.getAttribute('#quiz-src', 'href'), /^https:\/\//);
+    if (i === 0) await page.screenshot({ path: `${shots}/quiz-answer.png` });
+    await page.click('#quiz-next');
+  }
+  assert.match(await text(page, '#quiz-q'), /^Siap: \d+\/10 betul\.$/);
+  assert.equal(await text(page, '#quiz-next'), 'Cuba lagi');
+  const best = await page.evaluate(() => JSON.parse(localStorage.getItem('pintu.quizBest')));
+  assert.ok(best >= 0 && best <= 10);
+  await page.click('#quiz-back');
+  await page.waitForSelector('#settings:not([hidden])');
+  assert.equal(await text(page, '#quiz-best'), `Markah terbaik: ${best}/10`);
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
+await check('tour guide: a word from Wikipedia about the towns you pass, now and then, credited', async () => {
+  const raw = () => buildTrip(P.a, [{ to: [101.7, 3.6], type: 1, street: 'Lebuhraya Utara–Selatan', kph: 100 }]);
+  const trip = prepareTrip(raw());
+  const overpass = (q) => (/\["place"~"\^\(city\|town\)\$"\]\["wikipedia"\]/.test(q) ? { elements: [
+    { type: 'node', id: 131, lat: 3.30, lon: 101.703, tags: { place: 'town', name: 'Rawang', wikipedia: 'ms:Rawang' } },
+  ] } : OVERPASS);
+  const wiki = (url) => (/Rawang/.test(url) ? { extract: 'Rawang (Jawi: راوڠ) ialah sebuah bandar di daerah Gombak, Selangor. Ia terkenal dengan lombong bijih timah.' } : null);
+  const { ctx, page, log } = await newApp(browser, { scale: 2, overpass, wiki, routeResponse: () => ({ trip: raw() }), storage: { 'pintu.safetySeen': 'true', 'pintu.settings': { tour: true } } });
+  await toNav(page);
+  await roll(page, trip, 0, 17000, 30, 5);
+  await page.waitForFunction(() => window.__said.some((x) => /Rawang/.test(x.text)), null, { timeout: 15000 });
+  const words = (await said(page)).map((x) => x.text);
+  assert.ok(words.includes('Di sebelah kanan, Rawang. Rawang ialah sebuah bandar di daerah Gombak, Selangor.') || words.includes('Kini melalui Rawang. Rawang ialah sebuah bandar di daerah Gombak, Selangor.'), words.join(' | '));
+  assert.ok(log.wiki.some((u) => /ms\.wikipedia\.org\/api\/rest_v1\/page\/summary\/Rawang/.test(u)));
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
+await check('directions to your house: from a place visitors know, each turn with its landmark, and your note', async () => {
+  const home = { lng: P.d[0], lat: P.d[1], name: 'Rumah' };
+  const corners = { elements: [{ type: 'node', id: 141, lat: 3.1497, lon: 101.7101, tags: { amenity: 'fuel', brand: 'Petronas' } }] };
+  const notes = [{ lng: P.d[0], lat: P.d[1], text: 'Pagar hijau, rumah ketiga', at: Date.now() }];
+  const { ctx, page, log } = await newApp(browser, { scale: 2, corners, storage: { 'pintu.safetySeen': 'true', 'pintu.saved': { home }, 'pintu.notes': notes } });
+  await page.click('#btn-settings');
+  await page.locator('#homeway-open').evaluate((e) => e.click());
+  await page.waitForSelector('#homeway:not([hidden])');
+  assert.equal(await text(page, '#homeway-from-label'), 'Dari mana tetamu datang?');
+  await page.fill('#homeway-from', 'klcc');
+  await page.waitForSelector('#homeway-results .place');
+  await page.locator('#homeway-results .place').first().click();
+  await page.waitForSelector('#homeway-out:not([hidden])');
+  const steps = await page.$$eval('#homeway-steps li', (l) => l.map((x) => x.textContent));
+  assert.ok(steps.some((s) => /^Belok kanan di Petronas ke Jalan Tun Razak \(/.test(s)), steps.join(' | '));
+  assert.equal(steps.at(-1), 'Sampai.');
+  assert.equal(await text(page, '#homeway-note'), 'Pagar hijau, rumah ketiga');
+  await page.screenshot({ path: `${shots}/homeway.png` });
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
+await check('the road trip diary: long drives kept as pages, shared or taken out', async () => {
+  const at = Date.parse('2026-11-21T09:00:00+08:00');
+  const diary = [{ at, from: 'Rumah', to: 'Ipoh', km: 205.4, s: 9300, states: ['Selangor', 'Perak'], stops: [{ name: 'R&R Tapah', at: at + 5400e3 }], towns: ['Rawang', 'Tapah'], high: 420 }];
+  const { ctx, page, log } = await newApp(browser, { scale: 2, storage: { 'pintu.safetySeen': 'true', 'pintu.diary': diary } });
+  await page.click('#btn-settings');
+  assert.match(await text(page, '#diary-list summary'), /Rumah → Ipoh$/);
+  await page.locator('#diary-list summary').evaluate((e) => e.click());
+  const lines = await page.$$eval('#diary-list p', (l) => l.map((x) => x.textContent));
+  assert.equal(lines[0], '205 km, 2 j 35 min di jalan.');
+  assert.equal(lines[1], 'Negeri: Selangor, Perak.');
+  assert.match(lines[2], /^Berhenti di: R&R Tapah \(10:30 PG\)\.$/);
+  assert.equal(lines[3], 'Melalui: Rawang, Tapah.');
+  assert.equal(lines[4], 'Paling tinggi: 420 m.');
+  await page.locator('#diary-list .diary-actions button', { hasText: 'Buang' }).evaluate((e) => e.click());
+  assert.equal(await text(page, '#diary-list'), 'Belum ada perjalanan jauh.');
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
 await check('rain radar: rain falling now on the road ahead beats the forecast, on the map when asked, said with a word for riders, and near you on a motorbike', async () => {
   const trip = prepareTrip(cityTrip());
   // Heavy rain over the last stretch, near Suria KLCC.
@@ -4086,6 +4174,11 @@ await check('a land border: into Thailand at Bukit Kayu Hitam, when it\'s open, 
     'Kastam Thailand memberi dokumen import sementara di sempadan: simpan sehingga anda keluar.',
   ]);
   assert.equal(await text(page, '#plan-border-there'), 'Di Thailand: pandu di sebelah kiri, seperti di Malaysia. Kecemasan: polis 191, ambulans 1669.');
+  // The road rules that differ there.
+  assert.equal(await text(page, '#plan-rules-title'), 'Peraturan jalan di Thailand');
+  assert.equal(await page.locator('#plan-rules-list li').count(), 4);
+  assert.match(await text(page, '#plan-rules-list li:first-child'), /^Had laju kereta: 90 km\/j di luar bandar, 80 km\/j dalam bandar/);
+  assert.match(await text(page, '#plan-rules-credit'), /TAT/);
   assert.match(await text(page, '#plan-border-fill'), /^Isi minyak di Malaysia dahulu: petrol lebih mahal di Thailand\./);
   await page.waitForSelector('#plan-border-fx:not([hidden])');
   assert.equal(await text(page, '#plan-border-fx'), '฿100 = RM12.95 (Bank Negara, 2026-11-24)');
@@ -4145,7 +4238,7 @@ await check('a land border: into Thailand at Bukit Kayu Hitam, when it\'s open, 
   await roll(page, trip, 26000, 26600, 60);
   await page.waitForFunction(() => (window.__said || []).some((x) => /^Sempadan Thailand di Bukit Kayu Hitam, .+ lagi\. Sediakan pasport dan dokumen kereta\.$/.test(x.text)), null, { timeout: 15000 });
   await roll(page, trip, 44000, 46000, 60);
-  await page.waitForFunction(() => (window.__said || []).some((x) => x.text === 'Selamat datang ke Thailand. Pandu di sebelah kiri, seperti di Malaysia. Polis: 191.'), null, { timeout: 15000 });
+  await page.waitForFunction(() => (window.__said || []).some((x) => x.text === 'Selamat datang ke Thailand. Pandu di sebelah kiri, seperti di Malaysia. Polis: 191. Di Thailand, had laju 90 di luar bandar, 80 dalam bandar.'), null, { timeout: 15000 });
   assert.deepEqual(log.errors, []);
   await ctx.close();
 });
