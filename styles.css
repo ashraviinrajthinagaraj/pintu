@@ -2038,7 +2038,7 @@ a { color: inherit; }
 /* A land border: the papers to bring, as a list to tick off in your head */
 .plan-border .plan-icon { background: #1E3A2E; color: #7ED6A2; }
 .plan-border.is-shut .plan-icon { background: #E5483B; color: #fff; }
-.plan-open .plan-icon, .plan-pnr .plan-icon, .plan-sights .plan-icon { align-self: flex-start; margin-top: 2px; }
+.plan-open .plan-icon, .plan-pnr .plan-icon, .plan-sights .plan-icon, .plan-holiday .plan-icon { align-self: flex-start; margin-top: 2px; }
 .plan-sights-list li.sight { flex-wrap: wrap; }
 .plan-sights-list .sight-more { flex-basis: 100%; padding: 0 0 10px; }
 .plan-sights-list .sight-more p { margin: 0 0 6px; color: var(--mute); font-size: 15px; line-height: 1.45; }

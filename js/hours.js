@@ -7,7 +7,8 @@
 // 10:00-22:00; Fr 14:30-22:00" is closed on Friday until after Friday prayers)
 // and "Mon"-style day names. Anything else (months, dates, sunset, "by
 // appointment") isn't guessed at: the hours are taken as unknown, and nothing is
-// said. Public holidays (PH) aren't known here, so rules for them are left out.
+// said. Rules for public holidays (PH) are kept apart, and used on a day the
+// caller says is one (see holidays.js).
 
 const DAYS = { mo: 1, tu: 2, we: 3, th: 4, fr: 5, sa: 6, su: 0 };
 const ORDER = [1, 2, 3, 4, 5, 6, 0];   // Monday first, as OpenStreetMap counts
@@ -15,7 +16,8 @@ const DAY = 24 * 60;
 
 // The hours as seven days (0 Sunday … 6 Saturday, as Date counts), each a list
 // of [from, to] in minutes after that day's midnight; `to` past 1440 runs into
-// the next day. Null when the hours can't be read.
+// the next day; `ph`, the same for a public holiday, when the hours say. Null
+// when the hours can't be read.
 export function parseHours(text) {
   if (typeof text !== 'string') return null;
   let s = text.trim().replace(/[–—]/g, '-').replace(/\s+/g, ' ')
@@ -24,6 +26,7 @@ export function parseHours(text) {
   if (!s || s.length > 255 || /["|]/.test(s)) return null;
   if (/^24\/7$/.test(s)) return { days: Array.from({ length: 7 }, () => [[0, DAY]]), always: true };
   const days = Array.from({ length: 7 }, () => null);
+  let ph = null;
   let any = false;
   for (const rule of s.split(';').map((r) => r.trim()).filter(Boolean)) {
     let rest = rule;
@@ -41,6 +44,7 @@ export function parseHours(text) {
         }
         any = true;
       }
+      if (sel.ph) ph = first || !ph ? [...times.ranges] : [...ph, ...times.ranges];
       first = false;
       if (!rest) break;
       // An additional rule: ", Sa 09:00-12:00".
@@ -50,23 +54,25 @@ export function parseHours(text) {
     }
   }
   if (!any) return null;
-  return { days: days.map((d) => d || []), always: false };
+  return { days: days.map((d) => d || []), always: false, ph };
 }
 
-// "Mo-Fr,Su" at the start of `s`, or nothing (every day). `skip`: only public
-// or school holidays, which aren't known.
+// "Mo-Fr,Su" at the start of `s`, or nothing (every day). `ph`: public
+// holidays too; `skip`: only holidays (public or school), no weekdays.
 function readDays(s) {
   const m = /^((?:Mo|Tu|We|Th|Fr|Sa|Su|Ph|Sh)(?: ?- ?(?:Mo|Tu|We|Th|Fr|Sa|Su))?(?: ?, ?(?:Mo|Tu|We|Th|Fr|Sa|Su|Ph|Sh)(?: ?- ?(?:Mo|Tu|We|Th|Fr|Sa|Su))?)*)(?=$| |:)/.exec(s);
   if (!m) {
     // No days: every day, unless what's there is some other selector.
-    if (/^(?:[0-9]{1,2}:[0-9]{2}|off|closed|open)\b/i.test(s)) return { days: [0, 1, 2, 3, 4, 5, 6], skip: false, rest: s };
+    if (/^(?:[0-9]{1,2}:[0-9]{2}|off|closed|open)\b/i.test(s)) return { days: [0, 1, 2, 3, 4, 5, 6], skip: false, ph: false, rest: s };
     return null;
   }
   const out = new Set();
   let holidaysOnly = true;
+  let ph = false;
   for (const part of m[1].split(/ ?, ?/)) {
     const [a, b] = part.split(/ ?- ?/).map((x) => x.toLowerCase());
-    if (a === 'ph' || a === 'sh') continue;
+    if (a === 'ph') { ph = true; continue; }
+    if (a === 'sh') continue;
     holidaysOnly = false;
     if (!b) { out.add(DAYS[a]); continue; }
     // Fr-Mo wraps past Sunday.
@@ -80,7 +86,7 @@ function readDays(s) {
   }
   let rest = s.slice(m[0].length).trimStart();
   if (rest.startsWith(':')) rest = rest.slice(1).trimStart();   // "Mo-Fr: 09:00-17:00"
-  return { days: [...out], skip: holidaysOnly, rest };
+  return { days: [...out], skip: holidaysOnly, ph, rest };
 }
 
 // "09:00-12:00,13:00-17:00", "off", "closed", "open" (all day) or nothing
@@ -107,16 +113,17 @@ function readTimes(s) {
   return { ranges, rest: rest.trim() };
 }
 
-// Open at `ms` (a time, read in the phone's own time zone)?
-export function isOpenAt(h, ms) {
+// Open at `ms` (a time, read in the phone's own time zone)? `isHoliday(ms)`
+// says whether that day is a public holiday where the place is.
+export function isOpenAt(h, ms, isHoliday = null) {
   if (!h) return null;
   if (h.always) return true;
   const d = new Date(ms);
   const day = d.getDay();
   const min = d.getHours() * 60 + d.getMinutes();
-  if (h.days[day].some(([a, b]) => min >= a && min < b)) return true;
-  const before = h.days[(day + 6) % 7];
-  return before.some(([, b]) => b > DAY && min < b - DAY);
+  const on = (at, wd) => (h.ph && isHoliday?.(at) ? h.ph : h.days[wd]);
+  if (on(ms, day).some(([a, b]) => min >= a && min < b)) return true;
+  return on(ms - 86400000, (day + 6) % 7).some(([, b]) => b > DAY && min < b - DAY);
 }
 
 const STEP = 60 * 1000;
@@ -124,19 +131,19 @@ const LOOK = 8 * DAY;
 
 // When it next closes after `ms`, if it's open then; null if it's not open,
 // or doesn't close within a week.
-export function closesAfter(h, ms) {
-  if (!h || h.always || !isOpenAt(h, ms)) return null;
+export function closesAfter(h, ms, isHoliday = null) {
+  if (!h || h.always || !isOpenAt(h, ms, isHoliday)) return null;
   const start = Math.floor(ms / STEP) * STEP;
-  for (let i = 1; i <= LOOK; i++) if (!isOpenAt(h, start + i * STEP)) return start + i * STEP;
+  for (let i = 1; i <= LOOK; i++) if (!isOpenAt(h, start + i * STEP, isHoliday)) return start + i * STEP;
   return null;
 }
 
 // When it next opens after `ms`, if it's shut then; null if it's open, or
 // doesn't open within a week.
-export function opensAfter(h, ms) {
-  if (!h || isOpenAt(h, ms) !== false) return null;
+export function opensAfter(h, ms, isHoliday = null) {
+  if (!h || isOpenAt(h, ms, isHoliday) !== false) return null;
   const start = Math.floor(ms / STEP) * STEP;
-  for (let i = 1; i <= LOOK; i++) if (isOpenAt(h, start + i * STEP)) return start + i * STEP;
+  for (let i = 1; i <= LOOK; i++) if (isOpenAt(h, start + i * STEP, isHoliday)) return start + i * STEP;
   return null;
 }
 
@@ -146,11 +153,11 @@ export const CLOSING_SOON_MS = 30 * 60 * 1000;
 // What to say about a place with hours `h` that you'd reach at `arrive`:
 // { state: 'shut', opens } | { state: 'closing', closes } | { state: 'open' }, or
 // null when the hours aren't known.
-export function atArrival(h, arrive) {
-  const open = isOpenAt(h, arrive);
+export function atArrival(h, arrive, isHoliday = null) {
+  const open = isOpenAt(h, arrive, isHoliday);
   if (open == null) return null;
-  if (!open) return { state: 'shut', opens: opensAfter(h, arrive) };
-  const closes = closesAfter(h, arrive);
+  if (!open) return { state: 'shut', opens: opensAfter(h, arrive, isHoliday) };
+  const closes = closesAfter(h, arrive, isHoliday);
   if (closes != null && closes - arrive <= CLOSING_SOON_MS) return { state: 'closing', closes };
   return { state: 'open', closes };
 }
@@ -223,12 +230,12 @@ export function parseOthers(json, notId) {
 // Of `places` (each { …, hours }) with `times[i]` seconds to get to each,
 // leaving at `leave`: those open when you'd get there and for a while after,
 // quickest first.
-export function openOnes(places, times, leave, max = 4) {
+export function openOnes(places, times, leave, max = 4, isHoliday = null) {
   return places
     .map((p, i) => ({ ...p, s: times[i] }))
     .filter((p) => Number.isFinite(p.s))
     .map((p) => ({ ...p, arrive: leave + p.s * 1000 }))
-    .map((p) => ({ ...p, at: atArrival(p.hours, p.arrive) }))
+    .map((p) => ({ ...p, at: atArrival(p.hours, p.arrive, isHoliday) }))
     .filter((p) => p.at?.state === 'open')
     .sort((a, b) => a.s - b.s)
     .slice(0, max);

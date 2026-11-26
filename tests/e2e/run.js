@@ -242,7 +242,7 @@ async function newApp(browser, { humanVoices = true, realAudio = false, tiles, h
     if (host === 'overpass-api.de' || host === 'overpass.private.coffee' || host === 'overpass.kumi.systems') {
       // Opening hours (asked for every place gone to) are kept apart from what the other tests count.
       const body = route.request().postData();
-      (/opening_hours/.test(decodeURIComponent(body)) ? log.hours : log.overpass).push(body);
+      (/opening_hours|;(node|way|relation)\(\d+\);out tags center;/.test(decodeURIComponent((body || '').replace(/\+/g, ' '))) ? log.hours : log.overpass).push(body);
       if (log.overpassFail) return route.abort();
       const asked = decodeURIComponent((route.request().postData() || '').replace(/\+/g, ' '));
       return route.fulfill({ json: typeof overpass === 'function' ? overpass(asked) : overpass, headers: CORS });
@@ -3915,6 +3915,40 @@ await check('a long drive, too far for the routing server in one go: worked out 
   await page.screenshot({ path: `${shots}/long-trip.png` });
   assert.deepEqual(log.errors, []);
   await ctx.close();
+});
+
+await check('holidays by state: KL to Shah Alam on the Sultan of Selangor\'s birthday, a holiday there and not here', async () => {
+  const shahAlam = [101.5185, 3.0733];
+  const trip = () => buildTrip(P.a, [{ to: shahAlam, type: 1, street: 'Lebuhraya Persekutuan', kph: 60 }]);
+  const { ctx, page } = await newApp(browser, {
+    ...quiet,
+    scale: 2,
+    routeResponse: () => ({ trip: trip() }),
+    photonFeatures: [{ type: 'Feature', geometry: { type: 'Point', coordinates: shahAlam }, properties: { name: 'Shah Alam', city: 'Shah Alam', countrycode: 'MY', osm_key: 'place', osm_value: 'city' } }],
+  });
+  await page.clock.setFixedTime(new Date('2026-12-11T09:00:00+08:00'));
+  await toPreview(page);
+  await page.waitForSelector('#plan-holiday:not([hidden])');
+  assert.equal(await text(page, '#plan-holiday-title'), 'Cuti umum di Selangor: Hari Keputeraan Sultan Selangor');
+  assert.equal(await text(page, '#plan-holiday-detail'), 'Hanya di Selangor, bukan di Kuala Lumpur: di sana jalan lebih lengang dan pejabat tutup, di sini seperti hari bekerja. Anggaran trafik tak tahu cuti negeri, jadi mungkin lebih lama daripada sebenar. Cuti sekolah juga di sana.');
+  await page.locator('#plan-holiday').scrollIntoViewIfNeeded();
+  await page.screenshot({ path: `${shots}/holiday-by-state.png` });
+  // Arriving the next day instead: no holiday.
+  await page.fill('#plan-arrive-time', '08:00');
+  await page.waitForSelector('#plan-holiday', { state: 'hidden' });
+  await ctx.close();
+  // National Day: a holiday everywhere.
+  const national = await newApp(browser, {
+    ...quiet,
+    routeResponse: () => ({ trip: trip() }),
+    photonFeatures: [{ type: 'Feature', geometry: { type: 'Point', coordinates: shahAlam }, properties: { name: 'Shah Alam', city: 'Shah Alam', countrycode: 'MY', osm_key: 'place', osm_value: 'city' } }],
+  });
+  await national.page.clock.setFixedTime(new Date('2027-08-31T09:00:00+08:00'));
+  await toPreview(national.page);
+  await national.page.waitForSelector('#plan-holiday:not([hidden])');
+  assert.equal(await text(national.page, '#plan-holiday-title'), 'Cuti umum: Hari Kebangsaan');
+  assert.match(await text(national.page, '#plan-holiday-detail'), /^Jalan biasanya lebih lengang daripada hari bekerja/);
+  await national.ctx.close();
 });
 
 await check('worth a stop: on a long drive, sights a few minutes off the road when asked, with Wikipedia\'s word on one, and stopping there', async () => {
@@ -8322,6 +8356,16 @@ await check('school zones: said at a time children are arriving, in yellow; not 
   assert.equal(await vis(sunday.page, '#road-alert'), false);
   assert.ok(!(await said(sunday.page)).some((x) => /sekolah/.test(x.text)));
   await sunday.ctx.close();
+
+  // A Monday in the school holidays (5 to 31 December in Kuala Lumpur): quiet too.
+  const holidays = await newApp(browser, { ...quiet, routeResponse: () => ({ trip: townTrip() }), overpass });
+  await holidays.page.clock.setFixedTime(new Date('2026-12-07T07:20:00+08:00'));
+  await toNav(holidays.page);
+  await roll(holidays.page, trip, 0, 500, 12);
+  await holidays.page.waitForTimeout(500);
+  assert.equal(await vis(holidays.page, '#road-alert'), false);
+  assert.ok(!(await said(holidays.page)).some((x) => /sekolah/.test(x.text)));
+  await holidays.ctx.close();
 });
 
 await check('satellite map: a switch on the map and in Settings, kept; and an arrow on the road at the next turn', async () => {

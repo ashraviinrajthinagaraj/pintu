@@ -227,8 +227,9 @@ other starts, and 5:30 to 7 in the evening), a school ahead shows in yellow and 
 speed, and is said once: "Kawasan sekolah 200 meter di hadapan. Perlahan." On school days only:
 Kedah, Kelantan and Terengganu keep Friday and Saturday as the weekend, and the rest of the
 country, Johor included since 2025, Saturday and Sunday (`js/school.js`, the state you're in
-from `data/states.json`). School holidays aren't known, so a quiet school in the holidays is
-still warned of. It's under the same switch as the bumps and crossings.
+from `data/states.json`). Not on a public holiday in that state, nor in the schools' term breaks
+(see Holidays by state); the ministry's extra festive days off aren't known, so on those a quiet
+school is still warned of. It's under the same switch as the bumps and crossings.
 
 ## Ferries
 
@@ -1026,6 +1027,23 @@ On the road, the stretches are worked out again each minute from where the sun i
 2 km or more is shown and said once, a kilometre before it starts ("Matahari rendah di depan untuk 8
 kilometer seterusnya"), when no light, bump, crossing or elephants need the space.
 
+## Holidays by state
+
+`js/holidays.js`, `data/holidays.json`: the public holidays in each state, and the schools' term
+breaks, for December 2026 and 2027. The public holidays are the Prime Minister's Department's
+schedule for 2027 (Human Resources Online listed it on 25 August 2026), with December 2026 from
+ecentral.my's list; the school breaks are the Ministry of Education's academic calendars (group A,
+Kedah, Kelantan and Terengganu, a day ahead of the rest). The Islamic holidays and Deepavali can
+move a day when announced. Update the file each year.
+
+- **The plan**: when the day you leave is a public holiday where you start, or the day you arrive
+  one where you're going, it says which; and when it's a holiday in only one of the two states
+  (KL to Shah Alam on the Sultan of Selangor's birthday), that the other is a working day, and that
+  the traffic estimates don't know state holidays. In the school holidays there, it says so too.
+- **School zones** are quiet on a public holiday in the state you're in, and in its term breaks.
+- **Opening hours**: a place's rules for public holidays (`PH off`, `Sa,PH 09:00-13:00`) are used
+  on a public holiday in its state (see Open when you get there).
+
 ## Worth a stop
 
 `js/sights.js`. On a drive of 60 km or more (by car, motorbike or bicycle), **Cari** under
@@ -1075,9 +1093,9 @@ and lists up to four open then and for half an hour after, the quickest first.
 Only the usual ways of writing hours are read: days, times (with breaks, and past midnight), `off`,
 `24/7`, and a later rule for a day replacing an earlier one, so "Mo-Su 10:00-22:00; Fr 14:30-22:00"
 is shut on Friday until after Friday prayers. Hours written any other way (months, sunset, "by
-appointment") are taken as not known, and nothing is said rather than a guess. Public holidays
-aren't known, so rules for them are left out. The hours are as good as OpenStreetMap's, and the
-plan says where they're from.
+appointment") are taken as not known, and nothing is said rather than a guess. Rules for public
+holidays are used on a public holiday in the place's state (see Holidays by state). The hours are
+as good as OpenStreetMap's, and the plan says where they're from.
 
 ## Meeting halfway
 

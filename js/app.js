@@ -15,6 +15,7 @@ import { GLARE_SAY_M, betterLeave, glareAlong, glareMetres } from './glare.js';
 import { descentAhead, descentsOn } from './hills.js';
 import { PARK_S, compareParkRide, loadParkRide, parkRideOn, toAsk, verdict } from './parkride.js';
 import { SIGHTS_FROM_KM, articleUrl, detourOf, parseSights, pickSights, shortSummary, sightsQuery, summaryUrl } from './sights.js';
+import { holidayName, holidayOnTrip, loadHolidays, noSchool, publicHoliday, schoolBreak } from './holidays.js';
 import { NAMES, PrayerTimes, closePrayer, parseMonth, prayerDuringTrip } from './prayer.js';
 import { RouteError, distanceAfter, fetchDriveTimes, fetchRoadDetails, fetchRoutes, limitAt, routeProviders, timeBetween } from './routing.js';
 import { MAX_STOPS, suggestOrder } from './errands.js';
@@ -3917,6 +3918,7 @@ function renderPlan() {
   renderPlanFerry(route);
   renderPlanCross();
   renderPlanOrder();
+  renderPlanHoliday(route);
   renderPlanOpen(route);
   renderPlanPnr(route);
   renderPlanMeet(route);
@@ -5771,6 +5773,32 @@ function renderNearby(center) {
   if (list.on && !list.shown.length && !list.unknown) $('explore-status').textContent = t('halalNone');
 }
 
+/* ---------- Holidays by state ---------- */
+
+// A public holiday where you start or where you're going, on the day you'd be
+// there: in only one of the two states, the roads and offices in the other
+// are as on a working day. See holidays.js.
+function renderPlanHoliday(route) {
+  const row = $('plan-holiday');
+  const data = route && !onFoot() ? holidays() : null;
+  const from = data ? stateOf(S.routeFrom) : null;
+  const to = data ? stateOf(S.dest) : null;
+  const times = data && (from || to) ? tripTimes(route) : null;
+  const h = times ? holidayOnTrip(data, { leave: times.leave, arrive: times.arrive, from, to }) : null;
+  row.hidden = !h;
+  if (!h) return;
+  const lang = getLang();
+  const name = holidayName(h.holiday, lang);
+  const split = h.at !== 'both' && h.other && h.other !== h.state;
+  $('plan-holiday-icon').innerHTML = UI.calendar;
+  $('plan-holiday-title').textContent = h.state && (split || !publicHoliday(data, Date.parse(`${h.holiday.date}T12:00:00+08:00`), null))
+    ? t('holTitleState', { name, state: h.state }) : t('holTitle', { name });
+  const bits = [split ? t(h.at === 'end' ? 'holThereOnly' : 'holHereOnly', { state: h.state, other: h.other }) : t('holBoth')];
+  if (split) bits.push(t('holTraffic'));
+  if (schoolBreak(data, times.arrive, to)) bits.push(t('holSchool'));
+  $('plan-holiday-detail').textContent = bits.join(' ');
+}
+
 /* ---------- Open when you get there ---------- */
 
 // The destination's opening hours from OpenStreetMap, asked once a place;
@@ -5802,6 +5830,13 @@ function hoursOf(place) {
   return null;
 }
 
+// Whether a day is a public holiday where a place is, for its opening hours.
+function holidayThere(place) {
+  const data = holidays();
+  const state = stateOf(place);
+  return data && state ? (ms) => !!publicHoliday(data, ms, state) : null;
+}
+
 // When you'd leave and get there: as the arrive-by time asks, or leaving now.
 function tripTimes(route) {
   const now = Date.now();
@@ -5825,7 +5860,8 @@ function renderPlanOpen(route) {
   const row = $('plan-open');
   const info = route ? hoursOf(S.dest) : null;
   const times = info ? tripTimes(route) : null;
-  const at = info ? atArrival(info.hours, times.arrive) : null;
+  const isHoliday = holidayThere(S.dest);
+  const at = info ? atArrival(info.hours, times.arrive, isHoliday) : null;
   row.hidden = !at || at.state === 'open';
   if (row.hidden) return;
   const key = `${hoursKey(S.dest)}|${times.arrive}`;
@@ -5894,7 +5930,7 @@ async function findOpen() {
     const from = S.routeFrom && haversine([S.routeFrom.lng, S.routeFrom.lat], [dest.lng, dest.lat]) < 140000 ? S.routeFrom : null;
     const mode = S.mode === 'transit' ? 'car' : S.mode;
     const [row] = await fetchDriveTimes([from || dest], { targets: places, signal: ctrl.signal, mode, avoidTolls: S.avoidTolls });
-    const found = openOnes(places, row, from ? times.leave : times.arrive);
+    const found = openOnes(places, row, from ? times.leave : times.arrive, 4, holidayThere(dest));
     done({ state: found.length ? 'done' : 'none', found });
   } catch {
     done({ state: 'failed' });
@@ -7431,14 +7467,31 @@ function loadFeatures(route) {
 // state you're in (Kedah, Kelantan and Terengganu have Friday and Saturday off).
 function schoolHours(fix) {
   const now = Date.now();
+  if (!S.schoolState || now - S.schoolState.at > 5 * 60000) {
+    S.schoolState = { at: now, name: stateOf(fix) };
+  }
+  // Not on a public holiday there, nor in the term break (see holidays.js).
+  return schoolTime(now, S.schoolState.name) && !noSchool(holidays(), now, S.schoolState.name);
+}
+
+// The states, and the holidays, loaded the first time they're wanted.
+function stateOf(p) {
   if (!S.statesList && !S.statesAsked) {
     S.statesAsked = true;
-    loadStates().then((list) => { S.statesList = list; }).catch(() => { S.statesAsked = false; });
+    loadStates().then((list) => { S.statesList = list; rerenderPlan(); }).catch(() => { S.statesAsked = false; });
   }
-  if (!S.schoolState || now - S.schoolState.at > 5 * 60000) {
-    S.schoolState = { at: now, name: S.statesList ? stateAt(S.statesList, fix.lng, fix.lat) : null };
+  return S.statesList && p ? stateAt(S.statesList, p.lng, p.lat) : null;
+}
+function holidays() {
+  if (!S.holidays && !S.holidaysAsked) {
+    S.holidaysAsked = true;
+    loadHolidays().then((data) => { S.holidays = data; rerenderPlan(); }).catch(() => { S.holidaysAsked = false; });
   }
-  return schoolTime(now, S.schoolState.name);
+  return S.holidays || null;
+}
+function rerenderPlan() {
+  const route = S.routes[S.selected];
+  if (S.view === 'preview' && route && S.routeState === 'ready') { renderPlanHoliday(route); renderPlanOpen(route); }
 }
 
 function renderRoadFeature(st, fix) {
@@ -9558,7 +9611,7 @@ function wire() {
       loadTraffic();
     }
   });
-  $('plan-arrive-time').addEventListener('input', () => { renderPlanArrive(S.routes[S.selected]); renderPlanOpen(S.routes[S.selected]); renderPlanSun(S.routes[S.selected]); });
+  $('plan-arrive-time').addEventListener('input', () => { renderPlanArrive(S.routes[S.selected]); renderPlanOpen(S.routes[S.selected]); renderPlanSun(S.routes[S.selected]); renderPlanHoliday(S.routes[S.selected]); });
   $('plan-best').addEventListener('click', () => {
     S.bestOpen = !S.bestOpen;
     renderPlanBest(S.routes[S.selected]);

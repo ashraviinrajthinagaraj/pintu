@@ -65,10 +65,21 @@ test('what can\'t be read is unknown, never a guess', () => {
   assert.equal(atArrival(null, at(WED, 10)), null);
 });
 
-test('public holidays aren\'t known here, so their rules are left out', () => {
+test('public holidays: their own rules, on a day said to be one', () => {
   const h = parseHours('Mo-Fr 09:00-17:00; Sa,PH 09:00-13:00; Su off');
   assert.equal(isOpenAt(h, at(SAT, 12)), true);
   assert.equal(isOpenAt(h, at(SUN, 12)), false);
+  // Wednesday, a holiday: Saturday's hours.
+  const holiday = (ms) => new Date(ms).getDate() === WED;
+  assert.equal(isOpenAt(h, at(WED, 15)), true);
+  assert.equal(isOpenAt(h, at(WED, 15), holiday), false);
+  assert.equal(isOpenAt(h, at(WED, 12), holiday), true);
+  assert.deepEqual(atArrival(h, at(WED, 14), holiday), { state: 'shut', opens: at(THU, 9) });
+  // Closed on holidays; the next day as usual.
+  const shut = parseHours('Mo-Su 10:00-22:00; PH off');
+  assert.equal(isOpenAt(shut, at(WED, 12), holiday), false);
+  assert.equal(opensAfter(shut, at(WED, 12), holiday), at(THU, 10));
+  assert.equal(isOpenAt(shut, at(WED, 12)), true, 'not known to be a holiday: as usual');
 });
 
 test('at arrival: shut (with when it opens), closing soon, or open', () => {
