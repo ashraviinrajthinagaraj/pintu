@@ -10,8 +10,8 @@ import { lngLatToTile, readRoads, tileAddress, TILE_Z } from './tiles.js';
 const KEPT = 40;
 const cache = new Map();
 
-function tileRoads(tile, { tileUrl, fetchImpl }) {
-  const key = `${tile.x}/${tile.y}`;
+function tileRoads(tile, { tileUrl, fetchImpl, layer = 'transportation' }) {
+  const key = `${layer}:${tile.x}/${tile.y}`;
   if (cache.has(key)) return cache.get(key);
   const job = fetchImpl(tileAddress(tileUrl, tile))
     .then((res) => {
@@ -19,7 +19,7 @@ function tileRoads(tile, { tileUrl, fetchImpl }) {
       if (!res.ok) throw new Error(`tile ${res.status}`);
       return res.arrayBuffer();
     })
-    .then((buf) => readRoads(buf, tile))
+    .then((buf) => readRoads(buf, tile, layer))
     .catch((err) => { cache.delete(key); throw err; });
   cache.set(key, job);
   while (cache.size > KEPT) cache.delete(cache.keys().next().value);
@@ -28,7 +28,7 @@ function tileRoads(tile, { tileUrl, fetchImpl }) {
 
 // The roads within `margin` metres of a point: its tile, and any next to it
 // that close.
-export async function roadsAround(lng, lat, { tileUrl, fetchImpl = (...a) => fetch(...a), margin = 40 } = {}) {
+export async function roadsAround(lng, lat, { tileUrl, fetchImpl = (...a) => fetch(...a), margin = 40, layer = 'transportation' } = {}) {
   if (!tileUrl) return [];
   const [tx, ty] = lngLatToTile(lng, lat, TILE_Z);
   const x = Math.floor(tx), y = Math.floor(ty);
@@ -40,7 +40,7 @@ export async function roadsAround(lng, lat, { tileUrl, fetchImpl = (...a) => fet
   if (fx > 1 - edge) tiles.push([x + 1, y]);
   if (fy < edge) tiles.push([x, y - 1]);
   if (fy > 1 - edge) tiles.push([x, y + 1]);
-  const all = await Promise.all(tiles.map(([tx2, ty2]) => tileRoads({ x: tx2, y: ty2, z: TILE_Z }, { tileUrl, fetchImpl }).catch(() => [])));
+  const all = await Promise.all(tiles.map(([tx2, ty2]) => tileRoads({ x: tx2, y: ty2, z: TILE_Z }, { tileUrl, fetchImpl, layer }).catch(() => [])));
   return all.flat();
 }
 export const forgetRoadTiles = () => cache.clear();

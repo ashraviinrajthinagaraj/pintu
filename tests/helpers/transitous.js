@@ -97,3 +97,15 @@ export function masjidJamekTimes(base = '2026-11-23T00:30:00Z') {
     previousPageCursor: 'EARLIER|1', nextPageCursor: 'LATER|2',
   };
 }
+
+// KL Sentral to Ipoh by ETS: a walk, the train, a walk.
+export function etsTrip(base = '2026-11-28T01:20:00Z') {
+  return {
+    duration: 150 * 60, startTime: at(base, 0), endTime: at(base, 150), transfers: 0,
+    legs: [
+      { mode: 'WALK', duration: 600, distance: 700, startTime: at(base, 0), endTime: at(base, 10), from: { name: 'START', lat: 3.1336, lon: 101.6862 }, to: { name: 'KL SENTRAL', lat: 3.1344, lon: 101.6862 }, legGeometry: line([[101.6862, 3.1336], [101.6862, 3.1344]]) },
+      { mode: 'LONG_DISTANCE', duration: 130 * 60, startTime: at(base, 10), endTime: at(base, 140), scheduledStartTime: at(base, 10), scheduledEndTime: at(base, 140), realTime: false, routeShortName: 'ETS 9121', routeLongName: 'ETS Platinum', routeColor: '', agencyName: 'KTMB', tripTo: { name: 'BUTTERWORTH' }, from: { name: 'KL SENTRAL', lat: 3.1344, lon: 101.6862, departure: at(base, 10) }, to: { name: 'IPOH', lat: 4.5975, lon: 101.0742, arrival: at(base, 140) }, intermediateStops: [{ name: 'KUALA KUBU BHARU', arrival: at(base, 60) }], legGeometry: line([[101.6862, 3.1344], [101.0742, 4.5975]]) },
+      { mode: 'WALK', duration: 600, distance: 650, startTime: at(base, 140), endTime: at(base, 150), from: { name: 'IPOH', lat: 4.5975, lon: 101.0742 }, to: { name: 'END', lat: 4.5952, lon: 101.0901 }, legGeometry: line([[101.0742, 4.5975], [101.0901, 4.5952]]) },
+    ],
+  };
+}

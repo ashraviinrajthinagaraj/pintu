@@ -21,7 +21,7 @@ const pointAtS = (route, s) => pointAt(route, s);
 import { lngLatToTile } from '../../js/tiles.js';
 import { encodeTile } from '../helpers/mvt.js';
 import { feed as feedRT, vehicle as vehicleRT } from '../helpers/gtfs-rt.js';
-import { klTrip, masjidJamekStops, masjidJamekTimes, pjTrip, plan as transitPlan } from '../helpers/transitous.js';
+import { etsTrip, klTrip, masjidJamekStops, masjidJamekTimes, pjTrip, plan as transitPlan } from '../helpers/transitous.js';
 import { trimPlan } from '../../server/transit.js';
 import { trimDepartures } from '../../server/departures.js';
 import { HEAVY, RAIN, radarList, radarTile } from '../helpers/radar-tile.js';
@@ -3910,6 +3910,87 @@ await check('a day out: how long at each stop, when you\'d be there, and the day
   await page.evaluate(() => document.getElementById('plan-day').scrollIntoView({ block: 'center' }));
   await page.waitForTimeout(200);
   await page.screenshot({ path: `${shots}/day-out.png` });
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
+await check('drive or take the ETS: on a long drive, the train door to door, with how long against driving', async () => {
+  const ipoh = buildTrip(P.a, [{ to: [101.09, 4.595], type: 1, street: ['E1', 'Lebuhraya Utara–Selatan'], kph: 100, highway: true }]);
+  const asked = [];
+  const appServer = (url) => {
+    if (url.pathname !== '/transit') return null;
+    asked.push(url);
+    return trimPlan(transitPlan([etsTrip()]));
+  };
+  const { ctx, page, log } = await newApp(browser, { ...quiet, scale: 2, appServer, routeResponse: () => ({ trip: ipoh }) });
+  await page.clock.setFixedTime(new Date('2026-11-28T09:00:00+08:00'));
+  await toPreview(page);
+  await page.waitForSelector('#plan-ets:not([hidden])');
+  assert.equal(await text(page, '#plan-ets-title'), 'Atau naik ETS: 2 j 30 min dari pintu ke pintu');
+  assert.match(await text(page, '#plan-ets-detail'), /^ETS 9121 bertolak dari KL SENTRAL|^ETS 9121 bertolak dari KL Sentral/);
+  assert.match(await text(page, '#plan-ets-detail'), /Memandu: \d j \d+ min\. (Lebih cepat daripada memandu\.|Lebih lama .+, tapi anda boleh berehat\.)$/);
+  assert.equal(await page.getAttribute('#plan-ets-tickets', 'href'), 'https://www.ktmb.com.my/');
+  assert.equal(asked.length, 1, 'asked once');
+  await page.evaluate(() => document.getElementById('plan-ets').scrollIntoView({ block: 'center' }));
+  await page.waitForTimeout(200);
+  await page.screenshot({ path: `${shots}/ets-plan.png` });
+  await page.click('#plan-ets-go');
+  await page.waitForFunction(() => document.getElementById('mode-transit').getAttribute('aria-checked') === 'true');
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
+await check('the last train home: out in the evening, far from home, when the last one leaves', async () => {
+  const home = { lng: 101.7123, lat: 3.1579, name: 'Rumah' };
+  const asked = [];
+  const appServer = (url) => {
+    if (url.pathname !== '/transit') return null;
+    asked.push(url);
+    return trimPlan(transitPlan([klTrip('2026-11-26T15:05:00Z'), klTrip('2026-11-26T15:41:00Z')]));
+  };
+  const { ctx, page, log } = await newApp(browser, { scale: 2, appServer, storage: { 'pintu.safetySeen': 'true', 'pintu.settings': { transit: true }, 'pintu.saved': { home } } });
+  await page.clock.setFixedTime(new Date('2026-11-26T22:10:00+08:00'));
+  await page.click('#btn-locate');
+  await page.evaluate(() => window.__gps.push(101.6862, 3.1336, { accuracy: 10 }));
+  await page.waitForSelector('#last-note:not([hidden])');
+  assert.match(await text(page, '#last-text'), /^Tren terakhir ke rumah bertolak dari KL Sentral.* 11:42 PTG\.$/);
+  assert.equal(asked[0].searchParams.get('arriveBy'), '1', 'arriving by the end of the night');
+  assert.equal(asked[0].searchParams.get('time'), '2026-11-26T18:30:00.000Z');
+  await page.screenshot({ path: `${shots}/last-train.png` });
+  await page.click('#last-see');
+  await page.waitForSelector('#preview:not([hidden])');
+  await page.waitForFunction(() => document.getElementById('mode-transit').getAttribute('aria-checked') === 'true');
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
+await check('broken down: where you are for PLUSRonda, PLUSLine on a PLUS road, what to do, and the nearest workshops', async () => {
+  const trip = prepareTrip(buildTrip(P.a, [{ to: [101.75, 3.15], type: 1, street: ['E2', 'Lebuhraya Utara–Selatan'], kph: 100, highway: true }]));
+  const overpass = (q) => (/milestone/.test(q) ? { elements: [{ type: 'node', id: 120, lat: 3.1501, lon: 101.712, tags: { highway: 'milestone', distance: '301.4' } }] }
+    : /car_repair/.test(q) ? { elements: [
+      { type: 'node', id: 121, lat: 3.151, lon: 101.713, tags: { shop: 'car_repair', name: 'Bengkel Kereta Maju', opening_hours: 'Mo-Su 08:00-20:00', phone: '+60 3-4021 1234' } },
+      { type: 'node', id: 122, lat: 3.149, lon: 101.711, tags: { shop: 'tyres', name: 'Kedai Tayar Jaya' } },
+    ] } : OVERPASS);
+  const { ctx, page, log } = await newApp(browser, { ...quiet, scale: 2, overpass, routeResponse: () => ({ trip: buildTrip(P.a, [{ to: [101.75, 3.15], type: 1, street: ['E2', 'Lebuhraya Utara–Selatan'], kph: 100, highway: true }]) }) });
+  await page.clock.setFixedTime(new Date('2026-11-26T14:00:00+08:00'));
+  await toNav(page);
+  await roll(page, trip, 0, 1300, 25);
+  await page.click('#btn-sos-nav');
+  await page.waitForSelector('#sos:not([hidden])');
+  assert.equal(await text(page, '#sos-breakdown'), 'Kereta rosak?');
+  await page.click('#sos-breakdown');
+  await page.waitForSelector('#breakdown:not([hidden])');
+  assert.equal(await text(page, '#bd-road'), 'E2 Lebuhraya Utara–Selatan, arah timur');
+  await page.waitForFunction(() => /KM 301,4|KM 301\.4/.test(document.getElementById('bd-km').textContent));
+  assert.equal(await page.getAttribute('#bd-call', 'href'), 'tel:1800880000');
+  assert.equal(await text(page, '#bd-call'), 'Telefon PLUSLine 1800 88 0000');
+  assert.match(await text(page, '#bd-call-note'), /^Percuma\. PLUSRonda/);
+  assert.equal(await page.locator('#bd-steps li').count(), 4);
+  await page.waitForFunction(() => document.querySelectorAll('#bd-shops li').length === 2);
+  assert.match(await text(page, '#bd-shops li:first-child'), /^Bengkel Kereta Maju/);
+  assert.equal(await page.getAttribute('#bd-shops li:first-child a', 'href'), 'tel:+60340211234');
+  await page.screenshot({ path: `${shots}/breakdown.png`, fullPage: true });
+  await noOverflow(page, 'breakdown');
   assert.deepEqual(log.errors, []);
   await ctx.close();
 });

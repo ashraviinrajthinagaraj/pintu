@@ -48,6 +48,13 @@
       <button id="care-ok" class="plate plate-btn plate-small" type="button"></button>
     </div>
   </div>
+  <div id="last-note" class="resume care-note last-note" role="status" hidden>
+    <p id="last-text"></p>
+    <div class="resume-actions">
+      <button id="last-see" class="plate plate-btn plate-small" type="button"></button>
+      <button id="last-ok" class="plate plate-btn plate-small plate-ghost" type="button"></button>
+    </div>
+  </div>
   <div id="resume" class="resume" hidden>
     <p id="resume-text"></p>
     <div class="resume-actions">
@@ -283,6 +290,14 @@
     <div id="plan-jumaat" class="plan-row plan-other plan-jumaat" hidden>
       <span id="plan-jumaat-icon" class="plan-icon"></span>
       <div class="plan-main"><strong id="plan-jumaat-title"></strong><span id="plan-jumaat-detail"></span></div>
+    </div>
+    <!-- A long drive: or the ETS, door to door -->
+    <div id="plan-ets" class="plan-row plan-other plan-ets" hidden>
+      <span id="plan-ets-icon" class="plan-icon"></span>
+      <div class="plan-main">
+        <strong id="plan-ets-title"></strong><span id="plan-ets-detail"></span><span id="plan-ets-credit" class="plan-credit"></span>
+        <span class="plan-actions"><button id="plan-ets-go" class="link-btn" type="button"></button><a id="plan-ets-tickets" class="link-btn" target="_blank" rel="noopener"></a></span>
+      </div>
     </div>
     <!-- A pasar malam on the road while it's on -->
     <div id="plan-market" class="plan-row plan-other plan-market" hidden>
@@ -835,11 +850,33 @@
     <p id="sos-coords" class="sos-coords"></p>
   </div>
   <button id="sos-share" class="plate plate-btn plate-ghost sheet-action" type="button"></button>
+  <button id="sos-breakdown" class="plate plate-btn plate-ghost sheet-action" type="button"></button>
   <p id="sos-told" class="sos-told" hidden></p>
   <button id="sos-ok" class="link-btn" type="button" hidden></button>
   <p id="sos-hosp-label" class="field-label"></p>
   <p id="sos-hosp-status" class="tip"></p>
   <ol id="sos-hospitals" class="sos-hospitals"></ol>
+</section>
+
+<!-- Broken down: where you are for the tow truck, who to call, what to do, the nearest workshops -->
+<section id="breakdown" class="sheet sheet-auto sheet-over" hidden>
+  <div class="sheet-grip" aria-hidden="true"></div>
+  <div class="sheet-head">
+    <button id="bd-back" class="icon-btn" type="button"></button>
+    <div class="dest-title"><h2 id="bd-title"></h2></div>
+  </div>
+  <div class="sos-where">
+    <p id="bd-where-label" class="field-label"></p>
+    <p id="bd-road" class="bd-road"></p>
+    <p id="bd-km" class="tip"></p>
+    <p id="bd-coords" class="sos-coords"></p>
+  </div>
+  <a id="bd-call" class="sos-call bd-call" hidden></a>
+  <p id="bd-call-note" class="tip"></p>
+  <ol id="bd-steps" class="bd-steps"></ol>
+  <p id="bd-shops-label" class="field-label"></p>
+  <p id="bd-shops-status" class="tip"></p>
+  <ol id="bd-shops" class="sos-hospitals"></ol>
 </section>
 
 <!-- Choose where a simulated drive jumps to -->

@@ -14,7 +14,7 @@ import { hoursQuery, pickHours, atArrival, othersQuery, parseOthers, openOnes, p
 import { noteFor, withNote } from './notes.js';
 import { pickupDue, sendMessage } from './message.js';
 import { bendAhead, bendSeries, bendsOn } from './bends.js';
-import { WrongWayWatch, againstTraffic, roadsAround, tunnelsOn } from './roadlines.js';
+import { WrongWayWatch, againstTraffic, roadsAround, toSegment, tunnelsOn } from './roadlines.js';
 import { QUIET_KINDS, QUIET_SHARE, TripCells, knownAt, knownShare, withTrip } from './familiar.js';
 import { GLARE_SAY_M, betterLeave, glareAlong, glareMetres, sunPosition } from './glare.js';
 import { descentAhead, descentsOn } from './hills.js';
@@ -23,6 +23,8 @@ import { SIGHTS_FROM_KM, articleUrl, detourOf, parseSights, pickSights, shortSum
 import { dayOf, dayOff, holidayName, holidayOnTrip, loadHolidays, noSchool, publicHoliday, schoolBreak } from './holidays.js';
 import { fetchWash, isWet, washDay } from './wash.js';
 import { fetchShade, shadeOf, shadiest, sunHigh, worthSwitching } from './shade.js';
+import { ETS_MIN_M, lastHome, lateEvening, nightEnd, trainOption } from './rail.js';
+import { PLUS_LINE, isPlusRoad, milestoneQuery, nearestMilestone, parseWorkshops, rankWorkshops, telOf, workshopQuery } from './breakdown.js';
 import { DARK_PLAN_M, DARK_SAY_M, NARROW_PLAN_M, fetchRoadways, inTheDark, isNarrow, isUnlit, jumaatWindow, marketsOnWay, mayMeetJumaat, mayMeetMarket, metresOf, mosquesAtPrayers, mosquesOn, stretchesOn, summarise } from './roadways.js';
 import { fetchCorners } from './corners.js';
 import { avoidPointsOf, cleanAvoid, pointsAlong, roadsOf, stillOn, withRoad, withoutRoad } from './avoid.js';
@@ -476,6 +478,7 @@ function applyStaticText() {
   $('sos-call').textContent = t('sosCall');
   $('sos-where-label').textContent = t('sosWhere');
   $('sos-share').textContent = t('sosShare');
+  $('sos-breakdown').textContent = t('sosBreakdown');
   $('sos-hosp-label').textContent = t('sosHospitals');
   $('road-text').textContent = t('roadText');
   $('road-on-label').textContent = t('roadOn');
@@ -516,6 +519,8 @@ function applyStaticText() {
   $('plan-other-icon').innerHTML = UI.route;
   $('plan-tng-icon').innerHTML = UI.card;
   $('sos-back').innerHTML = UI.back;
+  $('bd-back').innerHTML = UI.back;
+  $('bd-back').setAttribute('aria-label', t('back'));
   $('btn-sos').setAttribute('aria-label', t('sosBtn'));
   $('btn-sos-nav').setAttribute('aria-label', t('sosBtn'));
   $('plan-toll-chev').innerHTML = UI.chevron;
@@ -901,7 +906,7 @@ function applyTheme() {
 /* ---------- Views ---------- */
 
 // Sheets that open over the main screen, in place of its buttons.
-const IDLE_SHEETS = new Set(['explore', 'placecard', 'car', 'watch', 'hikewatch', 'guardwatch', 'sos']);
+const IDLE_SHEETS = new Set(['explore', 'placecard', 'car', 'watch', 'hikewatch', 'guardwatch', 'sos', 'breakdown']);
 
 function show(view) {
   S.view = view;
@@ -2073,6 +2078,7 @@ function render() {
   $('arrival').hidden = view !== 'arrival';
   $('settings').hidden = overlay !== 'settings';
   $('sos').hidden = overlay !== 'sos';
+  $('breakdown').hidden = overlay !== 'breakdown';
   $('vehicle').hidden = overlay !== 'vehicle';
   $('summary').hidden = overlay !== 'summary';
   $('wrapped').hidden = overlay !== 'wrapped';
@@ -2252,6 +2258,8 @@ function receiveFix(fix) {
   }
   if (S.view === 'preview' && S.start) renderActions();
   if (S.view === 'idle' && !hiking()) { refreshSavedEtas(); renderCarPill(); }
+  // Out in the evening: the last train home, looked at now and then.
+  if (S.view === 'idle' && !S.sim && Date.now() - (S.lastTrainLook || 0) > 5 * 60000) { S.lastTrainLook = Date.now(); checkLastTrain(); }
   if (hiking() && !S.sim) noteHike(fix);
   if (S.overlay === 'pointback') renderPointBack();
   if (S.overlay === 'ride') renderRide();
@@ -4052,6 +4060,7 @@ function renderPlan() {
   renderPlanNarrow(route);
   renderPlanJumaat(route);
   renderPlanMarket(route);
+  renderPlanEts(route);
   renderPlanAvoid(route);
   renderPlanKnown(route);
   renderPlanWalk(route);
@@ -4863,6 +4872,226 @@ function renderPlanKnown(route) {
   $('plan-known-title').textContent = t('knownTitle');
   $('plan-known-detail').textContent = t(S.quietOff ? 'knownTalk' : 'knownDetail');
   $('plan-known-go').textContent = t(S.quietOff ? 'knownQuiet' : 'knownLoud');
+}
+
+/* ---------- Drive or take the ETS ---------- */
+
+// A long drive: the train too, door to door, leaving about when you would
+// (see rail.js). Asked once per trip.
+function etsFor(route) {
+  if (!route || !CONFIG.server || !S.dest || !S.routeFrom || !(S.mode === 'car' || S.mode === 'motorcycle') || route.length < ETS_MIN_M) return null;
+  const key = `${S.routeFrom.lat.toFixed(3)},${S.routeFrom.lng.toFixed(3)}>${S.dest.lat.toFixed(3)},${S.dest.lng.toFixed(3)}`;
+  if (S.ets?.key === key) return S.ets.ready ? S.ets.option : null;
+  const mine = { key, ready: false };
+  S.ets = mine;
+  const { leave } = tripTimes(route);
+  planTrips({ server: CONFIG.server, from: S.routeFrom, to: S.dest, when: Math.max(Date.now(), leave), lang: getLang(), version: CONFIG.version })
+    .then((json) => {
+      mine.option = trainOption(prepareTrips(json, { from: t('myLocation'), to: S.dest.name }).trips, leave);
+      mine.ready = true;
+      const r = S.routes[S.selected];
+      if (S.ets === mine && S.view === 'preview' && r) renderPlanEts(r);
+    })
+    .catch(() => { if (S.ets === mine) { mine.ready = true; mine.option = null; } });
+  return null;
+}
+
+function renderPlanEts(route) {
+  const row = $('plan-ets');
+  const opt = etsFor(route);
+  row.hidden = !opt;
+  if (!opt) return;
+  const lang = getLang();
+  const { trip, train } = opt;
+  const drive = withTraffic(route);
+  const door = trip.seconds;
+  $('plan-ets-icon').innerHTML = UI.train;
+  $('plan-ets-title').textContent = t('etsTitle', { time: fmtDuration(door, lang) });
+  const said = t('etsDetail', { train: train.name || 'ETS', station: train.from.name, clock: fmtClock(new Date(train.start), lang), arrive: fmtClock(new Date(trip.end), lang), drive: fmtDuration(drive, lang) });
+  const versus = door <= drive ? t('etsQuicker') : t('etsSlower', { time: fmtDuration(door - drive, lang) });
+  $('plan-ets-detail').textContent = `${said} ${versus}`;
+  $('plan-ets-credit').textContent = t('etsSource');
+  $('plan-ets-go').textContent = t('etsSee');
+  $('plan-ets-tickets').textContent = t('etsTickets');
+  $('plan-ets-tickets').href = KTMB_URL;
+}
+
+/* ---------- The last train home ---------- */
+
+// Out in the evening, far from home, with buses and trains on: the last way
+// home tonight, and when it leaves. Asked at most every half hour.
+const LAST_ASK_MS = 30 * 60000;
+async function checkLastTrain() {
+  const home = savedPlaces().home;
+  const now = Date.now();
+  const fix = S.fix;
+  if (!home || !fix || !CONFIG.server || !lateEvening(now) || S.view !== 'idle') return;
+  if (!S.settings.transit && load('mode', 'car') !== 'transit') return;
+  if (haversine([fix.lng, fix.lat], [home.lng, home.lat]) < 3000) return;
+  if (now - (load('lastTrainSeen', 0) || 0) < 3 * 3600e3) return;
+  if (S.lastTrain && now - S.lastTrain.at < LAST_ASK_MS) { renderLastTrain(); return; }
+  try {
+    const json = await planTrips({ server: CONFIG.server, from: fix, to: home, when: nightEnd(now), arriveBy: true, lang: getLang(), version: CONFIG.version });
+    S.lastTrain = { at: now, trip: lastHome(prepareTrips(json, { from: t('myLocation'), to: home.name || t('home') }).trips, now) };
+  } catch {
+    return;
+  }
+  renderLastTrain();
+}
+
+function renderLastTrain() {
+  const note = $('last-note');
+  const trip = S.lastTrain?.trip;
+  note.hidden = !S.lastTrain || S.view !== 'idle';
+  if (note.hidden) return;
+  const lang = getLang();
+  if (trip) {
+    const ride = trip.first;
+    $('last-text').textContent = t('lastTrainNote', { kind: t(`lastKind_${['train', 'metro', 'bus'].includes(ride?.kind) ? ride.kind : 'other'}`), stop: ride?.from.name || '', clock: fmtClock(new Date(ride?.start || trip.start), lang) });
+  } else $('last-text').textContent = t('lastTrainNone');
+  $('last-see').hidden = !trip;
+  $('last-see').textContent = t('lastTrainSee');
+  $('last-ok').textContent = t('careOk');
+}
+
+function seeLastTrain() {
+  const home = savedPlaces().home;
+  if (!home) return;
+  save('lastTrainSeen', Date.now());
+  $('last-note').hidden = true;
+  S.mode = 'transit';
+  save('mode', 'transit');
+  goSaved('home');
+}
+
+/* ---------- Broken down ---------- */
+
+// Where you are, said the way the highway's patrol or a tow truck needs it;
+// who to call; what to do while you wait; the nearest workshops. See breakdown.js.
+function openBreakdown() {
+  gps.start();
+  openOverlay('breakdown');
+  renderBreakdown();
+  loadBreakdown();
+}
+
+// The road you're on: from the route you're driving, or the map's own roads.
+function roadHere() {
+  const st = S.lastState;
+  if (S.route && st?.onRoute) {
+    const ms = S.route.maneuvers;
+    let m = ms[0];
+    for (const x of ms) if ((x.beginDist ?? 0) <= st.s) m = x;
+    const names = [...(m?.street_names || []), ...(m?.begin_street_names || [])];
+    const { name, ref } = roadNames(m || {});
+    return { label: [ref, name].filter(Boolean).join(' ') || '', names };
+  }
+  return S.bdRoad || { label: '', names: [] };
+}
+
+function renderBreakdown() {
+  const fix = S.fix;
+  const lang = getLang();
+  $('bd-title').textContent = t('bdTitle');
+  $('bd-where-label').textContent = t('bdWhereLabel');
+  const road = roadHere();
+  const heading = fix?.heading ?? S.lastState?.heading;
+  const dir = Number.isFinite(heading) ? t(`dir${pointOf(heading)}`) : '';
+  $('bd-road').textContent = road.label ? (dir ? t('bdRoadDir', { road: road.label, dir }) : road.label) : '';
+  $('bd-road').hidden = !road.label;
+  const km = S.bdMilestone;
+  $('bd-km').textContent = km ? t('bdKm', { km: km.km.toLocaleString(localeOf(lang), { maximumFractionDigits: 1 }) }) : t('bdKmLook');
+  $('bd-coords').textContent = fix ? `${fix.lat.toFixed(5)}, ${fix.lng.toFixed(5)}` : t('sosNoFix');
+  const plus = isPlusRoad(road.names.length ? road.names : [road.label]);
+  const call = $('bd-call');
+  call.hidden = !plus;
+  if (plus) {
+    call.href = `tel:${PLUS_LINE.tel}`;
+    call.textContent = t('bdCallPlus', { number: PLUS_LINE.shown });
+  }
+  $('bd-call-note').textContent = t(plus ? 'bdPlusNote' : 'bdOtherNote');
+  $('bd-steps').replaceChildren(...['bdStep1', 'bdStep2', 'bdStep3', 'bdStep4'].map((k) => {
+    const li = document.createElement('li');
+    li.textContent = t(k);
+    return li;
+  }));
+  $('bd-shops-label').textContent = t('bdShops');
+}
+
+async function loadBreakdown() {
+  S.bdCtrl?.abort();
+  const ctrl = new AbortController();
+  S.bdCtrl = ctrl;
+  const status = $('bd-shops-status');
+  const list = $('bd-shops');
+  const at = S.fix || await waitForFix();
+  if (ctrl.signal.aborted || S.overlay !== 'breakdown') return;
+  if (!at) { status.textContent = t('sosNoFix'); return; }
+  status.textContent = t('bdShopsLooking');
+  // Off a route: the road from the map's own names.
+  if (!(S.route && S.lastState?.onRoute)) {
+    roadsAround(at.lng, at.lat, { tileUrl: mapView?.tileUrl(), margin: 60, layer: 'transportation_name' }).then((roads) => {
+      const near = nearestRoad(roads, at);
+      if (near) { S.bdRoad = { label: [near.ref, near.name].filter(Boolean).join(' '), names: [near.name, near.ref].filter(Boolean) }; renderBreakdown(); }
+    }).catch(() => {});
+  }
+  overpass(milestoneQuery(at), { signal: ctrl.signal }).then((json) => {
+    S.bdMilestone = json ? nearestMilestone(json, at) : null;
+    if (S.overlay === 'breakdown') renderBreakdown();
+  }).catch(() => {});
+  let shops = [];
+  try {
+    const json = await overpass(workshopQuery(at), { signal: ctrl.signal });
+    const openNow = (w) => { const o = openLine(w.hours, Date.now(), w); return o ? o.kind !== 'shut' : null; };
+    shops = json ? rankWorkshops(parseWorkshops(json), at, openNow) : [];
+  } catch { shops = []; }
+  if (ctrl.signal.aborted || S.overlay !== 'breakdown') return;
+  status.textContent = shops.length ? '' : t('bdShopsNone');
+  const lang = getLang();
+  list.replaceChildren(...shops.map((w) => {
+    const li = document.createElement('li');
+    const main = document.createElement('div');
+    const name = document.createElement('strong');
+    name.textContent = w.name || t('unnamed_workshop');
+    const line = document.createElement('span');
+    line.textContent = [fmtDistance(w.distance), kindLabel(w.kind, lang), openLine(w.hours, Date.now(), w)?.text].filter(Boolean).join(' · ');
+    main.append(name, line);
+    li.append(main);
+    if (w.phone) {
+      const a = document.createElement('a');
+      a.className = 'link-btn';
+      a.href = `tel:${telOf(w.phone)}`;
+      a.textContent = t('bdCall');
+      li.append(a);
+    }
+    const go = document.createElement('button');
+    go.type = 'button';
+    go.className = 'link-btn';
+    go.textContent = t('bdGo');
+    go.addEventListener('click', () => {
+      const place = { name: w.name || t('unnamed_workshop'), detail: '', lng: w.lng, lat: w.lat, country: '' };
+      S.afterBack = () => {
+        if (S.view === 'nav') endTrip();
+        goTo(place);
+      };
+      history.go(-2);
+    });
+    li.append(go);
+    return li;
+  }));
+}
+
+// The nearest named road in the map's tiles: { name, ref } or null.
+function nearestRoad(roads, at) {
+  let best = null, bestD = 80;
+  for (const r of roads) {
+    if (!r.name && !r.ref) continue;
+    for (const line of r.lines) for (let i = 1; i < line.length; i++) {
+      const d = toSegment([at.lng, at.lat], line[i - 1], line[i]);
+      if (d < bestD) { bestD = d; best = r; }
+    }
+  }
+  return best;
 }
 
 /* ---------- A day out ---------- */
@@ -10594,6 +10823,11 @@ function wire() {
   $('budi-save').addEventListener('click', saveBudi);
   $('care-save').addEventListener('click', saveCare);
   $('care-ok').addEventListener('click', careSeen);
+  $('last-ok').addEventListener('click', () => { save('lastTrainSeen', Date.now()); $('last-note').hidden = true; });
+  $('last-see').addEventListener('click', seeLastTrain);
+  $('sos-breakdown').addEventListener('click', openBreakdown);
+  $('bd-back').addEventListener('click', () => history.back());
+  $('plan-ets-go').addEventListener('click', () => $('mode-transit').click());
   $('work-rate').addEventListener('change', (e) => {
     const r = cleanRate(e.target.value);
     if (r == null) remove('workRate'); else save('workRate', r);

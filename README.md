@@ -1062,6 +1062,34 @@ said, nor the turns before it; one somewhere new is said as ever, and so are the
 and every warning. The plan says so, with "Beri arah seperti biasa" to have them said this time; settings,
 "Senyap di jalan biasa", turns it off. Kept on the phone only (with "Simpan ringkasan perjalanan" on).
 
+## Drive or take the ETS
+
+`js/rail.js`. On a drive of 80 km or more (with Pintu's server), the same trip is asked of
+Transitous, from KTMB's and Rapid KL's timetables (as published on data.gov.my), leaving about
+when you would. When the first trip found is mostly a long-distance train (the ETS or an
+Intercity, not the Komuter), the plan shows it door to door: which train, from where and when,
+when you'd get there, and how it compares with driving. "Lihat perjalanan tren" shows it; tickets
+are KTMB's.
+
+## The last train home
+
+Out in the evening (9 pm to half past midnight), more than 3 km from home, with buses and trains
+shown (or last going by bus or train): the trips home arriving by 2:30 am are asked for, and the
+one leaving last is on the main screen: "Tren terakhir ke rumah bertolak dari KL Sentral 11:42
+PTG." "Tunjuk" shows the way home by train. Asked at most every half hour; OK puts it away for the
+night.
+
+## Broken down
+
+`js/breakdown.js`. "Kereta rosak?" on the SOS sheet: where you are in the words a patrol or a tow
+truck needs (the road and its number, which way you're heading, the nearest kilometre post mapped
+within 1.5 km, the coordinates); on a PLUS road (the North–South Expressway and ELITE, the NKVE,
+the Seremban–Port Dickson Highway, the Second Link, the Butterworth–Kulim Expressway and the
+Penang Bridge, as plus.com.my lists them), a button to call PLUSLine, 1800 88 0000, free:
+PLUSRonda makes small repairs and tows Class 1 vehicles to the nearest toll plaza or R&R (PLUS,
+"PLUSRonda"); elsewhere, the roadside emergency phones and 999. Then what to do while you wait,
+and the nearest workshops and tyre shops from OpenStreetMap, open now first, with their numbers.
+
 ## Search like you talk
 
 `js/voice-search.js` (`understandAsk`). Typed or said, an ask with a kind of place or food in it is

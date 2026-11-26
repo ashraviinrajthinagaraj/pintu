@@ -210,6 +210,7 @@ export function readRoads(buffer, tile, layerName = 'transportation') {
         bridge: p.brunnel === 'bridge',
         ramp: p.ramp === 1 || p.ramp === true,
         name: p.name || '',
+        ref: p.ref || '',
         lines,
       });
     }

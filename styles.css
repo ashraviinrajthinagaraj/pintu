@@ -2061,6 +2061,12 @@ a { color: inherit; }
 .avoid-pick { margin-top: 8px; color: var(--mute); font-size: 15px; }
 .road-alert[data-kind="narrow"] { background: var(--yellow); color: var(--on-yellow); }
 .explore-ask { margin: 0 16px 8px; color: var(--mute); font-size: 15px; }
+.plan-ets .plan-icon { background: #1B2A4A; color: #8FB4FF; align-self: flex-start; margin-top: 2px; }
+.plan-ets .plan-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 18px; }
+.bd-road { font-size: 20px; font-weight: 700; margin: 2px 0; }
+.bd-call { background: #E9A400; color: #1A1206; font-size: 22px; box-shadow: inset 0 0 0 3px #1A1206, 0 0 0 2px #E9A400; }
+.bd-steps { margin: 10px 0 14px; padding-left: 22px; font-size: 16px; line-height: 1.45; }
+.bd-steps li { margin-bottom: 6px; }
 .ask-row strong { font-weight: 600; }
 .plan-day .plan-icon, .plan-shade .plan-icon { align-self: flex-start; margin-top: 2px; }
 .plan-shade .plan-icon { background: #12331E; color: #7FD69A; }
