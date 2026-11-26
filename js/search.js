@@ -14,7 +14,10 @@ export function toPlace(feature) {
   const kind = [p.osm_value, p.osm_key].filter((k) => typeof k === 'string' && k);
   // Its town, for the year's summary of where you went.
   const town = p.city || p.county || '';
-  return { name, detail, lng, lat, country: p.countrycode || '', ...(kind.length ? { kind } : {}), ...(town && town !== name ? { town } : {}) };
+  // Its OpenStreetMap id: its opening hours can be asked for by it.
+  const type = { N: 'node', W: 'way', R: 'relation' }[p.osm_type];
+  const osm = type && Number.isFinite(+p.osm_id) ? `${type}/${p.osm_id}` : '';
+  return { name, detail, lng, lat, country: p.countrycode || '', ...(kind.length ? { kind } : {}), ...(town && town !== name ? { town } : {}), ...(osm ? { osm } : {}) };
 }
 
 export function parseResults(json) {

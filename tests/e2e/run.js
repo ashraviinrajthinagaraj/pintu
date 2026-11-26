@@ -3835,6 +3835,59 @@ await check('a long drive, too far for the routing server in one go: worked out 
   await ctx.close();
 });
 
+await check('closed when you get there: by its opening hours, said with when it opens again, and ones open then found', async () => {
+  const pharmacy = (id, name, hours, dLng) => ({ type: 'node', id, lat: P.d[1] + 0.003, lon: P.d[0] + dLng, tags: { amenity: 'pharmacy', name, opening_hours: hours } });
+  const others = { elements: [
+    pharmacy(700, 'Farmasi Ampang', 'Mo-Su 09:00-22:00', 0),
+    pharmacy(701, 'Farmasi 24 Jam', '24/7', 0.01),
+    pharmacy(702, 'Farmasi Lewat', 'Mo-Su 09:00-02:00', 0.02),
+    pharmacy(703, 'Farmasi Awal', 'Mo-Su 08:00-21:00', 0.005),
+    pharmacy(704, 'Farmasi Temujanji', 'by appointment', 0.006),
+  ] };
+  const { ctx, page, log } = await newApp(browser, {
+    ...quiet,
+    scale: 2,
+    photonFeatures: [{ type: 'Feature', geometry: { type: 'Point', coordinates: P.d }, properties: { name: 'Farmasi Ampang', city: 'Kuala Lumpur', countrycode: 'MY', osm_type: 'N', osm_id: 700, osm_key: 'amenity', osm_value: 'pharmacy' } }],
+    overpass: (q) => (/node\(700\)/.test(q) ? { elements: [others.elements[0]] } : /"amenity"="pharmacy"/.test(q) ? others : { elements: [] }),
+  });
+  await toPreview(page);
+  assert.ok(log.overpass.some((q) => /node%28700%29|node\(700\)/.test(q)), 'its hours asked for by its OpenStreetMap id');
+  // Getting there at 11:30 at night: shut since 10.
+  await page.fill('#plan-arrive-time', '23:30');
+  await page.waitForSelector('#plan-open:not([hidden])');
+  assert.equal(await text(page, '#plan-open-title'), 'Tutup bila anda sampai');
+  assert.match(await text(page, '#plan-open-detail'), /^Anda sampai 11:30 .+\. Ia buka semula 9:00 .+\. Waktu buka dari OpenStreetMap, mungkin sudah berubah\.$/);
+  assert.ok(await page.$eval('#plan-open', (el) => el.classList.contains('is-shut')));
+  assert.equal(await text(page, '#plan-open-go'), 'Cari yang buka');
+  await page.click('#plan-open-go');
+  await page.waitForSelector('#plan-open-list .place');
+  const rows = await page.$$eval('#plan-open-list .place', (els) => els.map((b) => [b.querySelector('strong').textContent, b.querySelector('span').textContent]));
+  // Not the one shut at 9, nor the one whose hours can't be read, nor the place itself.
+  assert.deepEqual(rows.map(([n]) => n).sort(), ['Farmasi 24 Jam', 'Farmasi Lewat']);
+  assert.match(rows.find(([n]) => n === 'Farmasi 24 Jam')[1], /^Sampai \d{1,2}:\d{2} .+ · buka 24 jam$/);
+  assert.match(rows.find(([n]) => n === 'Farmasi Lewat')[1], /^Sampai \d{1,2}:\d{2} .+ · buka hingga 2:00 .+$/);
+  assert.match(await text(page, '#plan-open-detail'), /Yang buka bila anda sampai:$/);
+  assert.equal(await vis(page, '#plan-open-go'), false);
+  await page.locator('#plan-open').scrollIntoViewIfNeeded();
+  await page.screenshot({ path: `${shots}/open-when-there.png` });
+  // At a quarter to ten: open, but not for long.
+  await page.fill('#plan-arrive-time', '21:45');
+  await page.waitForFunction(() => document.getElementById('plan-open-title').textContent === 'Tutup tak lama selepas anda sampai');
+  assert.match(await text(page, '#plan-open-detail'), /^Anda sampai 9:45 .+; ia tutup 10:00 .+\./);
+  assert.equal(await page.$eval('#plan-open', (el) => el.classList.contains('is-closing')), true);
+  // At noon: open, nothing to say.
+  await page.fill('#plan-arrive-time', '12:00');
+  await page.waitForSelector('#plan-open', { state: 'hidden' });
+  // Going to one that's open.
+  await page.fill('#plan-arrive-time', '23:30');
+  await page.click('#plan-open-go');
+  await page.waitForSelector('#plan-open-list .place');
+  await page.locator('#plan-open-list .place', { hasText: 'Farmasi 24 Jam' }).click();
+  await page.waitForFunction(() => document.getElementById('dest-name').textContent === 'Farmasi 24 Jam');
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
 await check('meeting someone: a place to eat about as far for both by drive time, fairest first, shared or gone to', async () => {
   // Me 40 km west, my friend at Suria KLCC, about 40 minutes apart.
   const trip = buildTrip([P.d[0] - 0.4, P.d[1]], [{ to: P.d, type: 1, street: 'Lebuhraya', kph: 66 }]);

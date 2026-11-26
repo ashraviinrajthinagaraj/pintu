@@ -9,7 +9,8 @@ import { LaneScene, NO_LANES } from './lanes.js';
 import { Gps, SimulatedDrive } from './location.js';
 import { MapView } from './map.js';
 import { Motion, pointAt } from './motion.js';
-import { findAlongRoute, placeOnRoute, thinAlong } from './places.js';
+import { findAlongRoute, placeOnRoute, thinAlong, overpass } from './places.js';
+import { hoursQuery, pickHours, atArrival, othersQuery, parseOthers, openOnes } from './hours.js';
 import { NAMES, PrayerTimes, closePrayer, parseMonth, prayerDuringTrip } from './prayer.js';
 import { RouteError, distanceAfter, fetchDriveTimes, fetchRoadDetails, fetchRoutes, limitAt, routeProviders, timeBetween } from './routing.js';
 import { MAX_STOPS, suggestOrder } from './errands.js';
@@ -3911,6 +3912,7 @@ function renderPlan() {
   renderPlanFerry(route);
   renderPlanCross();
   renderPlanOrder();
+  renderPlanOpen(route);
   renderPlanMeet(route);
   renderPlanAlong(route);
   renderPlanFuel(route);
@@ -5641,6 +5643,136 @@ function renderNearby(center) {
     mapView?.fit([[[center.lng, center.lat], ...list.shown.slice(0, 12).map((p) => [p.lng, p.lat])]], pad);
   }
   if (list.on && !list.shown.length && !list.unknown) $('explore-status').textContent = t('halalNone');
+}
+
+/* ---------- Open when you get there ---------- */
+
+// The destination's opening hours from OpenStreetMap, asked once a place;
+// then whether it's open when you'd get there, and if not, others of the same
+// kind that are. See hours.js.
+const hoursKnown = new Map();   // place → { info } | { asking } | { none, retry }
+const HOURS_RETRY_MS = 2 * 60 * 1000;
+// Places that don't keep hours: a town, a road, a beach, a home.
+const NO_HOURS = new Set(['place', 'highway', 'boundary', 'landuse', 'natural', 'waterway', 'railway', 'aeroway', 'building', 'residential', 'house', 'city', 'town', 'village', 'suburb', 'neighbourhood', 'hamlet', 'locality', 'road', 'street']);
+
+const hoursKey = (p) => p.osm || (/^(node|way|relation)\//.test(p.id || '') ? p.id : `${p.name}|${p.lat?.toFixed(5)}|${p.lng?.toFixed(5)}`);
+
+function hoursOf(place) {
+  if (!place || place.unnamed || (place.kind || []).some((k) => NO_HOURS.has(k))) return null;
+  const query = hoursQuery(place);
+  if (!query) return null;
+  const key = hoursKey(place);
+  const known = hoursKnown.get(key);
+  if (known?.info) return known.info;
+  if (known?.asking || (known?.none && Date.now() < known.retry)) return null;
+  hoursKnown.set(key, { asking: true });
+  overpass(query).then((json) => {
+    const info = json ? pickHours(json, place) : null;
+    // No answer is asked again in a while; an answer without hours isn't.
+    hoursKnown.set(key, info ? { info } : { none: true, retry: json ? Infinity : Date.now() + HOURS_RETRY_MS });
+    const route = S.routes[S.selected];
+    if (info && S.view === 'preview' && S.dest && hoursKey(S.dest) === key && route) renderPlanOpen(route);
+  }).catch(() => hoursKnown.set(key, { none: true, retry: Date.now() + HOURS_RETRY_MS }));
+  return null;
+}
+
+// When you'd leave and get there: as the arrive-by time asks, or leaving now.
+function tripTimes(route) {
+  const now = Date.now();
+  const plan = leaveBy(now, $('plan-arrive-time').value, withTraffic(route));
+  if (!plan) return { leave: now, arrive: now + withTraffic(route) * 1000 };
+  return plan.late ? { leave: now, arrive: plan.arriveIfNow.getTime() } : { leave: plan.leave.getTime(), arrive: plan.arrive.getTime() };
+}
+
+// "9:00 pg", "9:00 pg esok" or "9:00 pg Isnin", from today.
+function whenText(ms) {
+  const d = new Date(ms);
+  const today = new Date();
+  const days = Math.round((new Date(d).setHours(0, 0, 0, 0) - new Date(today).setHours(0, 0, 0, 0)) / 86400000);
+  const clock = fmtClock(d, getLang());
+  if (days === 0) return clock;
+  if (days === 1) return `${clock} ${t('tomorrow')}`;
+  return `${clock} ${d.toLocaleDateString(locale(), { weekday: 'long' })}`;
+}
+
+function renderPlanOpen(route) {
+  const row = $('plan-open');
+  const info = route ? hoursOf(S.dest) : null;
+  const times = info ? tripTimes(route) : null;
+  const at = info ? atArrival(info.hours, times.arrive) : null;
+  row.hidden = !at || at.state === 'open';
+  if (row.hidden) return;
+  const key = `${hoursKey(S.dest)}|${times.arrive}`;
+  if (S.openFind?.key !== key) {
+    S.openCtrl?.abort();
+    S.openFind = { key, state: 'idle', found: [] };
+  }
+  const f = S.openFind;
+  const arrive = fmtClock(new Date(times.arrive), getLang());
+  row.classList.toggle('is-shut', at.state === 'shut');
+  row.classList.toggle('is-closing', at.state === 'closing');
+  $('plan-open-icon').innerHTML = UI.clock;
+  $('plan-open-title').textContent = t(at.state === 'shut' ? 'openShutTitle' : 'openClosingTitle');
+  const said = at.state === 'closing'
+    ? t('openClosingDetail', { arrive, closes: whenText(at.closes) })
+    : at.opens ? t('openShutDetail', { arrive, opens: whenText(at.opens) }) : t('openShutLong', { arrive });
+  const status = { idle: '', searching: t('openSearching'), none: t('openNone'), failed: t('openFailed'), done: t('openFound') }[f.state];
+  $('plan-open-detail').textContent = [said, f.state === 'idle' ? t('openSource') : status].filter(Boolean).join(' ');
+  const go = $('plan-open-go');
+  go.hidden = !info.kind || f.state === 'searching' || f.state === 'done';
+  go.textContent = t(f.state === 'failed' ? 'retry' : 'openFind');
+  const lang = getLang();
+  $('plan-open-list').replaceChildren(...(f.state === 'done' ? f.found : []).map((p) => {
+    const li = document.createElement('li');
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'place';
+    const strong = document.createElement('strong');
+    strong.textContent = p.name;
+    const span = document.createElement('span');
+    const when = fmtClock(new Date(p.arrive), lang);
+    span.textContent = p.at.closes == null ? t('openAllNight', { arrive: when }) : t('openUntil', { arrive: when, closes: whenText(p.at.closes) });
+    btn.append(strong, span);
+    btn.addEventListener('click', () => openPreview({ name: p.name, detail: '', lng: p.lng, lat: p.lat, country: S.dest?.country || '', osm: p.id }));
+    li.append(btn);
+    return li;
+  }));
+}
+
+async function findOpen() {
+  const route = S.routes[S.selected];
+  const dest = S.dest;
+  const info = route ? hoursOf(dest) : null;
+  if (!info?.kind || !S.openFind) return;
+  S.openCtrl?.abort();
+  const ctrl = new AbortController();
+  S.openCtrl = ctrl;
+  const key = S.openFind.key;
+  Object.assign(S.openFind, { state: 'searching', found: [] });
+  renderPlanOpen(route);
+  const done = (patch) => {
+    if (ctrl.signal.aborted || S.openFind?.key !== key) return;
+    Object.assign(S.openFind, patch);
+    const now = S.routes[S.selected];
+    if (S.view === 'preview' && now) renderPlanOpen(now);
+  };
+  try {
+    const json = await overpass(othersQuery(info.kind, dest), { signal: ctrl.signal });
+    if (!json) throw new Error('no answer');
+    const near = (p) => haversine([dest.lng, dest.lat], [p.lng, p.lat]);
+    const places = parseOthers(json, info.id).filter((p) => near(p) > 30).sort((a, b) => near(a) - near(b)).slice(0, 12);
+    if (!places.length) { done({ state: 'none' }); return; }
+    const times = tripTimes(route);
+    // From where you start, when the routing server can say (up to 150 km);
+    // otherwise from the place you were going to, once there.
+    const from = S.routeFrom && haversine([S.routeFrom.lng, S.routeFrom.lat], [dest.lng, dest.lat]) < 140000 ? S.routeFrom : null;
+    const mode = S.mode === 'transit' ? 'car' : S.mode;
+    const [row] = await fetchDriveTimes([from || dest], { targets: places, signal: ctrl.signal, mode, avoidTolls: S.avoidTolls });
+    const found = openOnes(places, row, from ? times.leave : times.arrive);
+    done({ state: found.length ? 'done' : 'none', found });
+  } catch {
+    done({ state: 'failed' });
+  }
 }
 
 /* ---------- Meeting halfway ---------- */
@@ -9075,7 +9207,7 @@ function wire() {
       loadTraffic();
     }
   });
-  $('plan-arrive-time').addEventListener('input', () => renderPlanArrive(S.routes[S.selected]));
+  $('plan-arrive-time').addEventListener('input', () => { renderPlanArrive(S.routes[S.selected]); renderPlanOpen(S.routes[S.selected]); });
   $('plan-best').addEventListener('click', () => {
     S.bestOpen = !S.bestOpen;
     renderPlanBest(S.routes[S.selected]);
@@ -9295,6 +9427,7 @@ function wire() {
   $('plan-fly-go').addEventListener('click', () => S.planFly?.fly && seaGo({ airport: S.planFly.fly.from }));
   $('plan-sg-rts-go').addEventListener('click', goRail);
   $('plan-meet-go').addEventListener('click', findMeet);
+  $('plan-open-go').addEventListener('click', findOpen);
   $('plan-border-phrases-btn').addEventListener('click', () => {
     S.phrasesOpen = S.phrasesOpen === S.borderInto ? null : S.borderInto;
     renderPhrases(S.borderInto);

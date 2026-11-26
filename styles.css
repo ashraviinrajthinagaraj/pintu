@@ -2036,6 +2036,9 @@ a { color: inherit; }
 /* A land border: the papers to bring, as a list to tick off in your head */
 .plan-border .plan-icon { background: #1E3A2E; color: #7ED6A2; }
 .plan-border.is-shut .plan-icon { background: #E5483B; color: #fff; }
+.plan-open .plan-icon { align-self: flex-start; margin-top: 2px; }
+.plan-open.is-shut .plan-icon { background: #E5483B; color: #fff; }
+.plan-open.is-closing .plan-icon { background: #F2A33A; color: #1A1206; }
 .plan-border.is-shut #plan-border-detail { color: #FF8A80; }
 .plan-papers { margin: 6px 0 4px; padding-left: 18px; font-size: 14px; color: var(--ink); list-style: disc; }
 .plan-papers li { margin: 2px 0; }

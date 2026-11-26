@@ -998,6 +998,24 @@ no share sheet). Past 20 clips the oldest go, except a crash's. It records as MP
 can, WebM otherwise. The camera stops if another app takes it, and Pintu says so. The Android app
 asks for the camera (`android.permission.CAMERA`, with the camera not required to install).
 
+## Open when you get there
+
+`js/hours.js`. When a route is planned, the place's opening hours are asked of OpenStreetMap (the
+`opening_hours` tag): by its OpenStreetMap id when the search gave one, otherwise by its name within
+80 m. If it will be shut when you get there (leaving now, or by the arrive-by time), the plan says
+so and when it opens again ("Ia buka semula 9:00 pg esok"); if it closes within half an hour of you
+getting there, that's said too. "Cari yang buka" asks for others of the same kind within 6 km (a
+pharmacy for a pharmacy, any shop for a shop, but never another school, hospital or office), works
+out when you'd get to each from where you start (or, more than 140 km away, from the place itself),
+and lists up to four open then and for half an hour after, the quickest first.
+
+Only the usual ways of writing hours are read: days, times (with breaks, and past midnight), `off`,
+`24/7`, and a later rule for a day replacing an earlier one, so "Mo-Su 10:00-22:00; Fr 14:30-22:00"
+is shut on Friday until after Friday prayers. Hours written any other way (months, sunset, "by
+appointment") are taken as not known, and nothing is said rather than a guess. Public holidays
+aren't known, so rules for them are left out. The hours are as good as OpenStreetMap's, and the
+plan says where they're from.
+
 ## Meeting halfway
 
 Driving or riding to someone more than 20 minutes away, the route screen offers to find a place
