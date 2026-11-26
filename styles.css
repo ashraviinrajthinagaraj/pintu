@@ -1313,6 +1313,7 @@ a { color: inherit; }
 .road-alert[data-kind="bump"] { background: var(--yellow); color: var(--on-yellow); }
 .road-alert[data-kind="elephant"] { background: var(--yellow); color: var(--on-yellow); }
 .road-alert[data-kind="sun"] { background: #FFB300; color: #2A1800; }
+.road-alert[data-kind="hill"] { background: var(--yellow); color: var(--on-yellow); }
 .plan-wild .plan-icon { color: var(--on-yellow); background: var(--yellow); border-radius: 8px; }
 .road-alert[data-kind="rail"] { background: #fff; color: #C62828; box-shadow: inset 0 0 0 3px #C62828, var(--lift); }
 /* A school zone: yellow and black, as the sign is. */
@@ -2039,6 +2040,7 @@ a { color: inherit; }
 .plan-border.is-shut .plan-icon { background: #E5483B; color: #fff; }
 .plan-open .plan-icon { align-self: flex-start; margin-top: 2px; }
 .plan-sun .plan-icon { background: #3D2E0A; color: #FFC94A; }
+.plan-hill .plan-icon { background: #3A2A12; color: #F2B45A; }
 .plan-open.is-shut .plan-icon { background: #E5483B; color: #fff; }
 .plan-open.is-closing .plan-icon { background: #F2A33A; color: #1A1206; }
 .plan-border.is-shut #plan-border-detail { color: #FF8A80; }

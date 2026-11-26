@@ -12,6 +12,7 @@ import { Motion, pointAt } from './motion.js';
 import { findAlongRoute, placeOnRoute, thinAlong, overpass } from './places.js';
 import { hoursQuery, pickHours, atArrival, othersQuery, parseOthers, openOnes } from './hours.js';
 import { GLARE_SAY_M, betterLeave, glareAlong, glareMetres } from './glare.js';
+import { descentAhead, descentsOn } from './hills.js';
 import { NAMES, PrayerTimes, closePrayer, parseMonth, prayerDuringTrip } from './prayer.js';
 import { RouteError, distanceAfter, fetchDriveTimes, fetchRoadDetails, fetchRoutes, limitAt, routeProviders, timeBetween } from './routing.js';
 import { MAX_STOPS, suggestOrder } from './errands.js';
@@ -3922,6 +3923,7 @@ function renderPlan() {
   renderPlanTng(route);
   renderPlanOtherWay(route);
   renderPlanClimb(route);
+  renderPlanHill(route);
   renderPlanWalk(route);
   renderPlanProfile(route);
   renderPlanDark(route);
@@ -4564,6 +4566,51 @@ function renderCamView() {
     return fig;
   }));
   $('camview-credit').textContent = t('crossCredit');
+}
+
+/* ---------- Long, steep ways down ---------- */
+
+// Genting, Cameron Highlands, Fraser's Hill: where a long way down starts, to
+// go down in a low gear rather than on the brakes. See hills.js.
+const hillsShown = () => !onFoot() && S.mode !== 'transit';
+const hillsOn = (route) => (route && hillsShown() ? (route.hills ??= descentsOn(route)) : []);
+const hillTip = () => ({ motorcycle: 'hillTipMoto', bicycle: 'hillTipBike' }[S.mode] || 'hillTipCar');
+
+function renderPlanHill(route) {
+  const row = $('plan-hill');
+  const list = hillsOn(route);
+  row.hidden = !list.length;
+  if (!list.length) return;
+  $('plan-hill-icon').innerHTML = UI.descent;
+  $('plan-hill-title').textContent = t(list.length > 1 ? 'hillTitleMany' : 'hillTitle', { n: list.length });
+  const stretches = list.slice(0, 3).map((d) => t(d.road ? 'hillStretch' : 'hillStretchNoRoad', {
+    road: d.road, at: fmtDistance(d.from), drop: metres(d.drop), km: fmtDistance(d.to - d.from), grade: Math.round(d.grade * 100),
+  }));
+  $('plan-hill-detail').textContent = `${stretches.join('; ')}. ${t(hillTip())}`;
+}
+
+// The way down coming up, when nothing nearer needs the space.
+function renderHillAhead(st) {
+  const near = descentAhead(hillsOn(S.route), st.s);
+  if (!near) return false;
+  const { hill, ahead } = near;
+  const box = $('road-alert');
+  const lang = getLang();
+  S.roadNear = null;
+  box.hidden = false;
+  box.dataset.kind = 'hill';
+  $('road-alert-icon').innerHTML = UI.descent;
+  const distance = fmtDistance(Math.max(ahead > 0 ? ahead : hill.to - st.s, 10));
+  $('road-alert-distance').textContent = ahead > 0 ? distance : t('wildLeft', { distance });
+  box.setAttribute('aria-label', t('roadAria_hill', { distance: fmtDistance(Math.max(ahead, 10)), length: fmtDistance(hill.to - hill.from) }));
+  const key = `hill:${S.route.id}:${Math.round(hill.from)}`;
+  if (S.featuresSaid.has(key)) return true;
+  if (!st.prompts.length && voice.busy()) return true;
+  S.featuresSaid.add(key);
+  if (S.settings.voiceLevel === 'full' && !(S.sim && S.sim.factor >= SIM_FAST)) {
+    speakText(t(S.mode === 'bicycle' ? 'roadSay_hillBike' : 'roadSay_hill', { length: sayDistance(hill.to - Math.max(st.s, hill.from), lang) }), { wait: voice.WAIT_TURN_MS });
+  }
+  return true;
 }
 
 /* ---------- The sun in your eyes ---------- */
@@ -7171,7 +7218,7 @@ function renderRoadFeature(st, fix) {
   const near = on ? featureAhead(S.features, st.s, fix.speed ?? 0, { light: true, bump: true, rail: true, school: schoolHours(fix) }) : null;
   box.hidden = !near;
   if (!near) {
-    if (on && !renderWildAhead(st, fix)) renderSunAhead(st);
+    if (on && !renderWildAhead(st, fix) && !renderHillAhead(st)) renderSunAhead(st);
     return;
   }
   const { feature, ahead } = near;

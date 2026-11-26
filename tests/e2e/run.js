@@ -2244,6 +2244,47 @@ await check('Singapore: both crossings with their times and photos; the quicker 
   await ctx.close();
 });
 
+await check('a long way down: Genting\'s 1,200 m said in the plan with a low gear, and again just before it starts', async () => {
+  // About 20 km south: level for 2 km at the top, then down 1,200 m to the foot.
+  const foot = [P.a[0], P.a[1] - 0.18];
+  const trip = () => {
+    const tr = buildTrip(P.a, [{ to: foot, type: 1, street: 'Jalan Genting', kph: 40 }]);
+    const n = Math.round((tr.summary.length * 1000) / 100) + 1;
+    tr.legs[0].elevation = Array.from({ length: n }, (_, i) => (i <= 20 ? 1700 : Math.max(500, 1700 - (i - 20) * 7.2)));
+    return tr;
+  };
+  const { ctx, page, log } = await newApp(browser, { ...quiet, scale: 2, routeResponse: () => ({ trip: trip() }) });
+  await page.clock.setFixedTime(new Date('2026-11-25T12:00:00+08:00'));
+  await toPreview(page);
+  assert.equal(log.fossgis.at(-1).elevation_interval, 100, 'heights asked for with the route');
+  await page.waitForSelector('#plan-hill:not([hidden])');
+  assert.equal(await text(page, '#plan-hill-title'), 'Turunan panjang dan curam');
+  assert.match(await text(page, '#plan-hill-detail'), /^Jalan Genting, [12](\.\d)? km dari mula: turun 1,?[12]\d\d m dalam 1[67](\.\d)? km \(purata 7%\)\. Guna gear rendah \(L, S atau 2\) supaya enjin menahan kereta, dan brek sekali-sekala, bukan sepanjang jalan\.$/);
+  await page.locator('#plan-hill').scrollIntoViewIfNeeded();
+  await page.screenshot({ path: `${shots}/long-way-down.png` });
+  // On a motorbike, the tip is for a motorbike.
+  await page.click('#mode-moto');
+  await page.waitForFunction(() => /dan brek depan dan belakang bersama/.test(document.getElementById('plan-hill-detail').textContent));
+  await page.click('#mode-car');
+  await page.waitForFunction(() => /Guna gear rendah \(L, S/.test(document.getElementById('plan-hill-detail').textContent));
+  // On the road: about 500 m before the top, said once.
+  await page.click('#start');
+  if (await page.locator('#safety').isVisible()) await page.click('#safety-ok');
+  await page.waitForSelector('#nav-bar');
+  const at = (km) => [P.a[0], P.a[1] - km / 111.2];
+  await page.evaluate(([lng, lat]) => window.__gps.push(lng, lat, { speed: 11, accuracy: 8 }), at(1.3));
+  await page.waitForSelector('#road-alert:not([hidden])');
+  assert.equal(await page.getAttribute('#road-alert', 'data-kind'), 'hill');
+  assert.match(await text(page, '#road-alert-distance'), /^[45]\d\d m$/);
+  await page.waitForFunction(() => (window.__said || []).some((s) => /Turunan panjang di hadapan/.test(s.text)));
+  await page.evaluate(([lng, lat]) => window.__gps.push(lng, lat, { speed: 11, accuracy: 8 }), at(2.3));
+  await page.waitForFunction(() => / km lagi$/.test(document.getElementById('road-alert-distance').textContent));
+  const words = (await said(page)).map((x) => x.text);
+  assert.equal(words.filter((w) => /Turunan panjang di hadapan/.test(w)).length, 1, words.join(' | '));
+  assert.match(words.find((w) => /Turunan panjang/.test(w)), /Turunan panjang di hadapan, 1[67](\.\d)? kilometer\. Masukkan gear rendah dan brek sekali-sekala\.$/);
+  await ctx.close();
+});
+
 await check('sun in your eyes: heading west at 6 in the evening says so, with a better time to leave, and again on the road', async () => {
   // West out of town for about 11 km, at 6 pm in late November: the sun sets at 7, in the west-south-west.
   const west = [P.a[0] - 0.1, P.a[1]];

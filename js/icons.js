@@ -135,6 +135,7 @@ export const UI = {
   // A motorbike and a bicycle from the side, and a hill, for the ways of travelling.
   moto: line('<circle cx="5.5" cy="16" r="3"/><circle cx="18.5" cy="16" r="3"/><path d="M5.5 16 9 11h5l2.5 5h2M14 11l1.6-4H18M8 9h4"/>'),
   bike: line('<circle cx="5.5" cy="16" r="3.5"/><circle cx="18.5" cy="16" r="3.5"/><path d="M5.5 16 9.5 9h6l3 7M9.5 9l2.5 7 3.5-7M8 6.5h3M15.5 9l-1-3h2"/>'),
+  descent: line('<path d="M3 6.5 19 16.5"/><path d="M13 18h7v-6.5"/><path d="M3 20h8"/>'),
   mountain: line('<path d="m3 19 6.5-11 4 6.5 2-3L21 19Z"/><path d="m7.6 11.2 1.9 1.3 1.9-1.4"/>'),
   // Back the way you came: a path turning round to where it began.
   turnBack: line('<path d="M9 14 4 9l5-5"/><path d="M4 9h10.5a5.5 5.5 0 0 1 0 11H11"/>'),

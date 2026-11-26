@@ -5,8 +5,7 @@
 
 import { angleDiff, bearing } from './geo.js';
 import { pointAt } from './motion.js';
-import { timeBetween } from './routing.js';
-import { roadNames } from './instructions.js';
+import { roadOver, timeBetween } from './routing.js';
 
 const RAD = Math.PI / 180;
 const DAY_MS = 86400000;
@@ -66,23 +65,8 @@ export function glareAlong(route, leave, { slow = 1 } = {}) {
   }
   if (cur) out.push(cur);
   return out
-    .map((g) => ({ ...g, to: Math.min(g.to, route.length), road: mainRoadOver(route, g.from, Math.min(g.to, route.length)) }))
+    .map((g) => ({ ...g, to: Math.min(g.to, route.length), road: roadOver(route, g.from, Math.min(g.to, route.length)) }))
     .filter((g) => g.to - g.from >= LEAST_M);
-}
-
-// The road you're on for most of a stretch, by name or number.
-function mainRoadOver(route, from, to) {
-  const totals = new Map();
-  const ms = route.maneuvers || [];
-  for (let i = 0; i < ms.length; i++) {
-    const a = Math.max(from, ms[i].beginDist ?? 0);
-    const b = Math.min(to, ms[i + 1]?.beginDist ?? route.length);
-    if (b <= a) continue;
-    const { name, ref } = roadNames(ms[i]);
-    const label = name || ref;
-    if (label) totals.set(label, (totals.get(label) || 0) + (b - a));
-  }
-  return [...totals.entries()].sort((x, y) => y[1] - x[1])[0]?.[0] || '';
 }
 
 export const glareMetres = (list) => list.reduce((sum, g) => sum + (g.to - g.from), 0);

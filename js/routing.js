@@ -479,6 +479,21 @@ export function distanceAfter(route, fromS, seconds) {
   return hi;
 }
 
+// The road you're on for most of a stretch of a route, by name or number.
+export function roadOver(route, from, to) {
+  const totals = new Map();
+  const ms = route.maneuvers || [];
+  for (let i = 0; i < ms.length; i++) {
+    const a = Math.max(from, ms[i].beginDist ?? 0);
+    const b = Math.min(to, ms[i + 1]?.beginDist ?? route.length);
+    if (b <= a) continue;
+    const { name, ref } = roadNames(ms[i]);
+    const label = name || ref;
+    if (label) totals.set(label, (totals.get(label) || 0) + (b - a));
+  }
+  return [...totals.entries()].sort((x, y) => y[1] - x[1])[0]?.[0] || '';
+}
+
 // The road you spend the most distance on, to tell routes apart at a glance.
 function mainRoads(maneuvers) {
   const totals = new Map();

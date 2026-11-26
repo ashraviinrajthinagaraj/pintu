@@ -998,6 +998,18 @@ no share sheet). Past 20 clips the oldest go, except a crash's. It records as MP
 can, WebM otherwise. The camera stops if another app takes it, and Pintu says so. The Android app
 asks for the camera (`android.permission.CAMERA`, with the camera not required to install).
 
+## Long, steep ways down
+
+`js/hills.js`. The routing server sends a height every 100 m with each route (asked for anyway, for
+the fuel the hills cost). Smoothed a little (the ground beside a cutting or under a bridge makes
+single heights jump), a way down runs from a top to the lowest point after it, and ends where the
+road climbs again by more than 30 m. One that drops 250 m or more at 4% or more on average (Genting,
+Fraser's Hill), or 600 m or more at 2% or more (the old road down from Cameron Highlands to Tapah),
+is in the plan with its road, how far from the start it begins, how far down, over how long and how
+steep on average, and what to do: a low gear (L, S or 2) so the engine holds the car back and the
+brakes only now and then, not all the way down; on a motorbike both brakes together; on a bicycle,
+slower before the bends. On the road it's shown 600 m before the way down starts, and said once.
+
 ## Sun in your eyes
 
 `js/glare.js`. Where the sun is in the sky is worked out for any time and place (the usual
