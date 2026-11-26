@@ -47,6 +47,17 @@ export function schoolBreak(data, ms, state) {
 // No school that day: a public holiday, or the term break.
 export const noSchool = (data, ms, state) => !!publicHoliday(data, ms, state) || schoolBreak(data, ms, state);
 
+// The weekend: Friday and Saturday in Kedah, Kelantan and Terengganu, Saturday
+// and Sunday elsewhere (Johor too, since 2025).
+const FRI_SAT = new Set(['Kedah', 'Kelantan', 'Terengganu']);
+export function weekend(ms, state) {
+  const day = new Date(ms + MYT_MS).getUTCDay();
+  return FRI_SAT.has(state) ? day === 5 || day === 6 : day === 6 || day === 0;
+}
+
+// A day off: the weekend there, or a public holiday.
+export const dayOff = (data, ms, state) => weekend(ms, state) || !!publicHoliday(data, ms, state);
+
 export const holidayName = (h, lang) => (lang === 'ms' ? h.ms : h.en) || h.en || h.ms;
 
 // A drive from one state to another: { at: 'both' | 'start' | 'end', holiday,

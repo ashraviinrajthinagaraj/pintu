@@ -251,3 +251,41 @@ test('leaving ends the check', async () => {
   await assert.rejects(pending, /cancelled/);
   assert.ok(P.a);
 });
+
+/* ---------- Heat and fog ---------- */
+
+import { fogOn, heatOn, hillTops } from '../js/weather.js';
+
+test('the hill tops on the way are looked at too, for fog', () => {
+  const r = longRoute();
+  const heights = Array.from({ length: Math.round(r.length / 100) + 1 }, (_, i) => (i > 20 && i < 40 ? 400 + i * 20 : 50));
+  const hilly = { ...r, heights };
+  const tops = hillTops(hilly);
+  assert.equal(tops.length, 1);
+  assert.ok(Math.abs(tops[0].s - 39 * (r.length / (heights.length - 1))) < 1);
+  const samples = routeSamples(hilly, 0, NOW);
+  assert.ok(samples.some((p) => p.hill), 'a sample at the top');
+  assert.ok(samples.every((p, i) => i === 0 || p.s >= samples[i - 1].s), 'in order along the way');
+  assert.deepEqual(hillTops(r), [], 'no heights, no hills');
+  assert.match(forecastUrl(samples), /visibility/);
+});
+
+test('heat: 35°C or more, or feeling 41°C, when you\'re there; the hottest, and whether it\'s the end', () => {
+  const p = (s, temp, feels) => ({ known: true, s, at: NOW + s, temp, feels });
+  assert.equal(heatOn([p(0, 31, 38), p(10, 33, 39)]), null);
+  const h = heatOn([p(0, 33, 39), p(10, 36, 44), p(20, 35, 41)]);
+  assert.equal(h.temp, 36);
+  assert.equal(h.feels, 44);
+  assert.equal(h.end, false);
+  assert.equal(heatOn([p(0, 30, 35), p(20, 34, 42)]).end, true, 'feeling 42 at the end');
+});
+
+test('fog: visibility under a kilometre, or fog in the forecast; the first of it', () => {
+  const p = (s, vis, code = 3) => ({ known: true, s, at: NOW + s, vis, code });
+  assert.equal(fogOn([p(0, 24000), p(10, 9000)]), null);
+  const f = fogOn([p(0, 24000), p(10, 150), p(20, 600)]);
+  assert.equal(f.s, 10);
+  assert.equal(f.thick, true);
+  assert.equal(fogOn([p(0, null, 45)]).vis, null, 'fog by code alone');
+  assert.equal(fogOn([{ known: false, s: 0 }]), null);
+});

@@ -272,6 +272,16 @@
       <span id="plan-sun-icon" class="plan-icon"></span>
       <div class="plan-main"><strong id="plan-sun-title"></strong><span id="plan-sun-detail"></span></div>
     </div>
+    <!-- Fog on the way at the time you'd be there, from the forecast -->
+    <div id="plan-fog" class="plan-row plan-other plan-fog" hidden>
+      <span id="plan-fog-icon" class="plan-icon"></span>
+      <div class="plan-main"><strong id="plan-fog-title"></strong><span id="plan-fog-detail"></span><span id="plan-fog-credit" class="plan-credit"></span></div>
+    </div>
+    <!-- Hot on the way, or where you get to -->
+    <div id="plan-heat" class="plan-row plan-other plan-heat" hidden>
+      <span id="plan-heat-icon" class="plan-icon"></span>
+      <div class="plan-main"><strong id="plan-heat-title"></strong><span id="plan-heat-detail"></span><span id="plan-heat-credit" class="plan-credit"></span></div>
+    </div>
     <!-- A ferry on the way: how long on the water, and where to find when it sails -->
     <!-- Haze: the air along the way on an unhealthy day, from DOE's readings -->
     <div id="plan-haze" class="plan-row plan-haze" role="note" hidden>
@@ -1094,6 +1104,7 @@
       <input id="care-ins" class="text-input" type="date">
       <button id="care-save" class="outline-btn" type="button"></button>
       <p id="care-status" class="tip"></p>
+      <p id="care-wash" class="tip" role="status" hidden></p>
     </div>
     <div class="setting">
       <h3 id="set-work-title"></h3>

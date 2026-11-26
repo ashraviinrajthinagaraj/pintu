@@ -3471,7 +3471,7 @@ await check('rain: shown on the plan with where and when, and official warnings 
   await noOverflow(page, 'weather');
   await page.click('#weather-back');
   await page.waitForSelector('#weather', { state: 'hidden' });
-  assert.equal(log.forecast.length, 1, 'once per route');
+  assert.equal(log.forecast.filter((u) => u.includes('hourly=')).length, 1, 'once per route');
   assert.deepEqual(log.errors, []);
   await ctx.close();
 });
@@ -3514,6 +3514,91 @@ await check('rain: warned about on the way, once, and never over a turn', async 
   assert.equal((await said(page)).filter((s) => /ribut petir/i.test(s.text)).length, 1);
   await page.locator('#chips .chip', { hasText: 'Ribut petir' }).click();
   assert.equal(await vis(page, '#weather'), true);
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
+// Fog and heat where the route ends; dry all the way.
+function hotFoggyForecast(url) {
+  const q = new URL(url).searchParams;
+  if (q.get('daily')) return { daily: { time: [], precipitation_sum: [] } };
+  const lats = q.get('latitude').split(',');
+  const hour = Math.floor(Date.now() / 3600000) * 3600;
+  const time = Array.from({ length: 72 }, (_, i) => hour - 3600 + i * 3600);
+  const one = (i) => {
+    const end = i === lats.length - 1;
+    const all = (v) => time.map(() => v);
+    return { hourly: { time, precipitation: all(0), precipitation_probability: all(5), weather_code: all(end ? 45 : 3), temperature_2m: all(end ? 36.4 : 31), apparent_temperature: all(end ? 43 : 36), visibility: all(end ? 180 : 24000) } };
+  };
+  return lats.length === 1 ? one(0) : lats.map((_, i) => one(i));
+}
+
+await check('fog and heat: in the plan from the forecast when you\'d be there, fog said before it, and the heat with the back seat', async () => {
+  const trip = cityTrip();
+  const { ctx, page, log } = await newApp(browser, { ...quiet, scale: 2, forecast: hotFoggyForecast, warnings: () => [] });
+  await toPreview(page);
+  await page.waitForSelector('#plan-fog:not([hidden])');
+  assert.equal(await text(page, '#plan-fog-title'), 'Kabus tebal di jalan');
+  assert.match(await text(page, '#plan-fog-detail'), /Nampak sejauh 200 m sahaja\. Lampu rendah, bukan lampu tinggi/);
+  assert.equal(await text(page, '#plan-fog-credit'), 'Ramalan Open-Meteo');
+  assert.match(await text(page, '#plan-heat-title'), /^Panas bila sampai: 36°C sekitar \d+:\d\d (PG|PTG)$/);
+  assert.equal(await text(page, '#plan-heat-detail'), 'Terasa seperti 43°C. Jangan tinggal kanak-kanak atau haiwan di dalam kereta, walau sekejap. Bawa air.');
+  assert.equal(await text(page, '#plan-weather-title'), 'Tiada hujan dijangka sepanjang laluan');
+  await page.evaluate(() => document.getElementById('plan-heat').scrollIntoView({ block: 'center' }));
+  await page.waitForTimeout(300);
+  await page.screenshot({ path: `${shots}/fog-heat-plan.png` });
+  await noOverflow(page, 'fog and heat');
+  assert.ok(new URL(log.forecast.find((u) => u.includes('hourly='))).searchParams.get('hourly').includes('visibility'));
+  await page.click('#start');
+  if (await page.locator('#safety').isVisible()) await page.click('#safety-ok');
+  await page.waitForSelector('#nav-bar');
+  const t = Date.now();
+  await driveTo(page, trip, { t0: t });
+  await page.waitForSelector('#arrival:not([hidden])');
+  const words = (await said(page)).map((x) => x.text);
+  assert.equal(words.filter((w) => /^Kabus dijangka dalam/.test(w)).length, 1, words.join(' | '));
+  assert.equal(await text(page, '#arrival-backseat'), 'Semak tempat duduk belakang sebelum mengunci kereta. 36°C di luar: kereta yang bertutup jadi lebih panas lagi, dengan cepat.');
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+
+  // On a motorbike, water and shade; and nothing from the forecast when it's off.
+  const bike = await newApp(browser, { ...quiet, forecast: hotFoggyForecast, warnings: () => [] });
+  await toPreview(bike.page);
+  await bike.page.click('#mode-moto');
+  await bike.page.waitForFunction(() => /Minum air sebelum bertolak/.test(document.getElementById('plan-heat-detail').textContent));
+  await bike.ctx.close();
+  const off = await newApp(browser, { forecast: hotFoggyForecast, storage: { 'pintu.safetySeen': 'true', 'pintu.settings': { weather: false } } });
+  await toPreview(off.page);
+  await off.page.waitForTimeout(200);
+  assert.equal(await vis(off.page, '#plan-fog'), false);
+  assert.equal(await vis(off.page, '#plan-heat'), false);
+  await off.ctx.close();
+});
+
+await check('car wash weather: in settings, and on a Saturday morning on the main screen, once a weekend', async () => {
+  const sat = Date.parse('2026-11-28T09:00:00+08:00');
+  const asked = [];
+  const forecast = (url) => {
+    asked.push(url);
+    const day = (i) => new Date(sat + i * 86400e3 + 8 * 3600e3).toISOString().slice(0, 10);
+    return { daily: { time: [0, 1, 2, 3, 4, 5, 6].map(day), precipitation_sum: [0, 0.4, 0, 12, 0, 0, 3], precipitation_probability_max: [10, 30, 20, 80, 10, 20, 60] } };
+  };
+  const car = { lng: 101.6869, lat: 3.1390, at: sat - 3600e3, name: '', note: '' };
+  const { ctx, page, log } = await newApp(browser, { scale: 2, forecast, warnings: () => [], init: () => {}, storage: { 'pintu.safetySeen': 'true', 'pintu.car': car } });
+  await page.clock.setFixedTime(new Date(sat));
+  await page.reload();
+  await page.waitForSelector('#care-note:not([hidden])', { timeout: 9000 });
+  assert.equal(await text(page, '#care-text'), 'Hari baik untuk cuci kereta: hari ini, dan kering hingga Isnin.');
+  assert.match(asked.at(-1), /latitude=3\.14&longitude=101\.69/, 'where the car is, roughly');
+  await page.screenshot({ path: `${shots}/wash-note.png` });
+  await page.click('#care-ok');
+  assert.equal(await vis(page, '#care-note'), false);
+  await page.click('#btn-settings');
+  await page.waitForFunction(() => /Cuaca untuk cuci/.test(document.getElementById('care-wash').textContent));
+  assert.equal(await text(page, '#care-wash'), 'Cuaca untuk cuci: Hari baik untuk cuci kereta: hari ini, dan kering hingga Isnin. (Ramalan Open-Meteo)');
+  await page.reload();
+  await page.waitForTimeout(5000);
+  assert.equal(await vis(page, '#care-note'), false, 'once a weekend');
   assert.deepEqual(log.errors, []);
   await ctx.close();
 });

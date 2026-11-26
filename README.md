@@ -17,7 +17,7 @@ folder as it is.
 | Map tiles | [OpenFreeMap](https://openfreemap.org/) | No key. No guarantee of uptime |
 | Place search | [Photon](https://photon.komoot.io/) public server | Fair use. Heavy use is throttled |
 | Routing, lane arrows and lane counts | [Stadia Maps](https://stadiamaps.com/), then the [FOSSGIS Valhalla](https://valhalla.openstreetmap.de/) public server | See below |
-| Rain forecast | [Open-Meteo](https://open-meteo.com/) | Free for non-commercial use, with credit |
+| Rain, heat, fog and car wash forecast | [Open-Meteo](https://open-meteo.com/) | Free for non-commercial use, with credit |
 | Official warnings | [MET Malaysia via data.gov.my](https://developer.data.gov.my/realtime-api/weather) | 4 requests a minute. Open data, CC BY 4.0 |
 | State boundaries | `data/states.json`, simplified from [geoBoundaries](https://www.geoboundaries.org/) Malaysia ADM1, which comes from OpenStreetMap | © OpenStreetMap contributors, [ODbL](https://www.openstreetmap.org/copyright). Kept with the app |
 | Pump prices | [data.gov.my fuel prices](https://data.gov.my/data-catalogue/fuelprice), through the small server | Set weekly. 4 requests a minute, so the server keeps the answer 6 hours |
@@ -1061,6 +1061,31 @@ three different drives is known. On a route that's 80% known or more, a turn on 
 said, nor the turns before it; one somewhere new is said as ever, and so are the stops, the arrival
 and every warning. The plan says so, with "Beri arah seperti biasa" to have them said this time; settings,
 "Senyap di jalan biasa", turns it off. Kept on the phone only (with "Simpan ringkasan perjalanan" on).
+
+## Fog in the hills
+
+`js/weather.js`. The same forecast as for rain (one request per route) also asks how far you can
+see, and looks at the tops of the hills on the way too (from the route's heights: the highest point
+of each stretch above 500 m, up to three), as that's where fog sits: Genting, Cameron Highlands,
+Bukit Tinggi in the early morning. Where it's under a kilometre, or the forecast says fog, at the
+time you'd be there: in the plan with the road, the time, how far you'd see, and what to do (dipped
+lights, slower, more room, hazard lights only when stopped); said once, 3 km before.
+
+## Heat
+
+From the same forecast: 35°C or more (where MET Malaysia's first level of heat starts), or feeling
+41°C or more, on the way or where you get to, when you'd be there. In the plan, with what to do: in a
+car, no children or pets left inside, even for a minute; on a motorbike, water and shade; on a
+bicycle, the cooler hours. Hot when you arrive, it's said with the back seat check.
+
+## Car wash weather
+
+`js/wash.js`. From a seven-day forecast where the car was left (or where you are), roughly: a good
+day to wash is dry (under 2 mm, or less likely than not) and so is the next, so it stays clean a day
+at least. In settings, under the car's care: "Hari baik untuk cuci kereta: hari ini, dan kering
+hingga Isnin", or wait for a named day, or rain most days this week. After 5 pm, from tomorrow. On a
+morning off (the weekend there, Friday and Saturday in Kedah, Kelantan and Terengganu, or a public
+holiday), a good day is on the main screen, once a weekend. With rain checks off, nothing is asked.
 
 ## Notes on places
 

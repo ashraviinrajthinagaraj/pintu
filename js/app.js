@@ -20,9 +20,10 @@ import { GLARE_SAY_M, betterLeave, glareAlong, glareMetres, sunPosition } from '
 import { descentAhead, descentsOn } from './hills.js';
 import { PARK_S, compareParkRide, loadParkRide, parkRideOn, toAsk, verdict } from './parkride.js';
 import { SIGHTS_FROM_KM, articleUrl, detourOf, parseSights, pickSights, shortSummary, sightsQuery, summaryUrl } from './sights.js';
-import { holidayName, holidayOnTrip, loadHolidays, noSchool, publicHoliday, schoolBreak } from './holidays.js';
+import { dayOf, dayOff, holidayName, holidayOnTrip, loadHolidays, noSchool, publicHoliday, schoolBreak } from './holidays.js';
+import { fetchWash, washDay } from './wash.js';
 import { NAMES, PrayerTimes, closePrayer, parseMonth, prayerDuringTrip } from './prayer.js';
-import { RouteError, distanceAfter, fetchDriveTimes, fetchRoadDetails, fetchRoutes, limitAt, routeProviders, timeBetween } from './routing.js';
+import { RouteError, distanceAfter, fetchDriveTimes, fetchRoadDetails, fetchRoutes, limitAt, roadOver, routeProviders, timeBetween } from './routing.js';
 import { MAX_STOPS, suggestOrder } from './errands.js';
 import { loadWildlife, zoneAhead, zonesOnRoute } from './wildlife.js';
 import { CROSSINGS, crossingOf, fetchCameras as fetchCrossingCameras, throughFor } from './crossings.js';
@@ -7256,6 +7257,7 @@ function onNavFix(fix, takenAt) {
   renderJam(st);
   flushSpeech();
   if (!st.prompts.length) sayWeather(st);
+  if (!st.prompts.length) sayFog(st);
   if (!st.prompts.length) sayHaze(st);
   if (!st.prompts.length) sayBorder(st);
   if (!st.prompts.length) sayFill(st);
@@ -8720,6 +8722,8 @@ function finishTrip() {
   backSeat.replaceChildren();
   backSeat.insertAdjacentHTML('afterbegin', UI.backSeat);
   backSeat.append(t('backSeatShow'));
+  const hot = drove ? heatAtArrival() : null;
+  if (hot) backSeat.append(` ${t('heatBackSeat', { temp: hot.temp })}`);
   renderFareAsk(drove ? S.unpriced : []);
   renderLightAsk(drove);
   const work = $('arrival-work');
@@ -9077,6 +9081,8 @@ function renderPlanWarning(route) {
 
 function renderPlanWeather(route) {
   renderPlanWarning(route);
+  renderPlanFog(route);
+  renderPlanHeat(route);
   if (S.view === 'preview') renderMapWarnings();
   const row = $('plan-weather');
   const w = S.weather;
@@ -9101,6 +9107,73 @@ function renderPlanWeather(route) {
   else title.textContent = t(w.rainFailed ? 'weatherFailed' : 'weatherClear');
   // The warnings have their own row above.
   detail.textContent = '';
+}
+
+// The forecast for the route in the plan, once it's in.
+function forecastFor(route) {
+  const w = S.weather;
+  return S.settings.weather && !onFoot() && route && w?.routeId === route.id && !w.pending ? w.rain : null;
+}
+
+/* ---------- Fog in the hills ---------- */
+
+// From the forecast along the way, with the hill tops looked at too (see
+// weather.js): where fog is likely when you'd be there.
+function renderPlanFog(route) {
+  const row = $('plan-fog');
+  const fog = forecastFor(route)?.fog;
+  row.hidden = !fog;
+  if (!fog) return;
+  const lang = getLang();
+  const road = roadOver(route, Math.max(0, fog.s - 1000), Math.min(route.length, fog.s + 1000));
+  const clock = fmtClock(new Date(fog.at), lang);
+  const where = road ? t('fogWhere', { road, clock }) : t('fogWhereNoRoad', { distance: fmtDistance(fog.s), clock });
+  const vis = fog.vis != null ? ` ${t('fogVis', { distance: fmtDistance(Math.max(50, Math.round(fog.vis / 50) * 50)) })}` : '';
+  $('plan-fog-icon').innerHTML = UI.fog;
+  $('plan-fog-title').textContent = t(fog.thick ? 'fogThick' : 'fogTitle');
+  $('plan-fog-detail').textContent = `${where}${vis} ${t('fogTip')}`;
+  $('plan-fog-credit').textContent = t('forecastBy');
+}
+
+const FOG_SAY_M = 3000;
+
+// Said once, three kilometres before.
+function sayFog(st) {
+  if (S.settings.voiceLevel !== 'full' || S.simScrub || (S.sim && S.sim.factor >= SIM_FAST) || onFoot()) return;
+  const fog = S.weather?.routeId === S.route.id ? S.weather.rain?.fog : null;
+  if (!fog) return;
+  const ahead = fog.s - st.s;
+  if (ahead > FOG_SAY_M || ahead < -1000 || st.distanceToNext < 400) return;
+  const key = `${S.route.id}:${Math.round(fog.s / 1000)}`;
+  if (S.fogSaid === key) return;
+  S.fogSaid = key;
+  speakText(t('fogSay', { distance: sayDistance(Math.max(ahead, 200), getLang()) }), { wait: voice.WAIT_NORMAL_MS });
+}
+
+/* ---------- Heat ---------- */
+
+// 35°C or more (MET Malaysia's first level), or feeling 41°C or more, on the
+// way or where you get to, when you'd be there.
+function renderPlanHeat(route) {
+  const row = $('plan-heat');
+  const heat = forecastFor(route)?.heat;
+  row.hidden = !heat;
+  if (!heat) return;
+  const lang = getLang();
+  const clock = fmtClock(new Date(heat.at), lang);
+  const road = heat.end ? null : roadOver(route, Math.max(0, heat.s - 2000), Math.min(route.length, heat.s + 2000));
+  $('plan-heat-icon').innerHTML = UI.heat;
+  $('plan-heat-title').textContent = t(heat.end ? 'heatEnd' : road ? 'heatRoad' : 'heatTitle', { temp: heat.temp, road, clock });
+  const mode = driveMode();
+  const feels = heat.feels != null && heat.feels >= heat.temp + 3 ? `${t('heatFeels', { feels: heat.feels })} ` : '';
+  $('plan-heat-detail').textContent = feels + t(mode === 'motorcycle' ? 'heatTipRider' : mode === 'bicycle' ? 'heatTipBike' : 'heatTipCar');
+  $('plan-heat-credit').textContent = t('forecastBy');
+}
+
+// Hot where you've got to: said with the back seat check.
+function heatAtArrival() {
+  const heat = S.weather?.rain?.heat;
+  return heat?.end && Math.abs(heat.at - Date.now()) < 2 * 3600e3 ? heat : null;
 }
 
 function openWeather() {
@@ -10026,6 +10099,7 @@ function wire() {
     if (r == null) remove('workRate'); else save('workRate', r);
   });
   renderCareNote();
+  morningWash();
   $('rest-no').addEventListener('click', hideRest);
   $('btn-sos').addEventListener('click', openSos);
   $('btn-sos-nav').addEventListener('click', openSos);
@@ -12279,6 +12353,78 @@ function renderCareSetting() {
   fill('care-tax', c.roadTax);
   fill('care-ins', c.insurance);
   $('care-status').textContent = odo != null ? t('careOdoNow', { km: fmtDistance(odo * 1000) }) : '';
+  renderWashLine();
+  if (!S.wash || Date.now() - S.wash.at > 3600e3) loadWash();
+}
+
+/* ---------- Car wash weather ---------- */
+
+// See wash.js: from the forecast where the car is (or you are), whether today's
+// worth washing it, or better to wait for a dry day.
+const washSpot = () => savedCar() || S.fix || null;
+
+async function loadWash() {
+  const at = washSpot();
+  if (!S.settings.weather || !at || S.washLoading) return;
+  S.washLoading = true;
+  try {
+    const days = await fetchWash(at.lat, at.lng);
+    // Which state, for its weekend.
+    S.statesList ??= await loadStates().catch(() => null);
+    S.wash = { at: Date.now(), days, spot: { lng: at.lng, lat: at.lat } };
+  } catch {
+    S.wash = { at: Date.now(), failed: true };
+  } finally {
+    S.washLoading = false;
+  }
+  renderWashLine();
+  renderCareNote();
+}
+
+function washDayLabel(date) {
+  const lang = getLang();
+  const now = Date.now();
+  if (date === dayOf(now)) return t('today');
+  if (date === dayOf(now + 86400e3)) return t('tomorrow');
+  return new Date(`${date}T12:00:00+08:00`).toLocaleDateString(localeOf(lang), { weekday: 'long', timeZone: 'Asia/Kuala_Lumpur' });
+}
+
+function washText(r) {
+  const what = t(driveMode() === 'motorcycle' ? 'washBike' : 'washCar');
+  if (r.verdict === 'go') return t(r.dryUntil ? 'washGo' : 'washGoWeek', { what, day: washDayLabel(r.day), until: r.dryUntil ? washDayLabel(r.dryUntil) : '' });
+  if (r.verdict === 'wait') return t('washWait', { what, rain: washDayLabel(r.rain), day: washDayLabel(r.day) });
+  return t('washWet', { what });
+}
+
+function renderWashLine() {
+  const line = $('care-wash');
+  const w = S.wash;
+  const r = w?.days ? washDay(w.days) : null;
+  line.hidden = !S.settings.weather || !w || (!w.failed && !r);
+  if (line.hidden) return;
+  line.textContent = w.failed ? t('washFailed') : `${t('washLine', { text: washText(r) })} (${t('forecastBy')})`;
+}
+
+// On a morning off (the weekend there, or a public holiday), a good day to wash
+// is said on the main screen, once a weekend.
+const WASH_SEEN_MS = 3 * 86400e3;
+function washMorning(now = Date.now()) {
+  const hour = new Date(now + 8 * 3600e3).getUTCHours();
+  return hour >= 7 && hour < 12 && now - (load('washSeen', 0) || 0) > WASH_SEEN_MS;
+}
+function morningWash() {
+  if (!S.settings.weather || !washMorning()) return;
+  const day = new Date(Date.now() + 8 * 3600e3).getUTCDay();
+  // Friday too, for the states whose weekend it is; the state's worked out after.
+  if (day === 5 || day === 6 || day === 0 || publicHoliday(holidays(), Date.now(), null)) setTimeout(loadWash, 4000);
+}
+function washNote() {
+  const w = S.wash;
+  if (!w?.days || !washMorning() || S.view !== 'idle') return null;
+  const state = stateOf(w.spot);
+  if (!dayOff(holidays(), Date.now(), state)) return null;
+  const r = washDay(w.days);
+  return r?.verdict === 'go' && r.day === dayOf(Date.now()) ? r : null;
 }
 
 function saveCare() {
@@ -12313,15 +12459,20 @@ function careLine(d) {
 
 function renderCareNote() {
   const due = careToShow(load('care', null), keptTrips());
-  $('care-note').hidden = !due.length;
-  if (!due.length) return;
-  $('care-text').textContent = due.map(careLine).join(' ');
+  const wash = due.length ? null : washNote();
+  S.washShown = !!wash;
+  $('care-note').hidden = !due.length && !wash;
+  if (!due.length && !wash) return;
+  $('care-text').textContent = wash ? washText(wash) : due.map(careLine).join(' ');
   $('care-ok').textContent = t('careOk');
 }
 
 function careSeen() {
-  const care = load('care', null);
-  save('care', markSeen(care, careToShow(care, keptTrips())));
+  if (S.washShown) save('washSeen', Date.now());
+  else {
+    const care = load('care', null);
+    save('care', markSeen(care, careToShow(care, keptTrips())));
+  }
   renderCareNote();
 }
 

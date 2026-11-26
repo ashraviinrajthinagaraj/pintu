@@ -20,23 +20,48 @@ const HEAVY_MM = 7.6;      // an hour of this is what forecasters call heavy rai
 const RAIN_MM = 1;
 const RANK = { rain: 1, heavy: 2, storm: 3 };
 
+const HILL_M = 500;          // up this high, fog sits on the hills: each top looked at too
+const HILLS_MAX = 3;
+
+// The tops of the hills on the way (metres along), from the heights the
+// routing server sends: the highest point of each stretch above HILL_M.
+export function hillTops(route, fromS = 0) {
+  const h = route?.heights;
+  if (!Array.isArray(h) || h.length < 3 || !(route.length > 0)) return [];
+  const step = route.length / (h.length - 1);
+  const tops = [];
+  let cur = null;
+  for (let i = 0; i < h.length; i++) {
+    if (Number.isFinite(h[i]) && h[i] >= HILL_M) {
+      if (!cur || h[i] > cur.height) cur = { ...(cur || {}), s: i * step, height: h[i] };
+    } else if (cur) { tops.push(cur); cur = null; }
+  }
+  if (cur) tops.push(cur);
+  return tops.filter((x) => x.s >= fromS).sort((a, b) => b.height - a.height).slice(0, HILLS_MAX);
+}
+
 export function routeSamples(route, fromS, now = Date.now()) {
   const span = Math.max(0, route.length - fromS);
   const n = Math.min(MAX_POINTS, Math.max(2, Math.ceil(span / SPACING_M) + 1));
-  const out = [];
-  for (let i = 0; i < n; i++) {
-    const s = fromS + (span * i) / (n - 1);
+  const at = (s) => {
     const [lng, lat] = pointAt(route, s);
-    out.push({ s, lng, lat, at: now + timeBetween(route, fromS, s) * 1000 });
+    return { s, lng, lat, at: now + timeBetween(route, fromS, s) * 1000 };
+  };
+  const out = [];
+  for (let i = 0; i < n; i++) out.push(at(fromS + (span * i) / (n - 1)));
+  // And the hill tops, where fog sits, unless one of those is close by already.
+  for (const top of hillTops(route, fromS)) {
+    if (out.some((p) => Math.abs(p.s - top.s) < 3000)) continue;
+    out.push({ ...at(top.s), hill: true });
   }
-  return out;
+  return out.sort((a, b) => a.s - b.s);
 }
 
 export function forecastUrl(samples) {
   const params = new URLSearchParams({
     latitude: samples.map((p) => p.lat.toFixed(3)).join(','),
     longitude: samples.map((p) => p.lng.toFixed(3)).join(','),
-    hourly: 'precipitation,precipitation_probability,weather_code',
+    hourly: 'precipitation,precipitation_probability,weather_code,temperature_2m,apparent_temperature,visibility',
     forecast_days: '3',
     timeformat: 'unixtime',
     timezone: 'GMT',
@@ -62,8 +87,46 @@ export function parseForecast(json, samples) {
       mm: h.precipitation?.[idx] ?? 0,
       chance: h.precipitation_probability?.[idx] ?? 50,
       code: h.weather_code?.[idx] ?? 0,
+      temp: h.temperature_2m?.[idx] ?? null,
+      feels: h.apparent_temperature?.[idx] ?? null,
+      vis: h.visibility?.[idx] ?? null,
     };
   });
+}
+
+/* ---------- Heat, and fog ---------- */
+
+// MET Malaysia's first level of heat ("Waspada") starts at 35°C.
+export const HOT_C = 35;
+// Or when the damp makes it feel this hot.
+export const FEELS_HOT_C = 41;
+const FOG_CODES = new Set([45, 48]);
+export const FOG_VIS_M = 1000;
+export const THICK_FOG_M = 200;
+
+// The hottest it'll be where you are on the way, or where you get to: { s, at,
+// temp, feels, end }, or null when it isn't hot.
+export function heatOn(points) {
+  let worst = null;
+  for (const p of points) {
+    if (!p.known || !Number.isFinite(p.temp)) continue;
+    const hot = p.temp >= HOT_C || (Number.isFinite(p.feels) && p.feels >= FEELS_HOT_C);
+    if (hot && (!worst || p.temp > worst.temp)) worst = { s: p.s, at: p.at, temp: Math.round(p.temp), feels: Number.isFinite(p.feels) ? Math.round(p.feels) : null };
+  }
+  if (worst) worst.end = worst.s >= points[points.length - 1].s - 1;
+  return worst;
+}
+
+// The first fog on the way: { s, at, vis (metres, or null), thick, hill }, or null.
+export function fogOn(points) {
+  for (const p of points) {
+    if (!p.known) continue;
+    const low = Number.isFinite(p.vis) && p.vis < FOG_VIS_M;
+    if (!low && !FOG_CODES.has(p.code)) continue;
+    const vis = Number.isFinite(p.vis) ? p.vis : null;
+    return { s: p.s, at: p.at, vis, thick: vis != null && vis < THICK_FOG_M, hill: !!p.hill };
+  }
+  return null;
 }
 
 export function classify(p) {
@@ -94,7 +157,8 @@ export async function fetchRouteRain(route, fromS, { signal, fetchImpl = (...a) 
     if (!res.ok) throw new Error(`forecast ${res.status}`);
     return res.json();
   });
-  return summariseRain(parseForecast(json, samples));
+  const points = parseForecast(json, samples);
+  return { ...summariseRain(points), heat: heatOn(points), fog: fogOn(points) };
 }
 
 /* ---------- Official warnings ---------- */

@@ -2045,6 +2045,8 @@ a { color: inherit; }
 .plan-sights-list .sight-more a { display: inline-block; margin: 0 16px 6px 0; color: var(--sky); font-size: 14px; }
 .plan-sun .plan-icon { background: #3D2E0A; color: #FFC94A; }
 .plan-hill .plan-icon { background: #3A2A12; color: #F2B45A; }
+.plan-heat .plan-icon { background: #3F1A12; color: #FF8A65; }
+.plan-fog .plan-icon { background: #262C33; color: #C9D3DD; }
 .plan-open.is-shut .plan-icon { background: #E5483B; color: #fff; }
 .plan-open.is-closing .plan-icon { background: #F2A33A; color: #1A1206; }
 .plan-border.is-shut #plan-border-detail { color: #FF8A80; }
