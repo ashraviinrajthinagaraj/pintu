@@ -3912,6 +3912,47 @@ await check('a long drive, too far for the routing server in one go: worked out 
   await ctx.close();
 });
 
+await check('park and ride: from Shah Alam into KLCC, two stations on the way compared with the trains, only when asked', async () => {
+  const shahAlam = [101.5185, 3.0733];
+  // 25 km at 30 km/h: 50 minutes of traffic all the way.
+  const trip = () => buildTrip(shahAlam, [{ to: P.d, type: 1, street: 'Lebuhraya Persekutuan', kph: 30 }]);
+  const asked = [];
+  const appServer = (url) => {
+    if (url.pathname !== '/transit') return null;
+    asked.push(url);
+    // A train two minutes after you'd be on the platform, 18 minutes in.
+    const when = new Date(Date.parse(url.searchParams.get('time')) + 2 * 60000).toISOString().replace('.000', '');
+    return trimPlan(transitPlan([klTrip(when)]));
+  };
+  const { ctx, page, log } = await newApp(browser, { ...quiet, scale: 2, appServer, routeResponse: () => ({ trip: trip() }) });
+  await page.evaluate(([lng, lat]) => window.__gps.push(lng, lat, { accuracy: 10 }), shahAlam);
+  await page.click('#where');
+  await page.fill('#search-input', 'klcc');
+  await page.waitForSelector('#search-results .place');
+  await pickPlace(page);
+  await page.waitForSelector('.route-opt');
+  await page.waitForSelector('#plan-pnr:not([hidden])');
+  assert.equal(await text(page, '#plan-pnr-title'), 'Letak kereta, naik tren?');
+  assert.equal(await text(page, '#plan-pnr-detail'), 'Ada Park ’N’ Ride di LRT Glenmarie dan MRT Phileo Damansara dalam perjalanan. Bandingkan dengan memandu terus.');
+  assert.equal(asked.length, 0, 'no trains asked for till asked');
+  await page.click('#plan-pnr-go');
+  await page.waitForSelector('#plan-pnr-list .place');
+  assert.equal(asked.length, 2, 'one for each station');
+  const glenmarie = asked.find((u) => u.searchParams.get('from').startsWith('3.0947'));
+  assert.ok(glenmarie, asked.map((u) => u.searchParams.get('from')).join());
+  assert.match(await text(page, '#plan-pnr-detail'), /^Letak di LRT Glenmarie dan naik tren: sampai \d{1,2}:\d\d .+, 1\d min lebih cepat daripada memandu terus\. Parkir lebih kurang RM4\.30–5 sehari, dengan kad Touch ’n Go yang sama untuk tren\.$/);
+  const rows = await page.$$eval('#plan-pnr-list .place', (els) => els.map((b) => [b.querySelector('strong').textContent, b.querySelector('span').textContent]));
+  assert.deepEqual(rows.map(([n]) => n), ['LRT Glenmarie', 'MRT Phileo Damansara']);
+  assert.match(rows[0][1], /^Pandu \d+ min · sampai \d{1,2}:\d\d .+$/);
+  await page.locator('#plan-pnr').scrollIntoViewIfNeeded();
+  await page.screenshot({ path: `${shots}/park-and-ride.png` });
+  // Driving to the station instead.
+  await page.click('#plan-pnr-list li:first-child .place');
+  await page.waitForFunction(() => document.getElementById('dest-name').textContent === 'Park ’N’ Ride LRT Glenmarie');
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
 await check('closed when you get there: by its opening hours, said with when it opens again, and ones open then found', async () => {
   const pharmacy = (id, name, hours, dLng) => ({ type: 'node', id, lat: P.d[1] + 0.003, lon: P.d[0] + dLng, tags: { amenity: 'pharmacy', name, opening_hours: hours } });
   const others = { elements: [

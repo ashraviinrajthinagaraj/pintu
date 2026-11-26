@@ -1026,6 +1026,27 @@ On the road, the stretches are worked out again each minute from where the sun i
 2 km or more is shown and said once, a kilometre before it starts ("Matahari rendah di depan untuk 8
 kilometer seterusnya"), when no light, bump, crossing or elephants need the space.
 
+## Park and ride
+
+`js/parkride.js`, `data/parkride.json`. Driving into KL by car or motorbike, to somewhere within a
+kilometre of a station, from 10 km or more away, the plan offers leaving the car at an LRT or MRT
+Park 'N' Ride on the way. The stations with one are in `data/parkride.json`, checked by hand in
+November 2026, each with where it was seen (MRT Corp's page for each car park, myRapid's notice on
+the LRT extension stations, Wikipedia for Gombak and Kelana Jaya, Yahoo News's parking guide of 2
+November 2026 for the rest), placed where `data/transit.json` has the station. Of those on the way
+(no more than 35% further as the crow flies, in the first three quarters of the trip, and 4 km or
+more from where you're going), two are offered: the one nearest where you start and the one
+furthest along, both nearly on the way.
+
+Nothing more is asked until **Bandingkan** is tapped, as each train asked for is a request to the
+journey planner (see By bus, train and on foot). Then: the drive to each station (as slowed by
+traffic as the drive all the way is), six minutes to park and reach the platform, and the first
+train from there that gets you to the door; quickest first, and how it compares with driving all
+the way (quicker, about the same "without finding parking in town", or slower, by how much).
+Parking is about RM4.30 to RM5.00 a day by car with the same Touch 'n Go card as for the train, and
+RM1.10 by motorbike. Tapping a station makes it where you're driving to; from there, Transit plans
+the train.
+
 ## Open when you get there
 
 `js/hours.js`. When a route is planned, the place's opening hours are asked of OpenStreetMap (the

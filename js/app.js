@@ -13,6 +13,7 @@ import { findAlongRoute, placeOnRoute, thinAlong, overpass } from './places.js';
 import { hoursQuery, pickHours, atArrival, othersQuery, parseOthers, openOnes } from './hours.js';
 import { GLARE_SAY_M, betterLeave, glareAlong, glareMetres } from './glare.js';
 import { descentAhead, descentsOn } from './hills.js';
+import { PARK_S, compareParkRide, loadParkRide, parkRideOn, toAsk, verdict } from './parkride.js';
 import { NAMES, PrayerTimes, closePrayer, parseMonth, prayerDuringTrip } from './prayer.js';
 import { RouteError, distanceAfter, fetchDriveTimes, fetchRoadDetails, fetchRoutes, limitAt, routeProviders, timeBetween } from './routing.js';
 import { MAX_STOPS, suggestOrder } from './errands.js';
@@ -3916,6 +3917,7 @@ function renderPlan() {
   renderPlanCross();
   renderPlanOrder();
   renderPlanOpen(route);
+  renderPlanPnr(route);
   renderPlanMeet(route);
   renderPlanAlong(route);
   renderPlanFuel(route);
@@ -5892,6 +5894,115 @@ async function findOpen() {
     const [row] = await fetchDriveTimes([from || dest], { targets: places, signal: ctrl.signal, mode, avoidTolls: S.avoidTolls });
     const found = openOnes(places, row, from ? times.leave : times.arrive);
     done({ state: found.length ? 'done' : 'none', found });
+  } catch {
+    done({ state: 'failed' });
+  }
+}
+
+/* ---------- Park and ride ---------- */
+
+// Into KL: driving all the way, or leaving the car at an LRT or MRT station on
+// the way and the train the rest. Compared only when asked, as each train
+// asked for is a request to the journey planner. See parkride.js.
+function pnrCandidates(route) {
+  if (!route || !CONFIG.server || !['car', 'motorcycle'].includes(S.mode) || S.stops.length || S.parkAt || !S.dest || !S.routeFrom) return [];
+  if (!S.pnrData) {
+    if (!S.pnrLoading) {
+      S.pnrLoading = true;
+      Promise.all([loadParkRide(), loadTransit()]).then(([parks, net]) => {
+        S.pnrData = { parks, rail: net.stations };
+        const now = S.routes[S.selected];
+        if (S.view === 'preview' && now) renderPlanPnr(now);
+      }).catch(() => { S.pnrLoading = false; });
+    }
+    return [];
+  }
+  return toAsk(parkRideOn(S.routeFrom, S.dest, S.pnrData.parks, S.pnrData.rail));
+}
+
+function renderPlanPnr(route) {
+  const row = $('plan-pnr');
+  const asked = pnrCandidates(route);
+  row.hidden = !asked.length;
+  if (row.hidden) return;
+  if (S.pnr?.routeId !== route.id) {
+    S.pnrCtrl?.abort();
+    S.pnr = { routeId: route.id, state: 'idle', found: [] };
+  }
+  const f = S.pnr;
+  const lang = getLang();
+  const moto = S.mode === 'motorcycle';
+  $('plan-pnr-icon').innerHTML = UI.train || UI.bus;
+  $('plan-pnr-title').textContent = t(moto ? 'pnrTitleMoto' : 'pnrTitle');
+  let detail;
+  if (f.state === 'done') {
+    const best = f.found[0];
+    const v = f.verdict;
+    detail = `${t(`pnr_${v.kind}`, { station: `${best.kind} ${best.name}`, clock: fmtClock(new Date(best.end), lang), by: fmtDuration(v.by, lang) })} ${t(moto ? 'pnrParkMoto' : 'pnrParkCar')}`;
+  } else {
+    detail = t({ idle: 'pnrDetail', searching: 'pnrSearching', none: 'pnrNone', failed: 'pnrFailed' }[f.state], { names: asked.map((p) => `${p.kind} ${p.name}`).join(t('pnrAnd')) });
+  }
+  $('plan-pnr-detail').textContent = detail;
+  const go = $('plan-pnr-go');
+  go.hidden = f.state === 'searching' || f.state === 'done';
+  go.textContent = t(f.state === 'failed' ? 'retry' : 'pnrGo');
+  $('plan-pnr-list').replaceChildren(...(f.state === 'done' ? f.found : []).map((p) => {
+    const li = document.createElement('li');
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'place';
+    const strong = document.createElement('strong');
+    strong.textContent = `${p.kind} ${p.name}`;
+    const span = document.createElement('span');
+    span.textContent = t('pnrRow', { drive: fmtDuration(Math.max(60, p.driveS), lang), clock: fmtClock(new Date(p.end), lang) });
+    btn.append(strong, span);
+    btn.addEventListener('click', () => {
+      S.stops = [];
+      openPreview({ name: t('pnrPlace', { station: `${p.kind} ${p.name}` }), detail: t('pnrPlaceDetail'), lng: p.lng, lat: p.lat, country: 'MY' });
+    });
+    li.append(btn);
+    return li;
+  }));
+}
+
+async function findPnr() {
+  const route = S.routes[S.selected];
+  const asked = pnrCandidates(route);
+  if (!asked.length || !S.pnr) return;
+  S.pnrCtrl?.abort();
+  const ctrl = new AbortController();
+  S.pnrCtrl = ctrl;
+  const id = route.id;
+  const from = S.routeFrom, dest = S.dest;
+  Object.assign(S.pnr, { state: 'searching', found: [] });
+  renderPlanPnr(route);
+  const done = (patch) => {
+    if (ctrl.signal.aborted || S.pnr?.routeId !== id) return;
+    Object.assign(S.pnr, patch);
+    const now = S.routes[S.selected];
+    if (S.view === 'preview' && now?.id === id) renderPlanPnr(now);
+  };
+  try {
+    const now = Date.now();
+    const [row] = await fetchDriveTimes([from], { targets: asked, signal: ctrl.signal, mode: S.mode, avoidTolls: S.avoidTolls });
+    // The drive to each, as slowed by traffic as the drive all the way is.
+    const slow = route.time > 0 ? withTraffic(route) / route.time : 1;
+    const cands = asked.map((p, i) => ({ ...p, driveS: Number.isFinite(row[i]) ? row[i] * slow : null })).filter((p) => p.driveS != null);
+    const withTrains = await Promise.all(cands.map(async (p) => {
+      try {
+        const json = await planTrips({
+          server: CONFIG.server, from: p, to: dest, when: now + (p.driveS + PARK_S) * 1000,
+          lang: getLang(), version: CONFIG.version, signal: ctrl.signal,
+        });
+        return { ...p, trips: prepareTrips(json).trips };
+      } catch (err) {
+        if (ctrl.signal.aborted) throw err;
+        return { ...p, trips: [] };
+      }
+    }));
+    const found = compareParkRide(withTrains, now);
+    if (!found.length) { done({ state: 'none' }); return; }
+    done({ state: 'done', found, verdict: verdict(found[0], now + withTraffic(route) * 1000) });
   } catch {
     done({ state: 'failed' });
   }
@@ -9550,6 +9661,7 @@ function wire() {
   $('plan-sg-rts-go').addEventListener('click', goRail);
   $('plan-meet-go').addEventListener('click', findMeet);
   $('plan-open-go').addEventListener('click', findOpen);
+  $('plan-pnr-go').addEventListener('click', findPnr);
   $('plan-border-phrases-btn').addEventListener('click', () => {
     S.phrasesOpen = S.phrasesOpen === S.borderInto ? null : S.borderInto;
     renderPhrases(S.borderInto);
