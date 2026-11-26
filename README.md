@@ -998,6 +998,22 @@ no share sheet). Past 20 clips the oldest go, except a crash's. It records as MP
 can, WebM otherwise. The camera stops if another app takes it, and Pintu says so. The Android app
 asks for the camera (`android.permission.CAMERA`, with the camera not required to install).
 
+## Sun in your eyes
+
+`js/glare.js`. Where the sun is in the sky is worked out for any time and place (the usual
+astronomy formulas, well within a degree; nothing is asked of anyone). Every 250 m along a route,
+at the time you'd be there (leaving now, or by the arrive-by time, slower by the traffic), the sun
+counts as in your eyes when it's between half a degree and 25° up (under the visor) and within 25°
+of the way you're going. Stretches less than 800 m apart are one; under 1 km aren't counted. With
+2 km or more of it, the plan says how much, on which road and from when ("11 km dengan matahari
+rendah di depan, kebanyakannya di NKVE, dari 6:50 ptg"), and, if leaving half an hour or an hour
+earlier or later (not a time already gone) cuts it to well under that, when to leave instead;
+otherwise to have sunglasses ready and the visor down.
+
+On the road, the stretches are worked out again each minute from where the sun is then, and one of
+2 km or more is shown and said once, a kilometre before it starts ("Matahari rendah di depan untuk 8
+kilometer seterusnya"), when no light, bump, crossing or elephants need the space.
+
 ## Open when you get there
 
 `js/hours.js`. When a route is planned, the place's opening hours are asked of OpenStreetMap (the

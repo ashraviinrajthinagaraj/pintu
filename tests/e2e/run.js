@@ -94,7 +94,7 @@ async function pickPlace(page, n = 0) {
 
 async function newApp(browser, { humanVoices = true, realAudio = false, tiles, hangAll = false, forecast, warnings, appServer, photonFeatures, url: startUrl, viewport = { width: 390, height: 844 }, stadia = 401, voices = [{ lang: 'ms-MY', name: 'Malay' }, { lang: 'en-GB', name: 'British' }], routeResponse, storage, mapFail, sw = 'block', scale = 1, locale = 'ms-MY', overpass = OVERPASS, alongData, solat, traffic, tomtom, fuel, init, hub, transit, terrain, radar, radarClock = () => Date.now(), haze } = {}) {
   const ctx = await browser.newContext({ viewport, deviceScaleFactor: scale, hasTouch: true, serviceWorkers: sw, locale, timezoneId: 'Asia/Kuala_Lumpur' });
-  const log = { haze: 0, sea: [], stadia: 0, alongData: 0, sgCameras: 0, transit: [], fossgis: [], matrix: [], compare: [], photon: [], overpass: [], solat: [], trace: [], tiles: [], forecast: [], warnings: 0, server: [], traffic: [], tomtom: [], fuel: [], hub: [], terrain: [], radar: [], errors: [], external: new Set() };
+  const log = { hours: [], haze: 0, sea: [], stadia: 0, alongData: 0, sgCameras: 0, transit: [], fossgis: [], matrix: [], compare: [], photon: [], overpass: [], solat: [], trace: [], tiles: [], forecast: [], warnings: 0, server: [], traffic: [], tomtom: [], fuel: [], hub: [], terrain: [], radar: [], errors: [], external: new Set() };
   // Never the real server: a stand-in if the test wants one, and otherwise as if there were none.
   await ctx.route('**/js/config.js', async (route) => {
     const original = await readFile(path.join(root, 'js/config.js'), 'utf8');
@@ -235,7 +235,9 @@ async function newApp(browser, { humanVoices = true, realAudio = false, tiles, h
       return route.fulfill({ body: Buffer.from(encodeTile({ z, x, y }, { poi })), headers: CORS, contentType: 'application/x-protobuf' });
     }
     if (host === 'overpass-api.de' || host === 'overpass.private.coffee' || host === 'overpass.kumi.systems') {
-      log.overpass.push(route.request().postData());
+      // Opening hours (asked for every place gone to) are kept apart from what the other tests count.
+      const body = route.request().postData();
+      (/opening_hours/.test(decodeURIComponent(body)) ? log.hours : log.overpass).push(body);
       if (log.overpassFail) return route.abort();
       const asked = decodeURIComponent((route.request().postData() || '').replace(/\+/g, ' '));
       return route.fulfill({ json: typeof overpass === 'function' ? overpass(asked) : overpass, headers: CORS });
@@ -2242,6 +2244,40 @@ await check('Singapore: both crossings with their times and photos; the quicker 
   await ctx.close();
 });
 
+await check('sun in your eyes: heading west at 6 in the evening says so, with a better time to leave, and again on the road', async () => {
+  // West out of town for about 11 km, at 6 pm in late November: the sun sets at 7, in the west-south-west.
+  const west = [P.a[0] - 0.1, P.a[1]];
+  const trip = () => buildTrip(P.a, [{ to: west, type: 1, street: 'Lebuhraya Barat', kph: 80 }]);
+  const { ctx, page } = await newApp(browser, { ...quiet, scale: 2, routeResponse: () => ({ trip: trip() }) });
+  await page.clock.setFixedTime(new Date('2026-11-25T18:00:00+08:00'));
+  await toPreview(page);
+  await page.waitForSelector('#plan-sun:not([hidden])');
+  assert.equal(await text(page, '#plan-sun-title'), 'Matahari di depan');
+  assert.match(await text(page, '#plan-sun-detail'), /^1[01](\.\d)? km dengan matahari rendah di depan, kebanyakannya di Lebuhraya Barat, dari 6:00 PTG\. Bertolak 7:00 PTG dan matahari tak di depan\.$/);
+  await page.locator('#plan-sun').scrollIntoViewIfNeeded();
+  await page.screenshot({ path: `${shots}/sun-in-your-eyes.png` });
+  // Arriving by 1 in the afternoon instead: the sun high, nothing to say.
+  await page.fill('#plan-arrive-time', '13:00');
+  await page.waitForSelector('#plan-sun', { state: 'hidden' });
+  await page.fill('#plan-arrive-time', '');
+  await page.waitForSelector('#plan-sun:not([hidden])');
+  // On the road: said as it begins, once.
+  await page.click('#start');
+  if (await page.locator('#safety').isVisible()) await page.click('#safety-ok');
+  await page.waitForSelector('#nav-bar');
+  await page.evaluate(([lng, lat]) => window.__gps.push(lng, lat, { speed: 20, accuracy: 8 }), [P.a[0] - 0.003, P.a[1]]);
+  await page.waitForSelector('#road-alert:not([hidden])');
+  assert.equal(await page.getAttribute('#road-alert', 'data-kind'), 'sun');
+  assert.match(await text(page, '#road-alert-distance'), / km lagi$/);
+  await page.waitForFunction(() => (window.__said || []).some((s) => /Matahari rendah di depan/.test(s.text)));
+  await page.evaluate(([lng, lat]) => window.__gps.push(lng, lat, { speed: 20, accuracy: 8 }), [P.a[0] - 0.006, P.a[1]]);
+  await page.waitForTimeout(300);
+  const words = (await said(page)).map((x) => x.text);
+  assert.equal(words.filter((w) => /Matahari rendah di depan/.test(w)).length, 1, words.join(' | '));
+  assert.match(words.find((w) => /Matahari rendah/.test(w)), /Matahari rendah di depan untuk 1[01](\.\d)? kilometer seterusnya\. Turunkan visor dan berhati-hati\.$/);
+  await ctx.close();
+});
+
 await check('wild elephants: a route along Gerik–Jeli says so in the plan, and on the road', async () => {
   const wild = JSON.parse(await readFile(new URL('../../data/wildlife.json', import.meta.url), 'utf8'));
   const road = wild.zones.find((z) => z.id === 'gerik-jeli').line.slice(0, 120);
@@ -3851,7 +3887,7 @@ await check('closed when you get there: by its opening hours, said with when it 
     overpass: (q) => (/node\(700\)/.test(q) ? { elements: [others.elements[0]] } : /"amenity"="pharmacy"/.test(q) ? others : { elements: [] }),
   });
   await toPreview(page);
-  assert.ok(log.overpass.some((q) => /node%28700%29|node\(700\)/.test(q)), 'its hours asked for by its OpenStreetMap id');
+  assert.ok(log.hours.some((q) => /node\(700\)/.test(decodeURIComponent(q))), 'its hours asked for by its OpenStreetMap id');
   // Getting there at 11:30 at night: shut since 10.
   await page.fill('#plan-arrive-time', '23:30');
   await page.waitForSelector('#plan-open:not([hidden])');

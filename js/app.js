@@ -11,6 +11,7 @@ import { MapView } from './map.js';
 import { Motion, pointAt } from './motion.js';
 import { findAlongRoute, placeOnRoute, thinAlong, overpass } from './places.js';
 import { hoursQuery, pickHours, atArrival, othersQuery, parseOthers, openOnes } from './hours.js';
+import { GLARE_SAY_M, betterLeave, glareAlong, glareMetres } from './glare.js';
 import { NAMES, PrayerTimes, closePrayer, parseMonth, prayerDuringTrip } from './prayer.js';
 import { RouteError, distanceAfter, fetchDriveTimes, fetchRoadDetails, fetchRoutes, limitAt, routeProviders, timeBetween } from './routing.js';
 import { MAX_STOPS, suggestOrder } from './errands.js';
@@ -3906,6 +3907,7 @@ function renderPlan() {
   }));
 
   renderPlanWild(route);
+  renderPlanSun(route);
   renderPlanBorder(route);
   renderPlanSg(route);
   renderPlanFly(route);
@@ -4562,6 +4564,79 @@ function renderCamView() {
     return fig;
   }));
   $('camview-credit').textContent = t('crossCredit');
+}
+
+/* ---------- The sun in your eyes ---------- */
+
+// Stretches where the sun is low and straight ahead when you'd be driving
+// them, worked out from where the sun is in the sky. See glare.js.
+const sunShown = () => !onFoot() && S.mode !== 'transit';
+const slowness = (route) => (route.time > 0 ? withTraffic(route) / route.time : 1);
+
+function sunPlan(route) {
+  const { leave } = tripTimes(route);
+  const key = `${route.id}|${Math.floor(leave / 60000)}|${route.traffic?.delay || 0}`;
+  if (S.sunPlan?.key !== key) {
+    const slow = slowness(route);
+    const list = glareAlong(route, leave, { slow });
+    S.sunPlan = { key, list, better: glareMetres(list) >= GLARE_SAY_M ? betterLeave(route, leave, { slow }) : null };
+  }
+  return S.sunPlan;
+}
+
+function renderPlanSun(route) {
+  const row = $('plan-sun');
+  const plan = route && sunShown() ? sunPlan(route) : null;
+  const metres = plan ? glareMetres(plan.list) : 0;
+  row.hidden = metres < GLARE_SAY_M;
+  if (row.hidden) return;
+  const lang = getLang();
+  const longest = plan.list.reduce((a, b) => (b.to - b.from > a.to - a.from ? b : a));
+  const said = t(longest.road ? 'sunDetail' : 'sunDetailNoRoad', { km: fmtDistance(metres), road: longest.road, clock: fmtClock(new Date(plan.list[0].start), lang) });
+  const b = plan.better;
+  const then = b ? t(b.metres >= 1000 ? 'sunEarlier' : 'sunEarlierNone', { clock: fmtClock(new Date(b.at), lang), km: fmtDistance(b.metres) }) : t('sunTip');
+  $('plan-sun-icon').innerHTML = UI.sun;
+  $('plan-sun-title').textContent = t('sunTitle');
+  $('plan-sun-detail').textContent = `${said} ${then}`;
+}
+
+// While driving: the stretches from where the sun is now, worked out again
+// each minute, as if you'd left just when it gets you here now.
+function sunStretches(st) {
+  const now = Date.now();
+  const had = S.sunDrive;
+  if (had?.routeId === S.route.id && now - had.at < 60000) return had.list;
+  const leave = now - timeBetween(S.route, 0, st.s) * 1000;
+  S.sunDrive = { routeId: S.route.id, at: now, list: glareAlong(S.route, leave) };
+  return S.sunDrive.list;
+}
+
+const SUN_WARN_M = 1000;
+
+// The low sun coming up, or just begun, when nothing nearer needs the space.
+function renderSunAhead(st) {
+  if (!S.route || !sunShown()) return false;
+  const g = sunStretches(st).find((x) => x.to > st.s && x.to - x.from >= GLARE_SAY_M);
+  if (!g || g.from - st.s > SUN_WARN_M || st.s - g.from > SUN_WARN_M) return false;
+  const box = $('road-alert');
+  const ahead = g.from - st.s;
+  const left = g.to - Math.max(st.s, g.from);
+  const lang = getLang();
+  S.roadNear = null;
+  box.hidden = false;
+  box.dataset.kind = 'sun';
+  $('road-alert-icon').innerHTML = UI.sun;
+  const distance = fmtDistance(Math.max(ahead > 0 ? ahead : left, 10));
+  $('road-alert-distance').textContent = ahead > 0 ? distance : t('wildLeft', { distance });
+  box.setAttribute('aria-label', t('roadAria_sun', { distance: fmtDistance(Math.max(ahead, 10)), length: fmtDistance(left) }));
+  const key = `sun:${S.route.id}:${Math.round(g.from)}`;
+  if (S.featuresSaid.has(key)) return true;
+  if (!st.prompts.length && voice.busy()) return true;
+  S.featuresSaid.add(key);
+  if (S.settings.voiceLevel === 'full' && !(S.sim && S.sim.factor >= SIM_FAST)) {
+    speakText(t('roadSay_sun', { length: sayDistance(left, lang) }), { wait: voice.WAIT_TURN_MS });
+  }
+  return true;
 }
 
 /* ---------- Roads where wild elephants cross ---------- */
@@ -7096,7 +7171,7 @@ function renderRoadFeature(st, fix) {
   const near = on ? featureAhead(S.features, st.s, fix.speed ?? 0, { light: true, bump: true, rail: true, school: schoolHours(fix) }) : null;
   box.hidden = !near;
   if (!near) {
-    if (on) renderWildAhead(st, fix);
+    if (on && !renderWildAhead(st, fix)) renderSunAhead(st);
     return;
   }
   const { feature, ahead } = near;
@@ -9207,7 +9282,7 @@ function wire() {
       loadTraffic();
     }
   });
-  $('plan-arrive-time').addEventListener('input', () => { renderPlanArrive(S.routes[S.selected]); renderPlanOpen(S.routes[S.selected]); });
+  $('plan-arrive-time').addEventListener('input', () => { renderPlanArrive(S.routes[S.selected]); renderPlanOpen(S.routes[S.selected]); renderPlanSun(S.routes[S.selected]); });
   $('plan-best').addEventListener('click', () => {
     S.bestOpen = !S.bestOpen;
     renderPlanBest(S.routes[S.selected]);
