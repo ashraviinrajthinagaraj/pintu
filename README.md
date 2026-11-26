@@ -1062,6 +1062,43 @@ said, nor the turns before it; one somewhere new is said as ever, and so are the
 and every warning. The plan says so, with "Beri arah seperti biasa" to have them said this time; settings,
 "Senyap di jalan biasa", turns it off. Kept on the phone only (with "Simpan ringkasan perjalanan" on).
 
+## Unlit and narrow roads
+
+`js/roadways.js`. One question to OpenStreetMap per route, along it, for the roads mapped as unlit
+(`lit=no`) and the narrow ones (`narrow=yes`, a width under 4 m, or 3 m one way, one lane both
+ways, or a track), matched to the stretches the route goes along (within 12 m, the same way, not
+across). Only what's mapped is known, and it says so.
+
+- **Dark roads**: with 2 km or more of unlit road that you'd reach after dark (the sun 4° below the
+  horizon there, when you'd get to it), the plan says how much, on which road, from when, and how to
+  drive it. Driving after dark, a stretch of 1.5 km or more is said as you come to it.
+- **Narrow roads**, in a car: 200 m or more is in the plan with its road; each is shown 300 m before
+  and said once.
+
+## Friday prayers
+
+Near Friday prayers, the same question also asks for the mosques within 80 m of the route (not the
+surau). Those you'd pass from 25 minutes before Zohor until 75 minutes after it, on a Friday (JAKIM's
+time where you are, or, without it, three minutes after the sun is highest), are in the plan, with
+when it's quieter; on the road, each is said 400 m before, three at most.
+
+## Landmarks at the turns
+
+`js/corners.js`. As you set off, one question to OpenStreetMap for what's within 45 m of each turn:
+a petrol station (by its brand), a mosque, temple or church, a fast-food place with a brand, a
+hospital, a police station or a school, best first, on the corner you turn to before the other.
+The turn is then said with it: "Dalam 300 meter, belok kanan di Masjid Al-Falah ke Jalan Tun
+Razak." A name over 28 letters, or one at the next turn too, isn't used. Settings, "Tanda tempat di
+simpang", turns it off.
+
+## Roads to avoid
+
+`js/avoid.js`. In the plan, "Elak jalan di laluan ini" lists the route's named roads; the one you
+pick is kept on the phone (six at most) and left out of every drive after: the routing server is
+given up to eight points along it, clear of its junctions, to keep off. When there's no way round
+(the place you're going is on it), the route goes along it anyway and the plan says so. Tap a kept
+road to take it off.
+
 ## Fog in the hills
 
 `js/weather.js`. The same forecast as for rain (one request per route) also asks how far you can

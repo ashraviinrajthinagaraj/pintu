@@ -267,6 +267,34 @@
         <span class="plan-actions"><button id="plan-known-go" class="link-btn" type="button"></button></span>
       </div>
     </div>
+    <!-- Unlit roads you'd drive after dark -->
+    <div id="plan-unlit" class="plan-row plan-other plan-unlit" hidden>
+      <span id="plan-unlit-icon" class="plan-icon"></span>
+      <div class="plan-main"><strong id="plan-unlit-title"></strong><span id="plan-unlit-detail"></span><span id="plan-unlit-credit" class="plan-credit"></span></div>
+    </div>
+    <!-- Narrow roads, where two cars can't always pass -->
+    <div id="plan-narrow" class="plan-row plan-other plan-narrow" hidden>
+      <span id="plan-narrow-icon" class="plan-icon"></span>
+      <div class="plan-main"><strong id="plan-narrow-title"></strong><span id="plan-narrow-detail"></span><span id="plan-narrow-credit" class="plan-credit"></span></div>
+    </div>
+    <!-- Mosques on the way at Friday prayers -->
+    <div id="plan-jumaat" class="plan-row plan-other plan-jumaat" hidden>
+      <span id="plan-jumaat-icon" class="plan-icon"></span>
+      <div class="plan-main"><strong id="plan-jumaat-title"></strong><span id="plan-jumaat-detail"></span></div>
+    </div>
+    <!-- Roads you never want to take: the ones kept off, and adding one from this route -->
+    <div id="plan-avoid" class="plan-row plan-other plan-avoid" hidden>
+      <span id="plan-avoid-icon" class="plan-icon"></span>
+      <div class="plan-main">
+        <strong id="plan-avoid-title"></strong><span id="plan-avoid-detail" role="status"></span>
+        <ul id="plan-avoid-list" class="avoid-list"></ul>
+        <div id="plan-avoid-pick" class="avoid-pick" hidden>
+          <span id="plan-avoid-pick-text"></span>
+          <ul id="plan-avoid-roads" class="avoid-list"></ul>
+        </div>
+        <span class="plan-actions"><button id="plan-avoid-go" class="link-btn" type="button"></button></span>
+      </div>
+    </div>
     <!-- The low sun straight ahead on the way, at the time you'd be there -->
     <div id="plan-sun" class="plan-row plan-other plan-sun" hidden>
       <span id="plan-sun-icon" class="plan-icon"></span>
@@ -1304,6 +1332,15 @@
         <input id="quiet-known-on" type="checkbox">
         <span class="switch-track" aria-hidden="true"></span>
         <span id="quiet-known-label"></span>
+      </label>
+    </div>
+    <div class="setting">
+      <h3 id="set-corners-title"></h3>
+      <p id="corners-text" class="tip"></p>
+      <label class="switch switch-block">
+        <input id="corners-on" type="checkbox">
+        <span class="switch-track" aria-hidden="true"></span>
+        <span id="corners-label"></span>
       </label>
     </div>
     <div class="setting">

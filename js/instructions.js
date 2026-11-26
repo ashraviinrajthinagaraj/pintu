@@ -147,13 +147,18 @@ export function describe(m, lang) {
   return { action, road, ref: isDest ? '' : ref, toward: isDest ? '' : toward };
 }
 
+// "at Petronas": a landmark at the corner of a turn (see corners.js).
+const AT = { ms: (x) => `di ${x}`, en: (x) => `at ${x}`, zh: (x) => `在${x}`, ta: (x) => `${x} அருகில்` };
+const LANDMARK_TYPES = new Set([9, 10, 11, 14, 15, 16]);
+
 // One spoken phrase, starting with a capital.
 export function phrase(m, lang) {
   const a = ACTIONS[lang] || ACTIONS.en;
   const d = describe(m, lang);
   const road = d.road || (d.ref ? d.ref.replace(/(\D)(\d)/, '$1 $2') : '');
+  const mark = m.landmark && LANDMARK_TYPES.has(m.type) ? (AT[lang] || AT.en)(m.landmark) : '';
   if (lang === 'zh') {
-    let text = d.action;
+    let text = mark ? `${mark}${d.action}` : d.action;
     if (road) text += `，${a.onto} ${road}`;
     if (d.toward) text += `，${a.toward} ${d.toward}`;
     return text;
@@ -161,10 +166,12 @@ export function phrase(m, lang) {
   if (lang === 'ta') {
     // Tamil puts the road first: "Jalan Ampang-இல் இடதுபுறம் திரும்புங்கள்".
     let text = road ? `${road}-இல் ${d.action}` : d.action;
+    if (mark) text = `${mark}, ${text}`;
     if (d.toward) text += `, ${d.toward} ${a.toward}`;
     return text;
   }
   let text = d.action;
+  if (mark) text += ` ${mark}`;
   if (road) text += ` ${a.onto} ${road}`;
   if (d.toward) text += `, ${a.toward} ${d.toward}`;
   return text;

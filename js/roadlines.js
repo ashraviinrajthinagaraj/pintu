@@ -46,7 +46,7 @@ export async function roadsAround(lng, lat, { tileUrl, fetchImpl = (...a) => fet
 export const forgetRoadTiles = () => cache.clear();
 
 // Metres between a point and a segment, near enough flat.
-function toSegment(p, a, b) {
+export function toSegment(p, a, b) {
   const k = 111320 * Math.cos((p[1] * Math.PI) / 180);
   const ax = (a[0] - p[0]) * k, ay = (a[1] - p[1]) * 110574;
   const bx = (b[0] - p[0]) * k, by = (b[1] - p[1]) * 110574;

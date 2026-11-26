@@ -27,7 +27,7 @@ export const takeRouteId = () => nextRouteId++;
 
 const COSTING = { car: 'auto', motorcycle: 'motorcycle', bicycle: 'bicycle', walk: 'pedestrian' };
 
-function buildBody({ from, to, stops = [], through = [], mode, avoidTolls, heading, arriveHeading, alternates, id, hiking = false, wheelchair = false, lit = false, calm = false }) {
+function buildBody({ from, to, stops = [], through = [], mode, avoidTolls, heading, arriveHeading, alternates, id, hiking = false, wheelchair = false, lit = false, calm = false, exclude = [] }) {
   const start = { lat: from.lat, lon: from.lng, type: 'break' };
   if (heading != null) { start.heading = Math.round(heading); start.heading_tolerance = 45; }
   // Points to pass on the way without stopping, facing the way the road goes,
@@ -68,6 +68,8 @@ function buildBody({ from, to, stops = [], through = [], mode, avoidTolls, headi
     const costing = COSTING[mode];
     body.costing_options = { ...body.costing_options, [costing]: { ...body.costing_options?.[costing], maneuver_penalty: CALM_PENALTY } };
   }
+  // Roads to avoid (see avoid.js): points along them to keep off, driving.
+  if (exclude?.length && (mode === 'car' || mode === 'motorcycle')) body.exclude_locations = exclude.slice(0, 50).map(([lng, lat]) => ({ lat, lon: lng }));
   // Valhalla hands this back untouched: a label for which question this was.
   if (id) body.id = id;
   return body;
@@ -106,7 +108,21 @@ export function routeProviders() {
   return [...CONFIG.routing, ...backup];
 }
 
-export async function fetchRoutes(opts, { fetchImpl = (...a) => fetch(...a), providers = routeProviders() } = {}) {
+export async function fetchRoutes(opts, more = {}) {
+  if (!opts.exclude?.length || (opts.mode !== 'car' && opts.mode !== 'motorcycle')) return fetchRoutesNow(opts, more);
+  try {
+    return await fetchRoutesNow(opts, more);
+  } catch (err) {
+    // The roads to avoid can't all be got round (the place you're going is on
+    // one): the way there anyway, marked so.
+    if (err?.code !== 'no_route') throw err;
+    const routes = await fetchRoutesNow({ ...opts, exclude: [] }, more);
+    for (const r of routes) r.avoidFailed = true;
+    return routes;
+  }
+}
+
+async function fetchRoutesNow(opts, { fetchImpl = (...a) => fetch(...a), providers = routeProviders() } = {}) {
   const body = buildBody(opts);
   let lastError = new RouteError('offline');
 

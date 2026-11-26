@@ -94,9 +94,9 @@ async function pickPlace(page, n = 0) {
   if (await page.locator('#placecard').isVisible()) await page.click('#placecard-go');
 }
 
-async function newApp(browser, { humanVoices = true, realAudio = false, tiles, hangAll = false, forecast, warnings, appServer, photonFeatures, url: startUrl, viewport = { width: 390, height: 844 }, stadia = 401, voices = [{ lang: 'ms-MY', name: 'Malay' }, { lang: 'en-GB', name: 'British' }], routeResponse, storage, mapFail, sw = 'block', scale = 1, locale = 'ms-MY', overpass = OVERPASS, alongData, solat, traffic, tomtom, fuel, init, hub, transit, terrain, radar, radarClock = () => Date.now(), haze, wiki, roads } = {}) {
+async function newApp(browser, { humanVoices = true, realAudio = false, tiles, hangAll = false, forecast, warnings, appServer, photonFeatures, url: startUrl, viewport = { width: 390, height: 844 }, stadia = 401, voices = [{ lang: 'ms-MY', name: 'Malay' }, { lang: 'en-GB', name: 'British' }], routeResponse, storage, mapFail, sw = 'block', scale = 1, locale = 'ms-MY', overpass = OVERPASS, alongData, solat, traffic, tomtom, fuel, init, hub, transit, terrain, radar, radarClock = () => Date.now(), haze, wiki, roads, roadways, corners } = {}) {
   const ctx = await browser.newContext({ viewport, deviceScaleFactor: scale, hasTouch: true, serviceWorkers: sw, locale, timezoneId: 'Asia/Kuala_Lumpur' });
-  const log = { hours: [], wiki: [], haze: 0, sea: [], stadia: 0, alongData: 0, sgCameras: 0, transit: [], fossgis: [], matrix: [], compare: [], photon: [], overpass: [], solat: [], trace: [], tiles: [], forecast: [], warnings: 0, server: [], traffic: [], tomtom: [], fuel: [], hub: [], terrain: [], radar: [], errors: [], external: new Set() };
+  const log = { roadways: [], corners: [], hours: [], wiki: [], haze: 0, sea: [], stadia: 0, alongData: 0, sgCameras: 0, transit: [], fossgis: [], matrix: [], compare: [], photon: [], overpass: [], solat: [], trace: [], tiles: [], forecast: [], warnings: 0, server: [], traffic: [], tomtom: [], fuel: [], hub: [], terrain: [], radar: [], errors: [], external: new Set() };
   // Never the real server: a stand-in if the test wants one, and otherwise as if there were none.
   await ctx.route('**/js/config.js', async (route) => {
     const original = await readFile(path.join(root, 'js/config.js'), 'utf8');
@@ -247,8 +247,19 @@ async function newApp(browser, { humanVoices = true, realAudio = false, tiles, h
       return route.fulfill({ body: Buffer.from(encodeTile({ z, x, y }, { poi, transportation })), headers: CORS, contentType: 'application/x-protobuf' });
     }
     if (host === 'overpass-api.de' || host === 'overpass.private.coffee' || host === 'overpass.kumi.systems') {
-      // Opening hours (asked for every place gone to) are kept apart from what the other tests count.
+      // What the roads are like, and the landmarks at the turns: kept apart, and
+      // nothing found unless the test says.
       const body = route.request().postData();
+      const said = decodeURIComponent((body || '').replace(/\+/g, ' '));
+      if (/"lit"="no"/.test(said)) {
+        log.roadways.push(said);
+        return route.fulfill({ json: (typeof roadways === 'function' ? roadways(said) : roadways) || { elements: [] }, headers: CORS });
+      }
+      if (/place_of_worship\|fast_food/.test(said)) {
+        log.corners.push(said);
+        return route.fulfill({ json: (typeof corners === 'function' ? corners(said) : corners) || { elements: [] }, headers: CORS });
+      }
+      // Opening hours (asked for every place gone to) are kept apart from what the other tests count.
       (/opening_hours|;(node|way|relation)\(\d+\);out tags center;/.test(decodeURIComponent((body || '').replace(/\+/g, ' '))) ? log.hours : log.overpass).push(body);
       if (log.overpassFail) return route.abort();
       const asked = decodeURIComponent((route.request().postData() || '').replace(/\+/g, ' '));
@@ -3599,6 +3610,156 @@ await check('car wash weather: in settings, and on a Saturday morning on the mai
   await page.reload();
   await page.waitForTimeout(5000);
   assert.equal(await vis(page, '#care-note'), false, 'once a weekend');
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
+// A kampung road: 3 km unlit, then right at a mosque onto a narrow lane.
+const kampungTrip = () => buildTrip(P.a, [
+  { to: [101.727, 3.15], type: 1, street: 'Jalan Kampung', kph: 50 },
+  { to: [101.727, 3.162], type: 10, street: 'Jalan Masjid', kph: 30 },
+]);
+const KAMPUNG_ROADS = { elements: [
+  { type: 'way', id: 71, tags: { highway: 'unclassified', lit: 'no', name: 'Jalan Kampung' }, geometry: [{ lat: 3.15, lon: 101.7 }, { lat: 3.15, lon: 101.727 }] },
+  { type: 'way', id: 72, tags: { highway: 'residential', width: '3', name: 'Jalan Masjid' }, geometry: [{ lat: 3.15, lon: 101.727 }, { lat: 3.162, lon: 101.727 }] },
+  { type: 'node', id: 73, lat: 3.1556, lon: 101.7273, tags: { amenity: 'place_of_worship', religion: 'muslim', name: 'Masjid Kampung' } },
+  { type: 'node', id: 74, lat: 3.1503, lon: 101.712, tags: { amenity: 'place_of_worship', religion: 'muslim', name: 'Surau Al-Ikhlas' } },
+] };
+
+await check('unlit roads after dark and narrow roads: in the plan, said on the way, and not by day', async () => {
+  const trip = prepareTrip(kampungTrip());
+  const { ctx, page, log } = await newApp(browser, { ...quiet, scale: 2, routeResponse: () => ({ trip: kampungTrip() }), roadways: KAMPUNG_ROADS });
+  await page.clock.setFixedTime(new Date('2026-11-26T20:30:00+08:00'));
+  await toPreview(page);
+  await page.waitForSelector('#plan-unlit:not([hidden])');
+  assert.match(await text(page, '#plan-unlit-title'), /^Jalan gelap: [\d.]+ km tanpa lampu jalan$/);
+  assert.match(await text(page, '#plan-unlit-detail'), /^Kebanyakannya di Jalan Kampung, dari 8:30 PTG\. Lampu tinggi bila tiada kenderaan di depan/);
+  assert.equal(await text(page, '#plan-unlit-credit'), 'Dari OpenStreetMap: hanya yang dipetakan.');
+  assert.match(await text(page, '#plan-narrow-title'), /^Jalan sempit: [\d.]+ km$/);
+  assert.match(await text(page, '#plan-narrow-detail'), /^Kebanyakannya di Jalan Masjid\. Muat satu kenderaan sahaja/);
+  assert.equal(await vis(page, '#plan-jumaat'), false, 'not a Friday');
+  assert.equal(new Set(log.roadways).size, 1, 'one question (to two servers at once)');
+  assert.doesNotMatch(log.roadways[0], /place_of_worship/, 'mosques asked for only near Friday prayers');
+  await page.evaluate(() => document.getElementById('plan-narrow').scrollIntoView({ block: 'center' }));
+  await page.waitForTimeout(300);
+  await page.screenshot({ path: `${shots}/unlit-narrow-plan.png` });
+  await noOverflow(page, 'unlit and narrow');
+  await page.click('#start');
+  if (await page.locator('#safety').isVisible()) await page.click('#safety-ok');
+  await page.waitForSelector('#nav-bar');
+  await roll(page, trip, 0, 400, 14);
+  await page.waitForFunction(() => window.__said.some((x) => /^Jalan tanpa lampu di hadapan/.test(x.text)), null, { timeout: 8000 });
+  await roll(page, trip, 400, 2850, 14);
+  await page.waitForFunction(() => document.getElementById('road-alert')?.dataset.kind === 'narrow' && !document.getElementById('road-alert').hidden);
+  await page.waitForFunction(() => window.__said.some((x) => x.text === 'Jalan sempit di hadapan. Perlahan, dan beri laluan.'));
+  await page.screenshot({ path: `${shots}/narrow-ahead.png` });
+  const words = (await said(page)).map((x) => x.text);
+  assert.equal(words.filter((w) => /^Jalan tanpa lampu/.test(w)).length, 1, words.join(' | '));
+  assert.ok(!words.some((w) => /Masjid di hadapan/.test(w)), 'not at Friday prayers');
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+
+  // By day: the narrow lane, no dark roads.
+  const day = await newApp(browser, { ...quiet, routeResponse: () => ({ trip: kampungTrip() }), roadways: KAMPUNG_ROADS });
+  await day.page.clock.setFixedTime(new Date('2026-11-26T10:00:00+08:00'));
+  await toPreview(day.page);
+  await day.page.waitForSelector('#plan-narrow:not([hidden])');
+  assert.equal(await vis(day.page, '#plan-unlit'), false);
+  // On a motorbike, a narrow lane is no matter.
+  await day.page.click('#mode-moto');
+  await day.page.waitForFunction(() => document.getElementById('plan-narrow').hidden);
+  await day.ctx.close();
+});
+
+await check('Friday prayers: the mosques on the way when they\'re busy, not the surau, said as you come to one', async () => {
+  const trip = prepareTrip(kampungTrip());
+  const { ctx, page, log } = await newApp(browser, { ...quiet, scale: 2, routeResponse: () => ({ trip: kampungTrip() }), roadways: KAMPUNG_ROADS });
+  await page.clock.setFixedTime(new Date('2026-11-27T12:50:00+08:00'));
+  await toPreview(page);
+  await page.waitForSelector('#plan-jumaat:not([hidden])');
+  assert.match(log.roadways[0], /place_of_worship/);
+  assert.equal(await text(page, '#plan-jumaat-title'), 'Solat Jumaat di laluan');
+  assert.match(await text(page, '#plan-jumaat-detail'), /^Anda lalu Masjid Kampung sekitar 12:5\d PTG, waktu solat Jumaat: jalan berhampiran mungkin sesak.*Selepas [12]:\d\d PTG, lebih lengang\.$/);
+  await page.evaluate(() => document.getElementById('plan-jumaat').scrollIntoView({ block: 'center' }));
+  await page.waitForTimeout(300);
+  await page.screenshot({ path: `${shots}/jumaat-plan.png` });
+  await page.click('#start');
+  if (await page.locator('#safety').isVisible()) await page.click('#safety-ok');
+  await page.waitForSelector('#nav-bar');
+  await roll(page, trip, 0, 3560, 14);
+  await page.waitForFunction(() => window.__said.some((x) => /^Masjid di hadapan, waktu solat Jumaat/.test(x.text)));
+  const words = (await said(page)).map((x) => x.text);
+  assert.equal(words.filter((w) => /^Masjid di hadapan/.test(w)).length, 1, words.join(' | '));
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+
+  // On a Thursday at the same time: nothing.
+  const thu = await newApp(browser, { ...quiet, routeResponse: () => ({ trip: kampungTrip() }), roadways: KAMPUNG_ROADS });
+  await thu.page.clock.setFixedTime(new Date('2026-11-26T12:50:00+08:00'));
+  await toPreview(thu.page);
+  await thu.page.waitForSelector('#plan-narrow:not([hidden])');
+  assert.equal(await vis(thu.page, '#plan-jumaat'), false);
+  await thu.ctx.close();
+});
+
+await check('landmarks at the turns: "belok kanan di Masjid Al-Falah", on the corner you turn to', async () => {
+  const trip = prepareTrip(cityTrip());
+  const corners = { elements: [
+    { type: 'node', id: 81, lat: 3.1497, lon: 101.7101, tags: { amenity: 'place_of_worship', religion: 'muslim', name: 'Masjid Al-Falah' } },
+    { type: 'node', id: 82, lat: 3.1503, lon: 101.7098, tags: { amenity: 'school', name: 'SK Jalan Ampang' } },
+  ] };
+  const { ctx, page, log } = await newApp(browser, { ...quiet, corners });
+  await toNav(page);
+  for (let i = 0; i < 40 && !log.corners.length; i++) await page.waitForTimeout(50);
+  assert.equal(new Set(log.corners).size, 1, 'asked once, as you set off');
+  assert.match(log.corners[0], /around:45,3\.15000,101\.71000/);
+  await roll(page, trip, 0, 1000, 12);
+  await page.waitForFunction(() => window.__said.some((x) => /di Masjid Al-Falah ke Jalan Tun Razak/.test(x.text)));
+  const words = (await said(page)).map((x) => x.text);
+  assert.ok(words.some((w) => /^Dalam [\d ]+meter, belok kanan di Masjid Al-Falah ke Jalan Tun Razak\.$/.test(w)), words.join(' | '));
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
+await check('roads to avoid: one picked from the route is kept off from then on, said when it can\'t be, and taken off again', async () => {
+  const routeResponse = (b) => (b.exclude_locations && log2.fail ? { __status: 400, __json: { error_code: 442, error: 'No path could be found for input' } } : { trip: cityTrip(), alternates: b.alternates ? [{ trip: altTrip() }] : [] });
+  const log2 = { fail: false };
+  const { ctx, page, log } = await newApp(browser, { ...quiet, scale: 2, routeResponse });
+  await toPreview(page);
+  await page.waitForSelector('#plan-avoid:not([hidden])');
+  assert.equal(await vis(page, '#plan-avoid-title'), false, 'nothing avoided yet');
+  assert.equal(await text(page, '#plan-avoid-go'), 'Elak jalan di laluan ini');
+  await page.click('#plan-avoid-go');
+  assert.equal(await text(page, '#plan-avoid-pick-text'), 'Pilih jalan untuk dielak selepas ini:');
+  assert.deepEqual(await page.$$eval('#plan-avoid-roads button', (b) => b.map((x) => x.textContent)), ['Jalan Ampang', 'Jalan Tun Razak', 'Jalan Pinang']);
+  await page.evaluate(() => document.getElementById('plan-avoid').scrollIntoView({ block: 'center' }));
+  await page.waitForTimeout(200);
+  await page.screenshot({ path: `${shots}/avoid-pick.png` });
+  const before = log.fossgis.length;
+  await page.locator('#plan-avoid-roads button', { hasText: 'Jalan Tun Razak' }).click();
+  for (let i = 0; i < 60 && log.fossgis.length === before; i++) await page.waitForTimeout(50);
+  const asked = log.fossgis.at(-1);
+  assert.ok(asked.exclude_locations.length >= 2 && asked.exclude_locations.length <= 8, JSON.stringify(asked.exclude_locations));
+  assert.ok(asked.exclude_locations.every((p) => Math.abs(p.lon - 101.71) < 0.0002 && p.lat > 3.1505 && p.lat < 3.1595), 'along Jalan Tun Razak, clear of its ends');
+  await page.waitForSelector('.route-opt');
+  await page.waitForFunction(() => document.querySelector('#plan-avoid-list .avoid-kept')?.textContent === 'Jalan Tun Razak');
+  assert.equal(await vis(page, '#plan-avoid-title'), true);
+  assert.equal(await page.getAttribute('#plan-avoid-list .avoid-kept', 'aria-label'), 'Buang Jalan Tun Razak dari senarai');
+  // There's no other way: the route anyway, and said so.
+  log2.fail = true;
+  await page.reload();
+  await toPreview(page);
+  await page.waitForFunction(() => /Tak dapat elak Jalan Tun Razak kali ini/.test(document.getElementById('plan-avoid-detail').textContent));
+  await page.evaluate(() => document.getElementById('plan-avoid').scrollIntoView({ block: 'center' }));
+  await page.waitForTimeout(200);
+  await page.screenshot({ path: `${shots}/avoid-failed.png` });
+  // Taken off.
+  log2.fail = false;
+  const n = log.fossgis.length;
+  await page.click('#plan-avoid-list .avoid-kept');
+  for (let i = 0; i < 60 && log.fossgis.length === n; i++) await page.waitForTimeout(50);
+  assert.equal(log.fossgis.at(-1).exclude_locations, undefined);
+  await page.waitForFunction(() => document.getElementById('plan-avoid-title').hidden);
   assert.deepEqual(log.errors, []);
   await ctx.close();
 });

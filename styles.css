@@ -2047,6 +2047,16 @@ a { color: inherit; }
 .plan-hill .plan-icon { background: #3A2A12; color: #F2B45A; }
 .plan-heat .plan-icon { background: #3F1A12; color: #FF8A65; }
 .plan-fog .plan-icon { background: #262C33; color: #C9D3DD; }
+.plan-unlit .plan-icon { background: #1E2333; color: #AEB8E6; }
+.plan-narrow .plan-icon, .plan-avoid .plan-icon, .plan-jumaat .plan-icon { align-self: flex-start; margin-top: 2px; }
+.plan-narrow .plan-icon { background: #3A2E0A; color: var(--yellow); }
+.plan-jumaat .plan-icon { background: #12332A; color: #6FD6A8; }
+.avoid-list { list-style: none; margin: 6px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.avoid-list button { min-height: 44px; padding: 0 14px; border-radius: 22px; border: 1px solid color-mix(in srgb, currentColor 35%, transparent); background: transparent; color: inherit; font: inherit; font-size: 15px; }
+.avoid-list .avoid-kept { display: inline-flex; align-items: center; gap: 8px; }
+.avoid-list .avoid-kept::after { content: "\00d7"; font-size: 18px; opacity: .7; }
+.avoid-pick { margin-top: 8px; color: var(--mute); font-size: 15px; }
+.road-alert[data-kind="narrow"] { background: var(--yellow); color: var(--on-yellow); }
 .plan-open.is-shut .plan-icon { background: #E5483B; color: #fff; }
 .plan-open.is-closing .plan-icon { background: #F2A33A; color: #1A1206; }
 .plan-border.is-shut #plan-border-detail { color: #FF8A80; }
@@ -2335,7 +2345,7 @@ body.simple .route-time { font-size: 32px; }
 body.simple .sign-road { font-size: 28px; }
 body.simple .nav-eta span { font-size: 19px; }
 body.simple #plan-meet, body.simple #plan-pnr, body.simple #plan-sights, body.simple #plan-along, body.simple #plan-train,
-body.simple #plan-tng, body.simple #plan-holiday, body.simple #plan-border-phrases-btn, body.simple #plan-note,
+body.simple #plan-tng, body.simple #plan-holiday, body.simple #plan-border-phrases-btn, body.simple #plan-note, body.simple #plan-avoid,
 body.simple #btn-3d, body.simple #btn-dashcam, body.simple #btn-report, body.simple #btn-hud { display: none !important; }
 
 /* Sharp bends, the wrong way, roads you know */

@@ -22,6 +22,9 @@ import { PARK_S, compareParkRide, loadParkRide, parkRideOn, toAsk, verdict } fro
 import { SIGHTS_FROM_KM, articleUrl, detourOf, parseSights, pickSights, shortSummary, sightsQuery, summaryUrl } from './sights.js';
 import { dayOf, dayOff, holidayName, holidayOnTrip, loadHolidays, noSchool, publicHoliday, schoolBreak } from './holidays.js';
 import { fetchWash, washDay } from './wash.js';
+import { DARK_PLAN_M, DARK_SAY_M, NARROW_PLAN_M, fetchRoadways, inTheDark, isNarrow, isUnlit, jumaatWindow, mayMeetJumaat, metresOf, mosquesAtPrayers, mosquesOn, stretchesOn, summarise } from './roadways.js';
+import { fetchCorners } from './corners.js';
+import { avoidPointsOf, cleanAvoid, pointsAlong, roadsOf, stillOn, withRoad, withoutRoad } from './avoid.js';
 import { NAMES, PrayerTimes, closePrayer, parseMonth, prayerDuringTrip } from './prayer.js';
 import { RouteError, distanceAfter, fetchDriveTimes, fetchRoadDetails, fetchRoutes, limitAt, roadOver, routeProviders, timeBetween } from './routing.js';
 import { MAX_STOPS, suggestOrder } from './errands.js';
@@ -171,7 +174,7 @@ const S = {
   routeError: null,
   mode: load('mode', 'car'),
   avoidTolls: load('avoidTolls', false),
-  settings: { lang: 'ms', theme: 'auto', muted: false, view3d: true, solat: true, simSpeed: 4, voiceLevel: 'full', voiceCharacter: 'standard', speedLimit: true, newDriver: false, crashDetect: true, dashcam: false, weather: true, radarMap: false, halal: false, hudMirror: true, hudInk: 'white', speedCameras: true, camerasMap: true, satellite: false, transit: false, hiking: false, backSeat: true, quietKnown: true, photos: true, litAtNight: true, wheelchair: false, roadWarnings: true, sayLights: false, traffic: true, trafficMap: true, offlineMap: true, keepDrive: true, keepTrips: true, saver: 'auto', name: '', commute: { ...COMMUTE_DEFAULTS }, ...load('settings', {}) },
+  settings: { lang: 'ms', theme: 'auto', muted: false, view3d: true, solat: true, simSpeed: 4, voiceLevel: 'full', voiceCharacter: 'standard', speedLimit: true, newDriver: false, crashDetect: true, dashcam: false, weather: true, radarMap: false, halal: false, hudMirror: true, hudInk: 'white', speedCameras: true, camerasMap: true, satellite: false, transit: false, hiking: false, backSeat: true, quietKnown: true, corners: true, photos: true, litAtNight: true, wheelchair: false, roadWarnings: true, sayLights: false, traffic: true, trafficMap: true, offlineMap: true, keepDrive: true, keepTrips: true, saver: 'auto', name: '', commute: { ...COMMUTE_DEFAULTS }, ...load('settings', {}) },
   vehicles: load('vehicles', {}),
   looks: { ...DEFAULT_LOOKS, ...load('looks', {}) },
   scene: null,
@@ -554,6 +557,9 @@ function applyStaticText() {
   $('set-backseat-title').textContent = t('setBackSeat');
   $('set-simple-title').textContent = t('setSimple');
   $('set-known-title').textContent = t('setKnown');
+  $('set-corners-title').textContent = t('setCorners');
+  $('corners-text').textContent = t('cornersText');
+  $('corners-label').textContent = t('cornersOn');
   $('quiet-known-text').textContent = t('knownSetText');
   $('quiet-known-label').textContent = t('knownOn');
   $('wrongway-ok').textContent = t('wrongOk');
@@ -829,6 +835,7 @@ function renderSegments() {
   $('backseat-on').checked = S.settings.backSeat;
   $('simple-on').checked = !!S.settings.simple;
   $('quiet-known-on').checked = !!S.settings.quietKnown;
+  $('corners-on').checked = S.settings.corners !== false;
   $('safe-name').value = S.settings.safeName || '';
   $('safe-phone').value = S.settings.safePhone || '';
   $('photos-on').checked = S.settings.photos;
@@ -3105,7 +3112,7 @@ async function loadRoutes() {
   try {
     const fixed = fixedRouteFor(from);
     const routes = fixed ? [fixed] : await fetchRoutes({
-      from, to: routeEnd(), stops: S.stops, mode: S.mode, avoidTolls: S.avoidTolls, alternates: 2, signal: ctrl.signal, hiking: hiking(), ...walkOptions(from), calm: newDriver(),
+      from, to: routeEnd(), stops: S.stops, mode: S.mode, avoidTolls: S.avoidTolls, alternates: 2, signal: ctrl.signal, hiking: hiking(), ...walkOptions(from), calm: newDriver(), exclude: avoidPoints(),
       // Too long to work out in one go: in pieces, said as they come.
       onProgress: (n, of) => {
         if (ctrl.signal.aborted || S.routeState !== 'loading') return;
@@ -3976,6 +3983,10 @@ function renderPlan() {
   renderPlanClimb(route);
   renderPlanHill(route);
   renderPlanBends(route);
+  renderPlanUnlit(route);
+  renderPlanNarrow(route);
+  renderPlanJumaat(route);
+  renderPlanAvoid(route);
   renderPlanKnown(route);
   renderPlanWalk(route);
   renderPlanProfile(route);
@@ -4261,7 +4272,7 @@ function loadOtherWay() {
   const finish = (next) => { if (S.otherWay?.key === key) S.otherWay = next; };
   // Only the free route servers: a comparison isn't worth TomTom's allowance.
   const providers = routeProviders().filter((p) => !p.plain);
-  fetchRoutes({ from: S.routeFrom, to: routeEnd(), stops: S.stops, mode: S.mode, avoidTolls: wantFree, alternates: 0, id: 'pintu-compare', signal: ctrl.signal, calm: newDriver() }, { providers })
+  fetchRoutes({ from: S.routeFrom, to: routeEnd(), stops: S.stops, mode: S.mode, avoidTolls: wantFree, alternates: 0, id: 'pintu-compare', signal: ctrl.signal, calm: newDriver(), exclude: avoidPoints() }, { providers })
     .then(async ([route]) => {
       if (!route) throw new Error('no route');
       let tolls = null;
@@ -4478,7 +4489,7 @@ async function checkCrossings(routes) {
       if (!route) {
         const got = await fetchRoutes({
           from: S.routeFrom, to: routeEnd(), stops: S.stops, through: [throughFor(item.c, found.intoSg)],
-          mode: S.mode, avoidTolls: S.avoidTolls, alternates: 0, id: 'pintu-crossing', signal: ctrl.signal, calm: newDriver(),
+          mode: S.mode, avoidTolls: S.avoidTolls, alternates: 0, id: 'pintu-crossing', signal: ctrl.signal, calm: newDriver(), exclude: avoidPoints(),
         });
         route = got[0];
         if (crossingOf(route)?.crossing.id !== item.c.id) route = null;
@@ -4786,6 +4797,222 @@ function renderPlanKnown(route) {
   $('plan-known-title').textContent = t('knownTitle');
   $('plan-known-detail').textContent = t(S.quietOff ? 'knownTalk' : 'knownDetail');
   $('plan-known-go').textContent = t(S.quietOff ? 'knownQuiet' : 'knownLoud');
+}
+
+/* ---------- Unlit and narrow roads, and Friday prayers ---------- */
+
+// What the roads along a route are like, from OpenStreetMap (see roadways.js):
+// asked once per route, driving.
+const roadwaysWanted = () => !!S.settings.roadWarnings && (S.mode === 'car' || S.mode === 'motorcycle');
+
+// Zohor on the day of `ms`: JAKIM's time for where the phone is, or, without
+// it, a few minutes after the sun is highest (near enough to say when the
+// roads round a mosque are busy).
+function zohorOn(ms, at = S.fix || S.routeFrom) {
+  const data = prayers.data;
+  const d = new Date(ms);
+  const day = data && data.year === d.getFullYear() && data.month === d.getMonth() + 1 ? data.days[d.getDate()] : null;
+  if (day?.dhuhr) return day.dhuhr;
+  const sun = at ? sunTimes(ms, at.lat, at.lng) : null;
+  return sun ? sun.noon + 3 * 60000 : NaN;
+}
+
+function roadwaysFor(route) {
+  if (!route?.coords || !roadwaysWanted()) return null;
+  S.roadwaysBy ??= new Map();
+  const had = S.roadwaysBy.get(route.id);
+  if (had) return had.ready ? had : null;
+  const entry = { ready: false };
+  S.roadwaysBy.set(route.id, entry);
+  while (S.roadwaysBy.size > 8) S.roadwaysBy.delete(S.roadwaysBy.keys().next().value);
+  const { leave, arrive } = tripTimes(route);
+  const mosques = mayMeetJumaat(leave, arrive, (ms) => zohorOn(ms));
+  fetchRoadways(route, { mosques }).then(({ roads, mosques: list }) => {
+    Object.assign(entry, {
+      ready: true,
+      unlit: stretchesOn(route, roads, isUnlit, { least: 200 }),
+      narrow: stretchesOn(route, roads, isNarrow, { least: 60 }),
+      mosques: mosquesOn(route, list),
+    });
+    if (S.view === 'preview' && S.routes[S.selected]?.id === route.id) {
+      renderPlanUnlit(route);
+      renderPlanNarrow(route);
+      renderPlanJumaat(route);
+    }
+  }).catch(() => { S.roadwaysBy.delete(route.id); });
+  return null;
+}
+
+function renderPlanUnlit(route) {
+  const row = $('plan-unlit');
+  const r = roadwaysFor(route);
+  const dark = r ? inTheDark(route, r.unlit, tripTimes(route).leave) : [];
+  const metres = metresOf(dark);
+  row.hidden = metres < DARK_PLAN_M;
+  if (row.hidden) return;
+  const sum = summarise(route, dark);
+  const clock = fmtClock(new Date(dark[0].at), getLang());
+  $('plan-unlit-icon').innerHTML = UI.unlit;
+  $('plan-unlit-title').textContent = t('unlitTitle', { km: fmtDistance(metres) });
+  $('plan-unlit-detail').textContent = `${t(sum.road ? 'unlitDetail' : 'unlitDetailNoRoad', { road: sum.road, clock })} ${t('unlitTip')}`;
+  $('plan-unlit-credit').textContent = t('osmOnly');
+}
+
+function renderPlanNarrow(route) {
+  const row = $('plan-narrow');
+  const list = S.mode === 'car' ? roadwaysFor(route)?.narrow || [] : [];
+  const metres = metresOf(list);
+  row.hidden = metres < NARROW_PLAN_M;
+  if (row.hidden) return;
+  const sum = summarise(route, list);
+  $('plan-narrow-icon').innerHTML = UI.narrow;
+  $('plan-narrow-title').textContent = t('narrowTitle', { km: fmtDistance(metres) });
+  $('plan-narrow-detail').textContent = t(sum.road ? 'narrowDetail' : 'narrowDetailNoRoad', { road: sum.road });
+  $('plan-narrow-credit').textContent = t('osmOnly');
+}
+
+function renderPlanJumaat(route) {
+  const row = $('plan-jumaat');
+  const r = roadwaysFor(route);
+  const list = r?.mosques?.length ? mosquesAtPrayers(route, r.mosques, tripTimes(route).leave, (ms) => zohorOn(ms)) : [];
+  row.hidden = !list.length;
+  if (!list.length) return;
+  const lang = getLang();
+  const first = list[0];
+  const clock = fmtClock(new Date(first.at), lang);
+  const said = list.length > 1 ? t('jumaatDetail', { n: list.length, clock }) : t('jumaatDetailOne', { name: first.name || t('jumaatMosque'), clock });
+  const quiet = jumaatWindow(zohorOn(first.at)).to;
+  $('plan-jumaat-icon').innerHTML = UI.mosque;
+  $('plan-jumaat-title').textContent = t('jumaatTitle');
+  $('plan-jumaat-detail').textContent = `${said} ${t('jumaatAfter', { clock: fmtClock(new Date(quiet), lang) })}`;
+}
+
+const NARROW_WARN_M = 300;
+
+// Coming up to a narrow road in a car: shown from 300 m before until you're on it.
+function renderNarrowAhead(st) {
+  if (S.mode !== 'car') return false;
+  const next = roadwaysFor(S.route)?.narrow?.find((x) => x.to >= st.s && x.to - x.from >= 100);
+  if (!next) return false;
+  const ahead = next.from - st.s;
+  if (ahead > NARROW_WARN_M || ahead < -50) return false;
+  const box = $('road-alert');
+  S.roadNear = null;
+  box.hidden = false;
+  box.dataset.kind = 'narrow';
+  $('road-alert-icon').innerHTML = UI.narrow;
+  const distance = fmtDistance(Math.max(ahead, 10));
+  $('road-alert-distance').textContent = distance;
+  box.setAttribute('aria-label', t('roadAria_narrow', { distance }));
+  const key = `narrow:${S.route.id}:${Math.round(next.from)}`;
+  if (S.featuresSaid.has(key)) return true;
+  if (!st.prompts.length && voice.busy()) return true;
+  S.featuresSaid.add(key);
+  if (S.settings.voiceLevel === 'full' && !(S.sim && S.sim.factor >= SIM_FAST)) speakText(t('roadSay_narrow'), { wait: voice.WAIT_TURN_MS });
+  return true;
+}
+
+// A long unlit stretch coming up, when it's dark now: said once.
+function sayUnlit(st, fix) {
+  if (!S.settings.roadWarnings || S.settings.voiceLevel !== 'full' || (S.sim && S.sim.factor >= SIM_FAST) || !roadwaysWanted()) return;
+  const r = roadwaysFor(S.route);
+  const next = r?.unlit?.find((x) => x.to - x.from >= DARK_SAY_M && x.to > st.s && x.from - st.s <= 300 && st.s - x.from <= 200);
+  if (!next || sunPosition(Date.now(), fix.lat, fix.lng).elevation >= -4) return;
+  const key = `unlit:${S.route.id}:${Math.round(next.from)}`;
+  if (S.featuresSaid.has(key) || voice.busy()) return;
+  S.featuresSaid.add(key);
+  speakText(t('unlitSay', { length: sayDistance(next.to - Math.max(st.s, next.from), getLang()) }), { wait: voice.WAIT_NORMAL_MS });
+}
+
+// A mosque coming up while Friday prayers are on: said once each, three at most.
+function sayJumaat(st) {
+  if (!S.settings.roadWarnings || S.settings.voiceLevel !== 'full' || (S.sim && S.sim.factor >= SIM_FAST)) return;
+  const r = roadwaysFor(S.route);
+  if (!r?.mosques?.length) return;
+  const now = Date.now();
+  const w = jumaatWindow(zohorOn(now));
+  if (!(now >= w.from && now <= w.to) || new Date(now + 8 * 3600e3).getUTCDay() !== 5) return;
+  const next = r.mosques.find((m) => m.along - st.s > 0 && m.along - st.s <= 400);
+  if (!next) return;
+  S.jumaatSaid ??= new Set();
+  if (S.jumaatSaid.has(next.id) || S.jumaatSaid.size >= 3 || voice.busy()) return;
+  S.jumaatSaid.add(next.id);
+  speakText(t('jumaatSay'), { wait: voice.WAIT_NORMAL_MS });
+}
+
+/* ---------- Landmarks at the turns ---------- */
+
+// "Belok kiri di Petronas": what's at each corner, found as you set off (see
+// corners.js) and said with the turn.
+function loadCorners(route) {
+  if (!S.settings.corners || !route?.maneuvers || onFoot() || S.mode === 'transit' || route.cornersAsked) return;
+  route.cornersAsked = true;
+  fetchCorners(route).then((found) => {
+    if (!S.settings.corners) return;
+    for (const [i, name] of found) if (route.maneuvers[i]) route.maneuvers[i].landmark = name;
+  }).catch(() => { route.cornersAsked = false; });
+}
+
+function setCorners(on) {
+  setSetting('corners', on);
+  if (!on) for (const m of S.route?.maneuvers || []) delete m.landmark;
+  else if (S.route && S.view === 'nav') { S.route.cornersAsked = false; loadCorners(S.route); }
+}
+
+/* ---------- Roads to avoid ---------- */
+
+// Kept on the phone; left out of every route, driving (see avoid.js).
+const avoidList = () => cleanAvoid(load('avoid', []));
+const avoidPoints = () => (S.mode === 'car' || S.mode === 'motorcycle' ? avoidPointsOf(avoidList()) : []);
+
+function renderPlanAvoid(route) {
+  const row = $('plan-avoid');
+  const shown = !!route && (S.mode === 'car' || S.mode === 'motorcycle');
+  row.hidden = !shown;
+  if (!shown) return;
+  const list = avoidList();
+  $('plan-avoid-icon').innerHTML = UI.avoid;
+  $('plan-avoid-title').textContent = t('avoidTitle');
+  $('plan-avoid-title').hidden = !list.length;
+  const failed = route.avoidFailed ? stillOn(route, list) : [];
+  $('plan-avoid-detail').textContent = failed.length ? t('avoidFailed', { names: failed.join(', ') }) : '';
+  $('plan-avoid-detail').hidden = !failed.length;
+  const chip = (text, label, onClick, cls = '') => {
+    const li = document.createElement('li');
+    const b = document.createElement('button');
+    b.type = 'button';
+    if (cls) b.className = cls;
+    b.textContent = text;
+    if (label) b.setAttribute('aria-label', label);
+    b.addEventListener('click', onClick);
+    li.append(b);
+    return li;
+  };
+  $('plan-avoid-list').replaceChildren(...list.map((r) => chip(r.name, t('avoidRemove', { name: r.name }), () => unAvoid(r.name), 'avoid-kept')));
+  $('plan-avoid-list').hidden = !list.length;
+  const picking = !!S.avoidPicking;
+  $('plan-avoid-pick').hidden = !picking;
+  if (picking) {
+    const roads = roadsOf(route).filter((r) => !list.some((x) => x.name === r.name)).slice(0, 8);
+    $('plan-avoid-pick-text').textContent = t(roads.length ? 'avoidPick' : 'avoidNone');
+    $('plan-avoid-roads').replaceChildren(...roads.map((r) => chip(r.name, '', () => avoidRoad(route, r.name))));
+  }
+  $('plan-avoid-go').textContent = t(picking ? 'avoidClose' : 'avoidAdd');
+}
+
+function avoidRoad(route, name) {
+  const points = pointsAlong(route, name);
+  S.avoidPicking = false;
+  if (!points.length) { renderPlanAvoid(route); return; }
+  save('avoid', withRoad(load('avoid', []), name, points));
+  toast(t('avoidKept', { name }));
+  loadRoutes();
+}
+
+function unAvoid(name) {
+  save('avoid', withoutRoad(load('avoid', []), name));
+  toast(t('avoidRemoved', { name }));
+  loadRoutes();
 }
 
 /* ---------- Long, steep ways down ---------- */
@@ -7079,6 +7306,8 @@ function startGuidance({ simulate }) {
   }
   S.guidance = new Guidance(S.route, { walking: S.mode === 'walk', newDriver: newDriver() });
   S.greeted = false;
+  roadwaysFor(S.route);
+  loadCorners(S.route);
   watchHaze();
   watchBorders();
   // Driving time carries on into the next trip unless there was a proper rest.
@@ -7258,6 +7487,8 @@ function onNavFix(fix, takenAt) {
   flushSpeech();
   if (!st.prompts.length) sayWeather(st);
   if (!st.prompts.length) sayFog(st);
+  if (!st.prompts.length) sayUnlit(st, fix);
+  if (!st.prompts.length) sayJumaat(st);
   if (!st.prompts.length) sayHaze(st);
   if (!st.prompts.length) sayBorder(st);
   if (!st.prompts.length) sayFill(st);
@@ -7659,7 +7890,7 @@ async function considerFaster() {
   try {
     const fix = S.fix;
     const [route] = await fetchRoutes({
-      from: fix, to: routeEnd(), through, mode: S.mode, avoidTolls: S.avoidTolls, hiking: hiking(), ...walkOptions(fix), calm: newDriver(),
+      from: fix, to: routeEnd(), through, mode: S.mode, avoidTolls: S.avoidTolls, hiking: hiking(), ...walkOptions(fix), calm: newDriver(), exclude: avoidPoints(),
       heading: (fix.speed ?? 0) > 3 ? fix.heading : null,
     });
     if (S.view !== 'nav' || S.traffic !== traffic) return;
@@ -7852,7 +8083,7 @@ function renderRoadFeature(st, fix) {
   const near = on ? featureAhead(S.features, st.s, fix.speed ?? 0, { light: true, bump: true, rail: true, school: schoolHours(fix) }) : null;
   box.hidden = !near;
   if (!near) {
-    if (on && !renderWildAhead(st, fix) && !renderBendAhead(st, fix) && !renderHillAhead(st)) renderSunAhead(st);
+    if (on && !renderWildAhead(st, fix) && !renderBendAhead(st, fix) && !renderNarrowAhead(st) && !renderHillAhead(st)) renderSunAhead(st);
     return;
   }
   const { feature, ahead } = near;
@@ -8430,7 +8661,7 @@ async function reroute(fix, { added = false } = {}) {
       hiking: hiking(),
       ...walkOptions(fix),
       avoidTolls: S.avoidTolls,
-      calm: newDriver(),
+      calm: newDriver(), exclude: avoidPoints(),
       heading: moving ? fix.heading : null,
     });
     if (S.view !== 'nav') return;
@@ -8452,6 +8683,8 @@ async function reroute(fix, { added = false } = {}) {
 // A new route mid-trip: everything that follows the route starts again on it.
 function useRoute(route) {
   S.route = route;
+  roadwaysFor(route);
+  loadCorners(route);
   noteTripStates(route);
   S.guidance = new Guidance(route, { walking: S.mode === 'walk', newDriver: newDriver() });
   motion.setRoute(route);
@@ -10070,6 +10303,8 @@ function wire() {
   $('plan-known-go').addEventListener('click', () => { S.quietOff = !S.quietOff; renderPlanKnown(S.routes[S.selected]); });
   $('wrongway-ok').addEventListener('click', clearWrongWay);
   $('quiet-known-on').addEventListener('change', (e) => { setSetting('quietKnown', e.target.checked); S.quietCache = null; });
+  $('corners-on').addEventListener('change', (e) => setCorners(e.target.checked));
+  $('plan-avoid-go').addEventListener('click', () => { S.avoidPicking = !S.avoidPicking; renderPlanAvoid(S.routes[S.selected]); });
   $('pickup-no').addEventListener('click', hidePickup);
   $('plan-note-go').addEventListener('click', editNote);
   $('plan-note-text').addEventListener('click', editNote);
