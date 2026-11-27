@@ -8868,7 +8868,7 @@ function onNavFix(fix, takenAt) {
   // Two things due at once, like a stop and the next turn, are said as one line.
   S.gathering = [];
   // A passenger hears only that they're nearly there, and then there.
-  for (const p of st.prompts) if (!S.passenger || p.kind === 'arrive' || p.kind === 'stop') say({ ...p, passenger: S.passenger });
+  for (const p of st.prompts) if (!S.passenger) say(p); else if (p.kind === 'arrive' || p.kind === 'stop') say({ ...p, passenger: true });
   if (S.passenger) passengerNear(st);
   renderCamera(st, fix);
   renderRoadFeature(st, fix);
