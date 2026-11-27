@@ -2407,3 +2407,5 @@ body.simple #btn-3d, body.simple #btn-dashcam, body.simple #btn-report, body.sim
 /* Off the train: which way out */
 .step-exit { font-weight: 700; }
 .plan-drop .plan-icon { background: #12324A; color: #7CC4FF; }
+.plan-tide .plan-icon { background: #0F3346; color: #6CC6F0; }
+.plan-lorry .plan-icon { background: #3A2A12; color: #F2B45A; }

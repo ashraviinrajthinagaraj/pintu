@@ -113,6 +113,7 @@ export const UI = {
   toilet: line('<circle cx="8" cy="5" r="1.8"/><circle cx="16" cy="5" r="1.8"/><path d="M8 8.5v12M5.5 9h5l.5 6H5ZM16 8.5l-3 7h6l-3-7ZM16 15.5V21M12 3v18"/>'),
   playground: line('<path d="M4 21V8l4-4 4 4v13M4 13h8M14 21l3-11h3M17 10l3 11"/><circle cx="19" cy="6" r="1.6"/>'),
   sunset: line('<path d="M3 18h18M5.5 18a6.5 6.5 0 0 1 13 0M12 4v4M5 8.5l2 2M19 8.5l-2 2M2.5 13h2.5M19 13h2.5M8 21.5h8"/>'),
+  lorry: line('<path d="M2.5 6.5h11v10h-11ZM13.5 10h4l3 3.5v3h-7"/><circle cx="6.5" cy="17.5" r="1.8"/><circle cx="16.5" cy="17.5" r="1.8"/>'),
   dropOff: line('<path d="M14 3.5h5.5v17H14"/><path d="M3.5 12h11M10.5 8l4 4-4 4"/>'),
   sms: line('<path d="M4 5h16v11H10l-5 4v-4H4Z"/><path d="M8 9.5h8M8 12.5h5"/>'),
   mapFix: line('<path d="M3 6.5 9 4l6 2.5L21 4v13.5L15 20l-6-2.5L3 20Z"/><path d="M9 4v13.5M15 6.5V12"/><path d="m14.5 19.5 1-3 4.5-4.5 2 2-4.5 4.5Z"/>'),

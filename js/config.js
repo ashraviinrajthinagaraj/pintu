@@ -1,6 +1,6 @@
 // Everything Pintu depends on outside its own files lives here.
 export const CONFIG = {
-  version: '0.10.60',
+  version: '0.10.61',
 
   maplibre: {
     version: '5.24.0',
@@ -39,6 +39,9 @@ export const CONFIG = {
     warningsUrl: 'https://api.data.gov.my/weather/warning',
     riversUrl: 'https://publicinfobanjir.water.gov.my/?lang=en',
     roadsUrl: 'https://bencana.jkr.gov.my/',
+    // The government portal's check of the relief centres (PPS) open now, from JKM.
+    ppsUrl: 'https://www.malaysia.gov.my/my/digital-services/semakan-pusat-pemindahan-sementara-pps-aktif',
+    ppsUrlEn: 'https://www.malaysia.gov.my/en/digital-services/active-temporary-relief-center-check',
   },
   // The map's own tiles, for finding stops when the map hasn't said where it gets them.
   poiTiles: 'https://tiles.openfreemap.org/planet/latest/{z}/{x}/{y}.pbf',

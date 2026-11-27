@@ -18,6 +18,7 @@ folder as it is.
 | Place search | [Photon](https://photon.komoot.io/) public server | Fair use. Heavy use is throttled |
 | Routing, lane arrows and lane counts | [Stadia Maps](https://stadiamaps.com/), then the [FOSSGIS Valhalla](https://valhalla.openstreetmap.de/) public server | See below |
 | Rain, heat, fog and car wash forecast | [Open-Meteo](https://open-meteo.com/) | Free for non-commercial use, with credit |
+| Waves on a ferry crossing, tides at a beach | [Open-Meteo's marine forecast](https://open-meteo.com/en/docs/marine-weather-api) (wave and tide models from Météo-France, ECMWF, DWD and others) | Free for non-commercial use, with credit; not for navigation, and less sure near the coast |
 | Official warnings | [MET Malaysia via data.gov.my](https://developer.data.gov.my/realtime-api/weather) | 4 requests a minute. Open data, CC BY 4.0 |
 | State boundaries | `data/states.json`, simplified from [geoBoundaries](https://www.geoboundaries.org/) Malaysia ADM1, which comes from OpenStreetMap | © OpenStreetMap contributors, [ODbL](https://www.openstreetmap.org/copyright). Kept with the app |
 | Pump prices | [data.gov.my fuel prices](https://data.gov.my/data-catalogue/fuelprice), through the small server | Set weekly. 4 requests a minute, so the server keeps the answer 6 hours |
@@ -1181,6 +1182,36 @@ Notes are public, with where they were left, so the sheet says not to write name
 or home addresses. The note's number comes back, with a link to follow it. If OpenStreetMap turns
 a note away (it can stop notes without an account in an area for a while), what it said is shown.
 
+## The sea and the seasons
+
+`js/marine.js`, `js/seasons.js`.
+
+- **Waves on a crossing:** for a ferry on the route, the plan gives the highest waves forecast
+  halfway across while you'd be on it; for a crossing to somewhere no road goes (Tioman,
+  Perhentian), the highest over the next 12 hours. In the Douglas sea scale's words: smooth
+  (under 0.5 m), slight, moderate (from 1.25 m, when seasickness is likely), rough (from 2.5 m,
+  with "boats may not sail: check with the operator"), very rough (from 4 m).
+- **The monsoon at the islands:** from October to February, a crossing to Perhentian, Redang,
+  Lang Tengah, Kapas, Bidong or Tenggol says most resorts there close and few boats sail, so
+  to check with the resort first. Terengganu's tourism director, in
+  [Malay Mail on 27 September 2024](https://www.malaymail.com/news/malaysia/2024/09/27/as-tourist-arrivals-rise-terengganu-islands-close-resorts-and-hotels-in-preparation-for-northeast-monsoon/151773):
+  operators "suspend operations and booking packages from October to February"; the state
+  doesn't order it, so some stay open.
+- **Tides at a beach:** going to a beach (as the search or the map says it is), whether the tide
+  will be coming in or going out when you get there, and its turns over the day, from the
+  hourly sea level, each turn worked out between the hours. Open-Meteo says this isn't for
+  navigating and is less sure near the coast, and the plan says it's an estimate.
+- **Lorries off the roads:** on the days the Ministry of Transport keeps goods vehicles off the
+  roads for a festival (enforced by JPJ), the plan for a car or a motorbike says so, with where
+  that was announced. They're announced about two weeks before each festival, so each is added
+  to `LORRY_BANS` by hand when it is: so far Chinese New Year 2026 (14–15 and 21–22 February) and
+  Hari Raya Aidilfitri 2026 (19–20 and 28–29 March), from paultan.org.
+- **Breaking the fast on the way:** in Ramadan (from the phone's Islamic calendar), when Maghrib
+  comes in during a drive, the plan says "Berbuka 7:24 PTG, semasa perjalanan", about how far
+  in that is and how far from the end, and a tap finds somewhere to eat along the way rather
+  than a surau. Near Maghrib, the main screen says "Berbuka dalam 14 min", then "Waktu berbuka".
+  The balik kampung planner already plans a stop for it on long drives.
+
 ## Drive or take the ETS
 
 `js/rail.js`. On a drive of 80 km or more (with Pintu's server), the same trip is asked of
@@ -1512,6 +1543,10 @@ going. Readings more than three hours old aren't gone by.
 - **Rivers and closed roads:** one tap to JPS Public Infobanjir and JKR Bencana. Neither offers
   data a page can read, and the old data.gov.my flood endpoint was reported to have stopped
   updating in 2024, so Pintu doesn't show live river levels itself.
+
+- **Relief centres:** the weather sheet also links to the government portal's check of the
+  relief centres (PPS) open now, which JKM keeps. It offers no data a page can read, so Pintu
+  doesn't map them itself.
 
 These are forecasts and area warnings, not road conditions, so Pintu never says a road is safe. A
 failed check says it failed.

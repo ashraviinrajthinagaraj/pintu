@@ -127,6 +127,8 @@ import { cleanAreas, estimate as areaEstimate, removeArea, saveArea } from './ar
 import { fetchPhotos, photoKey, photoPage } from './photos.js';
 import { exitKey, exitWords, fetchExits, pickExit } from './exits.js';
 import { fetchDropOff } from './dropoff.js';
+import { ROUGH_M, fetchTide, fetchWaves, isBeach, seaState, tideAt } from './marine.js';
+import { lorryBan, monsoonIsland } from './seasons.js';
 import { NOTE_KINDS, NOTE_LEAST, NOTE_URL, noteText, sendNote } from './osmnote.js';
 import { JourneyError, journeyCoords, journeyFeatures, mergeTrips, planTrips, prepareTrips, summaryLegs } from './journeys.js';
 import { LiveTransit, MIN_ZOOM as TRANSIT_MIN_ZOOM, lineFeatures, loadTransit, routeOf, stationFeatures, vehicleFeatures } from './transit.js';
@@ -642,6 +644,8 @@ function applyStaticText() {
   $('weather-rivers').href = CONFIG.weather.riversUrl;
   $('weather-roads').textContent = t('checkRoads');
   $('weather-roads').href = CONFIG.weather.roadsUrl;
+  $('weather-pps').textContent = t('checkPps');
+  $('weather-pps').href = getLang() === 'ms' ? CONFIG.weather.ppsUrl : CONFIG.weather.ppsUrlEn;
   $('plan-weather-icon').innerHTML = UI.rain;
   $('plan-weather-chev').innerHTML = UI.chevron;
   $('plan-warn-icon').innerHTML = UI.storm;
@@ -4209,6 +4213,8 @@ function renderPlan() {
   renderPlanSg(route);
   renderPlanFly(route);
   renderPlanFerry(route);
+  renderPlanTide(route);
+  renderPlanLorry();
   renderPlanCross();
   renderPlanOrder();
   renderPlanNote();
@@ -4555,10 +4561,103 @@ function renderPlanFerry(route) {
   $('plan-ferry-icon').innerHTML = turnIcon({ type: 28 });
   const names = legs.map((l) => t('ferryLeg', { name: l.name || t('ferry'), time: fmtDuration(l.seconds, lang) })).join(', ');
   $('plan-ferry-title').textContent = names;
-  $('plan-ferry-detail').textContent = t('ferryWait');
+  const detail = [t('ferryWait')];
+  // The sea while you're on it, and the monsoon at the islands.
+  const ends = legs.map((l) => { const [lng, lat] = pointAt(route, Math.min(route.length, l.at + l.km * 1000)); return { lng, lat }; });
+  const island = monsoonIsland(ends, Date.now());
+  if (island) detail.push(t('monsoonIsland', { name: island }));
+  const waves = legs.map((l) => routeSea(route, l)).filter((h) => h != null);
+  if (waves.length) {
+    const h = Math.max(...waves);
+    detail.push(seaWords(h, 'seaWaves'), t('marineCredit'));
+  }
+  $('plan-ferry-detail').textContent = detail.join(' ');
   const link = $('plan-ferry-times');
   link.href = timetableSearch(legs[0].name, t('ferryTimesWords'));
   link.textContent = t('ferryTimes');
+}
+
+// How high the waves are, in words: "Laut: ombak hingga 1,8 m, sederhana."
+function seaWords(h, key) {
+  const state = seaState(h);
+  const words = t(key, { h: h.toLocaleString(localeOf(getLang()), { maximumFractionDigits: 1, minimumFractionDigits: 1 }), state: t(`sea_${state}`) });
+  return h >= ROUGH_M ? `${words} ${t('seaRough')}` : words;
+}
+
+// The waves on a ferry crossing of the route, while you'd be on it: metres, or
+// null while it's asked for (the plan is drawn again when it's known).
+function routeSea(route, leg) {
+  S.seaAsk ??= new Map();
+  const key = `${route.id}:${Math.round(leg.at)}`;
+  const known = S.seaAsk.get(key);
+  if (known) return known.h ?? null;
+  S.seaAsk.set(key, { h: null });
+  const s = Math.min(route.length, leg.at + (leg.km * 1000) / 2);
+  const [lng, lat] = pointAt(route, s);
+  const start = Date.now() + timeBetween(route, 0, leg.at) * 1000;
+  fetchWaves([{ lng, lat }], start, start + leg.seconds * 1000).then(([h]) => {
+    S.seaAsk.set(key, { h });
+    if (h != null && S.view === 'preview' && S.routes[S.selected] === route) renderPlanFerry(route);
+  }).catch(() => {});
+  return null;
+}
+
+// The waves over the next 12 hours on a crossing to somewhere no road goes.
+function crossingSea(from, to) {
+  S.seaAsk ??= new Map();
+  const mid = { lng: (from.lng + to.lng) / 2, lat: (from.lat + to.lat) / 2 };
+  const key = `${mid.lng.toFixed(3)},${mid.lat.toFixed(3)}`;
+  const known = S.seaAsk.get(key);
+  if (known) return known.h ?? null;
+  S.seaAsk.set(key, { h: null });
+  const now = Date.now();
+  fetchWaves([mid], now, now + 12 * 3600e3).then(([h]) => {
+    S.seaAsk.set(key, { h });
+    if (h != null && seaShown()) renderSea();
+  }).catch(() => {});
+  return null;
+}
+
+// Going to a beach: whether the tide's in or out when you get there, and its turns.
+function renderPlanTide(route) {
+  const row = $('plan-tide');
+  const dest = S.dest;
+  const beach = !!route && isBeach(dest);
+  if (!beach) { row.hidden = true; return; }
+  const key = `${dest.lng.toFixed(3)},${dest.lat.toFixed(3)}`;
+  if (S.tide?.key !== key) {
+    S.tide = { key, turns: null };
+    fetchTide(dest).then((turns) => {
+      if (S.tide?.key !== key) return;
+      S.tide.turns = turns;
+      if (S.view === 'preview' && S.routes[S.selected]) renderPlanTide(S.routes[S.selected]);
+    }).catch(() => {});
+  }
+  const turns = S.tide.turns;
+  const arrive = Date.now() + (withTraffic(route) + stayTotal()) * 1000;
+  const way = turns ? tideAt(turns, arrive) : null;
+  row.hidden = !way;
+  if (!way) return;
+  const lang = getLang();
+  $('plan-tide-icon').innerHTML = UI.waves;
+  $('plan-tide-title').textContent = t(way === 'rising' ? 'tideRising' : 'tideFalling');
+  const next = turns.filter((x) => x.at > arrive - 3 * 3600e3 && x.at < arrive + 24 * 3600e3).slice(0, 4);
+  const said = next.map((x) => t(x.kind === 'high' ? 'tideHigh' : 'tideLow', { clock: fmtClock(new Date(x.at), lang) }));
+  const list = said.join(' · ');
+  $('plan-tide-detail').textContent = `${list.charAt(0).toLocaleUpperCase(localeOf(lang))}${list.slice(1)}. ${t('tideNote')}`;
+}
+
+// A festival's days with goods lorries kept off the roads.
+function renderPlanLorry() {
+  const row = $('plan-lorry');
+  const ban = withCar() ? lorryBan(Date.now()) : null;
+  row.hidden = !ban;
+  if (!ban) return;
+  $('plan-lorry-icon').innerHTML = UI.lorry;
+  $('plan-lorry-title').textContent = t('lorryTitle', { fest: t(`fest_${ban.festival}`) });
+  $('plan-lorry-detail').textContent = t('lorryDetail');
+  $('plan-lorry-src').href = ban.source;
+  $('plan-lorry-src').textContent = t('lorrySource');
 }
 
 /* ---------- Johor–Singapore crossings ---------- */
@@ -4676,6 +4775,10 @@ function renderSea() {
     if (l.park) parts.push(line('p', t('seaPark', { at }), 'sea-flag'));
     if (l.ask) parts.push(line('p', t('seaAsk', { at }), 'sea-flag'));
     if (l.abroad) parts.push(line('p', t('seaPassport'), 'sea-flag'));
+    const island = monsoonIsland([l.from, l.to], Date.now());
+    if (island) parts.push(line('p', t('monsoonIsland', { name: island }), 'sea-flag'));
+    const h = Number.isFinite(l.from.lng) && Number.isFinite(l.to.lng) ? crossingSea(l.from, l.to) : null;
+    if (h != null) parts.push(line('p', `${seaWords(h, 'seaWavesSoon')} ${t('marineCredit')}`, h >= ROUGH_M ? 'sea-flag' : ''));
     // From the map, not checked by anyone: said so.
     if (!f.checked) parts.push(line('p', t('seaUnchecked'), 'sea-flag'));
     const times = document.createElement('a');
@@ -8112,14 +8215,21 @@ function renderPlanPrayer(route) {
   if (close) {
     $('plan-prayer-title').textContent = prayerText(close);
     $('plan-prayer-detail').textContent = '';
+  } else if (during && during.name === 'maghrib' && isRamadan(during.at)) {
+    // Breaking the fast on the road: where you'd be, and somewhere to eat.
+    const s = distanceAfter(route, 0, during.afterSeconds);
+    $('plan-prayer-title').textContent = t('iftarDuring', { clock: fmtClock(new Date(during.at), getLang()) });
+    $('plan-prayer-detail').textContent = t('iftarDuringDetail', { dist: fmtDistance(s), left: fmtDistance(Math.max(0, route.length - s)) });
   } else if (during) {
     $('plan-prayer-title').textContent = t('prayerDuring', { name: NAMES[during.name], clock: fmtClock(new Date(during.at), getLang()) });
     $('plan-prayer-detail').textContent = t('prayerDuringDetail');
   }
+  row.dataset.kind = !close && during?.name === 'maghrib' && isRamadan(during.at) ? 'food' : 'surau';
 }
 
 function prayerText(p) {
   const clock = fmtClock(new Date(p.at), getLang());
+  if (p.name === 'maghrib' && isRamadan(p.at)) return p.state === 'now' ? t('iftarNow', { clock }) : t('iftarSoon', { min: p.minutes, clock });
   const name = NAMES[p.name];
   return p.state === 'now' ? t('prayerNow', { name, clock }) : t('prayerSoon', { name, min: p.minutes, clock });
 }
@@ -11708,7 +11818,7 @@ function wire() {
   $('btn-add-stop').addEventListener('click', () => openStops());
   $('stops-back').addEventListener('click', () => history.back());
   $('stops-other').addEventListener('click', openStopSearch);
-  $('plan-prayer').addEventListener('click', () => openStops('surau'));
+  $('plan-prayer').addEventListener('click', () => openStops($('plan-prayer').dataset.kind || 'surau'));
   $('plan-fuel-edit').addEventListener('click', openVehicle);
   $('plan-level').addEventListener('input', (e) => {
     const v = vehicle();

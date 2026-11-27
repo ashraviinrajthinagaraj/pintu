@@ -94,9 +94,9 @@ async function pickPlace(page, n = 0) {
   if (await page.locator('#placecard').isVisible()) await page.click('#placecard-go');
 }
 
-async function newApp(browser, { humanVoices = true, realAudio = false, tiles, hangAll = false, forecast, warnings, appServer, photonFeatures, url: startUrl, viewport = { width: 390, height: 844 }, stadia = 401, voices = [{ lang: 'ms-MY', name: 'Malay' }, { lang: 'en-GB', name: 'British' }], routeResponse, storage, mapFail, sw = 'block', scale = 1, locale = 'ms-MY', overpass = OVERPASS, alongData, solat, traffic, tomtom, fuel, init, hub, transit, terrain, radar, radarClock = () => Date.now(), haze, wiki, roads, roadways, corners } = {}) {
+async function newApp(browser, { humanVoices = true, realAudio = false, tiles, hangAll = false, forecast, warnings, appServer, photonFeatures, url: startUrl, viewport = { width: 390, height: 844 }, stadia = 401, voices = [{ lang: 'ms-MY', name: 'Malay' }, { lang: 'en-GB', name: 'British' }], routeResponse, storage, mapFail, sw = 'block', scale = 1, locale = 'ms-MY', overpass = OVERPASS, alongData, solat, traffic, tomtom, fuel, init, hub, transit, terrain, radar, radarClock = () => Date.now(), haze, wiki, roads, roadways, corners, marine } = {}) {
   const ctx = await browser.newContext({ viewport, deviceScaleFactor: scale, hasTouch: true, serviceWorkers: sw, locale, timezoneId: 'Asia/Kuala_Lumpur' });
-  const log = { roadways: [], corners: [], hours: [], dropoff: [], wiki: [], haze: 0, sea: [], stadia: 0, alongData: 0, sgCameras: 0, transit: [], fossgis: [], matrix: [], compare: [], photon: [], overpass: [], solat: [], trace: [], tiles: [], forecast: [], warnings: 0, server: [], traffic: [], tomtom: [], fuel: [], hub: [], terrain: [], radar: [], errors: [], external: new Set() };
+  const log = { roadways: [], corners: [], hours: [], dropoff: [], marine: [], wiki: [], haze: 0, sea: [], stadia: 0, alongData: 0, sgCameras: 0, transit: [], fossgis: [], matrix: [], compare: [], photon: [], overpass: [], solat: [], trace: [], tiles: [], forecast: [], warnings: 0, server: [], traffic: [], tomtom: [], fuel: [], hub: [], terrain: [], radar: [], errors: [], external: new Set() };
   // Never the real server: a stand-in if the test wants one, and otherwise as if there were none.
   await ctx.route('**/js/config.js', async (route) => {
     const original = await readFile(path.join(root, 'js/config.js'), 'utf8');
@@ -209,6 +209,10 @@ async function newApp(browser, { humanVoices = true, realAudio = false, tiles, h
       if (!m) return route.fulfill({ status: 404, body: '', headers: CORS });
       return route.fulfill({ body: radarTile(+m[2], +m[3], +m[4], +m[1], radar), contentType: 'image/png', headers: CORS });
     }
+    if (host === 'marine-api.open-meteo.com') {
+      log.marine.push(url);
+      return marine ? route.fulfill({ json: marine(new URL(url)), headers: CORS }) : route.abort();
+    }
     if (host === 'api.open-meteo.com') {
       log.forecast.push(url);
       return forecast ? route.fulfill({ json: forecast(url), headers: CORS }) : route.abort();
@@ -269,7 +273,7 @@ async function newApp(browser, { humanVoices = true, realAudio = false, tiles, h
     if (host === 'api.waktusolat.app') {
       log.solat.push(url);
       if (!solat) return route.fulfill({ status: 404, json: { message: 'none' }, headers: CORS });
-      return route.fulfill({ json: solatMonth(solat), headers: CORS });
+      return route.fulfill({ json: typeof solat === 'function' ? solat() : solatMonth(solat), headers: CORS });
     }
     if (route.request().method() === 'OPTIONS') return route.fulfill({ status: 204, headers: CORS });
     if (host === 'api.stadiamaps.com') {
@@ -3481,6 +3485,9 @@ await check('rain: shown on the plan with where and when, and official warnings 
   assert.match(await text(page, '#weather-warnings'), /boleh menyebabkan banjir/);
   assert.match(await text(page, '#weather-note'), /Tiada amaran tidak bermaksud jalan selamat/);
   assert.equal(await page.getAttribute('#weather-roads', 'href'), 'https://bencana.jkr.gov.my/');
+  // With a flood risk: where the relief centres open now are listed.
+  assert.equal(await text(page, '#weather-pps'), 'Pusat pemindahan dibuka');
+  assert.equal(await page.getAttribute('#weather-pps', 'href'), 'https://www.malaysia.gov.my/my/digital-services/semakan-pusat-pemindahan-sementara-pps-aktif');
   await page.waitForTimeout(300);
   await page.screenshot({ path: `${shots}/34-weather-sheet.png` });
   await noOverflow(page, 'weather');
@@ -4324,6 +4331,108 @@ await check('the map is wrong here: a note left for OpenStreetMap, from a place 
   await page.waitForSelector('#placecard:not([hidden])');
   assert.deepEqual(log.errors, []);
   await ctx.close();
+});
+
+// The sea forecast, as Open-Meteo answers: hourly waves, or the sea's level, at each place asked.
+function marineAnswer(url, { waves = 0.8, tide = null } = {}) {
+  const lats = url.searchParams.get('latitude').split(',');
+  const start = Math.floor(Date.parse('2026-11-27T00:00:00+08:00') / 3600e3) * 3600;
+  const time = Array.from({ length: 72 }, (_, i) => start + i * 3600);
+  const one = () => ({ hourly: { time, ...(url.searchParams.get('hourly') === 'wave_height' ? { wave_height: time.map(() => waves) } : { sea_level_height_msl: time.map((x) => tide(x)) }) } });
+  return lats.length > 1 ? lats.map(one) : one();
+}
+
+await check('the sea on the way: rough waves on a ferry, the monsoon at Terengganu\'s islands, and a calmer crossing to Tioman', async () => {
+  // Kuala Besut to Perhentian by boat, at the end of November.
+  const trip = () => buildTrip([102.565, 5.835], [
+    { to: [102.559, 5.831], type: 1, street: 'Jalan Pantai', kph: 30 },
+    { to: [102.752, 5.903], type: 28, street: 'Bot Perhentian', kph: 30, ferry: true },
+    { to: [102.755, 5.905], type: 29, kph: 10 },
+  ], { has_ferry: true });
+  const { ctx, page, log } = await newApp(browser, { ...quiet, scale: 2, routeResponse: () => ({ trip: trip() }), marine: (url) => marineAnswer(url, { waves: 2.8 }) });
+  await page.clock.setFixedTime(new Date('2026-11-27T10:00:00+08:00'));
+  await toPreview(page);
+  await page.waitForFunction(() => /Laut:/.test(document.getElementById('plan-ferry-detail').textContent));
+  assert.equal(await text(page, '#plan-ferry-detail'), 'Masa tiba belum termasuk menunggu feri. Semak jadual sebelum pergi. Musim tengkujuh (Oktober hingga Februari): kebanyakan resort di Perhentian tutup dan bot jarang belayar. Semak dengan resort dahulu. Laut: ombak hingga 2.8 m, bergelora. Bot mungkin tidak belayar: semak dengan pengendali sebelum bertolak. Ramalan laut: Open-Meteo.');
+  const asked = new URL(log.marine[0]);
+  assert.equal(asked.searchParams.get('hourly'), 'wave_height');
+  assert.match(asked.searchParams.get('latitude'), /^5\.8\d\d$/, 'halfway across');
+  await page.evaluate(() => document.getElementById('plan-ferry').scrollIntoView({ block: 'center' }));
+  await page.waitForTimeout(200);
+  await page.screenshot({ path: `${shots}/sea-rough.png` });
+  await ctx.close();
+  // To Tioman from KL: no road, so the boat from Mersing, and the sea on it today.
+  const tioman = await newApp(browser, { ...quiet, scale: 2, routeResponse: (b) => (b.locations.some((p) => p.lon > 104) ? noRoad : { trip: cityTrip(), alternates: [] }), photonFeatures: [seaPlace('Pulau Tioman', [104.16, 2.80], 'MY', 'Pahang')], marine: (url) => marineAnswer(url, { waves: 0.8 }) });
+  await tioman.page.clock.setFixedTime(new Date('2026-11-27T10:00:00+08:00'));
+  await toSea(tioman.page, 'tioman');
+  await tioman.page.waitForFunction(() => /Laut 12 jam/.test(document.getElementById('sea-legs').textContent));
+  const steps = await seaSteps(tioman.page);
+  const boat = steps.find((x) => /Mersing ke Tioman/.test(x[0]));
+  assert.ok(boat.includes('Laut 12 jam akan datang: ombak hingga 0.8 m, sedikit berombak. Ramalan laut: Open-Meteo.'), boat.join(' | '));
+  assert.ok(!boat.some((x) => /tengkujuh/.test(x)), 'Tioman isn\'t one of Terengganu\'s islands');
+  assert.deepEqual(tioman.log.errors, []);
+  await tioman.ctx.close();
+});
+
+await check('a beach: whether the tide\'s in or out when you get there, and when it turns', async () => {
+  // Morib: high water at noon and just after midnight, low at six, every 12 hours 25 minutes.
+  const noon = Date.parse('2026-11-27T12:00:00+08:00') / 1000;
+  const tide = (x) => Math.cos(((x - noon) / (12.42 * 3600)) * 2 * Math.PI);
+  const photonFeatures = [{ type: 'Feature', geometry: { type: 'Point', coordinates: P.d }, properties: { name: 'Pantai Morib', state: 'Selangor', countrycode: 'MY', osm_key: 'natural', osm_value: 'beach' } }];
+  const { ctx, page, log } = await newApp(browser, { ...quiet, scale: 2, photonFeatures, marine: (url) => marineAnswer(url, { tide }) });
+  await page.clock.setFixedTime(new Date('2026-11-27T14:00:00+08:00'));
+  await toPreview(page);
+  await page.waitForSelector('#plan-tide:not([hidden])');
+  assert.equal(await text(page, '#plan-tide-title'), 'Air sedang surut bila anda sampai');
+  assert.match(await text(page, '#plan-tide-detail'), /^Pasang 12:0\d PTG · surut 6:1\d PTG · pasang 12:2\d PG · surut 6:3\d PG\. Anggaran model \(Open-Meteo\), bukan untuk pelayaran\.$/);
+  assert.equal(new URL(log.marine[0]).searchParams.get('hourly'), 'sea_level_height_msl');
+  await page.evaluate(() => document.getElementById('plan-tide').scrollIntoView({ block: 'center' }));
+  await page.waitForTimeout(200);
+  await page.screenshot({ path: `${shots}/tide.png` });
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
+await check('festival days: lorries off the roads said in the plan, with where that was announced', async () => {
+  const { ctx, page, log } = await newApp(browser, { ...quiet, scale: 2 });
+  await page.clock.setFixedTime(new Date('2026-03-19T09:00:00+08:00'));
+  await toPreview(page);
+  await page.waitForSelector('#plan-lorry:not([hidden])');
+  assert.equal(await text(page, '#plan-lorry-title'), 'Lori barangan dilarang di jalan raya hari ini (Hari Raya Aidilfitri)');
+  assert.match(await page.getAttribute('#plan-lorry-src', 'href'), /^https:\/\/paultan\.org\/2026\/03\/12\//);
+  await page.click('#mode-walk');
+  await page.waitForFunction(() => document.getElementById('plan-lorry').hidden);
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
+await check('Ramadan: breaking the fast on the way, where you\'d be, somewhere to eat, and the time on the main screen', async () => {
+  const maghrib = Date.parse('2027-02-20T19:24:00+08:00');
+  const secs = (ms) => Math.floor(ms / 1000);
+  const day = { day: 20, hijri: '1448-09-12', imsak: secs(maghrib - 13.5 * 3600e3), fajr: secs(maghrib - 13.3 * 3600e3), syuruk: secs(maghrib - 12 * 3600e3), dhuhr: secs(maghrib - 6 * 3600e3), asr: secs(maghrib - 3 * 3600e3), maghrib: secs(maghrib), isha: secs(maghrib + 75 * 60e3) };
+  const solat = () => ({ zone: 'WLY01', year: 2027, month: 'FEB', month_number: 2, prayers: [day] });
+  // A long way, about an hour, leaving at 6:45.
+  const long = () => buildTrip(P.a, [{ to: [P.a[0] + 0.6, P.a[1]], type: 1, street: 'Lebuhraya Timur', kph: 60 }]);
+  const { ctx, page, log } = await newApp(browser, { ...quiet, scale: 2, solat, routeResponse: () => ({ trip: long() }) });
+  await page.clock.setFixedTime(new Date('2027-02-20T18:45:00+08:00'));
+  await toPreview(page);
+  await page.waitForSelector('#plan-prayer:not([hidden])');
+  assert.equal(await text(page, '#plan-prayer-title'), 'Berbuka 7:24 PTG, semasa perjalanan');
+  assert.match(await text(page, '#plan-prayer-detail'), /^Kira-kira 3\d km dari mula, 2\d km sebelum sampai\. Tekan untuk cari tempat makan di jalan\.$/);
+  await page.click('#plan-prayer');
+  await page.waitForFunction(() => /Makan/.test(document.querySelector('#stops-cats .cat[aria-checked="true"]')?.textContent || ''));
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+  // Close to it, on the main screen.
+  const idle = await newApp(browser, { ...quiet, scale: 2, solat });
+  await idle.page.clock.setFixedTime(new Date('2027-02-20T19:10:00+08:00'));
+  await idle.page.evaluate(([lng, lat]) => window.__gps.push(lng, lat), P.a);
+  await idle.page.click('#where');
+  await idle.page.waitForFunction(() => JSON.parse(localStorage.getItem('pintu.solat') || 'null')?.data);
+  await idle.page.goBack();
+  await idle.page.waitForSelector('#hud-prayer:not([hidden])');
+  assert.equal(await text(idle.page, '#hud-prayer'), 'Berbuka dalam 14 min (7:24 PTG)');
+  await idle.ctx.close();
 });
 
 await check('rain radar: rain falling now on the road ahead beats the forecast, on the map when asked, said with a word for riders, and near you on a motorbike', async () => {
