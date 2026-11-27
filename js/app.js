@@ -330,7 +330,7 @@ function applyStaticText() {
   label($('together-back'), t('back'), UI.close);
   label($('watch-back'), t('back'), UI.close);
   $('report-title').textContent = t('roadTitle');
-  $('report-text').textContent = t('roadText');
+  $('road-report-text').textContent = t('roadText');
   $('report-still').textContent = t('roadStill');
   $('report-gone').textContent = t('roadGone');
   $('name-title').textContent = t('nameTitle');

@@ -50,3 +50,13 @@ test('no word is given twice in a language (the second would win)', async () => 
     seen[lang].add(key[1]);
   }
 });
+
+test('no id is given to two things on the page (the second would never be found)', async () => {
+  const { readFile } = await import('node:fs/promises');
+  const html = await readFile(new URL('../index.html', import.meta.url), 'utf8');
+  const seen = new Set();
+  for (const [, id] of html.matchAll(/\bid="([^"]+)"/g)) {
+    assert.ok(!seen.has(id), `#${id} twice`);
+    seen.add(id);
+  }
+});
