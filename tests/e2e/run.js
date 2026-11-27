@@ -96,7 +96,7 @@ async function pickPlace(page, n = 0) {
 
 async function newApp(browser, { humanVoices = true, realAudio = false, tiles, hangAll = false, forecast, warnings, appServer, photonFeatures, url: startUrl, viewport = { width: 390, height: 844 }, stadia = 401, voices = [{ lang: 'ms-MY', name: 'Malay' }, { lang: 'en-GB', name: 'British' }], routeResponse, storage, mapFail, sw = 'block', scale = 1, locale = 'ms-MY', overpass = OVERPASS, alongData, solat, traffic, tomtom, fuel, init, hub, transit, terrain, radar, radarClock = () => Date.now(), haze, wiki, roads, roadways, corners } = {}) {
   const ctx = await browser.newContext({ viewport, deviceScaleFactor: scale, hasTouch: true, serviceWorkers: sw, locale, timezoneId: 'Asia/Kuala_Lumpur' });
-  const log = { roadways: [], corners: [], hours: [], wiki: [], haze: 0, sea: [], stadia: 0, alongData: 0, sgCameras: 0, transit: [], fossgis: [], matrix: [], compare: [], photon: [], overpass: [], solat: [], trace: [], tiles: [], forecast: [], warnings: 0, server: [], traffic: [], tomtom: [], fuel: [], hub: [], terrain: [], radar: [], errors: [], external: new Set() };
+  const log = { roadways: [], corners: [], hours: [], dropoff: [], wiki: [], haze: 0, sea: [], stadia: 0, alongData: 0, sgCameras: 0, transit: [], fossgis: [], matrix: [], compare: [], photon: [], overpass: [], solat: [], trace: [], tiles: [], forecast: [], warnings: 0, server: [], traffic: [], tomtom: [], fuel: [], hub: [], terrain: [], radar: [], errors: [], external: new Set() };
   // Never the real server: a stand-in if the test wants one, and otherwise as if there were none.
   await ctx.route('**/js/config.js', async (route) => {
     const original = await readFile(path.join(root, 'js/config.js'), 'utf8');
@@ -259,8 +259,9 @@ async function newApp(browser, { humanVoices = true, realAudio = false, tiles, h
         log.corners.push(said);
         return route.fulfill({ json: (typeof corners === 'function' ? corners(said) : corners) || { elements: [] }, headers: CORS });
       }
-      // Opening hours (asked for every place gone to) are kept apart from what the other tests count.
-      (/opening_hours|;(node|way|relation)\(\d+\);out tags center;/.test(decodeURIComponent((body || '').replace(/\+/g, ' '))) ? log.hours : log.overpass).push(body);
+      // Opening hours and the way in for dropping off (asked for every place gone to) are kept apart from what the other tests count.
+      const plain = decodeURIComponent((body || '').replace(/\+/g, ' '));
+      (/opening_hours|;(node|way|relation)\(\d+\);out tags center;/.test(plain) ? log.hours : /kiss_ride/.test(plain) ? log.dropoff : log.overpass).push(body);
       if (log.overpassFail) return route.abort();
       const asked = decodeURIComponent((route.request().postData() || '').replace(/\+/g, ' '));
       return route.fulfill({ json: typeof overpass === 'function' ? overpass(asked) : overpass, headers: CORS });
@@ -1600,6 +1601,8 @@ await check('try without driving plays the whole trip and never saves it', async
 
 await check('English throughout, and the choice sticks', async () => {
   const { ctx, page, log } = await newApp(browser, { ...quiet, scale: 2 });
+  // Midday: at dusk, the word to put the lights on would come first.
+  await page.clock.setFixedTime(new Date('2026-11-27T12:00:00+08:00'));
   await page.click('#btn-settings');
   assert.equal(await vis(page, '#settings'), true);
   await noOverflow(page, 'settings');
@@ -2430,7 +2433,8 @@ await check('stops: searches along the route, adds one, routes through it', asyn
   await page.waitForSelector('#stops-list .place');
   assert.match(decodeURIComponent(notAlong(log)[0]), /"amenity"="fuel"/);
   assert.match(decodeURIComponent(notAlong(log)[0].replace(/\+/g, ' ')), /around:1500,3\.15000,101\.70000/);
-  assert.equal(await page.locator('.cat').count(), 7);
+  // Fuel, EV, R&R, surau, food, toilets, playgrounds, drive-thrus, open all night.
+  assert.equal(await page.locator('.cat').count(), 9);
   const first = await page.locator('#stops-list .place').first().innerText();
   assert.match(first, /Petronas Ampang/);
   assert.match(first, /lagi, sampai \d+:\d\d/);
@@ -3983,6 +3987,7 @@ await check('broken down: where you are for PLUSRonda, PLUSLine on a PLUS road, 
   assert.equal(await text(page, '#bd-road'), 'E2 Lebuhraya Utara–Selatan, arah timur');
   await page.waitForFunction(() => /KM 301,4|KM 301\.4/.test(document.getElementById('bd-km').textContent));
   assert.equal(await page.getAttribute('#bd-call', 'href'), 'tel:1800880000');
+  assert.match(decodeURIComponent((await page.getAttribute('#bd-sms', 'href')).replace('sms:?body=', '')), /^Kereta saya rosak di E2 Lebuhraya Utara–Selatan, berhampiran KM 301[,.]4\. Saya di sini: 3\.\d{5}, 101\.\d{5} https:\/\/maps\.google\.com\/\?q=3\.\d{5},101\.\d{5}$/);
   assert.equal(await text(page, '#bd-call'), 'Telefon PLUSLine 1800 88 0000');
   assert.match(await text(page, '#bd-call-note'), /^Percuma\. PLUSRonda/);
   assert.equal(await page.locator('#bd-steps li').count(), 4);
@@ -4162,6 +4167,161 @@ await check('the rise and fall of a hilly drive, as a chart, and the back roads 
   for (let i = 0; i < 60 && log.fossgis.length === n; i++) await page.waitForTimeout(50);
   assert.equal(log.fossgis.at(-1).costing_options.auto.use_highways, 0);
   await page.waitForFunction(() => /Jalan kampung/.test(document.querySelector('.route-opt')?.textContent || ''));
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
+await check('a long tunnel by night: the air kept out, and let back in after', async () => {
+  // The route runs east from P.a; an 800 m tunnel from 600 m along it.
+  const trip = () => buildTrip(P.a, [{ to: [P.a[0] + 0.03, P.a[1]], type: 1, street: 'Lebuhraya Timur', kph: 80 }]);
+  const mLng = 111320 * Math.cos((P.a[1] * Math.PI) / 180);
+  const roads = [{ line: [[P.a[0] + 600 / mLng, P.a[1]], [P.a[0] + 1400 / mLng, P.a[1]]], props: { class: 'motorway', oneway: 1, brunnel: 'tunnel', name: 'Terowong Menora' } }];
+  const { ctx, page, log } = await newApp(browser, { ...quiet, roads, tiles: [], routeResponse: () => ({ trip: trip() }) });
+  await page.clock.setFixedTime(new Date('2026-11-27T21:30:00+08:00'));
+  await toNav(page);
+  await page.evaluate(() => { window.__map.sources.openmaptiles.tiles = ['https://tiles.openfreemap.org/planet/20251112_001001_pt/{z}/{x}/{y}.pbf']; });
+  for (const m of [100, 200, 300, 350, 400, 500, 700, 900, 1100, 1300, 1450, 1600, 1700, 1800]) {
+    await page.evaluate(([lng, lat]) => window.__gps.push(lng, lat, { speed: 20, heading: 90, accuracy: 8 }), [P.a[0] + m / mLng, P.a[1]]);
+    await page.waitForTimeout(350);
+  }
+  await page.waitForFunction(() => (window.__said || []).some((x) => x.text === 'Boleh guna udara luar semula.'));
+  const words = (await said(page)).map((x) => x.text);
+  const into = words.indexOf('Terowong Menora di hadapan. Guna udara dalaman.');
+  assert.ok(into >= 0, words.join(' | '));
+  assert.ok(words.indexOf('Boleh guna udara luar semula.') > into, 'after, not before');
+  assert.ok(!words.some((w) => /Hidupkan lampu/.test(w)), 'lights are on already at night');
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
+await check('just dropping someone off: to the main entrance, and the car not remembered there', async () => {
+  // Suria KLCC as the search finds it, with its OpenStreetMap way; its main entrance mapped on it.
+  const door = [P.d[0] + 0.0004, P.d[1] - 0.0002];
+  const photonFeatures = [{ type: 'Feature', geometry: { type: 'Point', coordinates: P.d }, properties: { name: 'Suria KLCC', street: 'Jalan Ampang', city: 'Kuala Lumpur', countrycode: 'MY', osm_type: 'W', osm_id: 4321, osm_key: 'shop', osm_value: 'mall' } }];
+  const overpass = (q) => (/kiss_ride/.test(q) ? { elements: [{ type: 'node', id: 9, lat: door[1], lon: door[0], tags: { entrance: 'main', name: 'Pintu Utama Ampang' } }] } : OVERPASS);
+  const { ctx, page, log } = await newApp(browser, { ...quiet, scale: 2, photonFeatures, overpass });
+  await toPreview(page);
+  await page.waitForSelector('#plan-drop:not([hidden])');
+  assert.ok(log.dropoff.map((b) => decodeURIComponent(b.replace(/\+/g, ' '))).some((q) => /way\(4321\);/.test(q)), 'the place\'s own building asked about');
+  assert.equal(await text(page, '#plan-drop-title'), 'Hantar orang sahaja?');
+  assert.match(await text(page, '#plan-drop-detail'), /^Pintu utama \(Pintu Utama Ampang\) dipetakan, \d+ m dari tempat ini\.$/);
+  const n = log.fossgis.length;
+  await page.click('#plan-drop-go');
+  for (let i = 0; i < 60 && log.fossgis.length === n; i++) await page.waitForTimeout(50);
+  const end = log.fossgis.at(-1).locations.at(-1);
+  assert.ok(Math.abs(end.lon - door[0]) < 1e-6 && Math.abs(end.lat - door[1]) < 1e-6, JSON.stringify(end));
+  await page.waitForFunction(() => /^Ke pintu utama/.test(document.getElementById('plan-drop-title').textContent));
+  assert.equal(await text(page, '#plan-drop-title'), 'Ke pintu utama: Pintu Utama Ampang');
+  assert.match(await text(page, '#plan-drop-detail'), /^\d+ m dari Suria KLCC\. Kereta tidak diingat di sini\.$/);
+  assert.equal(await vis(page, '#plan-parking-wrap'), false, 'not parking');
+  await page.locator('#plan-drop').scrollIntoViewIfNeeded();
+  await page.screenshot({ path: `${shots}/drop-off.png` });
+  await page.click('#start');
+  if (await page.locator('#safety').isVisible()) await page.click('#safety-ok');
+  await page.waitForSelector('#nav-bar');
+  await driveTo(page, cityTrip());
+  await page.waitForSelector('#arrival:not([hidden])');
+  assert.equal(await vis(page, '#arrival-car'), false, 'the car went on');
+  assert.equal(await vis(page, '#arrival-walk'), false);
+  assert.equal(await page.evaluate(() => localStorage.getItem('pintu.car')), null);
+  // Something wrong with the map on the way: the spot found on the map, then the note.
+  assert.equal(await text(page, '#arrival-fix'), 'Peta salah dalam perjalanan tadi?');
+  await page.click('#arrival-fix');
+  await page.waitForSelector('#map-pick .pick-bar');
+  assert.equal(await vis(page, '#arrival'), false);
+  await page.click('#pick-use');
+  await page.waitForSelector('#fixmap:not([hidden])');
+  await page.click('#fix-back');
+  await page.waitForSelector('#arrival:not([hidden])');
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
+await check('off the train: which exit, in the steps and when it\'s time to get off', async () => {
+  const answer = trimPlan(transitPlan([klTrip('2026-11-23T00:32:00Z')]));   // the LRT at 8:33, KLCC at 8:46
+  const overpass = (q) => (/subway_entrance/.test(q) ? { elements: [
+    { type: 'node', id: 31, lat: 3.1585, lon: 101.7131, tags: { railway: 'subway_entrance', ref: 'A', name: 'Suria KLCC' } },
+    { type: 'node', id: 32, lat: 3.1596, lon: 101.7145, tags: { railway: 'subway_entrance', ref: 'B' } },
+  ] } : OVERPASS);
+  const { ctx, page, log } = await newApp(browser, { ...quiet, scale: 2, overpass, appServer: (url) => (url.pathname === '/transit' ? answer : null) });
+  await page.clock.setFixedTime(new Date('2026-11-23T08:30:00+08:00'));
+  await toPreview(page);
+  await page.click('#mode-transit');
+  await page.waitForSelector('.journey-opt');
+  await page.click('.journey-opt');
+  await page.waitForSelector('.step-exit');
+  assert.equal(await text(page, '.step-exit'), 'Ikut pintu keluar A (Suria KLCC).');
+  assert.ok(log.overpass.map((b) => decodeURIComponent(b.replace(/\+/g, ' '))).some((q) => /subway_entrance[\s\S]*around:350,3\.15894,101\.71362/.test(q)));
+  await page.locator('.step-exit').scrollIntoViewIfNeeded();
+  await page.screenshot({ path: `${shots}/station-exit.png` });
+  await page.click('#journey-ride');
+  await page.waitForSelector('#ride:not([hidden])');
+  await page.clock.setFixedTime(new Date('2026-11-23T08:43:30+08:00'));
+  await page.waitForFunction(() => document.getElementById('ride').classList.contains('is-now'), null, { timeout: 10000 });
+  assert.match(await text(page, '#ride-detail'), /^Ikut pintu keluar A \(Suria KLCC\)\./);
+  await page.waitForFunction(() => (window.__said || []).some((x) => x.text === 'Bersedia untuk turun. Hentian seterusnya, KLCC. Ikut pintu keluar A (Suria KLCC).'));
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
+await check('the map is wrong here: a note left for OpenStreetMap, from a place and from the map', async () => {
+  const { ctx, page, log } = await newApp(browser, { ...quiet, scale: 2 });
+  const sent = [];
+  let refuse = true;
+  await page.route(/api\.openstreetmap\.org/, async (route) => {
+    const req = route.request();
+    if (req.method() === 'OPTIONS') return route.fulfill({ status: 204, headers: CORS });
+    sent.push(new URLSearchParams(req.postData() || ''));
+    if (refuse) { refuse = false; return route.fulfill({ status: 403, body: 'Notes are not allowed here for now', headers: CORS }); }
+    return route.fulfill({ json: { type: 'Feature', properties: { id: 5555 } }, headers: CORS });
+  });
+  await page.evaluate(([lng, lat]) => window.__gps.push(lng, lat, { accuracy: 10 }), P.a);
+  // From settings: the spot chosen on the map.
+  await page.click('#btn-settings');
+  await page.locator('#fix-set-btn').scrollIntoViewIfNeeded();
+  assert.equal(await text(page, '#fix-set-btn'), 'Pilih tempat di peta');
+  await page.click('#fix-set-btn');
+  await page.waitForSelector('#map-pick .pick-bar');
+  assert.equal(await text(page, '#pick-hint'), 'Gerakkan peta ke tempat yang salah');
+  await page.click('#pick-use');
+  await page.waitForSelector('#fixmap:not([hidden])');
+  assert.match(await text(page, '#fix-where'), /^Di .*\d\.\d{5}, \d+\.\d{5}/);
+  assert.equal(await vis(page, '#fix-send'), true);
+  await page.click('#fix-back');
+  await page.waitForSelector('#settings:not([hidden])');
+  await page.click('#settings-back');
+  // From a place.
+  await page.click('#where');
+  await page.fill('#search-input', 'klcc');
+  await page.waitForSelector('#search-results .place');
+  await page.locator('#search-results .place').first().click();
+  await page.waitForSelector('#placecard:not([hidden])');
+  assert.equal(await text(page, '#placecard-fix'), 'Peta salah di sini?');
+  await page.click('#placecard-fix');
+  await page.waitForSelector('#fixmap:not([hidden])');
+  assert.match(await text(page, '#fix-where'), /^Di Suria KLCC \(3\.\d{5}, 101\.\d{5}\)$/);
+  assert.match(await text(page, '#fix-text'), /OpenStreetMap[\s\S]*Jangan tulis nama/);
+  await page.locator('#fix-kinds button', { hasText: 'Jalan ditutup' }).click();
+  await page.fill('#fix-note', 'Tutup');
+  await page.click('#fix-send');
+  assert.equal(await text(page, '#fix-status'), 'Tulis sedikit lagi tentang apa yang salah.');
+  assert.equal(sent.length, 0, 'too little to send');
+  await page.fill('#fix-note', 'Ditutup sejak Oktober, ada pagar di kedua-dua hujung.');
+  await page.click('#fix-send');
+  await page.waitForFunction(() => /^Tak dapat dihantar/.test(document.getElementById('fix-status').textContent));
+  assert.equal(await text(page, '#fix-status'), 'Tak dapat dihantar. Notes are not allowed here for now');
+  await page.click('#fix-send');
+  await page.waitForFunction(() => /Nota #5555/.test(document.getElementById('fix-status').textContent));
+  assert.equal(await text(page, '#fix-status'), 'Terima kasih. Nota #5555 dihantar.');
+  assert.equal(await page.getAttribute('#fix-see', 'href'), 'https://www.openstreetmap.org/note/5555');
+  assert.equal(await vis(page, '#fix-send'), false, 'sent once');
+  const note = sent.at(-1);
+  assert.equal(note.get('lat'), P.d[1].toFixed(6));
+  assert.equal(note.get('lon'), P.d[0].toFixed(6));
+  assert.equal(note.get('text'), 'Jalan ditutup / Road closed: Ditutup sejak Oktober, ada pagar di kedua-dua hujung.\n\nSent with Pintu, a navigation app (https://github.com/ashraviinrajthinagaraj/pintu)');
+  await page.screenshot({ path: `${shots}/fix-map.png` });
+  await page.click('#fix-back');
+  await page.waitForSelector('#placecard:not([hidden])');
   assert.deepEqual(log.errors, []);
   await ctx.close();
 });
@@ -9489,6 +9649,10 @@ await check('emergency: 999, where you are, and the nearest hospital, from the m
   await page.waitForFunction(() => /^\d+\.\d{5}, \d+\.\d{5}$/.test(document.getElementById('sos-coords').textContent));
   await page.waitForFunction(() => document.querySelectorAll('#sos-hospitals li').length > 0);
   assert.match(await text(page, '#sos-hospitals li'), /Hospital Ujian[\s\S]*km/);
+  // Where you are by SMS too: it gets through with no mobile data.
+  const sms = await page.getAttribute('#sos-sms', 'href');
+  assert.equal(decodeURIComponent(sms.replace('sms:?body=', '')), 'Saya perlukan bantuan. Saya di sini: 3.15000, 101.70000 https://maps.google.com/?q=3.15000,101.70000');
+  assert.equal(await text(page, '#sos-sms'), 'Hantar SMS (tanpa data)');
   await noOverflow(page, 'emergency');
   await page.screenshot({ path: `${shots}/77-emergency.png` });
   await page.click('#sos-hospitals button');

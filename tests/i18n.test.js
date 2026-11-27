@@ -60,3 +60,14 @@ test('no id is given to two things on the page (the second would never be found)
     seen.add(id);
   }
 });
+
+test('no icon is given twice (the second would win)', async () => {
+  const { readFile } = await import('node:fs/promises');
+  const text = await readFile(new URL('../js/icons.js', import.meta.url), 'utf8');
+  const block = text.split('export const UI = {')[1].split('\n};')[0];
+  const seen = new Set();
+  for (const [, name] of block.matchAll(/^ {2}([A-Za-z0-9_]+):/gm)) {
+    assert.ok(!seen.has(name), `UI.${name} twice`);
+    seen.add(name);
+  }
+});

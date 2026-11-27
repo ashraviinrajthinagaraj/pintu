@@ -2393,3 +2393,17 @@ body.simple #btn-3d, body.simple #btn-dashcam, body.simple #btn-report, body.sim
 .wrongway strong { display: block; font-family: var(--condensed); font-size: 30px; font-weight: 800; line-height: 1.1; }
 .wrongway span { display: block; margin-top: 4px; font-size: 18px; font-weight: 600; }
 .wrongway .link-btn { margin-top: 8px; color: #fff; }
+
+/* The map is wrong here: what's wrong, picked, then said */
+.fix-kinds { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0 2px; }
+.fix-kind { min-height: 40px; padding: 8px 12px; border-radius: 11px; background: var(--panel-2); font-weight: 600; font-size: 15px; }
+.fix-kind[aria-pressed="true"] { background: var(--sky); color: #0B1B2B; }
+.fix-status { margin-top: 8px; }
+.fix-status.is-error { color: #FF8A80; }
+.arrival-fix { color: inherit; opacity: .85; }
+/* Where you are, by SMS */
+.sms-btn { display: flex; align-items: center; justify-content: center; gap: 8px; text-decoration: none; }
+.sms-btn svg { width: 22px; height: 22px; }
+/* Off the train: which way out */
+.step-exit { font-weight: 700; }
+.plan-drop .plan-icon { background: #12324A; color: #7CC4FF; }

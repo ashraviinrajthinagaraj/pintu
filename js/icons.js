@@ -113,7 +113,9 @@ export const UI = {
   toilet: line('<circle cx="8" cy="5" r="1.8"/><circle cx="16" cy="5" r="1.8"/><path d="M8 8.5v12M5.5 9h5l.5 6H5ZM16 8.5l-3 7h6l-3-7ZM16 15.5V21M12 3v18"/>'),
   playground: line('<path d="M4 21V8l4-4 4 4v13M4 13h8M14 21l3-11h3M17 10l3 11"/><circle cx="19" cy="6" r="1.6"/>'),
   sunset: line('<path d="M3 18h18M5.5 18a6.5 6.5 0 0 1 13 0M12 4v4M5 8.5l2 2M19 8.5l-2 2M2.5 13h2.5M19 13h2.5M8 21.5h8"/>'),
-  mountain: line('<path d="M3 20 9.5 8l4 6.5L16 11l5 9Z"/>'),
+  dropOff: line('<path d="M14 3.5h5.5v17H14"/><path d="M3.5 12h11M10.5 8l4 4-4 4"/>'),
+  sms: line('<path d="M4 5h16v11H10l-5 4v-4H4Z"/><path d="M8 9.5h8M8 12.5h5"/>'),
+  mapFix: line('<path d="M3 6.5 9 4l6 2.5L21 4v13.5L15 20l-6-2.5L3 20Z"/><path d="M9 4v13.5M15 6.5V12"/><path d="m14.5 19.5 1-3 4.5-4.5 2 2-4.5 4.5Z"/>'),
   wrench: line('<path d="M15 4a4.5 4.5 0 0 0-4.3 5.8L4 16.5 7.5 20l6.7-6.7A4.5 4.5 0 0 0 20 9l-2.7 2.7-3-3L17 6a4.5 4.5 0 0 0-2-2Z"/>'),
   market: line('<path d="M3.5 9.5 5 4.5h14l1.5 5"/><path d="M3.5 9.5a2.1 2.1 0 0 0 4.25 0 2.1 2.1 0 0 0 4.25 0 2.1 2.1 0 0 0 4.25 0 2.1 2.1 0 0 0 4.25 0"/><path d="M5 12v8h14v-8M10 20v-4.5h4V20"/>'),
   ideas: line('<circle cx="12" cy="12" r="8.5"/><path d="m15.5 8.5-2 5-5 2 2-5Z"/>'),
@@ -185,7 +187,7 @@ export const UI = {
   route: line('<circle cx="6" cy="19" r="2"/><circle cx="18" cy="5" r="2"/><path d="M6 17V12a4 4 0 0 1 4-4h6M8 19h6a4 4 0 0 0 4-4V7"/>'),
 };
 
-export const CATEGORY_ICONS = { hospital: UI.hospital, sights: UI.star, hotel: UI.bed, parking: UI.parking, fuel: UI.fuel, ev: UI.ev, rest: UI.rest, surau: UI.surau, food: UI.food, drivethru: UI.driveThru, night: UI.moon, market: UI.market, ideas: UI.ideas, toilets: UI.toilet, playground: UI.playground, sunset: UI.sunset };
+export const CATEGORY_ICONS = { hospital: UI.hospital, sights: UI.star, hotel: UI.bed, parking: UI.parking, fuel: UI.fuel, ev: UI.ev, rest: UI.rest, surau: UI.surau, food: UI.food, drivethru: UI.driveThru, night: UI.moon, market: UI.market, ideas: UI.ideas, toilets: UI.toilet, playground: UI.playground, sunset: UI.sunset, dropoff: UI.dropOff };
 
 export const puckSvg = `<svg viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="pk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#A9D2FF"/><stop offset="1" stop-color="#2B7BF0"/></linearGradient></defs><circle class="puck-halo" cx="32" cy="32" r="30" fill="#4A9BFF" fill-opacity=".2"/><path d="M32 8 50 52 32 42 14 52Z" fill="url(#pk)" stroke="#fff" stroke-width="3.5" stroke-linejoin="round"/></svg>`;
 

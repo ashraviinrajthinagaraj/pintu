@@ -38,3 +38,7 @@ export async function sendMessage({ phone, text, open = (url) => window.open(url
 export const PICKUP_SOON_S = 5 * 60;
 export const PICKUP_LEAST_S = 60;       // closer than this, it's "I'm here" instead
 export const pickupDue = (secondsAway) => Number.isFinite(secondsAway) && secondsAway <= PICKUP_SOON_S && secondsAway >= PICKUP_LEAST_S;
+
+// A text message with the words already in, for the phone's own messages app:
+// it goes as an SMS, which needs no mobile data.
+export const smsLink = (text) => `sms:?body=${encodeURIComponent(text)}`;

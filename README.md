@@ -1053,6 +1053,12 @@ down where you are, once a drive; "Terowong di hadapan" 300 m before a tunnel by
 Genting Sempah), found in the map's roads 1.5 km ahead, looked for again every 500 m; and "Hidupkan
 lampu" after a rain warning. Said when nothing else is.
 
+In a car, a tunnel of 400 m or more also gets "guna udara dalaman": set the air to recirculate,
+so the traffic's fumes stay out, by night as well as by day (TU Graz on tunnel air, "Ein Tunnel
+ist kein Luftkurort"; some cars, Hyundai's among them, do it by themselves before a tunnel).
+Once the tunnel's end, found in the map's roads, is 150 m behind, "Boleh guna udara luar semula",
+unless the air outside is hazy (see Haze), when it's better kept in.
+
 ## Roads you know
 
 `js/familiar.js`. Each real drive (not simulated) notes the roads it went along, and which way:
@@ -1136,6 +1142,44 @@ keeping off highways and expressways where there's another way (Valhalla's `use_
 `js/rnr.js`. The R&R offered along the way says what's mapped within 350 m of it in OpenStreetMap:
 a petrol station (with its brand), food, a surau, toilets, EV chargers, an ATM ("Ada: Petronas,
 makanan, surau."). When nothing is mapped, it says so.
+
+## Just dropping someone off
+
+`js/dropoff.js`. For a car or a motorbike going to a named place, the plan asks OpenStreetMap
+for the way in for a car: a car park for dropping off and picking up only (`kiss_ride=yes`)
+within 400 m, or else the main entrance (`entrance=main`) on the building the place is in (or
+is), or within 120 m. When there's one: "Hantar orang sahaja?", and **Pergi ke situ** makes the
+drive end there instead of at the middle of the place, much as choosing a car park does. On
+arrival, the car isn't remembered there, and no walk to the door is offered. **Batal** undoes it.
+Only places with one of these mapped get it.
+
+## Which way out of the station
+
+`js/exits.js`. For a train, LRT, MRT or monorail ride followed by a walk, the station's exits
+mapped in OpenStreetMap within 350 m (`railway=subway_entrance` or `train_station_entrance`, with
+a letter, a number or a name) are asked for, and the one the walk goes through (within 40 m of
+its first 500 m) is named: "Ikut pintu keluar A (Suria KLCC)." If the walk passes none, the one
+nearest 300 m along it. It's in the steps, and said with "Bersedia untuk turun" on the train.
+
+## Your location by SMS
+
+On the emergency sheet and the broken-down sheet, **Hantar SMS (tanpa data)** opens the phone's
+messages with where you are already written: the words, the coordinates and a map link
+(and on the broken-down sheet, the road and the nearest KM marker). An SMS gets through on
+signal alone, where WhatsApp needs data. Nothing is sent until you send it.
+
+## The map is wrong here
+
+`js/osmnote.js`. "Peta salah di sini?" on a place's card, "Peta salah dalam perjalanan tadi?"
+after a drive, and "Betulkan peta" in settings (where the spot is chosen on the map) leave a note
+for OpenStreetMap's volunteer mappers, who make the map Pintu routes on: what's wrong (road
+closed, road not there, one-way wrong, place wrong or closed down, a new road missing, or
+something else) and what you write, at least 10 letters. It's sent with the
+[Notes API](https://wiki.openstreetmap.org/wiki/API_v0.6#Map_Notes_API), without an account, from
+the phone itself, with the kind of problem in English too and a line saying it came from Pintu.
+Notes are public, with where they were left, so the sheet says not to write names, phone numbers
+or home addresses. The note's number comes back, with a link to follow it. If OpenStreetMap turns
+a note away (it can stop notes without an account in an area for a while), what it said is shown.
 
 ## Drive or take the ETS
 

@@ -2,7 +2,7 @@ import { CONFIG } from './config.js';
 import { sayDuration, fmtClock, fmtDistance, fmtDuration, localeOf, sayDistance } from './format.js';
 import { bearing, clamp, haversine } from './geo.js';
 import { Guidance } from './guidance.js';
-import { getLang, setLang, t } from './i18n.js';
+import { getLang, setLang, t, tIn } from './i18n.js';
 import { CATEGORY_ICONS, UI, doorSvg, laneIcon, turnIcon } from './icons.js';
 import { describe, laneView, phrase, roadNames, speech } from './instructions.js';
 import { LaneScene, NO_LANES } from './lanes.js';
@@ -12,7 +12,7 @@ import { Motion, pointAt } from './motion.js';
 import { findAlongRoute, placeOnRoute, thinAlong, overpass } from './places.js';
 import { hoursQuery, pickHours, atArrival, othersQuery, parseOthers, openOnes, parseHours, isOpenAt } from './hours.js';
 import { noteFor, withNote } from './notes.js';
-import { pickupDue, sendMessage } from './message.js';
+import { pickupDue, sendMessage, smsLink } from './message.js';
 import { bendAhead, bendSeries, bendsOn } from './bends.js';
 import { WrongWayWatch, againstTraffic, roadsAround, toSegment, tunnelsOn } from './roadlines.js';
 import { QUIET_KINDS, QUIET_SHARE, TripCells, knownAt, knownShare, withTrip } from './familiar.js';
@@ -125,6 +125,9 @@ import { buildGpx, parseGpx, routeFromTrack } from './gpx.js';
 import { barHeights, departures, leaveTimes, MIN_TRIP_S, quickest } from './leave-times.js';
 import { cleanAreas, estimate as areaEstimate, removeArea, saveArea } from './areas.js';
 import { fetchPhotos, photoKey, photoPage } from './photos.js';
+import { exitKey, exitWords, fetchExits, pickExit } from './exits.js';
+import { fetchDropOff } from './dropoff.js';
+import { NOTE_KINDS, NOTE_LEAST, NOTE_URL, noteText, sendNote } from './osmnote.js';
 import { JourneyError, journeyCoords, journeyFeatures, mergeTrips, planTrips, prepareTrips, summaryLegs } from './journeys.js';
 import { LiveTransit, MIN_ZOOM as TRANSIT_MIN_ZOOM, lineFeatures, loadTransit, routeOf, stationFeatures, vehicleFeatures } from './transit.js';
 
@@ -452,6 +455,11 @@ function applyStaticText() {
   label($('explore-back'), t('back'), UI.close);
   $('placecard-go').textContent = t('goHere');
   $('placecard-share').textContent = t('sharePlace');
+  $('placecard-fix').textContent = t('fixLink');
+  label($('fix-back'), t('back'), UI.close);
+  $('set-fix-title').textContent = t('fixTitle');
+  $('fix-set-text').textContent = t('fixSetText');
+  $('fix-set-btn').textContent = t('fixPick');
   $('explore-title').textContent = t('exploreTitle');
   $('explore-row').setAttribute('aria-label', t('exploreAria'));
   for (const b of document.querySelectorAll('.explore-chip')) {
@@ -658,6 +666,7 @@ function applyStaticText() {
   $('hm-close').textContent = t('hudClose');
   renderHudMirror();
   $('arrival-walk').textContent = t('walkToDoor');
+  $('arrival-fix').textContent = t('fixArrival');
   $('search-paste-icon').innerHTML = UI.paste;
   $('search-paste-label').textContent = t(S.backFromGoogle ? 'googleBack' : 'pasteLink');
   $('search-google-icon').innerHTML = UI.external;
@@ -938,7 +947,7 @@ function applyTheme() {
 /* ---------- Views ---------- */
 
 // Sheets that open over the main screen, in place of its buttons.
-const IDLE_SHEETS = new Set(['explore', 'placecard', 'car', 'watch', 'hikewatch', 'guardwatch', 'sos', 'breakdown', 'quiz', 'homeway']);
+const IDLE_SHEETS = new Set(['explore', 'placecard', 'car', 'watch', 'hikewatch', 'guardwatch', 'sos', 'breakdown', 'quiz', 'homeway', 'fixmap']);
 
 function show(view) {
   S.view = view;
@@ -2107,10 +2116,11 @@ function render() {
   $('mall').hidden = overlay !== 'mall';
   $('hudmode').hidden = overlay !== 'hudmode';
   $('nav').hidden = view !== 'nav';
-  $('arrival').hidden = view !== 'arrival';
+  $('arrival').hidden = view !== 'arrival' || overlay === 'pickmap' || overlay === 'fixmap';
   $('settings').hidden = overlay !== 'settings';
   $('sos').hidden = overlay !== 'sos';
   $('breakdown').hidden = overlay !== 'breakdown';
+  $('fixmap').hidden = overlay !== 'fixmap';
   $('quiz').hidden = overlay !== 'quiz';
   $('homeway').hidden = overlay !== 'homeway';
   $('vehicle').hidden = overlay !== 'vehicle';
@@ -2180,6 +2190,7 @@ addEventListener('popstate', (e) => {
   show(stale ? 'idle' : st.view);
   // Choosing on the map moved it. Put the route back in view.
   if (was === 'pickmap' && S.overlay !== 'pickmap' && S.view === 'preview') fitRoutes();
+  if (was === 'pickmap' && S.overlay !== 'pickmap') S.pickFor = null;
   if (S.afterBack) {
     const next = S.afterBack;
     S.afterBack = null;
@@ -3046,7 +3057,90 @@ function renderAreas() {
   }));
 }
 
+/* ---------- The map is wrong here ---------- */
+
+// A note for OpenStreetMap's mappers, left where the map is wrong (see osmnote.js).
+function openFixMap(at) {
+  S.mapNote = { at, kind: null, sending: false, sent: null, error: '' };
+  $('fix-note').value = '';
+  renderFixMap();
+  openOverlay('fixmap');
+  reversePlace(at.lng, at.lat).then((named) => {
+    if (S.mapNote?.at !== at || !named?.name) return;
+    at.name = named.name;
+    renderFixMap();
+  }).catch(() => {});
+}
+
+function renderFixMap() {
+  const f = S.mapNote;
+  if (!f) return;
+  $('fix-title').textContent = t('fixTitle');
+  const coords = `${f.at.lat.toFixed(5)}, ${f.at.lng.toFixed(5)}`;
+  $('fix-where').textContent = t('fixWhere', { where: f.at.name ? `${f.at.name} (${coords})` : coords });
+  $('fix-text').textContent = t('fixText');
+  $('fix-note').placeholder = t('fixNote');
+  $('fix-kinds').replaceChildren(...NOTE_KINDS.map((kind) => {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'fix-kind';
+    b.setAttribute('aria-pressed', String(f.kind === kind));
+    b.textContent = t(`fixKind_${kind}`);
+    b.addEventListener('click', () => { f.kind = f.kind === kind ? null : kind; f.error = ''; renderFixMap(); });
+    return b;
+  }));
+  const status = $('fix-status');
+  status.hidden = !(f.sending || f.sent || f.error);
+  status.textContent = f.sending ? t('fixSending') : f.sent ? t('fixSent', { id: f.sent }) : f.error;
+  status.classList.toggle('is-error', !!f.error);
+  $('fix-see').hidden = !f.sent;
+  if (f.sent) {
+    $('fix-see').href = NOTE_URL + f.sent;
+    $('fix-see').textContent = t('fixSee');
+  }
+  $('fix-send').textContent = t('fixSend');
+  $('fix-send').hidden = !!f.sent;
+  $('fix-send').disabled = f.sending;
+  $('fix-note').disabled = !!f.sent;
+}
+
+async function sendFix() {
+  const f = S.mapNote;
+  if (!f || f.sending || f.sent) return;
+  const text = $('fix-note').value.trim();
+  if (text.length < NOTE_LEAST) {
+    f.error = t('fixShort');
+    renderFixMap();
+    $('fix-note').focus();
+    return;
+  }
+  const kind = f.kind || 'other';
+  const words = { [kind]: t(`fixKind_${kind}`) };
+  const english = { [kind]: tIn('en', `fixKind_${kind}`) };
+  f.sending = true;
+  f.error = '';
+  renderFixMap();
+  try {
+    f.sent = await sendNote({ lng: f.at.lng, lat: f.at.lat, text: noteText({ kind, text, words, english }) });
+  } catch (e) {
+    f.error = t('fixFailed', { why: e?.status ? e.message : t('fixOffline') });
+  }
+  f.sending = false;
+  if (S.mapNote === f) renderFixMap();
+}
+
+// Where it's wrong, chosen on the map: from settings, or after a drive.
+function openFixPick(at) {
+  S.pickFor = 'fixmap';
+  $('pick-hint').textContent = t('pickHintFix');
+  openOverlay('pickmap');
+  mapView?.level();
+  const near = at || S.fix;
+  if (near) mapView?.lookDownAt(near.lng, near.lat);
+}
+
 function openMapPick() {
+  S.pickFor = null;
   // The search box is still focused, and the phone's keyboard would cover the map.
   $('search-input').blur();
   const at = S.start || S.fix || S.dest;
@@ -3060,6 +3154,12 @@ async function useMapPick() {
   const box = $('pick-pin').getBoundingClientRect();
   const where = mapView?.placeAt(box.left + box.width / 2, box.top + box.height / 2);
   if (!where) return;
+  if (S.pickFor === 'fixmap') {
+    S.pickFor = null;
+    S.afterBack = () => openFixMap({ lng: where.lng, lat: where.lat, name: '' });
+    history.back();
+    return;
+  }
   const place = { name: `${where.lat.toFixed(5)}, ${where.lng.toFixed(5)}`, detail: '', lng: where.lng, lat: where.lat, country: '' };
   if (savingPlace()) {
     const kind = S.searchFor;
@@ -3109,12 +3209,13 @@ function openPreview(place, { keepParking = false } = {}) {
   renderSegments();
   loadRoutes();
   loadParking(place);
+  loadDropOff(place);
   if (place.unnamed) nameDestination(place);
 }
 
 // Where the drive itself ends: a car park, if one was chosen, or the destination.
 function routeEnd() { return S.parkAt || S.dest; }
-function stopPins() { return S.parkAt ? [...S.stops, { ...S.parkAt, category: 'parking' }] : S.stops; }
+function stopPins() { return S.parkAt ? [...S.stops, { ...S.parkAt, category: S.parkAt.dropOff ? 'dropoff' : 'parking' }] : S.stops; }
 
 // All we have is a position. The search service can usually put a name to it.
 async function nameDestination(place) {
@@ -3270,6 +3371,7 @@ function startRide() {
   if (!trip) return;
   voice.unlockVoice();
   S.ride = { trip, done: new Set(), said: new Set(), timer: null };
+  trip.legs.forEach((_, i) => exitAfter(trip, i));
   gps.start();
   S.wantCenter = true;
   openOverlay('ride');
@@ -3319,12 +3421,14 @@ function renderRide() {
     $('ride-detail').textContent = st.stopsLeft > 1 ? t('rideOnDetail', { n: st.stopsLeft, clock: clock(leg.end) }) : t('rideOnDetailOne', { clock: clock(leg.end) });
   } else {
     $('ride-title').textContent = t('rideGetOff', { stop });
-    $('ride-detail').textContent = st.next ? t('rideThen', { name: st.next.name || t(`journeyKind_${st.next.kind}`) }) : clock(leg.end);
+    const exit = exitAfter(r.trip, st.index);
+    const then = st.next ? t('rideThen', { name: st.next.name || t(`journeyKind_${st.next.kind}`) }) : clock(leg.end);
+    $('ride-detail').textContent = exit ? `${exit} ${then}` : then;
     // Once for each ride: a buzz, and a word.
     if (!r.said.has(st.index)) {
       r.said.add(st.index);
       try { navigator.vibrate?.([400, 150, 400, 150, 700]); } catch { /* no buzz */ }
-      speakText(t('rideSay', { stop }));
+      speakText(exit ? `${t('rideSay', { stop })} ${exit}` : t('rideSay', { stop }));
     }
   }
 }
@@ -3578,6 +3682,14 @@ function journeySteps(trip) {
       offTime.textContent = journeyClock(leg.end);
       off.prepend(offTime, ' ');
       body.append(head, board, ride, off);
+      // Off a train underground or up on a viaduct: which way out.
+      const exit = exitAfter(trip, n);
+      if (exit) {
+        const way = document.createElement('p');
+        way.className = 'step-exit';
+        way.textContent = exit;
+        body.append(way);
+      }
     }
     li.append(time, body);
     items.push(li);
@@ -3598,6 +3710,27 @@ function journeySteps(trip) {
   end.append(time, body);
   items.push(end);
   return items;
+}
+
+// Which way out of the station after a train, when its exits are mapped.
+const RAIL_KINDS = new Set(['train', 'metro', 'tram']);
+function exitAfter(trip, i) {
+  const leg = trip.legs[i], next = trip.legs[i + 1];
+  if (!leg || !RAIL_KINDS.has(leg.kind) || next?.kind !== 'walk' || next.coords.length < 2) return '';
+  const at = leg.to;
+  if (!Number.isFinite(at.lat) || !Number.isFinite(at.lng)) return '';
+  S.exits ??= new Map();
+  const key = exitKey(at);
+  if (!S.exits.has(key)) {
+    S.exits.set(key, null);
+    fetchExits(at).then((list) => {
+      S.exits.set(key, list);
+      if (S.view === 'preview' && S.mode === 'transit') renderJourney();
+    }).catch(() => {});
+    return '';
+  }
+  const list = S.exits.get(key);
+  return list?.length ? exitWords(pickExit(list, next.coords), t) : '';
 }
 
 function renderJourney() {
@@ -4111,6 +4244,7 @@ function renderPlan() {
   renderPlanKampung(route);
   renderPlanConvoy();
   renderPlanParking();
+  renderPlanDropOff();
   renderPlanPhotos();
   renderPlanWeather(route);
   renderPlanMall();
@@ -4841,7 +4975,13 @@ async function checkLights(st, fix) {
     speakText(t('lightsDusk'), { wait: voice.WAIT_NORMAL_MS });
     return;
   }
-  if (sun <= 0 || !S.route || !st.onRoute) return;
+  if (!S.route || !st.onRoute) return;
+  // A car in a long tunnel: the air from outside is the traffic's fumes, so
+  // it's kept out, by night too, and let back in after.
+  const car = S.mode !== 'motorcycle';
+  const day = sun > 0;
+  if (!day && !car) return;
+  if (airBackIn(st)) return;
   // Tunnels in the next kilometre and a half, from the map's roads; looked for
   // again every half kilometre.
   const tileUrl = mapView?.tileUrl();
@@ -4858,10 +4998,43 @@ async function checkLights(st, fix) {
   }
   const tunnel = S.tunnelLook?.list.find((x) => x.from > st.s && x.from - st.s <= 300);
   if (!tunnel) return;
+  const long = car && tunnel.to - tunnel.from >= AIR_TUNNEL_M;
+  if (!day && !long) return;
   const key = `tunnel:${S.route.id}:${Math.round(tunnel.from / 50)}`;
   if (S.lightsSaid.has(key) || (!st.prompts.length && voice.busy())) return;
   S.lightsSaid.add(key);
-  speakText(t(tunnel.name ? 'lightsTunnelName' : 'lightsTunnel', { name: tunnel.name }), { wait: voice.WAIT_NORMAL_MS });
+  if (long) S.airIn = { route: S.route.id, from: tunnel.from };
+  const words = long ? (day ? 'airTunnel' : 'airTunnelNight') : 'lightsTunnel';
+  speakText(t(tunnel.name ? `${words}Name` : words, { name: tunnel.name }), { wait: voice.WAIT_NORMAL_MS });
+}
+
+const AIR_TUNNEL_M = 400;   // a tunnel this long or longer: the air kept out
+
+// Where a tunnel ends, from the pieces of it found so far (each look finds what's
+// in the next 1.5 km), or null while its end is still further than was looked.
+function tunnelEnd(look, from) {
+  let end = null;
+  for (const x of [...look.list].sort((a, b) => a.from - b.from)) {
+    if (end == null) { if (Math.abs(x.from - from) < 60) end = x.to; continue; }
+    if (x.from <= end + 60) end = Math.max(end, x.to);
+  }
+  return end != null && end + 60 < look.s + 1500 ? end : null;
+}
+
+// Out of the tunnel the air was kept out of: let back in (unless it's hazy).
+// True when that's been said, or is waiting to be.
+function airBackIn(st) {
+  const air = S.airIn;
+  if (!air) return false;
+  const look = S.tunnelLook;
+  if (air.route !== S.route.id || look?.route !== air.route || st.s > air.from + 8000) { S.airIn = null; return false; }
+  const end = tunnelEnd(look, air.from);
+  if (end == null || st.s < end + 150) return false;
+  if (!st.prompts.length && voice.busy()) return true;
+  S.airIn = null;
+  if (S.navHaze?.on?.bad) return false;
+  speakText(t('airAfter'), { wait: voice.WAIT_NORMAL_MS });
+  return true;
 }
 
 /* ---------- Roads you know ---------- */
@@ -5039,6 +5212,8 @@ function renderBreakdown() {
   const km = S.bdMilestone;
   $('bd-km').textContent = km ? t('bdKm', { km: km.km.toLocaleString(localeOf(lang), { maximumFractionDigits: 1 }) }) : t('bdKmLook');
   $('bd-coords').textContent = fix ? `${fix.lat.toFixed(5)}, ${fix.lng.toFixed(5)}` : t('sosNoFix');
+  const where = [road.label, km ? t('bdKm', { km: km.km.toLocaleString(localeOf(lang), { maximumFractionDigits: 1 }) }) : ''].filter(Boolean).join(', ');
+  renderSms($('bd-sms'), fix, where ? t('bdSmsText', { where }) : t('bdSmsHere'));
   const plus = isPlusRoad(road.names.length ? road.names : [road.label]);
   const call = $('bd-call');
   call.hidden = !plus;
@@ -6376,7 +6551,7 @@ function renderPlanParking() {
   const wrap = $('plan-parking-wrap');
   const found = S.parking;
   const park = S.parkAt;
-  const show = !onFoot() && !!S.dest && (!!park || found?.state === 'loading' || (found?.state === 'ready' && found.list.length > 0));
+  const show = !onFoot() && !!S.dest && !park?.dropOff && (!!park || found?.state === 'loading' || (found?.state === 'ready' && found.list.length > 0));
   wrap.hidden = !show;
   if (!show) return;
   const list = $('parking-list');
@@ -6422,6 +6597,59 @@ function chooseParking(p) {
 
 function clearParking() {
   S.parkAt = null;
+  S.parkingOpen = false;
+  mapView?.setStopPins(stopPins());
+  loadRoutes();
+}
+
+/* ---------- Just dropping someone off ---------- */
+
+// A big place's own way in for a car, when it's mapped: the drop-off lane, or
+// the main entrance. Going there instead of to the middle of the place.
+function loadDropOff(place) {
+  S.dropCtrl?.abort();
+  S.dropOff = null;
+  if (!place || place.unnamed || place.isCar || !Number.isFinite(place.lat)) return;
+  const key = `${place.lng.toFixed(5)},${place.lat.toFixed(5)}`;
+  const ctrl = new AbortController();
+  S.dropCtrl = ctrl;
+  S.dropOff = { key, pick: null };
+  fetchDropOff(place, { signal: ctrl.signal }).then((pick) => {
+    if (S.dropOff?.key !== key) return;
+    S.dropOff = { key, pick };
+    if (S.view === 'preview') renderPlanDropOff();
+  }).catch(() => {});
+}
+
+function renderPlanDropOff() {
+  const row = $('plan-drop');
+  const chosen = S.parkAt?.dropOff ? S.parkAt : null;
+  const pick = S.dropOff?.pick;
+  const show = (S.mode === 'car' || S.mode === 'motorcycle') && !!S.dest && (!!chosen || (!!pick && !S.parkAt));
+  row.hidden = !show;
+  if (!show) return;
+  $('plan-drop-icon').innerHTML = UI.dropOff;
+  const what = (kind) => t(kind === 'kiss' ? 'dropKiss' : 'dropMain');
+  if (chosen) {
+    $('plan-drop-title').textContent = t(chosen.dropKind === 'kiss' ? 'dropToKiss' : 'dropToMain') + (chosen.dropName ? `: ${chosen.dropName}` : '');
+    $('plan-drop-detail').textContent = t('dropAway', { distance: fmtDistance(haversine([chosen.lng, chosen.lat], [S.dest.lng, S.dest.lat])), place: S.dest.name });
+    $('plan-drop-go').textContent = t('dropUndo');
+  } else {
+    $('plan-drop-title').textContent = t('dropTitle');
+    $('plan-drop-detail').textContent = t('dropFound', { what: what(pick.kind) + (pick.name ? ` (${pick.name})` : ''), distance: fmtDistance(pick.distance) });
+    $('plan-drop-go').textContent = t('dropGo');
+  }
+}
+
+function toggleDropOff() {
+  if (S.parkAt?.dropOff) {
+    clearParking();
+    return;
+  }
+  const pick = S.dropOff?.pick;
+  if (!pick || !S.dest) return;
+  const name = t(pick.kind === 'kiss' ? 'dropKiss' : 'dropMain');
+  S.parkAt = { name: pick.name ? `${name}: ${pick.name}` : name, detail: '', lng: pick.lng, lat: pick.lat, country: S.dest.country || '', dropOff: true, dropKind: pick.kind, dropName: pick.name };
   S.parkingOpen = false;
   mapView?.setStopPins(stopPins());
   loadRoutes();
@@ -9332,6 +9560,17 @@ function renderSos() {
   $('sos-coords').textContent = fix ? `${fix.lat.toFixed(5)}, ${fix.lng.toFixed(5)}` : t('sosNoFix');
   $('sos-coords').classList.toggle('tip', !fix);
   $('sos-share').disabled = !fix;
+  renderSms($('sos-sms'), fix, t('sosShareText'));
+}
+
+// Where you are, by SMS: it gets through where there's signal but no data.
+function renderSms(a, fix, words) {
+  a.hidden = !fix;
+  a.innerHTML = UI.sms;
+  a.append(t('sosSms'));
+  if (!fix) { a.removeAttribute('href'); return; }
+  const at = `${fix.lat.toFixed(5)},${fix.lng.toFixed(5)}`;
+  a.href = smsLink(`${words} ${fix.lat.toFixed(5)}, ${fix.lng.toFixed(5)} https://maps.google.com/?q=${at}`);
 }
 
 async function loadSosHospitals() {
@@ -9807,6 +10046,8 @@ function finishTrip() {
   const place = S.dest;
   const walked = onFoot();
   const simulated = !!S.sim;
+  // Someone dropped off: the car didn't stay, and there's no walk for the driver.
+  const dropped = !!S.parkAt?.dropOff;
   $('arrival-stats').textContent = arrivalStats();
   renderDriveReport(driveReport());
   S.arriving = true;
@@ -9822,13 +10063,13 @@ function finishTrip() {
   S.arrivedAt = place;
   // A drive that ended here left the car here.
   const drove = !walked && !simulated;
-  if (drove) {
+  if (drove && !dropped) {
     const spot = S.fix || place;
     if (spot) saveCar(spot, place?.name || '');
     $('arrival-car-text').textContent = t('carRemembered');
     $('arrival-car-note').value = '';
   }
-  $('arrival-car').hidden = !drove;
+  $('arrival-car').hidden = !drove || dropped;
   // Your own note on the place: the gate code, now that you're at the gate.
   const note = place ? noteFor(notesKept(), place) : null;
   $('arrival-note').hidden = !note;
@@ -9849,7 +10090,9 @@ function finishTrip() {
   work.textContent = t('workMark');
   if (walked && !simulated && place?.isCar) forgetCar();
   // Where the road ends isn't always where the door is.
-  $('arrival-walk').hidden = walked || simulated || !place;
+  $('arrival-walk').hidden = walked || simulated || !place || dropped;
+  $('arrival-fix').hidden = simulated;
+  S.fixNear = place ? { lng: place.lng, lat: place.lat } : null;
   S.mall = mallFor(place);
   $('arrival-mall').hidden = !S.mall;
   if (S.mall) $('arrival-mall').textContent = t('mallOpen', { name: S.mall.name });
@@ -11095,6 +11338,14 @@ function wire() {
   $('placecard-back').addEventListener('click', () => history.back());
   $('placecard-go').addEventListener('click', goTapped);
   $('placecard-share').addEventListener('click', sharePlace);
+  $('placecard-fix').addEventListener('click', () => {
+    const p = S.tapped;
+    if (p) openFixMap({ lng: p.lng, lat: p.lat, name: p.name || '' });
+  });
+  $('fix-back').addEventListener('click', () => history.back());
+  $('fix-send').addEventListener('click', sendFix);
+  $('fix-set-btn').addEventListener('click', () => openFixPick(null));
+  $('plan-drop-go').addEventListener('click', toggleDropOff);
   $('plan-order-go').addEventListener('click', useStopOrder);
   $('explore-back').addEventListener('click', () => history.back());
   for (const b of document.querySelectorAll('.explore-chip')) b.addEventListener('click', () => openExplore(b.dataset.cat));
@@ -11321,6 +11572,7 @@ function wire() {
   $('mall-back').addEventListener('click', () => history.back());
   $('mall-search').addEventListener('input', renderShops);
   $('arrival-walk').addEventListener('click', walkToDoor);
+  $('arrival-fix').addEventListener('click', () => openFixPick(S.fixNear));
   $('arrival-mall').addEventListener('click', openMall);
   $('btn-hud').addEventListener('click', openHud);
   $('hudmode').addEventListener('click', showHudControls);

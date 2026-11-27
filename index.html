@@ -591,6 +591,12 @@
       </div>
       <ul id="parking-list" class="parking-list" hidden></ul>
     </div>
+    <!-- Just dropping someone off: the drop-off lane or the main entrance, when they're mapped -->
+    <div id="plan-drop" class="plan-row plan-drop" hidden>
+      <span id="plan-drop-icon" class="plan-icon"></span>
+      <span class="plan-main"><strong id="plan-drop-title"></strong><span id="plan-drop-detail"></span></span>
+      <button id="plan-drop-go" class="link-btn" type="button"></button>
+    </div>
     <!-- Street photos of the destination, to know the entrance when you get there -->
     <button id="plan-photos" class="plan-row" type="button" hidden>
       <span id="plan-photos-thumbs" class="plan-thumbs" aria-hidden="true"></span>
@@ -822,6 +828,7 @@
   <button id="placecard-go" class="plate plate-btn sheet-action" type="button"></button>
   <div class="car-links">
     <button id="placecard-share" class="link-btn" type="button"></button>
+    <button id="placecard-fix" class="link-btn" type="button"></button>
   </div>
 </section>
 
@@ -865,12 +872,28 @@
     <p id="sos-coords" class="sos-coords"></p>
   </div>
   <button id="sos-share" class="plate plate-btn plate-ghost sheet-action" type="button"></button>
+  <a id="sos-sms" class="plate plate-btn plate-ghost sheet-action sms-btn" hidden></a>
   <button id="sos-breakdown" class="plate plate-btn plate-ghost sheet-action" type="button"></button>
   <p id="sos-told" class="sos-told" hidden></p>
   <button id="sos-ok" class="link-btn" type="button" hidden></button>
   <p id="sos-hosp-label" class="field-label"></p>
   <p id="sos-hosp-status" class="tip"></p>
   <ol id="sos-hospitals" class="sos-hospitals"></ol>
+</section>
+
+<!-- The map is wrong here: a note left for OpenStreetMap's volunteer mappers -->
+<section id="fixmap" class="sheet sheet-auto sheet-over" hidden>
+  <div class="sheet-grip" aria-hidden="true"></div>
+  <div class="sheet-head">
+    <button id="fix-back" class="icon-btn" type="button"></button>
+    <div class="dest-title"><h2 id="fix-title"></h2><p id="fix-where" class="wrap"></p></div>
+  </div>
+  <p id="fix-text" class="tip"></p>
+  <div id="fix-kinds" class="fix-kinds"></div>
+  <textarea id="fix-note" class="report-note" rows="3" maxlength="1500"></textarea>
+  <p id="fix-status" class="tip fix-status" role="status" hidden></p>
+  <a id="fix-see" class="link-btn" target="_blank" rel="noopener" hidden></a>
+  <button id="fix-send" class="plate plate-btn sheet-action" type="button"></button>
 </section>
 
 <!-- Broken down: where you are for the tow truck, who to call, what to do, the nearest workshops -->
@@ -886,6 +909,7 @@
     <p id="bd-km" class="tip"></p>
     <p id="bd-coords" class="sos-coords"></p>
   </div>
+  <a id="bd-sms" class="plate plate-btn plate-ghost sheet-action sms-btn" hidden></a>
   <a id="bd-call" class="sos-call bd-call" hidden></a>
   <p id="bd-call-note" class="tip"></p>
   <ol id="bd-steps" class="bd-steps"></ol>
@@ -1050,6 +1074,7 @@
   <button id="arrival-work" class="arrival-more arrival-work" type="button" aria-pressed="false" hidden></button>
   <button id="arrival-walk" class="arrival-more" type="button" hidden></button>
   <button id="arrival-mall" class="arrival-more" type="button" hidden></button>
+  <button id="arrival-fix" class="link-btn center arrival-fix" type="button" hidden></button>
   <button id="arrival-done" class="plate plate-btn" type="button"></button>
 </section>
 
@@ -1600,6 +1625,11 @@
         <span id="report-drive-label"></span>
       </label>
       <button id="report-btn" class="outline-btn" type="button"></button>
+    </div>
+    <div class="setting">
+      <h3 id="set-fix-title"></h3>
+      <p id="fix-set-text" class="tip"></p>
+      <button id="fix-set-btn" class="outline-btn" type="button"></button>
     </div>
     <div class="setting">
       <h3 id="set-privacy-title"></h3>
