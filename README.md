@@ -1245,6 +1245,26 @@ anywhere.
 Settings, under the map's look, **Kontras tinggi**: pure black and white for the screens, white
 edges on buttons and cards, and the route line half as thick again on the map.
 
+## A passenger
+
+**Saya penumpang** under the route options, in a car: for following a ride someone else is
+driving (a Grab, a friend's car). Pintu keeps quiet, says only "Hampir sampai di Suria KLCC:
+lebih kurang 4 min lagi" (2 km or 4 minutes before, on a ride of 3 km or more) and the arrival,
+with a buzz, and the driving screen says "Mod penumpang". None of it is kept as your drive: no
+trip in the monthly summary, no driving report, no break reminders or remarks on the speed, no
+crash watch or dashcam, no car remembered where you get out, and nothing said about the back
+seat. It's off again for the next destination.
+
+## Spot the state plates
+
+`js/plates.js`. A game for whoever isn't driving: the driving screen in passenger mode has a
+button for it, and settings has **Main cari plat negeri**. Sixteen plates, one for each state
+and federal territory, by the first letter of a Malaysian number plate (Wikipedia, "Vehicle
+registration plates of Malaysia", CC BY-SA): R Perlis, K (and KV for Langkawi) Kedah, P Pulau
+Pinang, A Perak, B Selangor, W and now V Kuala Lumpur, F Putrajaya, N Negeri Sembilan, M Melaka,
+J Johor, C Pahang, T Terengganu, D Kelantan, S Sabah, Q Sarawak, L Labuan. Tap one when you see
+it; what's found is kept for the day.
+
 ## Drive or take the ETS
 
 `js/rail.js`. On a drive of 80 km or more (with Pintu's server), the same trip is asked of

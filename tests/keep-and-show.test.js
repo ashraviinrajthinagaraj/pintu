@@ -75,3 +75,17 @@ test('a backup file: everything worth keeping, not what belongs to the phone, an
   assert.throws(() => restoreBackup('{"hello":1}', to), (e) => e.code === 'notBackup');
   assert.throws(() => restoreBackup('not json', to), (e) => e.code === 'notBackup');
 });
+
+test('spot the state plates: sixteen, ticked and unticked, kept for the day', async () => {
+  const { PLATES, platesFound, withPlate } = await import('../js/plates.js');
+  assert.equal(PLATES.length, 16);
+  assert.equal(new Set(PLATES.map((p) => p.id)).size, 16);
+  assert.equal(PLATES.find((p) => p.id === 'kl').letters, 'W · V');
+  const now = Date.parse('2026-11-27T08:00:00+08:00');
+  let kept = withPlate(null, 'johor', now);
+  kept = withPlate(kept, 'sabah', now);
+  kept = withPlate(kept, 'johor', now);
+  assert.deepEqual(platesFound(kept, now), ['sabah']);
+  assert.deepEqual(platesFound(kept, now + 86400e3), [], 'a new day, a new game');
+  assert.deepEqual(platesFound({ ...kept, found: ['sabah', 'atlantis'] }, now), ['sabah']);
+});

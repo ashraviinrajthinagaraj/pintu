@@ -113,6 +113,7 @@ export const UI = {
   toilet: line('<circle cx="8" cy="5" r="1.8"/><circle cx="16" cy="5" r="1.8"/><path d="M8 8.5v12M5.5 9h5l.5 6H5ZM16 8.5l-3 7h6l-3-7ZM16 15.5V21M12 3v18"/>'),
   playground: line('<path d="M4 21V8l4-4 4 4v13M4 13h8M14 21l3-11h3M17 10l3 11"/><circle cx="19" cy="6" r="1.6"/>'),
   sunset: line('<path d="M3 18h18M5.5 18a6.5 6.5 0 0 1 13 0M12 4v4M5 8.5l2 2M19 8.5l-2 2M2.5 13h2.5M19 13h2.5M8 21.5h8"/>'),
+  plateGame: line('<rect x="2.5" y="7" width="19" height="10" rx="2"/><path d="M6.5 14.5v-5h2a1.5 1.5 0 0 1 0 3h-2M12.5 9.5v5M15.5 9.5h3l-3 5h3"/>'),
   pack: line('<path d="M7 8a5 5 0 0 1 10 0v12H7Z"/><path d="M9.5 8V6.5a2.5 2.5 0 0 1 5 0V8M7 13h10M10.5 13v2.5h3V13"/>'),
   lorry: line('<path d="M2.5 6.5h11v10h-11ZM13.5 10h4l3 3.5v3h-7"/><circle cx="6.5" cy="17.5" r="1.8"/><circle cx="16.5" cy="17.5" r="1.8"/>'),
   dropOff: line('<path d="M14 3.5h5.5v17H14"/><path d="M3.5 12h11M10.5 8l4 4-4 4"/>'),

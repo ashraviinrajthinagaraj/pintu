@@ -2432,3 +2432,12 @@ body.simple #btn-3d, body.simple #btn-dashcam, body.simple #btn-report, body.sim
 :root[data-contrast="high"] .sheet { box-shadow: 0 -2px 0 #FFF; }
 :root[data-contrast="high"] .route-opt, :root[data-contrast="high"] .outline-btn, :root[data-contrast="high"] .round { outline: 2px solid #FFF; outline-offset: -2px; }
 :root[data-contrast="high"] .link-btn { text-decoration-color: #FFF; }
+
+/* Spot the state plates: each a plate, white on black as Malaysia's are */
+.plates-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(92px, 1fr)); gap: 8px; margin: 10px 0 6px; }
+.plate-spot { display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 10px 4px; border-radius: 10px; background: #0A0A0A; color: #FFF; border: 2px solid #3A3A3A; min-height: 78px; }
+.plate-spot strong { font-family: var(--condensed); font-size: 26px; font-weight: 800; letter-spacing: .04em; }
+.plate-spot span { font-size: 13px; color: #CFCFCF; text-align: center; }
+.plate-spot[aria-pressed="true"] { border-color: var(--yellow); background: #2A2306; }
+.plate-spot[aria-pressed="true"] span { color: var(--yellow); }
+.plates-src { display: block; margin-top: 6px; }

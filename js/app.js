@@ -98,6 +98,7 @@ import { backupName, backupText, makeMove, MoveError, readCode, restoreBackup, s
 import { LEAVE_LEAST_MS, leaveOff as leaveRemindOff, leaveOnServer, leaveRemindKept } from './leave-remind.js';
 import { PACKING, ticksFor, withTick } from './packing.js';
 import { LockTurns, roughMetres } from './lockturn.js';
+import { PLATES, PLATES_SOURCE, platesFound, withPlate } from './plates.js';
 import { halalFirst } from './halal.js';
 import { phrasesFor } from './phrases.js';
 import { JB_SENTRAL, KTMB_URL, SRT_URL, trainToThailand } from './trains.js';
@@ -470,6 +471,11 @@ function applyStaticText() {
   $('backup-load-text').textContent = t('backupLoad');
   $('contrast-label').textContent = t('contrastLabel');
   $('contrast-text').textContent = t('contrastText');
+  $('passenger-label').textContent = t('passengerLabel');
+  label($('btn-plates'), t('platesTitle'), UI.plateGame);
+  label($('plates-back'), t('back'), UI.close);
+  $('set-plates-title').textContent = t('setPlatesTitle');
+  $('plates-open').textContent = t('platesOpen');
   label($('fix-back'), t('back'), UI.close);
   $('set-fix-title').textContent = t('fixTitle');
   $('fix-set-text').textContent = t('fixSetText');
@@ -917,6 +923,8 @@ function renderSegments() {
   // Motorcycles don't pay tolls in Malaysia, so the switch means nothing for them.
   $('toll-wrap').hidden = S.mode !== 'car';
   $('scenic-wrap').hidden = S.mode !== 'car' && S.mode !== 'motorcycle';
+  $('passenger-wrap').hidden = S.mode !== 'car';
+  $('passenger-on').checked = !!S.passenger && S.mode === 'car';
   $('scenic-on').checked = !!S.scenic;
 }
 
@@ -973,7 +981,7 @@ function applyTheme() {
 /* ---------- Views ---------- */
 
 // Sheets that open over the main screen, in place of its buttons.
-const IDLE_SHEETS = new Set(['explore', 'placecard', 'car', 'watch', 'hikewatch', 'guardwatch', 'sos', 'breakdown', 'quiz', 'homeway', 'fixmap']);
+const IDLE_SHEETS = new Set(['explore', 'placecard', 'car', 'watch', 'hikewatch', 'guardwatch', 'sos', 'breakdown', 'quiz', 'homeway', 'fixmap', 'plates']);
 
 function show(view) {
   S.view = view;
@@ -2147,6 +2155,7 @@ function render() {
   $('sos').hidden = overlay !== 'sos';
   $('breakdown').hidden = overlay !== 'breakdown';
   $('fixmap').hidden = overlay !== 'fixmap';
+  $('plates').hidden = overlay !== 'plates';
   $('quiz').hidden = overlay !== 'quiz';
   $('homeway').hidden = overlay !== 'homeway';
   $('vehicle').hidden = overlay !== 'vehicle';
@@ -3220,6 +3229,7 @@ function openPreview(place, { keepParking = false } = {}) {
   S.parkingOpen = false;
   S.tollOpen = false;
   S.alongPick = null;
+  if (S.dest !== place) S.passenger = false;
   S.dest = place;
   S.routes = [];
   S.selected = 0;
@@ -5078,6 +5088,50 @@ async function checkWrongWay(st, fix) {
 function clearWrongWay() {
   S.wrongWay = false;
   $('wrongway').hidden = true;
+}
+
+/* ---------- A passenger ---------- */
+
+// Nearly there, once: a buzz and a word, on a ride of more than a few kilometres.
+function passengerNear(st) {
+  if (S.passengerSaid || !S.dest || S.route.length < 3000) return;
+  const left = timeLeft(st);
+  if (st.remainingDistance > 2000 && left > 4 * 60) return;
+  S.passengerSaid = true;
+  try { navigator.vibrate?.([300, 120, 300]); } catch { /* no buzz */ }
+  speakText(t('passengerNear', { place: S.dest.name, min: Math.max(1, Math.round(left / 60)) }), { passenger: true, wait: voice.WAIT_NORMAL_MS });
+}
+
+// Spot the state plates: a game for whoever isn't driving.
+function openPlates() {
+  renderPlates();
+  openOverlay('plates');
+}
+
+function renderPlates() {
+  const found = platesFound(load('plates', null));
+  $('plates-title').textContent = t('platesTitle');
+  $('plates-text').textContent = t('platesText');
+  $('plates-count').textContent = found.length === PLATES.length ? t('platesAll') : t('platesCount', { n: found.length, all: PLATES.length });
+  $('plates-reset').textContent = t('platesReset');
+  $('plates-src').textContent = t('platesSource');
+  $('plates-src').href = PLATES_SOURCE;
+  $('plates-grid').replaceChildren(...PLATES.map((p) => {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'plate-spot';
+    b.setAttribute('aria-pressed', String(found.includes(p.id)));
+    const letters = document.createElement('strong');
+    letters.textContent = p.letters;
+    const name = document.createElement('span');
+    name.textContent = p.name;
+    b.append(letters, name);
+    b.addEventListener('click', () => {
+      save('plates', withPlate(load('plates', null), p.id));
+      renderPlates();
+    });
+    return b;
+  }));
 }
 
 /* ---------- The next turn on the lock screen ---------- */
@@ -8670,11 +8724,16 @@ function startGuidance({ simulate }) {
   S.tripStates = new Set();
   noteTripStates(S.route);
   // A crash noticed: in a car or on a motorbike, driving for real.
-  S.crashWatch = !simulate && S.settings.crashDetect !== false && (S.mode === 'car' || S.mode === 'motorcycle') ? new CrashWatch() : null;
+  // A passenger: someone else is driving, so none of this is theirs to keep.
+  S.passenger = !!S.passenger && S.mode === 'car';
+  S.passengerSaid = false;
+  S.crashWatch = !simulate && !S.passenger && S.settings.crashDetect !== false && (S.mode === 'car' || S.mode === 'motorcycle') ? new CrashWatch() : null;
   listenMotion(!!S.crashWatch);
-  if (!simulate && S.settings.dashcam && (S.mode === 'car' || S.mode === 'motorcycle')) startDashcam();
+  if (!simulate && !S.passenger && S.settings.dashcam && (S.mode === 'car' || S.mode === 'motorcycle')) startDashcam();
   S.crawl = new CrawlClock();
-  S.drive = new DriveReport();
+  S.drive = S.passenger ? null : new DriveReport();
+  $('btn-plates').hidden = !S.passenger;
+  if (S.passenger) toast(t('passengerOn'), 5000);
   S.lastDrivenS = null;
   S.rangeSpoken = 0;
   S.lastSignKey = null;
@@ -8808,7 +8867,9 @@ function onNavFix(fix, takenAt) {
 
   // Two things due at once, like a stop and the next turn, are said as one line.
   S.gathering = [];
-  for (const p of st.prompts) say(p);
+  // A passenger hears only that they're nearly there, and then there.
+  for (const p of st.prompts) if (!S.passenger || p.kind === 'arrive' || p.kind === 'stop') say({ ...p, passenger: S.passenger });
+  if (S.passenger) passengerNear(st);
   renderCamera(st, fix);
   renderRoadFeature(st, fix);
   renderRoadSigns(st);
@@ -8857,7 +8918,7 @@ function say(prompt) {
     $('arrival-quip').textContent = plainSpeech(quip);
     // After a real drive, before anyone locks up: the back seat.
     const back = backSeatDue() ? ` [plain]${t('backSeatSay')}` : '';
-    speakText(`${quip ? `${base} ${quip}` : base}${back}`, { wait: voice.WAIT_JOKE_MS });
+    speakText(`${quip ? `${base} ${quip}` : base}${back}`, { wait: voice.WAIT_JOKE_MS, passenger: prompt.passenger });
     return;
   }
   let text = lineFor(prompt.kind, prompt.index, base);
@@ -8869,7 +8930,7 @@ function say(prompt) {
     if (hello) text = `${hello} [plain]${text}`;
     wait = voice.WAIT_GREETING_MS;
   }
-  speakText(text, { wait });
+  speakText(text, { wait, passenger: prompt.passenger });
 }
 
 // The same words whether they were fetched early or are said on the spot.
@@ -8899,11 +8960,13 @@ function flushSpeech() {
   const lines = S.gathering;
   S.gathering = null;
   if (!lines?.length) return;
-  speakText(lines.map((l) => l.text).join(' [plain]'), { wait: Math.min(...lines.map((l) => l.options?.wait ?? voice.WAIT_NORMAL_MS)) });
+  speakText(lines.map((l) => l.text).join(' [plain]'), { wait: Math.min(...lines.map((l) => l.options?.wait ?? voice.WAIT_NORMAL_MS)), passenger: lines.every((l) => l.options?.passenger) });
 }
 
 function speakText(text, options) {
   if (S.simScrub) return;
+  // A passenger hears only that they're nearly there.
+  if (S.passenger && S.view === 'nav' && !options?.passenger) return;
   if (S.gathering) {
     S.gathering.push({ text, options });
     return;
@@ -8919,7 +8982,7 @@ const SPEED_MOMENT = /^overspeed/;
 
 function watchDrive(fix, st) {
   S.fixTime = fix.time;
-  if (!S.watch || onFoot() || S.simScrub) return;
+  if (!S.watch || onFoot() || S.simScrub || S.passenger) return;
   const limit = currentLimit(st);
   const road = S.route.maneuvers[st.currentIndex];
   const roadKmh = limit ?? (road?.time > 0 ? (road.length / road.time) * 3600 : null);
@@ -9955,6 +10018,7 @@ function renderNavRange(st) {
 function renderChips() {
   const chips = [];
   if (S.sim) chips.push({ text: t('sim'), quiet: true });
+  if (S.passenger) chips.push({ text: t('passengerChip'), quiet: true });
   if (S.rerouting) chips.push({ text: t('rerouting') });
   else if (S.rerouteFailed) chips.push({ text: t('rerouteFail') });
   if (!S.sim) {
@@ -10148,7 +10212,7 @@ function keepVehicleLevel() {
 
 // A line for the monthly summary, kept on this phone.
 function keepTripSummary() {
-  if (S.sim || !S.guidance || onFoot() || !S.settings.keepTrips) return;
+  if (S.sim || !S.guidance || onFoot() || !S.settings.keepTrips || S.passenger) return;
   const plan = tripPlan(pricedVehicle(), S.tripKm);
   const v = pricedVehicle();
   const report = driveReport();
@@ -10273,7 +10337,7 @@ function arrivalStats() {
 
 // Children and pets have been left in locked cars by people who simply forgot
 // they were there; the reminder costs one line at the end of each drive.
-const backSeatDue = () => !!S.settings.backSeat && !onFoot() && S.mode !== 'motorcycle' && !S.sim;
+const backSeatDue = () => !!S.settings.backSeat && !onFoot() && S.mode !== 'motorcycle' && !S.sim && !S.passenger;
 
 function finishTrip() {
   S.driveLog?.event('arrived');
@@ -10295,8 +10359,10 @@ function finishTrip() {
   S.parkAt = null;
   $('arrival-place').textContent = place ? place.name : '';
   S.arrivedAt = place;
-  // A drive that ended here left the car here.
-  const drove = !walked && !simulated;
+  // A drive that ended here left the car here (a passenger's didn't).
+  const drove = !walked && !simulated && !S.passenger;
+  S.passenger = false;
+  $('btn-plates').hidden = true;
   if (drove && !dropped) {
     const spot = S.fix || place;
     if (spot) saveCar(spot, place?.name || '');
@@ -10339,6 +10405,8 @@ function finishTrip() {
 }
 
 function endTrip() {
+  S.passenger = false;
+  $('btn-plates').hidden = true;
   if (S.sim) {
     stopGuidance();
     backToPlan();
@@ -11612,6 +11680,11 @@ function wire() {
   $('fix-send').addEventListener('click', sendFix);
   $('fix-set-btn').addEventListener('click', () => openFixPick(null));
   $('plan-drop-go').addEventListener('click', toggleDropOff);
+  $('passenger-on').addEventListener('change', (e) => { S.passenger = e.target.checked; });
+  $('btn-plates').addEventListener('click', openPlates);
+  $('plates-open').addEventListener('click', openPlates);
+  $('plates-back').addEventListener('click', () => history.back());
+  $('plates-reset').addEventListener('click', () => { remove('plates'); renderPlates(); });
   $('plan-leave-remind').addEventListener('click', toggleLeaveRemind);
   $('plan-pack').addEventListener('click', () => { S.packOpen = !S.packOpen; renderPlanPack(); });
   $('lockturns-on').addEventListener('change', (e) => setLockTurns(e.target.checked));

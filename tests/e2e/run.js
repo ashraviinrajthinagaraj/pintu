@@ -455,7 +455,7 @@ const results = [];
 async function check(name, fn) {
   if (process.env.ONLY && !name.includes(process.env.ONLY)) return;
   try { await fn(); results.push(['ok', name]); console.log(`ok   ${name}`); }
-  catch (e) { results.push(['FAIL', name, e.message]); console.log(`FAIL ${name}\n     ${String(e.message).split('\n').slice(0, 6).join('\n     ')}`); }
+  catch (e) { results.push(['FAIL', name, e.message]); console.log(`FAIL ${name}\n     ${String(e.message).split('\n').slice(0, 6).join('\n     ')}`); if (process.env.STACK) console.log(e.stack); }
 
 }
 
@@ -8689,6 +8689,48 @@ await check('high contrast: black and white, a thicker route line, and kept', as
   await page.screenshot({ path: `${shots}/high-contrast.png` });
   await page.reload();
   await page.waitForFunction(() => document.documentElement.dataset.contrast === 'high');
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
+await check('a passenger: quiet but for nearly there, nothing kept as their drive, and the plates game to play', async () => {
+  // Five kilometres east, a turn on the way.
+  const ride = () => buildTrip(P.a, [
+    { to: [P.a[0] + 0.03, P.a[1]], type: 1, street: 'Jalan Ampang', kph: 50 },
+    { to: [P.a[0] + 0.03, P.a[1] + 0.02], type: 10, street: 'Jalan Tun Razak', kph: 50 },
+  ]);
+  const { ctx, page, log } = await newApp(browser, { ...quiet, scale: 2, routeResponse: () => ({ trip: ride() }) });
+  await toPreview(page);
+  assert.equal(await text(page, '#passenger-label'), 'Saya penumpang');
+  await page.locator('#passenger-on').evaluate((e) => e.click());
+  await page.click('#start');
+  if (await page.locator('#safety').isVisible()) await page.click('#safety-ok');
+  await page.waitForSelector('#nav-bar');
+  assert.equal(await text(page, '#toast'), 'Mod penumpang: Pintu senyap, dan beritahu bila hampir sampai.');
+  await page.waitForFunction(() => /Mod penumpang/.test(document.getElementById('chips').textContent));
+  assert.equal(await vis(page, '#btn-plates'), true);
+  // The game, from the driving screen.
+  await page.click('#btn-plates');
+  await page.waitForSelector('#plates:not([hidden])');
+  assert.equal(await page.locator('#plates-grid .plate-spot').count(), 16);
+  await page.locator('.plate-spot', { hasText: 'Selangor' }).click();
+  await page.locator('.plate-spot', { hasText: 'Johor' }).click();
+  assert.equal(await text(page, '#plates-count'), '2 daripada 16 negeri');
+  assert.match(await page.getAttribute('#plates-src', 'href'), /wikipedia\.org\/wiki\/Vehicle_registration_plates_of_Malaysia$/);
+  await page.screenshot({ path: `${shots}/plates-game.png` });
+  await page.click('#plates-back');
+  await page.waitForSelector('#plates', { state: 'hidden' });
+  await driveTo(page, ride());
+  await page.waitForSelector('#arrival:not([hidden])');
+  await page.waitForFunction(() => window.__said.some((x) => /Anda telah sampai/.test(x.text)));
+  const words = (await said(page)).map((x) => x.text);
+  assert.ok(!words.some((w) => /Belok|Terus/.test(w)), words.join(' | '));
+  assert.ok(words.some((w) => /^Hampir sampai di Suria KLCC: lebih kurang \d+ min lagi\.$/.test(w)), words.join(' | '));
+  assert.ok(words.some((w) => /sampai/.test(w) && /Anda/.test(w)), `arriving is said: ${words.join(' | ')}`);
+  assert.ok(!words.some((w) => /tempat duduk belakang/.test(w)), 'not their back seat');
+  assert.equal(await vis(page, '#arrival-car'), false);
+  assert.equal(await page.evaluate(() => localStorage.getItem('pintu.car')), null, 'not their car');
+  assert.equal(await page.evaluate(() => localStorage.getItem('pintu.trips')), null, 'not their drive');
   assert.deepEqual(log.errors, []);
   await ctx.close();
 });
