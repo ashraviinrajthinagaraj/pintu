@@ -2409,3 +2409,26 @@ body.simple #btn-3d, body.simple #btn-dashcam, body.simple #btn-report, body.sim
 .plan-drop .plan-icon { background: #12324A; color: #7CC4FF; }
 .plan-tide .plan-icon { background: #0F3346; color: #6CC6F0; }
 .plan-lorry .plan-icon { background: #3A2A12; color: #F2B45A; }
+
+/* Remind me when to leave: under the arrive-by row */
+.plan-sub { padding: 0 0 8px 56px; margin-top: -6px; }
+.plan-pack .plan-icon { background: #1E3A24; color: #7FD69B; }
+.pack-list { margin: 0 0 8px 56px; }
+.backup-row { display: flex; flex-wrap: wrap; gap: 8px; }
+.backup-load { display: inline-flex; align-items: center; cursor: pointer; }
+
+/* High contrast: starker black and white */
+:root[data-contrast="high"] {
+  --bg: #000;
+  --panel: #000;
+  --panel-2: #161616;
+  --panel-3: #2A2A2A;
+  --line: rgba(255, 255, 255, .6);
+  --ink: #FFF;
+  --mute: #EDEDED;
+  --sky: #9BD0FF;
+  --lift: 0 0 0 2px #FFF;
+}
+:root[data-contrast="high"] .sheet { box-shadow: 0 -2px 0 #FFF; }
+:root[data-contrast="high"] .route-opt, :root[data-contrast="high"] .outline-btn, :root[data-contrast="high"] .round { outline: 2px solid #FFF; outline-offset: -2px; }
+:root[data-contrast="high"] .link-btn { text-decoration-color: #FFF; }

@@ -48,7 +48,7 @@ const ORIGIN = `http://127.0.0.1:${server.address().port}/`;
 
 const stub = await readFile(path.join(root, 'tests/e2e/stub-maplibre.js'), 'utf8');
 const CORS = { 'access-control-allow-origin': '*', 'access-control-allow-headers': '*', 'access-control-allow-methods': '*' };
-const HUB_PATHS = /^\/(share|reports|convoy|commute|push|remind|fares|marks|hike|move|guard)(\/|$)/;
+const HUB_PATHS = /^\/(share|reports|convoy|commute|push|remind|leave|fares|marks|hike|move|guard)(\/|$)/;
 
 // The real hub from server/hub.js, on an in-memory database, as a stand-in server.
 function standInHub({ now = () => Date.now(), env = {}, fetchImpl } = {}) {
@@ -8558,6 +8558,140 @@ const FAKE_PUSH = (permission = 'granted') => `(() => {
   window.Notification = { permission: 'default', requestPermission: async () => '${permission}' };
 })()`;
 const HOME_WORK = { home: { name: 'Rumah', detail: '', lng: P.a[0], lat: P.a[1], country: 'my' }, work: { name: 'Pejabat', detail: '', lng: P.d[0], lat: P.d[1], country: 'my' } };
+
+await check('remind me when to leave: asked of the hub with only the times, then cancelled', async () => {
+  const hub = standInHub({ now: () => Date.parse('2026-11-27T07:00:00+08:00') });
+  const { ctx, page, log } = await newApp(browser, { ...quiet, scale: 2, hub, init: FAKE_PUSH() });
+  await page.clock.setFixedTime(new Date('2026-11-27T07:00:00+08:00'));
+  await toPreview(page);
+  await page.fill('#plan-arrive-time', '09:00');
+  await page.waitForSelector('#plan-leave-wrap:not([hidden])');
+  assert.equal(await text(page, '#plan-leave-remind'), 'Ingatkan saya bila perlu bertolak');
+  await page.click('#plan-leave-remind');
+  await page.waitForFunction(() => /^Batal peringatan \d+:\d\d PG$/.test(document.getElementById('plan-leave-remind').textContent));
+  const set = log.hub.find((x) => x.path === '/leave/set');
+  assert.equal(set.body.arrive, Date.parse('2026-11-27T09:00:00+08:00'));
+  assert.ok(set.body.at < set.body.arrive - 60e3 && set.body.at > Date.parse('2026-11-27T08:30:00+08:00'), String(new Date(set.body.at)));
+  assert.doesNotMatch(JSON.stringify(set.body), /KLCC|101\.7|3\.15/, 'no place goes with it');
+  assert.equal(set.body.sub.endpoint, 'https://fcm.googleapis.com/fcm/send/test-phone');
+  assert.match(await text(page, '#toast'), /^Pintu akan beri pemberitahuan sebelum \d+:\d\d PG, walaupun ditutup\.$/);
+  await page.locator('#plan-arrive').scrollIntoViewIfNeeded();
+  await page.screenshot({ path: `${shots}/leave-remind.png` });
+  await page.click('#plan-leave-remind');
+  await page.waitForFunction(() => document.getElementById('plan-leave-remind').textContent === 'Ingatkan saya bila perlu bertolak');
+  assert.ok(log.hub.some((x) => x.path === '/leave/off'));
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
+await check('what to take to a beach: ticked off, and kept for the day', async () => {
+  const photonFeatures = [{ type: 'Feature', geometry: { type: 'Point', coordinates: P.d }, properties: { name: 'Pantai Morib', state: 'Selangor', countrycode: 'MY', osm_key: 'natural', osm_value: 'beach' } }];
+  const { ctx, page, log } = await newApp(browser, { ...quiet, scale: 2, photonFeatures });
+  await toPreview(page);
+  await page.waitForSelector('#plan-pack-wrap:not([hidden])');
+  assert.equal(await text(page, '#plan-pack-title'), 'Bawa ke pantai');
+  assert.equal(await text(page, '#plan-pack-detail'), '0 daripada 7 sudah ada');
+  await page.click('#plan-pack');
+  assert.equal(await page.locator('#pack-list li').count(), 7);
+  await page.locator('#pack-list label', { hasText: 'Pelindung matahari' }).click();
+  await page.locator('#pack-list label', { hasText: 'Tuala' }).click();
+  assert.equal(await text(page, '#plan-pack-detail'), '2 daripada 7 sudah ada');
+  await page.evaluate(() => document.getElementById('pack-list').scrollIntoView({ block: 'center' }));
+  await page.waitForTimeout(200);
+  await page.screenshot({ path: `${shots}/pack-beach.png` });
+  await page.reload();
+  await toPreview(page);
+  await page.waitForSelector('#plan-pack-wrap:not([hidden])');
+  assert.equal(await text(page, '#plan-pack-detail'), '2 daripada 7 sudah ada');
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
+// A phone that shows notifications, as the test plays it: each one kept, and closed when asked.
+const LOCK_NOTES = `(() => {
+  window.__notes = [];
+  const reg = {
+    pushManager: { getSubscription: async () => null },
+    showNotification: async (title, o) => { window.__notes.push({ title, ...o, open: true }); },
+    getNotifications: async ({ tag } = {}) => window.__notes.filter((n) => n.open && (!tag || n.tag === tag)).map((n) => ({ close() { n.open = false; } })),
+  };
+  Object.defineProperty(navigator, 'serviceWorker', { configurable: true, value: { register: async () => reg, ready: Promise.resolve(reg), addEventListener() {} } });
+  window.PushManager = function PushManager() {};
+  window.Notification = { permission: 'default', requestPermission: async () => { window.Notification.permission = 'granted'; return 'granted'; } };
+})()`;
+
+await check('the next turn on the lock screen: switched on in settings, changed as you go, quiet, and gone at the end', async () => {
+  const { ctx, page, log } = await newApp(browser, { ...quiet, scale: 2, init: LOCK_NOTES });
+  await page.click('#btn-settings');
+  await page.locator('#lockturns-on').scrollIntoViewIfNeeded();
+  assert.equal(await text(page, '#lockturns-label'), 'Tunjuk di skrin kunci');
+  await page.locator('#lockturns-on').evaluate((e) => e.click());
+  await page.waitForFunction(() => JSON.parse(localStorage.getItem('pintu.settings')).lockTurns === true && window.Notification.permission === 'granted');
+  await page.click('#settings-back');
+  await toNav(page);
+  const trip = cityTrip();
+  const t0 = await driveTo(page, trip, { to: 700 });
+  await page.waitForFunction(() => /^\d+ m lagi/.test(window.__notes.at(-1)?.body || ''), null, { timeout: 10000 });
+  const last = await page.evaluate(() => window.__notes.at(-1));
+  assert.equal(last.title, 'Belok kanan: Jalan Tun Razak');
+  assert.match(last.body, /^\d+ m lagi · sampai \d+:\d\d (PG|PTG)$/);
+  assert.equal(last.tag, 'pintu-turn');
+  assert.equal(last.silent, true);
+  const n = await page.evaluate(() => window.__notes.length);
+  assert.ok(n < 12, `changed now and then, not with every step: ${n}`);
+  await driveTo(page, trip, { from: 700, t0 });
+  await page.waitForSelector('#arrival:not([hidden])');
+  await page.waitForFunction(() => window.__notes.every((x) => !x.open));
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
+await check('a backup as a file: saved, and opened on another phone', async () => {
+  const home = { name: 'Rumah', detail: '', lng: P.a[0], lat: P.a[1] };
+  const a = await newApp(browser, { scale: 2, storage: { 'pintu.safetySeen': 'true', 'pintu.saved': { home }, 'pintu.settings': { voiceCharacter: 'makcik' } } });
+  await a.page.click('#btn-settings');
+  await a.page.locator('#backup-save').scrollIntoViewIfNeeded();
+  assert.equal(await text(a.page, '#backup-save'), 'Simpan ke fail');
+  const [download] = await Promise.all([a.page.waitForEvent('download'), a.page.click('#backup-save')]);
+  assert.match(download.suggestedFilename(), /^pintu-\d{4}-\d\d-\d\d\.json$/);
+  const file = await readFile(await download.path(), 'utf8');
+  const body = JSON.parse(file);
+  assert.equal(body.app, 'pintu');
+  assert.equal(JSON.parse(body.keys.saved).home.name, 'Rumah');
+  assert.ok(!('device' in body.keys), 'what belongs to this phone stays');
+  await a.ctx.close();
+  // A new phone: a file that isn't one, then the backup.
+  const b = await newApp(browser, { ...quiet, scale: 2 });
+  await b.page.click('#btn-settings');
+  await b.page.locator('#backup-load-text').scrollIntoViewIfNeeded();
+  await b.page.setInputFiles('#backup-load', { name: 'notes.json', mimeType: 'application/json', buffer: Buffer.from('{"hello":1}') });
+  await b.page.waitForFunction(() => document.getElementById('backup-status').textContent === 'Fail ini bukan salinan Pintu.');
+  await b.page.setInputFiles('#backup-load', { name: download.suggestedFilename(), mimeType: 'application/json', buffer: Buffer.from(file) });
+  await b.page.waitForFunction(() => /perkara dipulihkan/.test(document.getElementById('backup-status').textContent));
+  await b.page.waitForFunction(() => JSON.parse(localStorage.getItem('pintu.saved') || '{}').home?.name === 'Rumah');
+  await b.page.waitForLoadState('load');
+  assert.deepEqual(b.log.errors, []);
+  await b.ctx.close();
+});
+
+await check('high contrast: black and white, a thicker route line, and kept', async () => {
+  const { ctx, page, log } = await newApp(browser, { ...quiet, scale: 2 });
+  await page.click('#btn-settings');
+  await page.locator('#contrast-on').scrollIntoViewIfNeeded();
+  assert.equal(await text(page, '#contrast-label'), 'Kontras tinggi');
+  await page.locator('#contrast-on').evaluate((e) => e.click());
+  assert.equal(await page.evaluate(() => document.documentElement.dataset.contrast), 'high');
+  assert.equal(await page.evaluate(() => getComputedStyle(document.body).backgroundColor), 'rgb(0, 0, 0)');
+  await page.click('#settings-back');
+  await toPreview(page);
+  const width = await page.evaluate(() => JSON.stringify(window.__map.getLayer('pintu-route').paint['line-width']));
+  assert.match(width, /7\.5/, `wider: ${width}`);
+  await page.screenshot({ path: `${shots}/high-contrast.png` });
+  await page.reload();
+  await page.waitForFunction(() => document.documentElement.dataset.contrast === 'high');
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
 
 await check('a hike shared with someone at home: a time asked, a link sent, followed, told when late, and when back', async () => {
   let shift = 0;

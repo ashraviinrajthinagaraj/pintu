@@ -48,6 +48,7 @@
     getStyle() { return { layers: [{ id: 'bg', type: 'background' }, { id: 'early-label', type: 'symbol' }, { id: 'road', type: 'line', 'source-layer': 'transportation' }, { id: 'labels', type: 'symbol' }] }; }
     getLayer(id) { return this.layers.find((l) => l.id === id); }
     setLayoutProperty(id, key, value) { calls.push(['setLayoutProperty', id, key, value]); this.layout[id] = value; }
+    setPaintProperty(id, key, value) { calls.push(['setPaintProperty', id, key, value]); const l = this.getLayer(id); if (l) l.paint = { ...l.paint, [key]: value }; }
     jumpTo(o) { this.jumpCount++; this.lastJump = o; Object.assign(this.cam, o); this.draw(); }
     triggerRepaint() {}
     setPixelRatio(r) { calls.push(['setPixelRatio', r]); this.pixelRatio = r; }

@@ -80,6 +80,7 @@ CREATE INDEX IF NOT EXISTS fares_plaza ON fares (plaza, at);
 CREATE TABLE IF NOT EXISTS marks (id INTEGER PRIMARY KEY AUTOINCREMENT, kind TEXT, action TEXT, lng REAL, lat REAL, heading REAL, ref TEXT, at INTEGER, device TEXT);
 CREATE INDEX IF NOT EXISTS marks_at ON marks (lat, lng);
 CREATE TABLE IF NOT EXISTS reminders (id TEXT PRIMARY KEY, key TEXT, endpoint TEXT UNIQUE, at INTEGER, until INTEGER, lang TEXT, sent INTEGER, message TEXT, message_at INTEGER);
+CREATE TABLE IF NOT EXISTS leaves (id TEXT PRIMARY KEY, key TEXT, endpoint TEXT UNIQUE, at INTEGER, arrive INTEGER, lang TEXT, sent INTEGER, message TEXT, message_at INTEGER);
 CREATE TABLE IF NOT EXISTS hikes (id TEXT PRIMARY KEY, key TEXT, name TEXT, pos TEXT, track TEXT, back_by INTEGER, started INTEGER, updated INTEGER, ended INTEGER, alerted INTEGER);
 CREATE TABLE IF NOT EXISTS moves (id TEXT PRIMARY KEY, data TEXT, made INTEGER);
 CREATE TABLE IF NOT EXISTS hike_watchers (hike TEXT, endpoint TEXT, lang TEXT, message TEXT, message_at INTEGER, PRIMARY KEY (hike, endpoint));
@@ -226,6 +227,19 @@ const PARKING = {
   zh: { title: '停车时间快到了', body: (n, c) => `您的停车时间将在 ${n} 分钟后（${c}）结束。`, over: (c) => `您的停车时间已在 ${c} 结束。` },
   ta: { title: 'பார்க்கிங் நேரம் முடியப்போகிறது', body: (n, c) => `உங்கள் பார்க்கிங் ${n} நிமிடங்களில், ${c} மணிக்கு முடியும்.`, over: (c) => `உங்கள் பார்க்கிங் ${c} மணிக்கு முடிந்தது.` },
 };
+
+const LEAVE = {
+  ms: { title: 'Masa untuk bertolak', body: (c) => `Bertolak sekarang untuk sampai jam ${c}. Buka Pintu untuk laluan.` },
+  en: { title: 'Time to leave', body: (c) => `Leave now to be there by ${c}. Open Pintu for the way.` },
+  zh: { title: '该出发了', body: (c) => `现在出发，可在 ${c} 前到达。打开 Pintu 查看路线。` },
+  ta: { title: 'புறப்படும் நேரம்', body: (c) => `${c} மணிக்குள் சேர இப்போதே புறப்படுங்கள். வழிக்கு Pintu-வைத் திறக்கவும்.` },
+};
+
+// What a reminder to leave says: when you wanted to be there. No place is kept.
+export function leaveMessage(arrive, lang = 'ms') {
+  const l = LEAVE[lang] ? lang : 'ms';
+  return { title: LEAVE[l].title, body: LEAVE[l].body(clock(arrive, l)), url: './', tag: 'leave' };
+}
 
 // What a parking reminder says, worked out when it's sent: cron runs every
 // five minutes, so the minutes left are counted then, not when it was set.
@@ -437,6 +451,8 @@ export class Hub {
       case '/marks/add': return this.markAdd(body);
       case '/marks': return this.markList(q.get('bbox'));
       case '/remind/off': return this.remindOff(body);
+      case '/leave/set': return this.leaveSet(body);
+      case '/leave/off': return this.leaveOff(body);
       case '/hike/start': return this.hikeStart(body);
       case '/hike/update': return this.hikeUpdate(body);
       case '/hike/end': return this.hikeEnd(body);
@@ -898,6 +914,7 @@ export class Hub {
     const found = [
       this.row('SELECT message, message_at FROM commuters WHERE endpoint = ?', sub.endpoint),
       this.row('SELECT message, message_at FROM reminders WHERE endpoint = ?', sub.endpoint),
+      this.row('SELECT message, message_at FROM leaves WHERE endpoint = ?', sub.endpoint),
       this.row('SELECT message, message_at FROM hike_watchers WHERE endpoint = ? ORDER BY message_at DESC LIMIT 1', sub.endpoint),
       this.row('SELECT message, message_at FROM guard_watchers WHERE endpoint = ? ORDER BY message_at DESC LIMIT 1', sub.endpoint),
     ].filter((r) => r?.message && this.now() - r.message_at <= MESSAGE_MS).sort((a, b) => b.message_at - a.message_at);
@@ -1000,6 +1017,35 @@ export class Hub {
     return json({ ok: true });
   }
 
+  /* ----- Reminders to leave ----- */
+
+  // When to leave to get somewhere by a time: one for each phone, gone an hour after.
+  leaveSet(b) {
+    const sub = cleanSubscription(b?.sub);
+    if (!sub) return nope('notifications not supported here');
+    const now = this.now();
+    const at = finite(b?.at, now + 60e3, now + PARKING_MAX_MS);
+    const arrive = finite(b?.arrive, now, now + 2 * PARKING_MAX_MS);
+    if (at == null || arrive == null || arrive < at) return nope('not a time');
+    const lang = MORNING_LANGS.includes(b.lang) ? b.lang : 'ms';
+    const known = isId(b.id, 10) && isId(b.key, 22) ? this.row('SELECT * FROM leaves WHERE id = ?', b.id) : null;
+    const mine = known && known.key === b.key;
+    const id = mine ? known.id : randomId(10);
+    const key = mine ? known.key : randomId(22);
+    this.run('DELETE FROM leaves WHERE endpoint = ? AND id != ?', sub.endpoint, id);
+    this.run(`INSERT INTO leaves (id, key, endpoint, at, arrive, lang, sent, message, message_at) VALUES (?, ?, ?, ?, ?, ?, 0, NULL, 0)
+      ON CONFLICT(id) DO UPDATE SET endpoint = excluded.endpoint, at = excluded.at, arrive = excluded.arrive, lang = excluded.lang, sent = 0`,
+    id, key, sub.endpoint, Math.round(at), Math.round(arrive), lang);
+    return json({ id, key, at: Math.round(at) });
+  }
+
+  leaveOff(b) {
+    if (!isId(b?.id, 10) || !isId(b?.key, 22)) return json({ ok: true });
+    const r = this.row('SELECT * FROM leaves WHERE id = ?', b.id);
+    if (r && r.key === b.key) this.run('DELETE FROM leaves WHERE id = ?', r.id);
+    return json({ ok: true });
+  }
+
   // Wakes a phone. It then asks what to show.
   async wake(endpoint, now, ttl) {
     const keys = await this.vapid();
@@ -1055,6 +1101,7 @@ export class Hub {
       this.run('DELETE FROM convoys WHERE id = ?', id);
     }
     this.run('DELETE FROM reminders WHERE until < ?', now - 3600e3);
+    this.run('DELETE FROM leaves WHERE at < ?', now - 3600e3);
     this.run('DELETE FROM fares WHERE at < ?', now - FARES_KEEP_MS);
     this.run('DELETE FROM marks WHERE at < ?', now - MARKS_KEEP_MS);
     this.run('DELETE FROM hikes WHERE started < ? OR (ended > 0 AND ended < ?)', now - HIKE_MAX_MS - HIKE_KEEP_MS, now - HIKE_KEEP_MS);
@@ -1076,6 +1123,13 @@ export class Hub {
       if (res && (res.status === 404 || res.status === 410)) this.run('DELETE FROM reminders WHERE id = ?', r.id);
       else if (res?.ok) sent++;
     }
+    const leaves = this.rows('SELECT * FROM leaves WHERE sent = 0 AND at <= ? ORDER BY at LIMIT ?', now, REMINDERS_PER_RUN);
+    for (const r of leaves) {
+      this.run('UPDATE leaves SET sent = 1, message = ?, message_at = ? WHERE id = ?', JSON.stringify(leaveMessage(r.arrive, r.lang)), now, r.id);
+      const res = await this.wake(r.endpoint, now, Math.max(60, Math.round((r.arrive - now) / 1000)));
+      if (res && (res.status === 404 || res.status === 410)) this.run('DELETE FROM leaves WHERE id = ?', r.id);
+      else if (res?.ok) sent++;
+    }
     // Hikes not ended by the time given: watchers told, then again an hour on.
     const late = this.rows('SELECT * FROM hikes WHERE ended = 0 AND ((alerted = 0 AND back_by <= ?) OR (alerted = 1 AND back_by <= ?)) ORDER BY back_by LIMIT ?',
       now, now - HIKE_AGAIN_MS, HIKES_PER_RUN);
@@ -1083,6 +1137,6 @@ export class Hub {
       this.run('UPDATE hikes SET alerted = ? WHERE id = ?', h.alerted + 1, h.id);
       sent += await this.tellWatchers(h, h.alerted === 0 ? 'late' : 'still', now);
     }
-    return { due: due.length + reminders.length + late.length, sent };
+    return { due: due.length + reminders.length + leaves.length + late.length, sent };
   }
 }

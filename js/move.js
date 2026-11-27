@@ -13,7 +13,7 @@ const PREFIX = 'pintu.';
 // shared right now, maps saved for no signal) and things worth nothing elsewhere.
 export const STAYS = new Set([
   'device', 'commuteId', 'convoy', 'share', 'hikeShare', 'hikesFollowed', 'guardsFollowed', 'hike', 'trip',
-  'carScreen', 'errors', 'tomtomUse', 'areas', 'mapSaved', 'parkingRemind',
+  'carScreen', 'errors', 'tomtomUse', 'areas', 'mapSaved', 'parkingRemind', 'leaveRemind',
 ]);
 
 const keyOk = (k) => /^[A-Za-z0-9_-]{1,40}$/.test(k) && !STAYS.has(k);
@@ -122,8 +122,13 @@ export async function takeMove(code, { storage = globalThis.localStorage, fetchI
   } catch {
     throw new MoveError('wrongCode');
   }
+  return { count: putKeys(body.keys, storage), at: body.at };
+}
+
+// What a copy holds, put on this phone: how many things.
+function putKeys(keys, storage) {
   let n = 0;
-  for (const [k, v] of Object.entries(body.keys)) {
+  for (const [k, v] of Object.entries(keys)) {
     if (!keyOk(k) || typeof v !== 'string' || v.length > MOVE_MAX) continue;
     try {
       JSON.parse(v);
@@ -131,5 +136,19 @@ export async function takeMove(code, { storage = globalThis.localStorage, fetchI
       n++;
     } catch { /* not something Pintu wrote */ }
   }
-  return { count: n, at: body.at };
+  return n;
+}
+
+// A backup kept as a file, on this phone or anywhere you like: the same as a
+// move, but not locked, as it never leaves your hands. Opened again here, or on
+// another phone; what's in both, the file's wins.
+export const backupName = (now = Date.now()) => `pintu-${new Date(now).toISOString().slice(0, 10)}.json`;
+export function backupText(storage = globalThis.localStorage, now = Date.now()) {
+  return JSON.stringify({ v: 1, app: 'pintu', at: now, keys: gather(storage) });
+}
+export function restoreBackup(text, storage = globalThis.localStorage) {
+  let body;
+  try { body = JSON.parse(text); } catch { throw new MoveError('notBackup'); }
+  if (body?.app !== 'pintu' || body.v !== 1 || !body.keys || typeof body.keys !== 'object' || Array.isArray(body.keys)) throw new MoveError('notBackup');
+  return { count: putKeys(body.keys, storage), at: body.at };
 }

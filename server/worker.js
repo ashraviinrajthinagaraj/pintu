@@ -39,13 +39,13 @@ export { Hub } from './hub.js';
 
 const HUB_GETS = ['/share', '/reports', '/convoy', '/push/key', '/fares', '/marks', '/hike', '/move', '/guard'];
 const HUB_POSTS = ['/move/put', '/share/start', '/share/update', '/share/end', '/reports/add', '/reports/vote', '/convoy/start', '/convoy/join',
-  '/convoy/update', '/convoy/leave', '/commute/set', '/commute/off', '/commute/test', '/commute/message', '/remind/set', '/remind/off', '/fares/add', '/marks/add',
+  '/convoy/update', '/convoy/leave', '/commute/set', '/commute/off', '/commute/test', '/commute/message', '/remind/set', '/remind/off', '/leave/set', '/leave/off', '/fares/add', '/marks/add',
   '/hike/start', '/hike/update', '/hike/end', '/hike/watch', '/guard/start', '/guard/watch', '/guard/alert', '/guard/ok', '/guard/end'];
 const HUB_MAX_BODY = 20000;
 const MOVE_MAX_BODY = 520000;     // a phone's things, moving to another phone
 const hubOf = (env) => env.HUB.get(env.HUB.idFromName('pintu'));
 
-const SERVER_VERSION = '2026-11-23.1';
+const SERVER_VERSION = '2026-11-27.1';
 
 // The page allowed to use this server.
 const ALLOWED_ORIGINS = ['https://ashraviinrajthinagaraj.github.io'];

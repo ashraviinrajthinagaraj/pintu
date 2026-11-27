@@ -30,6 +30,14 @@ export async function loadMapLibre() {
   throw new Error('map library unavailable');
 }
 
+// The route's lines, as wide as they're drawn (at zoom 8 and 16), and how much
+// wider for high contrast.
+const BOLD = 1.5;
+const ROUTE_WIDTHS = {
+  'pintu-route': [5, 11], 'pintu-far-route': [5, 11], 'pintu-casing': [8, 16], 'pintu-far-casing': [8, 16],
+  'pintu-alt': [3.5, 9], 'pintu-alt-casing': [6, 13],
+};
+
 const COLORS = {
   day: { route: '#1668E3', glow: '#4A9BFF', casing: '#FFFFFF', alt: '#8695A0', altCasing: '#FFFFFF', building: '#DCD8CF', road: '#3B444B', edge: '#FFFFFF', carpet: '#1E7BFF', tintBest: '#2F8BFF', tintOk: '#7FB6FF', arrowDim: '#8A949B' },
   night: { route: '#5AA6FF', glow: '#2F7FF0', casing: '#0A1F3C', alt: '#74838B', altCasing: '#141A1D', building: '#2B3439', road: '#23292E', edge: '#DDE3E6', carpet: '#3C97FF', tintBest: '#2F8BFF', tintOk: '#5E9BE8', arrowDim: '#6D777E' },
@@ -418,6 +426,18 @@ export class MapView {
     this.carPin = new this.lib.Marker({ element: el }).setLngLat([place.lng, place.lat]).addTo(this.map);
   }
 
+  // A thicker route, for high contrast.
+  setBold(on) {
+    if (!!on === !!this.bold) return;
+    this.bold = !!on;
+    const k = this.bold ? BOLD : 1;
+    const m = this.map;
+    if (!m?.getLayer) return;
+    for (const [id, [a, b]] of Object.entries(ROUTE_WIDTHS)) {
+      if (m.getLayer(id)) m.setPaintProperty(id, 'line-width', ['interpolate', ['linear'], ['zoom'], 8, a * k, 16, b * k, 18, b * 1.7 * k]);
+    }
+  }
+
   setTheme(theme) {
     if (theme === this.theme) return;
     this.theme = theme;
@@ -495,7 +515,8 @@ export class MapView {
     if (!m.getSource('pintu-far')) m.addSource('pintu-far', { type: 'geojson', data: this.data.far });
     const layout = { 'line-cap': 'round', 'line-join': 'round' };
     // Wider up close, so the line stays easy to see when the map is tilted.
-    const width = (a, b) => ['interpolate', ['linear'], ['zoom'], 8, a, 16, b, 18, b * 1.7];
+    const k = this.bold ? BOLD : 1;
+    const width = (a, b) => ['interpolate', ['linear'], ['zoom'], 8, a * k, 16, b * k, 18, b * 1.7 * k];
     const add = (id, source, paint, look = layout) => {
       if (!m.getLayer(id)) m.addLayer({ id, type: 'line', source, layout: look, paint }, beforeId);
     };

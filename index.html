@@ -400,6 +400,14 @@
       <span id="plan-tide-icon" class="plan-icon"></span>
       <div class="plan-main"><strong id="plan-tide-title"></strong><span id="plan-tide-detail"></span></div>
     </div>
+    <!-- What to take on a hike, or to a beach -->
+    <div id="plan-pack-wrap" hidden>
+      <div class="plan-row plan-pack">
+        <span id="plan-pack-icon" class="plan-icon"></span>
+        <button id="plan-pack" class="plan-main plan-main-btn" type="button" aria-expanded="false"><strong id="plan-pack-title"></strong><span id="plan-pack-detail"></span></button>
+      </div>
+      <ul id="pack-list" class="kampung-check pack-list" hidden></ul>
+    </div>
     <!-- A festival's days with the lorries kept off the roads -->
     <div id="plan-lorry" class="plan-row plan-other plan-lorry" hidden>
       <span id="plan-lorry-icon" class="plan-icon"></span>
@@ -566,6 +574,7 @@
       <label class="plan-main" for="plan-arrive-time"><strong id="plan-arrive-title"></strong><span id="plan-arrive-detail"></span></label>
       <input id="plan-arrive-time" class="time-input" type="time">
     </div>
+    <div id="plan-leave-wrap" class="plan-sub" hidden><button id="plan-leave-remind" class="link-btn" type="button"></button></div>
     <!-- A long drive: how long it takes leaving at each hour, and which is quickest -->
     <div id="plan-best-wrap" hidden>
       <div class="plan-row">
@@ -1358,6 +1367,15 @@
       </div>
     </div>
     <div class="setting">
+      <h3 id="lockturns-title"></h3>
+      <p id="lockturns-text" class="tip"></p>
+      <label class="switch switch-block">
+        <input id="lockturns-on" type="checkbox">
+        <span class="switch-track" aria-hidden="true"></span>
+        <span id="lockturns-label"></span>
+      </label>
+    </div>
+    <div class="setting">
       <h3 id="set-newdriver-title"></h3>
       <p id="newdriver-text" class="tip"></p>
       <label class="switch switch-block">
@@ -1593,6 +1611,12 @@
         <button id="theme-day" type="button" role="radio"></button>
         <button id="theme-night" type="button" role="radio"></button>
       </div>
+      <label class="switch switch-block">
+        <input id="contrast-on" type="checkbox">
+        <span class="switch-track" aria-hidden="true"></span>
+        <span id="contrast-label"></span>
+      </label>
+      <p id="contrast-text" class="tip"></p>
     </div>
     <div class="setting">
       <h3 id="set-solat-title"></h3>
@@ -1626,6 +1650,16 @@
         <button id="move-take" class="outline-btn" type="button"></button>
       </div>
       <p id="move-status" class="tip" role="status"></p>
+    </div>
+    <!-- Everything this phone remembers, as a file to keep -->
+    <div class="setting">
+      <h3 id="set-backup-title"></h3>
+      <p id="backup-text" class="tip"></p>
+      <div class="backup-row">
+        <button id="backup-save" class="outline-btn" type="button"></button>
+        <label class="outline-btn backup-load"><input id="backup-load" type="file" accept=".json,application/json" hidden><span id="backup-load-text"></span></label>
+      </div>
+      <p id="backup-status" class="tip" role="status"></p>
     </div>
     <div class="setting">
       <h3 id="set-report-title"></h3>

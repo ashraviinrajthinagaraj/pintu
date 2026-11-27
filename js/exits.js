@@ -19,6 +19,7 @@ export function parseExits(json) {
   for (const el of json?.elements || []) {
     if (el.type !== 'node' || !Number.isFinite(el.lat) || !Number.isFinite(el.lon)) continue;
     const t = el.tags || {};
+    if (t.railway !== 'subway_entrance' && t.railway !== 'train_station_entrance') continue;
     const ref = String(t.ref || t['exit:ref'] || '').trim();
     const name = String(t.name || t['exit:name'] || '').trim();
     if (!ref && !name) continue;

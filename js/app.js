@@ -94,7 +94,10 @@ import { LABEL_BOX, clearOf, clearOfBoxes, labelSize, labelSpots, trafficBar, tr
 import { loadStates, namesOf, shapesOf, stateAt, statesAlong, stretchIn } from './states.js';
 import { schoolTime } from './school.js';
 import { rideState } from './ride.js';
-import { makeMove, MoveError, readCode, showCode, takeMove } from './move.js';
+import { backupName, backupText, makeMove, MoveError, readCode, restoreBackup, showCode, takeMove } from './move.js';
+import { LEAVE_LEAST_MS, leaveOff as leaveRemindOff, leaveOnServer, leaveRemindKept } from './leave-remind.js';
+import { PACKING, ticksFor, withTick } from './packing.js';
+import { LockTurns, roughMetres } from './lockturn.js';
 import { halalFirst } from './halal.js';
 import { phrasesFor } from './phrases.js';
 import { JB_SENTRAL, KTMB_URL, SRT_URL, trainToThailand } from './trains.js';
@@ -458,6 +461,15 @@ function applyStaticText() {
   $('placecard-go').textContent = t('goHere');
   $('placecard-share').textContent = t('sharePlace');
   $('placecard-fix').textContent = t('fixLink');
+  $('lockturns-title').textContent = t('lockTurnsLabel');
+  $('lockturns-text').textContent = t('lockTurnsText');
+  $('lockturns-label').textContent = t('lockTurnsOn');
+  $('set-backup-title').textContent = t('setBackup');
+  $('backup-text').textContent = t('backupText');
+  $('backup-save').textContent = t('backupSave');
+  $('backup-load-text').textContent = t('backupLoad');
+  $('contrast-label').textContent = t('contrastLabel');
+  $('contrast-text').textContent = t('contrastText');
   label($('fix-back'), t('back'), UI.close);
   $('set-fix-title').textContent = t('fixTitle');
   $('fix-set-text').textContent = t('fixSetText');
@@ -890,6 +902,8 @@ function renderSegments() {
   $('photos-on').checked = S.settings.photos;
   $('lit-on').checked = S.settings.litAtNight !== false;
   $('wheelchair-on').checked = !!S.settings.wheelchair;
+  $('lockturns-on').checked = !!S.settings.lockTurns;
+  $('contrast-on').checked = !!S.settings.contrast;
   for (const l of LANGS) set(`lang-${l}`, S.settings.lang === l);
   $('lang-note').textContent = t('langNote');
   $('lang-note').hidden = !t('langNote');
@@ -940,6 +954,14 @@ function currentTheme() {
   const d = new Date();
   const h = d.getHours() + d.getMinutes() / 60;
   return h >= CONFIG.nightStartsAt || h < CONFIG.nightEndsAt ? 'night' : 'day';
+}
+
+// Starker black and white, and a thicker route line.
+function applyContrast() {
+  const on = !!S.settings.contrast;
+  if (on) document.documentElement.dataset.contrast = 'high';
+  else delete document.documentElement.dataset.contrast;
+  mapView?.setBold(on);
 }
 
 function applyTheme() {
@@ -4215,6 +4237,7 @@ function renderPlan() {
   renderPlanFerry(route);
   renderPlanTide(route);
   renderPlanLorry();
+  renderPlanPack();
   renderPlanCross();
   renderPlanOrder();
   renderPlanNote();
@@ -5055,6 +5078,34 @@ async function checkWrongWay(st, fix) {
 function clearWrongWay() {
   S.wrongWay = false;
   $('wrongway').hidden = true;
+}
+
+/* ---------- The next turn on the lock screen ---------- */
+
+function lockTurns() {
+  S.lockTurns ??= new LockTurns({ reg: workerReady(), app: nativePlugin('LocalNotifications') });
+  return S.lockTurns;
+}
+
+function showLockTurn(st, d) {
+  if (!S.settings.lockTurns || S.sim) return;
+  const title = d.road ? `${d.action}: ${d.road}` : d.action;
+  const body = t('lockTurnsBody', { distance: fmtDistance(roughMetres(st.distanceToNext)), clock: fmtClock(new Date(Date.now() + timeLeft(st) * 1000), getLang()) });
+  lockTurns().show({ title, body });
+}
+
+async function setLockTurns(on) {
+  setSetting('lockTurns', on);
+  if (!on) { S.lockTurns?.clear(); return; }
+  const app = nativePlugin('LocalNotifications');
+  try {
+    if (app) await app.requestPermissions?.();
+    else if (typeof Notification !== 'undefined' && Notification.permission !== 'granted' && (await Notification.requestPermission()) !== 'granted') throw new Error('denied');
+  } catch {
+    setSetting('lockTurns', false);
+    $('lockturns-on').checked = false;
+    toast(t('notifyDenied'), 5000);
+  }
 }
 
 /* ---------- Lights on ---------- */
@@ -6499,6 +6550,77 @@ function renderPlanArrive(route) {
     $('plan-arrive-detail').textContent = t(usual ? 'leaveByUsual' : 'leaveByDetail', { clock: clock(plan.arrive, plan.tomorrow) });
   }
   $('plan-arrive').classList.toggle('is-late', !!plan?.late);
+  renderLeaveRemind(plan);
+}
+
+// A notification when it's time to leave, from Pintu's hub (the phone can be closed).
+function renderLeaveRemind(plan) {
+  const kept = leaveRemindKept();
+  const can = !!CONFIG.server && !inApp() && canNotify() && !onFoot();
+  const offer = can && !!plan && !plan.late && plan.leave.getTime() - Date.now() > LEAVE_LEAST_MS;
+  S.leavePlan = offer ? plan : null;
+  $('plan-leave-wrap').hidden = !(kept || offer);
+  const btn = $('plan-leave-remind');
+  btn.dataset.on = kept ? '1' : '';
+  btn.textContent = kept ? t('leaveRemindOff', { clock: fmtClock(new Date(kept.leave), getLang()) }) : t('leaveRemind');
+}
+
+async function toggleLeaveRemind() {
+  const btn = $('plan-leave-remind');
+  if (btn.dataset.on) {
+    await leaveRemindOff();
+    renderPlanArrive(S.routes[S.selected]);
+    return;
+  }
+  const plan = S.leavePlan;
+  if (!plan) return;
+  btn.disabled = true;
+  try {
+    await leaveOnServer(plan.leave.getTime(), plan.arrive.getTime(), getLang(), await workerReady());
+    toast(t('leaveRemindDone', { clock: fmtClock(plan.leave, getLang()) }), 5000);
+  } catch (e) {
+    toast(t(e?.kind === 'denied' ? 'notifyDenied' : 'leaveRemindFailed'), 5000);
+  }
+  btn.disabled = false;
+  renderPlanArrive(S.routes[S.selected]);
+}
+
+// What to take on a hike, or to a beach: ticked off, and kept for the day.
+function packKind() {
+  if (hiking()) return 'hike';
+  return isBeach(S.dest) ? 'beach' : null;
+}
+
+function renderPlanPack() {
+  const kind = packKind();
+  $('plan-pack-wrap').hidden = !kind;
+  if (!kind) return;
+  const items = PACKING[kind];
+  const ticks = ticksFor(load('packCheck', null), kind);
+  $('plan-pack-icon').innerHTML = UI.pack;
+  $('plan-pack-title').textContent = t(`packTitle_${kind}`);
+  $('plan-pack-detail').textContent = t('packCount', { n: ticks.length, all: items.length });
+  $('plan-pack').setAttribute('aria-expanded', String(!!S.packOpen));
+  const list = $('pack-list');
+  list.hidden = !S.packOpen;
+  if (!S.packOpen) return;
+  list.replaceChildren(...items.map((item) => {
+    const li = document.createElement('li');
+    const box = document.createElement('label');
+    box.className = 'kampung-tick';
+    const input = document.createElement('input');
+    input.type = 'checkbox';
+    input.checked = ticks.includes(item);
+    input.addEventListener('change', () => {
+      save('packCheck', withTick(load('packCheck', null), kind, item, input.checked));
+      $('plan-pack-detail').textContent = t('packCount', { n: ticksFor(load('packCheck', null), kind).length, all: items.length });
+    });
+    const words = document.createElement('span');
+    words.textContent = t(`pack_${kind}_${item}`);
+    box.append(input, words);
+    li.append(box);
+    return li;
+  }));
 }
 
 /* ---------- Hills, on a bicycle or on foot ---------- */
@@ -8881,6 +9003,7 @@ function renderSign(st) {
     sign.classList.add('swap');
   }
   $('sign-distance').textContent = fmtDistance(st.distanceToNext);
+  showLockTurn(st, d);
 
   const then = $('sign-then');
   then.hidden = !st.then;
@@ -10056,6 +10179,7 @@ function noteTripStates(route) {
 
 // The trip's over one way or another: put everything back.
 function stopGuidance() {
+  S.lockTurns?.clear();
   keepTripSummary();
   keepKnown();
   S.crashWatch = null;
@@ -11230,6 +11354,38 @@ async function takeMoveCode() {
   }
 }
 
+// A backup as a file: downloaded in a browser; in the Android app, written out
+// and handed to the share sheet, to keep in Drive or Files.
+async function saveBackup() {
+  const name = backupName();
+  const text = backupText();
+  const appShare = nativePlugin('Share');
+  const fs = nativePlugin('Filesystem');
+  if (appShare && fs) {
+    try {
+      const path = `pintu/${name}`;
+      await fs.writeFile({ path, data: text, directory: 'CACHE', encoding: 'utf8', recursive: true });
+      const { uri } = await fs.getUri({ path, directory: 'CACHE' });
+      await appShare.share({ title: name, files: [uri], dialogTitle: t('setBackup') });
+    } catch { /* cancelled */ }
+    return;
+  }
+  saveFile(name, text, 'application/json');
+}
+
+async function loadBackup(file) {
+  if (!file) return;
+  const status = $('backup-status');
+  try {
+    const { count } = restoreBackup(await file.text());
+    status.textContent = t('backupDone', { n: count });
+    setTimeout(() => location.reload(), 900);
+  } catch {
+    status.textContent = t('backupBad');
+  }
+  $('backup-load').value = '';
+}
+
 /* ---------- On a car's screen (Android Auto) ---------- */
 
 // The Android app shows this page on the car's screen: the map, with the speed
@@ -11456,6 +11612,12 @@ function wire() {
   $('fix-send').addEventListener('click', sendFix);
   $('fix-set-btn').addEventListener('click', () => openFixPick(null));
   $('plan-drop-go').addEventListener('click', toggleDropOff);
+  $('plan-leave-remind').addEventListener('click', toggleLeaveRemind);
+  $('plan-pack').addEventListener('click', () => { S.packOpen = !S.packOpen; renderPlanPack(); });
+  $('lockturns-on').addEventListener('change', (e) => setLockTurns(e.target.checked));
+  $('backup-save').addEventListener('click', saveBackup);
+  $('backup-load').addEventListener('change', (e) => loadBackup(e.target.files?.[0]));
+  $('contrast-on').addEventListener('change', (e) => { setSetting('contrast', e.target.checked); applyContrast(); });
   $('plan-order-go').addEventListener('click', useStopOrder);
   $('explore-back').addEventListener('click', () => history.back());
   for (const b of document.querySelectorAll('.explore-chip')) b.addEventListener('click', () => openExplore(b.dataset.cat));
@@ -14090,6 +14252,7 @@ async function main() {
   voice.setVoiceCharacter(S.settings.voiceCharacter);
   voice.checkHumanVoice();
   applyTheme();
+  applyContrast();
   applySimple();
   // A hike carries on after a reload: on foot, with the way you've come.
   if (hiking()) {

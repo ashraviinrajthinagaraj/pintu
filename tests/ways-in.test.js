@@ -17,6 +17,7 @@ test('station exits: those with a letter or a name, from OpenStreetMap', () => {
     node(101.7131, 3.1585, { railway: 'subway_entrance', ref: 'A', name: 'Suria KLCC' }),
     node(101.7145, 3.1596, { railway: 'subway_entrance', ref: 'B' }),
     node(101.7140, 3.1590, { railway: 'subway_entrance' }),
+    node(101.7135, 3.1588, { amenity: 'fuel', name: 'Petronas Ampang' }),
   ] });
   assert.deepEqual(list.map((x) => x.ref || x.name), ['A', 'B']);
 });

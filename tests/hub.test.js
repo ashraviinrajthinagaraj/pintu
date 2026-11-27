@@ -5,7 +5,7 @@ import assert from 'node:assert/strict';
 import { DatabaseSync } from 'node:sqlite';
 import {
   CONVOY_MAX, CONVOY_MS, Hub, MEMBER_STALE_MS, REPORTS_PER_HOUR, REPORT_LIFE_MIN, SHARE_AFTER_MS, SHARE_QUIET_MS, TESTS_PER_DAY,
-  PARKING_WARN_MS, cleanPos, cleanSubscription, commuteDue, commuteMessage, localNow, parkingMessage, vapidHeader, vapidKeys,
+  PARKING_WARN_MS, cleanPos, cleanSubscription, commuteDue, commuteMessage, leaveMessage, localNow, parkingMessage, vapidHeader, vapidKeys,
 } from '../server/hub.js';
 
 function fakeState() {
@@ -386,6 +386,32 @@ test('a parking reminder and a morning alert share a phone: it reads whichever w
   tick(6 * 60e3);
   await call('/cron');
   assert.equal((await call('/commute/message', SUB)).body.title, 'Masa parkir hampir tamat');
+});
+
+test('a reminder to leave: sent when it\'s time, read by the phone, with when you wanted to be there, and no place', async () => {
+  const { call, pushes, tick, now } = hub();
+  const arrive = now() + 90 * 60e3;
+  assert.equal((await call('/leave/set', { sub: SUB, at: now() - 60e3, arrive })).status, 400, 'already past');
+  assert.equal((await call('/leave/set', { sub: SUB, at: now() + 3600e3, arrive: now() + 60e3 })).status, 400, 'there before leaving');
+  const set = await call('/leave/set', { sub: SUB, at: now() + 30 * 60e3, arrive, lang: 'en', place: 'Somewhere secret' });
+  assert.equal(set.status, 200);
+  assert.deepEqual((await call('/cron')).body, { due: 0, sent: 0 }, 'not yet');
+  tick(31 * 60e3);
+  assert.deepEqual((await call('/cron')).body, { due: 1, sent: 1 });
+  assert.equal(pushes.at(-1).url, SUB.endpoint);
+  const msg = (await call('/commute/message', SUB)).body;
+  assert.equal(msg.title, 'Time to leave');
+  assert.match(msg.body, /^Leave now to be there by \d+:\d\d [ap]m\. Open Pintu for the way\.$/);
+  assert.doesNotMatch(JSON.stringify(msg), /secret/);
+  tick(5 * 60e3);
+  assert.deepEqual((await call('/cron')).body, { due: 0, sent: 0 }, 'once');
+  // A parking reminder on the same phone doesn't take its place.
+  const again = await call('/leave/set', { sub: SUB, at: now() + 20 * 60e3, arrive: now() + 60 * 60e3, id: set.body.id, key: set.body.key });
+  await call('/remind/set', { sub: SUB, until: now() + 3600e3 });
+  await call('/leave/off', { id: again.body.id, key: 'x'.repeat(22) });
+  tick(21 * 60e3);
+  assert.deepEqual((await call('/cron')).body, { due: 1, sent: 1 }, 'still set: the wrong key turns nothing off');
+  for (const lang of ['ms', 'zh', 'ta']) assert.ok(leaveMessage(now(), lang).title, lang);
 });
 
 test('a parking message in every language, and after the time has passed', () => {

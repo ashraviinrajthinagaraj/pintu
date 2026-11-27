@@ -847,6 +847,14 @@ Choosing one ends the drive there, and the walk to the door picks up from it.
 Pick an arrival time in the plan and Pintu works out when to leave (`js/leaveby.js`), from the
 route's time without live traffic.
 
+**Ingatkan saya bila perlu bertolak** under it, when that's more than 10 minutes away, asks the
+hub for a notification then (`js/leave-remind.js`, `/leave/set`), so Pintu can be closed. Only
+two times are sent, when to remind and when you want to be there, never the place; the
+notification says "Bertolak sekarang untuk sampai jam 9:00 PG". The hub looks every five
+minutes, so it's asked for five minutes early. One for each phone, gone an hour after; the same
+button cancels it. As with the parking reminder, it needs the browser's permission, and isn't in
+the Android app yet.
+
 ## The best time to leave
 
 On a drive of half an hour or more, the plan has **Bila patut bertolak?**. Opened, it charts how
@@ -1211,6 +1219,31 @@ a note away (it can stop notes without an account in an area for a while), what 
   in that is and how far from the end, and a tap finds somewhere to eat along the way rather
   than a surau. Near Maghrib, the main screen says "Berbuka dalam 14 min", then "Waktu berbuka".
   The balik kampung planner already plans a stop for it on long drives.
+
+## What to take
+
+`js/packing.js`. Going on a hike, or to a beach, the plan has a short list to tick off before
+you go, kept for the day: for a hike, water (at least 1.5 litres), snacks, a raincoat, a torch,
+shoes with grip, a small first aid kit and your own medicines, a whistle, a charged phone and a
+power bank, and a bag to bring your rubbish back; for a beach, sunscreen, a hat and sunglasses,
+drinking water, a towel, a change of clothes, a bag for wet clothes and flip-flops. A long drive
+home has its own list in the balik kampung planner, and going abroad the papers are on the
+border's row.
+
+## The next turn on the lock screen
+
+Settings, **Arah di skrin kunci** (off until switched on; it asks for notifications): while
+driving, the next turn is in a silent notification ("Belok kanan: Jalan Tun Razak", "300 m lagi
+· sampai 7:10 PTG"), changed as the turn and the distance change (to 50 m under a kilometre,
+half a kilometre above), not more than every three seconds, and taken away at the end
+(`js/lockturn.js`). In a browser it's the service worker's notification; in the Android app, a
+local notification on a quiet channel (`@capacitor/local-notifications`). Nothing is sent
+anywhere.
+
+## High contrast
+
+Settings, under the map's look, **Kontras tinggi**: pure black and white for the screens, white
+edges on buttons and cards, and the route line half as thick again on the map.
 
 ## Drive or take the ETS
 
@@ -1874,6 +1907,12 @@ the code, so it can't open it. What belongs to the old phone alone stays there: 
 parking alerts, a trip or hike being shared right now, and maps saved for no signal (save those
 again on the new phone). The copy is squeezed (gzip) before it's locked, so a year of trips fits
 with room to spare.
+
+**Salinan sandaran** in settings keeps the same things as a file instead (`backupText` in
+`js/move.js`): **Simpan ke fail** downloads `pintu-2026-11-27.json` (in the Android app, the
+share sheet offers it to Drive or Files), and **Buka fail sandaran** opens one, here or on
+another phone. It needs no server, and no code, as it never leaves your hands: so it isn't
+locked, and the setting says to keep it somewhere safe. What's in both, the file's wins.
 
 ## Limits
 
