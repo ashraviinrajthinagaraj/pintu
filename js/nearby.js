@@ -34,7 +34,7 @@ export const NEARBY = {
     radius: 10000,
   },
   // Pasar malam: markets, with the nights they're on from their hours (see marketNights).
-  market: { tile: () => false, query: '["amenity"="marketplace"]', radius: 15000 },
+  market: { tile: () => false, query: '["amenity"="marketplace"]', radius: 15000, overpassOnly: true },
   // Somewhere for the weekend, further out: waterfalls, beaches, forests, the
   // zoo, a viewpoint, a museum. Each kind asked as far as it's worth driving.
   ideas: {
@@ -46,8 +46,17 @@ export const NEARBY = {
     ],
     radius: 90000,
   },
+  // Toilets: mapped ones (in malls, R&Rs, parks), and playgrounds, for a break with children.
+  toilets: { tile: () => false, query: '["amenity"="toilets"]', radius: 3000, overpassOnly: true },
+  playground: { tile: () => false, query: '["leisure"="playground"]', radius: 5000, overpassOnly: true },
+  // Somewhere to watch the sun go down: viewpoints and beaches (see sunset.js).
+  sunset: {
+    tile: () => false,
+    queries: [['["tourism"="viewpoint"]', 40000], ['["natural"="beach"]["name"]', 60000]],
+    radius: 60000,
+  },
 };
-export const NEARBY_ORDER = ['sights', 'food', 'market', 'ideas', 'drivethru', 'fuel', 'ev', 'hotel', 'hospital'];
+export const NEARBY_ORDER = ['sights', 'food', 'market', 'ideas', 'sunset', 'toilets', 'playground', 'drivethru', 'fuel', 'ev', 'hotel', 'hospital'];
 
 const TILE_RADIUS = 2500;
 const TILE_WAIT_MS = 6000;
@@ -87,6 +96,9 @@ export function parseNearby(json) {
       lat,
       ...(tags.opening_hours ? { hours: tags.opening_hours } : {}),
       ...(FOOD.has(tags.amenity) ? { halal: halalOf({ name: tags.name || '', brand: tags.brand || '', tags }) } : {}),
+      // What a toilet has, and which way a viewpoint looks.
+      ...(tags.amenity === 'toilets' ? { toilet: { fee: tags.fee || '', wheelchair: tags.wheelchair || '', changing: tags.changing_table || '' } } : {}),
+      ...(tags.direction ? { direction: tags.direction } : {}),
     });
   }
   return out;
@@ -146,7 +158,7 @@ export async function findNearby(center, category, {
   }
   const { radius } = NEARBY[category];
   // Nothing in the map's tiles says which nights a market is on, or where the waterfalls are.
-  if (NEARBY[category].queries || category === 'market') {
+  if (NEARBY[category].queries || NEARBY[category].overpassOnly) {
     const json = await overpass(nearbyQuery(category, center), { signal, fetchImpl, servers });
     if (!json) throw new Error('nothing answered');
     return rankNearby(parseNearby(json), center, radius, category === 'ideas' ? 400 : MAX_SHOWN);

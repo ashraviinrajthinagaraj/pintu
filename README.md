@@ -1102,6 +1102,41 @@ summaries, and forgotten with them): the day, where from and to, how far and how
 the stops made and when, the towns the tour guide told about, the highest point. In settings,
 "Diari perjalanan": open one, share it as words, or take it out.
 
+## Toilets and playgrounds
+
+In "Berhampiran" and on the way: "Tandas" (public toilets within 3 km, from OpenStreetMap's
+`amenity=toilets`) and "Taman permainan" (playgrounds within 5 km, `leisure=playground`). A toilet
+says what's mapped: free or pay to use, wheelchair access, baby changing. Asked for by voice too
+("tandas terdekat").
+
+## Sunset spots
+
+`js/sunset.js`. "Matahari terbenam" in "Berhampiran": viewpoints within 40 km and named beaches
+within 60 km. A viewpoint mapped as facing west (`direction` between 200° and 340°), or a beach on
+a coast that faces the sunset (the Strait of Malacca side of the Peninsula, Langkawi, Sabah's west
+coast), comes first; one mapped as facing away is left out. Each says when to leave to be there
+20 minutes before the sun goes, and the top says when it goes (worked out on the phone, as for
+hikes) and the sky then, from Open-Meteo's cloud cover: clear, partly cloudy or cloudy.
+
+## The climbs on a drive
+
+`js/profile.js`. When a drive goes up and down 150 m or more (Genting, Cameron, Fraser's Hill, the
+Karak), the plan draws the height along the way from the route's own heights, with the highest
+point, how far in it is, and how much it climbs and drops in all. Walking routes keep the hiking
+chart.
+
+## Back roads
+
+"Ikut jalan kampung" under the route options, for a car or a motorbike: the routes are asked again
+keeping off highways and expressways where there's another way (Valhalla's `use_highways` set to
+0). Slower, often toll-free, through the towns. The route says "Jalan kampung".
+
+## What's in an R&R
+
+`js/rnr.js`. The R&R offered along the way says what's mapped within 350 m of it in OpenStreetMap:
+a petrol station (with its brand), food, a surau, toilets, EV chargers, an ATM ("Ada: Petronas,
+makanan, surau."). When nothing is mapped, it says so.
+
 ## Drive or take the ETS
 
 `js/rail.js`. On a drive of 80 km or more (with Pintu's server), the same trip is asked of

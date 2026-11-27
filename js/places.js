@@ -35,6 +35,9 @@ export const CATEGORIES = {
     filter: '["amenity"~"^(restaurant|fast_food|cafe|food_court)$"]["name"]', radius: 700, photon: ['osm.amenity.restaurant', 'osm.amenity.fast_food'],
     tile: (p) => !!p.name && (FOOD.has(p.subclass) || FOOD.has(p.class)),
   },
+  // Toilets, and playgrounds for a break with children: OpenStreetMap is asked.
+  toilets: { filter: '["amenity"="toilets"]', radius: 1500, photon: [], tile: () => false, partial: true },
+  playground: { filter: '["leisure"="playground"]', radius: 2000, photon: [], tile: () => false, partial: true },
   // Drive-thrus: the map's tiles don't say which, so OpenStreetMap is asked.
   drivethru: { filter: '["drive_through"="yes"]', radius: 1500, photon: [], tile: () => false, partial: true },
   // Open all night, so lit and busy late: petrol stations and places to eat.

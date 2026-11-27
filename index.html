@@ -200,6 +200,11 @@
       <span class="switch-track" aria-hidden="true"></span>
       <span id="avoid-tolls-label"></span>
     </label>
+    <label class="switch" id="scenic-wrap">
+      <input id="scenic-on" type="checkbox">
+      <span class="switch-track" aria-hidden="true"></span>
+      <span id="scenic-label"></span>
+    </label>
   </div>
   <div id="route-status" class="route-status" role="status"></div>
   <ul id="route-list" class="route-list"></ul>
@@ -275,6 +280,11 @@
         <strong id="plan-known-title"></strong><span id="plan-known-detail"></span>
         <span class="plan-actions"><button id="plan-known-go" class="link-btn" type="button"></button></span>
       </div>
+    </div>
+    <!-- How the road rises and falls -->
+    <div id="drive-profile" class="plan-row plan-other drive-profile" hidden>
+      <span id="drive-profile-icon" class="plan-icon"></span>
+      <div class="plan-main"><strong id="drive-profile-title"></strong><svg id="drive-profile-chart" class="drive-chart" viewBox="0 0 300 80" preserveAspectRatio="none" role="img"><path id="drive-profile-area" class="drive-chart-area"/><path id="drive-profile-line" class="drive-chart-line"/></svg><span id="drive-profile-detail"></span></div>
     </div>
     <!-- Unlit roads you'd drive after dark -->
     <div id="plan-unlit" class="plan-row plan-other plan-unlit" hidden>
@@ -459,7 +469,7 @@
       <ol id="along-rail" class="along-rail"></ol>
       <div id="along-card" class="along-card" hidden>
         <span id="along-card-icon" class="along-sign" aria-hidden="true"></span>
-        <p class="plan-main"><strong id="along-card-name"></strong><span id="along-card-when"></span></p>
+        <p class="plan-main"><strong id="along-card-name"></strong><span id="along-card-when"></span><span id="along-card-has" hidden></span></p>
         <button id="along-card-add" class="plate plate-btn plate-small" type="button"></button>
       </div>
     </div>

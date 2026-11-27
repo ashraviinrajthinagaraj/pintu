@@ -4083,6 +4083,89 @@ await check('the road trip diary: long drives kept as pages, shared or taken out
   await ctx.close();
 });
 
+await check('toilets and playgrounds nearby, and on the way: free or not, wheelchair access, baby changing', async () => {
+  const loos = { elements: [
+    { type: 'node', id: 161, lat: 3.1512, lon: 101.7012, tags: { amenity: 'toilets', fee: 'no', wheelchair: 'yes', changing_table: 'yes', name: 'Tandas Awam Taman' } },
+    { type: 'node', id: 162, lat: 3.1530, lon: 101.7030, tags: { amenity: 'toilets', fee: 'yes' } },
+  ] };
+  const parks = { elements: [{ type: 'node', id: 163, lat: 3.152, lon: 101.702, tags: { leisure: 'playground', name: 'Taman Permainan Kanak-kanak' } }] };
+  const overpass = (q) => (/"amenity"="toilets"/.test(q) ? loos : /"leisure"="playground"/.test(q) ? parks : OVERPASS);
+  const { ctx, page, log } = await newApp(browser, { ...quiet, scale: 2, overpass });
+  await page.evaluate(([lng, lat]) => window.__gps.push(lng, lat, { accuracy: 10 }), P.a);
+  await page.click('.explore-chip[data-cat="food"]');
+  await page.locator('#explore-cats .cat', { hasText: 'Tandas' }).click();
+  await page.waitForFunction(() => document.querySelectorAll('#explore-list .place').length === 2);
+  const rows = await page.$$eval('#explore-list .place', (b) => b.map((x) => x.textContent));
+  assert.match(rows[0], /^Tandas Awam Taman.*· Percuma · Untuk OKU · Tempat tukar lampin$/);
+  assert.match(rows[1], /^Tandas.*· Berbayar$/);
+  await page.screenshot({ path: `${shots}/toilets.png` });
+  await page.locator('#explore-cats .cat', { hasText: 'Taman permainan' }).click();
+  await page.waitForFunction(() => /Taman Permainan Kanak-kanak/.test(document.getElementById('explore-list').textContent));
+  await page.click('#explore-back');
+  // On the way: a stop.
+  await toPreview(page);
+  await page.click('#add-stop');
+  await page.locator('#stops-cats .cat', { hasText: 'Tandas' }).click();
+  await page.waitForFunction(() => /Tandas Awam Taman/.test(document.getElementById('stops-list').textContent));
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
+await check('a sunset spot tonight: the ones facing west first, when the sun goes, the sky then, and when to leave', async () => {
+  const spots = { elements: [
+    { type: 'node', id: 171, lat: 3.16, lon: 101.71, tags: { tourism: 'viewpoint', name: 'Bukit Timur', direction: 'E' } },
+    { type: 'node', id: 172, lat: 3.17, lon: 101.68, tags: { tourism: 'viewpoint', name: 'Puncak Barat', direction: 'W' } },
+    { type: 'node', id: 173, lat: 2.75, lon: 101.44, tags: { natural: 'beach', name: 'Pantai Morib' } },
+  ] };
+  const overpass = (q) => (/viewpoint/.test(q) ? spots : OVERPASS);
+  const forecast = (url) => {
+    const q = new URL(url).searchParams;
+    if (q.get('hourly') !== 'cloud_cover') return [];
+    const hour = Math.floor(Date.parse('2026-11-27T00:00:00+08:00') / 1000);
+    const time = Array.from({ length: 48 }, (_, i) => hour + i * 3600);
+    return { hourly: { time, cloud_cover: time.map(() => 10) } };
+  };
+  const { ctx, page, log } = await newApp(browser, { ...quiet, scale: 2, overpass, forecast, warnings: () => [] });
+  await page.clock.setFixedTime(new Date('2026-11-27T16:30:00+08:00'));
+  await page.evaluate(([lng, lat]) => window.__gps.push(lng, lat, { accuracy: 10 }), P.a);
+  await page.click('.explore-chip[data-cat="sights"]');
+  await page.locator('#explore-cats .cat', { hasText: 'Matahari terbenam' }).click();
+  await page.waitForFunction(() => document.querySelectorAll('#explore-list .place').length === 2);
+  const names = await page.$$eval('#explore-list .place strong', (b) => b.map((x) => x.textContent));
+  assert.deepEqual(names, ['Puncak Barat', 'Pantai Morib'], 'facing west first; the one facing east left out');
+  assert.match(await text(page, '#explore-list .place >> nth=0'), /Menghadap barat · Bertolak sebelum [56]:\d\d PTG$/);
+  assert.match(await text(page, '#explore-ask'), /^Matahari terbenam 7:0\d PTG · Langit waktu itu: cerah\.$/);
+  await page.screenshot({ path: `${shots}/sunset-spots.png` });
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
+await check('the rise and fall of a hilly drive, as a chart, and the back roads instead of the highway', async () => {
+  const hilly = () => {
+    const trip = cityTrip();
+    trip.legs[0].elevation = [60, 80, 150, 320, 520, 760, 900, 820, 640, 500, 420, 380, 300, 260, 240, 230, 220, 200, 180, 170, 160, 150, 140, 130, 120, 110, 100, 90, 80, 70, 65];
+    return trip;
+  };
+  const { ctx, page, log } = await newApp(browser, { ...quiet, scale: 2, routeResponse: () => ({ trip: hilly() }) });
+  await toPreview(page);
+  await page.waitForSelector('#drive-profile:not([hidden])');
+  assert.equal(await text(page, '#drive-profile-title'), 'Naik turun: paling tinggi 900 m');
+  assert.match(await text(page, '#drive-profile-detail'), /^Naik 8\d\d m dan turun 8\d\d m sepanjang jalan; puncaknya .+ dari mula\.$/);
+  assert.match(await page.getAttribute('#drive-profile-line', 'd'), /^M4\.0 /);
+  await page.evaluate(() => document.getElementById('drive-profile').scrollIntoView({ block: 'center' }));
+  await page.waitForTimeout(200);
+  await page.screenshot({ path: `${shots}/height-chart.png` });
+  // The back roads.
+  assert.equal(await text(page, '#scenic-label'), 'Ikut jalan kampung');
+  const n = log.fossgis.length;
+  await page.locator('#scenic-on').evaluate((e) => e.click());
+  for (let i = 0; i < 60 && log.fossgis.length === n; i++) await page.waitForTimeout(50);
+  assert.equal(log.fossgis.at(-1).costing_options.auto.use_highways, 0);
+  await page.waitForFunction(() => /Jalan kampung/.test(document.querySelector('.route-opt')?.textContent || ''));
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
 await check('rain radar: rain falling now on the road ahead beats the forecast, on the map when asked, said with a word for riders, and near you on a motorbike', async () => {
   const trip = prepareTrip(cityTrip());
   // Heavy rain over the last stretch, near Suria KLCC.
@@ -8887,7 +8970,11 @@ await check('route plan: your car, the tolls with known fares, and R&Rs along th
     'pintu.vehicles': { car: { name: 'Myvi', kind: 'petrol', consumption: 6, range: 400, level: 60, price: 2.05 } },
     'pintu.looks': { car: { body: 'sedan', color: '#C4202A' } },
   };
-  const { ctx, page, log } = await newApp(browser, { scale: 2, storage, routeResponse: () => ({ trip: plannedTrip() }), overpass: onTheWay() });
+  // What's in the R&R, asked when it's picked.
+  const inside = { elements: [{ type: 'node', id: 151, lat: 3.1, lon: 101.6, tags: { amenity: 'fuel', brand: 'Petronas' } }, { type: 'node', id: 152, lat: 3.1, lon: 101.6, tags: { amenity: 'place_of_worship', religion: 'muslim' } }, { type: 'node', id: 153, lat: 3.1, lon: 101.6, tags: { amenity: 'food_court' } }] };
+  const way = onTheWay();
+  const overpass = (q) => (/place_of_worship\|toilets\|restaurant/.test(q) ? inside : typeof way === 'function' ? way(q) : way);
+  const { ctx, page, log } = await newApp(browser, { scale: 2, storage, routeResponse: () => ({ trip: plannedTrip() }), overpass });
   await toPreview(page);
   await page.waitForFunction(() => /RM4\.10/.test(document.getElementById('plan-toll-title').textContent));
   assert.ok(log.alongData > 0, 'tolls, cameras and R&Rs from the copy kept with the app');
@@ -8914,6 +9001,8 @@ await check('route plan: your car, the tolls with known fares, and R&Rs along th
   assert.match(rail[1], /Kamera laju, had 110/);
   await page.locator('#along-rail .along-stop').first().click();
   assert.match(await text(page, '#along-card-when'), /km dari mula · sampai lebih kurang \d/);
+  await page.waitForSelector('#along-card-has:not([hidden])');
+  assert.equal(await text(page, '#along-card-has'), 'Ada: Petronas, makanan, surau.');
   await noOverflow(page, 'route plan');
   await smallTargets(page, 'route plan', ['#plan-toll', '#along-rail .along-stop', '#along-card-add']);
   await page.screenshot({ path: `${shots}/70-route-plan.png`, fullPage: false });

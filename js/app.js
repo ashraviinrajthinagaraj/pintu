@@ -28,6 +28,9 @@ import { PLUS_LINE, isPlusRoad, milestoneQuery, nearestMilestone, parseWorkshops
 import { QUIZ_LENGTH, SIGN_SVG, newQuiz, said as quizSaid } from './quiz.js';
 import { TOUR_EVERY_MS, TOUR_FROM_M, oneSentence, parseTour, tourNext, tourQuery, tourStops } from './tour.js';
 import { diaryKept, diaryLines, forgetDiary, keepEntry } from './diary.js';
+import { profileOf as roadProfile, profilePaths, worthAChart } from './profile.js';
+import { facesSunset, leaveBy as sunsetLeaveBy, nextSunset, pickSunset } from './sunset.js';
+import { facilityWords, fetchFacilities } from './rnr.js';
 import { DARK_PLAN_M, DARK_SAY_M, NARROW_PLAN_M, fetchRoadways, inTheDark, isNarrow, isUnlit, jumaatWindow, marketsOnWay, mayMeetJumaat, mayMeetMarket, metresOf, mosquesAtPrayers, mosquesOn, stretchesOn, summarise } from './roadways.js';
 import { fetchCorners } from './corners.js';
 import { avoidPointsOf, cleanAvoid, pointsAlong, roadsOf, stillOn, withRoad, withoutRoad } from './avoid.js';
@@ -395,6 +398,7 @@ function applyStaticText() {
   $('journey-back').append(t('journeyAll'));
   $('journey-credit-text').textContent = t('journeyCredit');
   $('avoid-tolls-label').textContent = t('avoidTolls');
+  $('scenic-label').textContent = t('scenicLabel');
   $('add-stop-label').textContent = t('addStopShort');
   $('add-stop').setAttribute('aria-label', t('addStop'));
   $('add-stop-icon').innerHTML = UI.plus;
@@ -458,7 +462,7 @@ function applyStaticText() {
   $('set-camera-title').textContent = t('setCamera');
   $('camera-text').textContent = t('cameraText');
   $('camera-on-label').textContent = t('cameraOn');
-  $('set-road-title').textContent = t('roadTitle');
+  $('set-road-title').textContent = t('roadFeaturesTitle');
   $('set-tng-title').textContent = t('setTng');
   $('set-budi-title').textContent = t('setBudi');
   $('budi-text').textContent = t('budiText');
@@ -483,7 +487,7 @@ function applyStaticText() {
   $('sos-share').textContent = t('sosShare');
   $('sos-breakdown').textContent = t('sosBreakdown');
   $('sos-hosp-label').textContent = t('sosHospitals');
-  $('road-text').textContent = t('roadText');
+  $('road-text').textContent = t('roadFeaturesText');
   $('road-on-label').textContent = t('roadOn');
   $('lights-say-label').textContent = t('lightsSay');
   $('set-traffic-title').textContent = t('setTraffic');
@@ -885,6 +889,8 @@ function renderSegments() {
   $('solat-on').checked = S.settings.solat;
   // Motorcycles don't pay tolls in Malaysia, so the switch means nothing for them.
   $('toll-wrap').hidden = S.mode !== 'car';
+  $('scenic-wrap').hidden = S.mode !== 'car' && S.mode !== 'motorcycle';
+  $('scenic-on').checked = !!S.scenic;
 }
 
 function renderClock() {
@@ -3198,7 +3204,7 @@ async function loadRoutes() {
   try {
     const fixed = fixedRouteFor(from);
     const routes = fixed ? [fixed] : await fetchRoutes({
-      from, to: routeEnd(), stops: S.stops, mode: S.mode, avoidTolls: S.avoidTolls, alternates: 2, signal: ctrl.signal, hiking: hiking(), ...walkOptions(from), calm: newDriver(), exclude: avoidPoints(),
+      from, to: routeEnd(), stops: S.stops, mode: S.mode, avoidTolls: S.avoidTolls, alternates: 2, signal: ctrl.signal, hiking: hiking(), ...walkOptions(from), calm: newDriver(), exclude: avoidPoints(), scenic: S.scenic,
       // Too long to work out in one go: in pieces, said as they come.
       onProgress: (n, of) => {
         if (ctrl.signal.aborted || S.routeState !== 'loading') return;
@@ -3744,6 +3750,7 @@ function renderRoutes() {
     // Motorcycles don't pay tolls in Malaysia, so the tag would only mislead.
     if (r.hasToll && S.mode !== 'motorcycle') tags.append(tag(tollTag(r)));
     if (r.hasFerry) tags.append(tag(t('ferry')));
+    if (S.scenic && (S.mode === 'car' || S.mode === 'motorcycle')) tags.append(tag(t('tagScenic'), 'tag-clear'));
     const shades = S.mode === 'walk' && S.shade?.ready && S.shade.key === S.routes.map((x) => x.id).join(',') ? S.shade.list : null;
     if (shades && S.routes.length > 1 && shadiest(S.routes, shades) === i && shades[i].metres >= 100) tags.append(tag(t('tagShade'), 'tag-clear'));
     const cost = pv ? tripPlan(pv, r.distanceKm, fuelOf(r))?.cost : null;
@@ -4062,6 +4069,7 @@ function renderPlan() {
 
   renderPlanDay(route);
   renderPlanShade(route);
+  renderPlanDriveProfile(route);
   renderPlanWild(route);
   renderPlanSun(route);
   renderPlanBorder(route);
@@ -4376,7 +4384,7 @@ function loadOtherWay() {
   const finish = (next) => { if (S.otherWay?.key === key) S.otherWay = next; };
   // Only the free route servers: a comparison isn't worth TomTom's allowance.
   const providers = routeProviders().filter((p) => !p.plain);
-  fetchRoutes({ from: S.routeFrom, to: routeEnd(), stops: S.stops, mode: S.mode, avoidTolls: wantFree, alternates: 0, id: 'pintu-compare', signal: ctrl.signal, calm: newDriver(), exclude: avoidPoints() }, { providers })
+  fetchRoutes({ from: S.routeFrom, to: routeEnd(), stops: S.stops, mode: S.mode, avoidTolls: wantFree, alternates: 0, id: 'pintu-compare', signal: ctrl.signal, calm: newDriver(), exclude: avoidPoints(), scenic: S.scenic }, { providers })
     .then(async ([route]) => {
       if (!route) throw new Error('no route');
       let tolls = null;
@@ -4593,7 +4601,7 @@ async function checkCrossings(routes) {
       if (!route) {
         const got = await fetchRoutes({
           from: S.routeFrom, to: routeEnd(), stops: S.stops, through: [throughFor(item.c, found.intoSg)],
-          mode: S.mode, avoidTolls: S.avoidTolls, alternates: 0, id: 'pintu-crossing', signal: ctrl.signal, calm: newDriver(), exclude: avoidPoints(),
+          mode: S.mode, avoidTolls: S.avoidTolls, alternates: 0, id: 'pintu-crossing', signal: ctrl.signal, calm: newDriver(), exclude: avoidPoints(), scenic: S.scenic,
         });
         route = got[0];
         if (crossingOf(route)?.crossing.id !== item.c.id) route = null;
@@ -5379,6 +5387,68 @@ function renderDiary() {
   }));
 }
 
+/* ---------- How the road rises and falls ---------- */
+
+function renderPlanDriveProfile(route) {
+  const row = $('drive-profile');
+  const p = route && !onFoot() ? roadProfile(route) : null;
+  row.hidden = !worthAChart(p);
+  if (row.hidden) return;
+  const paths = profilePaths(p);
+  $('drive-profile-icon').innerHTML = UI.mountain;
+  $('drive-profile-title').textContent = t('driveProfileTitle', { high: p.high });
+  $('drive-profile-area').setAttribute('d', paths.area);
+  $('drive-profile-line').setAttribute('d', paths.line);
+  $('drive-profile-chart').setAttribute('aria-label', t('driveProfileAria'));
+  $('drive-profile-detail').textContent = t('driveProfileDetail', { up: p.up, down: p.down, km: fmtDistance(p.highS) });
+}
+
+/* ---------- What an R&R has ---------- */
+
+function renderRestHas(pick) {
+  const line = $('along-card-has');
+  if (pick.type !== 'rnr') { line.hidden = true; return; }
+  const words = { fuel: t('rnrFuel'), food: t('rnrFood'), surau: t('rnrSurau'), toilets: t('rnrToilets'), ev: t('rnrEv'), atm: t('rnrAtm') };
+  const show = (has) => {
+    if (S.alongPick !== pick.id) return;
+    const list = facilityWords(has, words);
+    line.textContent = list.length ? t('rnrHas', { list: list.join(', ') }) : t('rnrHasNone');
+    line.hidden = false;
+  };
+  line.hidden = true;
+  fetchFacilities(pick).then(show).catch(() => {});
+}
+
+/* ---------- Sunset spots ---------- */
+
+// When the sun goes down where you are, how the sky looks then, and for the
+// nearest spots, when to leave to be there before it goes.
+async function sunsetFor(center, places, signal) {
+  const now = Date.now();
+  const sunset = nextSunset(now, center);
+  const tomorrow = sunset && new Date(sunset + 8 * 3600e3).getUTCDate() !== new Date(now + 8 * 3600e3).getUTCDate();
+  const top = places.slice(0, 8);
+  const [times, sky] = await Promise.all([
+    fetchDriveTimes([center], { targets: top, signal, mode: S.mode === 'motorcycle' ? 'motorcycle' : 'car' }).then((rows) => rows[0]).catch(() => null),
+    cloudAt(center, sunset).catch(() => null),
+  ]);
+  return { sunset, tomorrow, sky, times: new Map(top.map((p, i) => [p.id, times?.[i] ?? null])) };
+}
+
+// The forecast's cloud at the hour the sun goes down: 'clear', 'partly' or 'cloudy'.
+async function cloudAt(center, ms) {
+  if (!S.settings.weather || !ms) return null;
+  const q = new URLSearchParams({ latitude: center.lat.toFixed(2), longitude: center.lng.toFixed(2), hourly: 'cloud_cover', forecast_days: '2', timeformat: 'unixtime' });
+  const res = await fetch(`${CONFIG.weather.forecastUrl}?${q}`);
+  if (!res.ok) return null;
+  const json = await res.json();
+  const times = json?.hourly?.time || [];
+  const i = times.findIndex((x) => Math.abs(x * 1000 - ms) <= 1800e3);
+  const c = i >= 0 ? json.hourly.cloud_cover?.[i] : null;
+  if (!Number.isFinite(c)) return null;
+  return c < 25 ? 'clear' : c < 70 ? 'partly' : 'cloudy';
+}
+
 /* ---------- A day out ---------- */
 
 // How long you'll stay at each stop (none by default; a charge takes its own
@@ -6047,6 +6117,7 @@ function renderPlanAlong(route) {
   const card = $('along-card');
   card.hidden = !pick;
   if (!pick) return;
+  renderRestHas(pick);
   const clock = fmtClock(new Date(Date.now() + timeBetween(route, 0, pick.along) * 1000), getLang());
   const icon = $('along-card-icon');
   icon.className = `along-sign along-${pick.type}`;
@@ -6894,6 +6965,11 @@ async function loadNearby() {
     let list = found;
     // Pasar malam: tonight's first. Weekend ideas: a few of each, with the weekend's weather.
     if (category === 'market') list = marketsTonight(found, Date.now(), { parseHours, isOpenAt });
+    if (category === 'sunset') {
+      list = pickSunset(found);
+      S.sunsetInfo = await sunsetFor(center, list, ctrl.signal).catch(() => null);
+      if (ctrl.signal.aborted) return;
+    }
     if (category === 'ideas') {
       const wet = await weekendWet(center).catch(() => null);
       if (ctrl.signal.aborted) return;
@@ -6924,6 +7000,11 @@ function renderExploreAsk(openUnknown) {
   if (ask?.term) bits.push(ask.term.charAt(0).toUpperCase() + ask.term.slice(1));
   if (ask?.open) bits.push(t('exploreOpenOnly'));
   if (ask?.open && openUnknown) bits.push(t('exploreOpenUnknown', { n: openUnknown }));
+  if (S.exploreCat === 'sunset' && S.sunsetInfo?.sunset) {
+    const sun = S.sunsetInfo;
+    bits.push(t(sun.tomorrow ? 'sunsetTomorrow' : 'sunsetToday', { clock: fmtClock(new Date(sun.sunset), getLang()) }));
+    if (sun.sky) bits.push(t('sunsetSky', { sky: t(`sky${sun.sky.charAt(0).toUpperCase()}${sun.sky.slice(1)}`) }));
+  }
   if (S.exploreCat === 'ideas' && S.ideasWeather) {
     const w = S.ideasWeather;
     bits.push(t('ideasWeekend', { days: w.days.map((d) => `${d.name} ${t(d.wet ? 'weekendWet' : 'weekendDry')}`).join(', ') }));
@@ -6940,6 +7021,17 @@ function nearbyLine(p, lang) {
     const nights = m.nights.map((d) => new Date(Date.UTC(2026, 10, 1 + d)).toLocaleDateString(localeOf(lang), { weekday: 'short', timeZone: 'UTC' })).join(', ');
     const when = m.tonight ? [t('marketTonight'), openLine(p.hours, Date.now(), p)?.text].filter(Boolean).join(', ') : m.known ? t('marketNights', { days: nights }) : t('marketUnknown');
     return [fmtDistance(p.distance), when].join(' · ');
+  }
+  if (p.category === 'sunset') {
+    const sun = S.sunsetInfo;
+    const drive = sun?.times?.get(p.id);
+    const by = sun?.sunset && Number.isFinite(drive) ? sunsetLeaveBy(sun.sunset, drive) : null;
+    const when = by == null ? '' : by < Date.now() ? t('sunsetLate') : t('sunsetLeave', { clock: fmtClock(new Date(by), lang) });
+    return [fmtDistance(p.distance), kindLabel(p.kind, lang), facesSunset(p) ? t('sunsetWest') : '', when].filter(Boolean).join(' · ');
+  }
+  if (p.toilet) {
+    const has = [p.toilet.fee === 'no' ? t('toiletFree') : p.toilet.fee === 'yes' ? t('toiletFee') : '', p.toilet.wheelchair === 'yes' ? t('toiletWheelchair') : '', p.toilet.changing === 'yes' ? t('toiletChanging') : ''];
+    return [fmtDistance(p.distance), ...has, openLine(p.hours, Date.now(), p)?.text].filter(Boolean).join(' · ');
   }
   return [fmtDistance(p.distance), kindLabel(p.kind, lang), openLine(p.hours, Date.now(), p)?.text].filter(Boolean).join(' · ');
 }
@@ -7888,8 +7980,8 @@ function setStripProgress(el, f) {
 
 /* ---------- Choosing a stop ---------- */
 
-const CATEGORY_ORDER = ['fuel', 'ev', 'rest', 'surau', 'food', 'drivethru', 'night'];
-const CATEGORY_LABELS = { fuel: 'catFuel', ev: 'catEv', rest: 'catRest', surau: 'catSurau', food: 'catFood', drivethru: 'catDriveThru', night: 'catNight' };
+const CATEGORY_ORDER = ['fuel', 'ev', 'rest', 'surau', 'food', 'toilets', 'playground', 'drivethru', 'night'];
+const CATEGORY_LABELS = { fuel: 'catFuel', ev: 'catEv', rest: 'catRest', surau: 'catSurau', food: 'catFood', toilets: 'catToilets', playground: 'catPlayground', drivethru: 'catDriveThru', night: 'catNight' };
 
 function tripRoute() { return S.route || S.routes[S.selected]; }
 function tripFromS() { return S.view === 'nav' ? (S.lastState?.s ?? 0) : 0; }
@@ -8675,7 +8767,7 @@ async function considerFaster() {
   try {
     const fix = S.fix;
     const [route] = await fetchRoutes({
-      from: fix, to: routeEnd(), through, mode: S.mode, avoidTolls: S.avoidTolls, hiking: hiking(), ...walkOptions(fix), calm: newDriver(), exclude: avoidPoints(),
+      from: fix, to: routeEnd(), through, mode: S.mode, avoidTolls: S.avoidTolls, hiking: hiking(), ...walkOptions(fix), calm: newDriver(), exclude: avoidPoints(), scenic: S.scenic,
       heading: (fix.speed ?? 0) > 3 ? fix.heading : null,
     });
     if (S.view !== 'nav' || S.traffic !== traffic) return;
@@ -9446,7 +9538,7 @@ async function reroute(fix, { added = false } = {}) {
       hiking: hiking(),
       ...walkOptions(fix),
       avoidTolls: S.avoidTolls,
-      calm: newDriver(), exclude: avoidPoints(),
+      calm: newDriver(), exclude: avoidPoints(), scenic: S.scenic,
       heading: moving ? fix.heading : null,
     });
     if (S.view !== 'nav') return;
@@ -11312,6 +11404,11 @@ function wire() {
     save('avoidTolls', S.avoidTolls);
     loadRoutes();
   });
+  // The back roads, this time only.
+  $('scenic-on').addEventListener('change', (e) => {
+    S.scenic = e.target.checked;
+    loadRoutes();
+  });
   // Away from a chosen start, the main button shows the route instead of driving it.
   $('start').addEventListener('click', () => (seaFirst() ? seaGo(seaFirst()) : beginTrip({ simulate: awayFromStart() })));
   $('sea-fly-go').addEventListener('click', () => S.sea?.fly && seaGo({ airport: S.sea.fly.from }));
@@ -12290,7 +12387,7 @@ function renderSummary() {
   if (m.top) rows.push([t('monthTop'), t('monthTopDetail', { name: m.top.name, n: m.top.count })]);
   const driving = monthDriving(trips.filter((x) => { const d = new Date(x.at); return d.getFullYear() === S.month.year && d.getMonth() === S.month.month; }));
   if (driving) {
-    rows.push([t('monthDriving'), t('monthDrivingDetail', {
+    rows.push([t('monthDrivingMark'), t('monthDrivingDetail', {
       score: driving.score, brakes: driving.brakes, over: fmtDuration(Math.round(driving.overS / 60) * 60, lang),
     })]);
   }

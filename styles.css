@@ -2067,6 +2067,11 @@ a { color: inherit; }
 .bd-call { background: #E9A400; color: #1A1206; font-size: 22px; box-shadow: inset 0 0 0 3px #1A1206, 0 0 0 2px #E9A400; }
 .bd-steps { margin: 10px 0 14px; padding-left: 22px; font-size: 16px; line-height: 1.45; }
 .bd-steps li { margin-bottom: 6px; }
+.drive-chart { display: block; width: 100%; height: 72px; margin: 6px 0 4px; }
+.drive-chart-area { fill: rgba(242, 180, 90, .25); }
+.drive-chart-line { fill: none; stroke: #F2B45A; stroke-width: 2; vector-effect: non-scaling-stroke; }
+.drive-profile .plan-icon { background: #3A2A12; color: #F2B45A; align-self: flex-start; margin-top: 2px; }
+#along-card-has { display: block; color: var(--mute); font-size: 14px; }
 .plan-rules .plan-icon { background: #1B2A4A; color: #8FB4FF; align-self: flex-start; margin-top: 2px; }
 .quiz-sign { display: flex; justify-content: center; margin: 6px 0 10px; }
 .quiz-sign svg { width: 120px; height: 84px; }

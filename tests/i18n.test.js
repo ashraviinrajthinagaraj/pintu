@@ -35,3 +35,18 @@ test('a placeholder in one language is in the others too', () => {
     }
   }
 });
+
+test('no word is given twice in a language (the second would win)', async () => {
+  const { readFile } = await import('node:fs/promises');
+  const text = await readFile(new URL('../js/i18n.js', import.meta.url), 'utf8');
+  let lang = null;
+  const seen = {};
+  for (const line of text.split('\n')) {
+    const block = /^ {2}(ms|en|zh|ta): \{/.exec(line);
+    if (block) { lang = block[1]; seen[lang] = new Set(); continue; }
+    const key = /^ {4}([A-Za-z_0-9]+): /.exec(line);
+    if (!key || !lang) continue;
+    assert.ok(!seen[lang].has(key[1]), `${lang}.${key[1]} twice`);
+    seen[lang].add(key[1]);
+  }
+});

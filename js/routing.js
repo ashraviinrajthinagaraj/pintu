@@ -27,7 +27,7 @@ export const takeRouteId = () => nextRouteId++;
 
 const COSTING = { car: 'auto', motorcycle: 'motorcycle', bicycle: 'bicycle', walk: 'pedestrian' };
 
-function buildBody({ from, to, stops = [], through = [], mode, avoidTolls, heading, arriveHeading, alternates, id, hiking = false, wheelchair = false, lit = false, calm = false, exclude = [] }) {
+function buildBody({ from, to, stops = [], through = [], mode, avoidTolls, heading, arriveHeading, alternates, id, hiking = false, wheelchair = false, lit = false, calm = false, exclude = [], scenic = false }) {
   const start = { lat: from.lat, lon: from.lng, type: 'break' };
   if (heading != null) { start.heading = Math.round(heading); start.heading_tolerance = 45; }
   // Points to pass on the way without stopping, facing the way the road goes,
@@ -67,6 +67,11 @@ function buildBody({ from, to, stops = [], through = [], mode, avoidTolls, headi
   if (calm && (mode === 'car' || mode === 'motorcycle')) {
     const costing = COSTING[mode];
     body.costing_options = { ...body.costing_options, [costing]: { ...body.costing_options?.[costing], maneuver_penalty: CALM_PENALTY } };
+  }
+  // The back roads: kept off expressways and highways where there's another way.
+  if (scenic && (mode === 'car' || mode === 'motorcycle')) {
+    const costing = COSTING[mode];
+    body.costing_options = { ...body.costing_options, [costing]: { ...body.costing_options?.[costing], use_highways: 0 } };
   }
   // Roads to avoid (see avoid.js): points along them to keep off, driving.
   if (exclude?.length && (mode === 'car' || mode === 'motorcycle')) body.exclude_locations = exclude.slice(0, 50).map(([lng, lat]) => ({ lat, lon: lng }));
