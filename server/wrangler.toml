@@ -20,6 +20,11 @@ class_name = "Hub"
 tag = "v1"
 new_sqlite_classes = ["Hub"]
 
+# Cloudflare's own AI models, for understanding a search when Gemini can't
+# (server/ask.js). The free plan includes 10,000 "neurons" a day.
+[ai]
+binding = "AI"
+
 # Every five minutes: morning alerts that are due, and tidying what's over.
 [triggers]
 crons = ["*/5 * * * *"]

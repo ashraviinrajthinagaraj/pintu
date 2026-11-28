@@ -17,6 +17,8 @@ jobs:
           echo "== Version";      curl -sS "$S/"; echo
           echo "== Fuel prices";  curl -sS "$S/fuel?check=1"; echo
           echo "== Traffic";      curl -sS "$S/traffic?check=1"; echo
+          echo "== Ask (Gemini, else Workers AI)"; curl -sS "$S/ask?check"; echo
+          echo "== Ask: Workers AI alone"; sleep 30; curl -sS "$S/ask?check=backup"; echo
           echo "== Hub: push key"; curl -sS -H "$O" "$S/push/key" | cut -c1-40; echo
           echo "== Hub: a trip, shared and ended"
           R=$(curl -sS -H "$O" -H "$T" -d '{"name":"Check","dest":{"name":"Check","lng":101.7,"lat":3.15},"pos":{"lng":101.69,"lat":3.14}}' "$S/share/start")

@@ -8,6 +8,8 @@
 //   /transit?…     trips by bus, train and on foot, from Transitous (see transit.js)
 //   /departures?…  the next buses and trains from a stop, from Transitous (see departures.js)
 //   /photos?…      street-level photos of a place, from Mapillary (see photos.js)
+//   /ask?q=…       words the app's own lists didn't understand, as a search it can run,
+//                  from Gemini or else Workers AI (see ask.js)
 //   /traffic, /tiles/…, /limits, /geocode, /ev   TomTom's traffic, speed limits,
 //                  addresses and electric car charging (see tomtom.js)
 //   /share…, /reports…, /convoy…, /commute…, /hike…, /push/key   what phones share
@@ -33,6 +35,7 @@ import { allowedStart, followLink } from './links.js';
 import { transitRoute } from './transit.js';
 import { departuresRoute } from './departures.js';
 import { photosCheck, photosRoute } from './photos.js';
+import { askCheck, askRoute } from './ask.js';
 
 // The hub is a Durable Object, which Cloudflare finds by this name.
 export { Hub } from './hub.js';
@@ -45,7 +48,7 @@ const HUB_MAX_BODY = 20000;
 const MOVE_MAX_BODY = 520000;     // a phone's things, moving to another phone
 const hubOf = (env) => env.HUB.get(env.HUB.idFromName('pintu'));
 
-const SERVER_VERSION = '2026-11-27.1';
+const SERVER_VERSION = '2026-11-28.1';
 
 // The page allowed to use this server.
 const ALLOWED_ORIGINS = ['https://ashraviinrajthinagaraj.github.io'];
@@ -753,6 +756,11 @@ async function handle(request, origin, env, ctx) {
     return departuresRoute(url, origin, reply);
   }
 
+  if (url.pathname === '/ask') {
+    if (!allowed(request.headers.get('cf-connecting-ip') || 'unknown', 'ask')) return reply({ error: 'busy' }, origin, 429, { 'retry-after': '60' });
+    return askRoute(url, origin, env, reply);
+  }
+
   if (HUB_GETS.includes(url.pathname) || HUB_POSTS.includes(url.pathname)) return hubRoute(request, url, origin, env);
 
   const tomtom = await tomtomRoute(request, url, origin, env, ctx, reply);
@@ -780,6 +788,11 @@ export default {
       try { return await photosCheck(env); } catch { return new Response('Photos: could not reach Mapillary.', { status: 502 }); }
     }
     if (url.pathname === '/link' && url.searchParams.has('check') && !origin && request.method === 'GET') return linkCheck(url.searchParams.get('check'), env, url.searchParams.get('from'));
+    // /ask?check (or ?check=gemini, ?check=backup): a few asks, and who answered.
+    if (url.pathname === '/ask' && url.searchParams.has('check') && !origin && request.method === 'GET') {
+      if (!allowed(request.headers.get('cf-connecting-ip') || 'unknown', 'askCheck')) return new Response('Busy: try again in a minute.', { status: 429 });
+      return askCheck(env, url.searchParams.get('check'));
+    }
     if (url.pathname === '/traffic' && url.searchParams.has('check') && !origin && request.method === 'GET') {
       try { return await trafficCheck(env); } catch { return new Response('Traffic: could not reach TomTom.', { status: 502 }); }
     }
