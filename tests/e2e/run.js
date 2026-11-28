@@ -4173,6 +4173,8 @@ await check('a sunset spot tonight: the ones facing west first, when the sun goe
   await page.click('.explore-chip[data-cat="sights"]');
   await page.locator('#explore-cats .cat', { hasText: 'Matahari terbenam' }).click();
   await page.waitForFunction(() => document.querySelectorAll('#explore-list .place').length === 2);
+  // Shown as soon as found; when to leave once the drive times are in.
+  await page.waitForFunction(() => /Bertolak sebelum/.test(document.querySelector('#explore-list .place')?.textContent || ''));
   const names = await page.$$eval('#explore-list .place strong', (b) => b.map((x) => x.textContent));
   assert.deepEqual(names, ['Puncak Barat', 'Pantai Morib'], 'facing west first; the one facing east left out');
   assert.match(await text(page, '#explore-list .place >> nth=0'), /Menghadap barat · Bertolak sebelum [56]:\d\d PTG$/);
