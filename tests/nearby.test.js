@@ -127,7 +127,23 @@ test('drive-thrus from the copy kept with the app, nearest first, no server aske
   };
   const list = await findNearby(here, 'drivethru', { fetchImpl, tileUrl: TILE_URL, servers: ['https://o.test/a'] });
   assert.deepEqual(list.map((p) => [p.name, p.hours]), [['KFC DT', '24/7'], ['McDonald\'s Jalan Jauh', undefined]]);
-  assert.deepEqual(asked, ['./data/drivethru.json'], 'no tiles, no OpenStreetMap');
+  assert.deepEqual(asked.filter((u) => u !== './data/states.json'), ['./data/drivethru.json'], 'no tiles, no OpenStreetMap');
+  forgetDriveThrus();
+});
+
+test('drive-thrus beyond Malaysia, Singapore and Brunei: OpenStreetMap, the kept copy not even read', async () => {
+  clearPlacesCache();
+  forgetDriveThrus();
+  const bangkok = { lng: 100.5018, lat: 13.7563 };
+  const asked = [];
+  const fetchImpl = async (url, init) => {
+    asked.push(String(url));
+    if (String(url).startsWith('https://o.test/')) return new Response(JSON.stringify({ elements: [{ type: 'node', id: 7, lat: 13.757, lon: 100.503, tags: { amenity: 'fast_food', name: 'McDonald\'s Drive-Thru', drive_through: 'yes' } }] }));
+    return new Response('', { status: 500 });
+  };
+  const list = await findNearby(bangkok, 'drivethru', { fetchImpl, tileUrl: TILE_URL, servers: ['https://o.test/a'] });
+  assert.deepEqual(list.map((p) => p.name), ['McDonald\'s Drive-Thru']);
+  assert.ok(!asked.includes('./data/drivethru.json'));
   forgetDriveThrus();
 });
 

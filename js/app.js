@@ -21,6 +21,7 @@ import { descentAhead, descentsOn } from './hills.js';
 import { PARK_S, compareParkRide, loadParkRide, parkRideOn, toAsk, verdict } from './parkride.js';
 import { loadSightsData, sightsNear, stopsOnly, tourPlaces } from './sights-data.js';
 import { timeDetours } from './detour.js';
+import { keptCover, outsideStretches, samplePoints, sightsAbroad, tourAbroad } from './abroad.js';
 import { DETOURS, DETOUR_FIRST, FAR_M, SIGHTS_FROM_KM, articleUrl, detourAsk, detourFor, detourGroups, detourTimes, parseSights, pickSights, shortSummary, sightsQuery, summaryUrl, inBand } from './sights.js';
 import { dayOf, dayOff, holidayName, holidayOnTrip, loadHolidays, noSchool, publicHoliday, schoolBreak } from './holidays.js';
 import { fetchWash, isWet, washDay } from './wash.js';
@@ -5634,14 +5635,23 @@ function renderPlanRules(route) {
 function loadTour(route) {
   if (!S.settings.tour || !route?.coords || onFoot() || S.mode === 'transit' || route.length < TOUR_FROM_M || route.tourAsked) return;
   route.tourAsked = true;
-  // From the places kept with the app; asked of the map servers only if that can't be had.
-  loadSightsData()
-    .then((all) => { route.tourStops = tourStops(route, sightsNear(route, tourPlaces(all), TOUR_PAD_M + 2000), getLang()); })
+  // From the places kept with the app; asked of the map servers only if that can't
+  // be had. Beyond Malaysia, Singapore and Brunei: Wikipedia's own places by the road.
+  const lang = getLang();
+  const kept = loadSightsData()
+    .then((all) => sightsNear(route, tourPlaces(all), TOUR_PAD_M + 2000))
     .catch(() => overpassAlong(route, tourQuery, { padM: TOUR_PAD_M }).then(({ elements, failed, asked }) => {
-      if (failed === asked) { route.tourAsked = false; return; }
-      route.tourStops = tourStops(route, parseTour({ elements }), getLang());
-    }))
-    .catch(() => { route.tourAsked = false; });
+      if (failed === asked) throw new Error('no answer');
+      return parseTour({ elements });
+    }));
+  const away = keptCover().then((covered) => {
+    const stretches = outsideStretches(route, covered, TOUR_PAD_M);
+    return stretches.length ? tourAbroad(samplePoints(stretches), lang) : [];
+  });
+  Promise.allSettled([kept, away]).then(([k, a]) => {
+    if (k.status === 'rejected' && !a.value?.length) { route.tourAsked = false; return; }
+    route.tourStops = tourStops(route, [...(k.value || []), ...(a.value || [])], lang);
+  });
 }
 
 async function sayTour(st) {
@@ -8148,9 +8158,9 @@ async function findSights() {
     if (S.view === 'preview' && now?.id === id) renderPlanSights(now);
   };
   try {
-    // Kept with the app, found at once; asked of the map servers only if
-    // that can't be had (a stretch of road at a time).
-    let sights, failed = 0;
+    // Kept with the app for Malaysia, Singapore and Brunei, found at once; asked
+    // of the map servers only if that can't be had (a stretch of road at a time).
+    let sights, failed = 0, asked = 0;
     try {
       sights = sightsNear(route, stopsOnly(await loadSightsData()), FAR_M + 5000);
     } catch {
@@ -8159,6 +8169,17 @@ async function findSights() {
       if (live.failed === live.asked) throw new Error('no answer');
       sights = parseSights({ elements: live.elements });
       failed = live.failed;
+      asked = live.asked;
+    }
+    // Anywhere else in the world: the search server, a stretch at a time (see abroad.js).
+    const away = outsideStretches(route, await keptCover(), FAR_M);
+    if (away.length && !ctrl.signal.aborted) {
+      const more = await sightsAbroad(away, { signal: ctrl.signal });
+      if (ctrl.signal.aborted) return;
+      if (more.failed === more.asked && !sights.length) throw new Error('no answer');
+      sights = [...sights, ...more.found];
+      failed += more.failed;
+      asked += more.asked;
     }
     if (ctrl.signal.aborted) return;
     const picked = pickSights(route, sights);

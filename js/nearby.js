@@ -9,6 +9,7 @@ import { overpass } from './places.js';
 import { readPlaces, tileAddress } from './tiles.js';
 import { halalOf } from './halal.js';
 import { loadDriveThrus } from './drivethru-data.js';
+import { keptCover } from './kept-area.js';
 
 const FOOD = new Set(['restaurant', 'fast_food', 'food_court', 'cafe']);
 const SIGHTS = new Set(['attraction', 'museum', 'viewpoint', 'theme_park', 'zoo', 'aquarium', 'gallery', 'monument', 'memorial', 'castle', 'ruins', 'fort']);
@@ -213,7 +214,9 @@ export async function findNearby(center, category, {
     asks.push(done);
     return done;
   };
-  if (cat.kept && !byName) ask('kept', () => cat.kept({ fetchImpl }));
+  // Kept with the app for Malaysia, Singapore and Brunei; elsewhere, OpenStreetMap.
+  const keptHere = cat.kept && !byName && (await keptCover({ fetchImpl }))(center.lng, center.lat);
+  if (keptHere) ask('kept', () => cat.kept({ fetchImpl }));
   // Nothing in the map's tiles says which nights a market is on, or where the waterfalls are.
   if (!byName && !cat.queries && !cat.overpassOnly && !cat.kept) {
     ask('tiles', async () => {

@@ -24,8 +24,6 @@ export const CONFIG = {
   search: {
     url: 'https://photon.komoot.io/api',
     reverseUrl: 'https://photon.komoot.io/reverse',
-    // Peninsular Malaysia to Sabah, including Singapore and Brunei.
-    bbox: [99.6, 0.85, 119.3, 7.4],
   },
 
   // Stops along the route come from OpenStreetMap through these, tried in order.

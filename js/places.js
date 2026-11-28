@@ -7,6 +7,7 @@ import { cancelled, within } from './net.js';
 import { readPlaces, tileAddress, tilesAlongRoute } from './tiles.js';
 import { halalOf } from './halal.js';
 import { loadDriveThrus } from './drivethru-data.js';
+import { keptCover } from './kept-area.js';
 
 const MUSLIM_NAME = /masjid|surau|musolla|musalla|musala|mosque|madrasah|مسجد|\bal[- ]/i;
 const REST_NAME = /\br\s?&\s?r\b|\brnr\b|kawasan rehat|hentian rehat|rehat dan rawat|hentian sebelah|rest area/i;
@@ -382,17 +383,21 @@ export async function overpassAlong(route, queryFor, { padM, chunkM, signal, onP
 }
 
 // From a copy kept with the app: those near the road ahead, roughly (rankInto
-// measures them properly). Null when it can't be had.
+// measures them properly), and whether it covers all the road ahead (it's kept
+// for Malaysia, Singapore and Brunei). Null when it can't be had.
 async function fromKept(route, category, fromS, { fetchImpl }) {
   const load = CATEGORIES[category].kept;
   const all = await load({ fetchImpl }).catch(() => null);
   if (!all) return null;
   const pts = routeSample(route, fromS);
+  const covered = await keptCover({ fetchImpl });
+  const whole = pts.every(([lng, lat]) => covered(lng, lat));
   const m = (CATEGORIES[category].radius * 1.3) / 111000;
   let w = Infinity, so = Infinity, e = -Infinity, n = -Infinity;
   for (const [lng, lat] of pts) { w = Math.min(w, lng); e = Math.max(e, lng); so = Math.min(so, lat); n = Math.max(n, lat); }
-  return all.filter((p) => p.lng >= w - m && p.lng <= e + m && p.lat >= so - m && p.lat <= n + m)
+  const found = all.filter((p) => p.lng >= w - m && p.lng <= e + m && p.lat >= so - m && p.lat <= n + m)
     .map((p) => ({ id: p.id, category, name: p.name, brand: '', lat: p.lat, lng: p.lng, ...(p.hours ? { hours: p.hours } : {}) }));
+  return { found, whole };
 }
 
 async function fromOverpass(route, category, fromS, { signal, fetchImpl, servers, waits }) {
@@ -490,8 +495,9 @@ export async function findAlongRoute(route, category, fromS, {
     const stopped = new Promise((resolve) => ctrl.signal.addEventListener('abort', () => resolve(false)));
     const settle = (job) => Promise.race([job.catch(() => false), stopped]);
     const tiles = settle(fromTiles(route, category, fromS, opts, report));
-    // Kept with the app: with that, the servers aren't needed.
-    const kept = CATEGORIES[category].kept ? await settle(fromKept(route, category, fromS, opts).then((found) => { if (found) report(found); return !!found; })) : false;
+    // Kept with the app: with that, the servers aren't needed, unless the road
+    // goes beyond where it's kept for.
+    const kept = CATEGORIES[category].kept ? await settle(fromKept(route, category, fromS, opts).then((got) => { if (got) report(got.found); return !!got?.whole; })) : false;
     const others = partial && !kept ? settle(moreFromServers()) : null;
     const tilesOk = await tiles;
     let sure = kept || (partial ? await others : tilesOk);

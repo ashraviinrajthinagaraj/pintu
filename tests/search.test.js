@@ -18,14 +18,14 @@ test('addresses with no name use the street', () => {
   assert.equal(p.detail, 'Kuala Lumpur');
 });
 
-test('puts Malaysia first, drops duplicates and nameless results', () => {
+test('keeps the search server\'s order (nearest you first), drops duplicates and nameless results', () => {
   const r = parseResults({ features: [
-    feature({ name: 'Mall', city: 'Singapore', countrycode: 'SG' }),
+    feature({ name: 'Mall', city: 'Hat Yai', countrycode: 'TH' }),
     feature({ name: 'Mall', city: 'Johor Bahru', countrycode: 'MY' }),
     feature({ name: 'Mall', city: 'Johor Bahru', countrycode: 'MY' }),
     feature({ countrycode: 'MY' }),
   ] });
-  assert.deepEqual(r.map((p) => p.detail), ['Johor Bahru', 'Singapore']);
+  assert.deepEqual(r.map((p) => [p.detail, p.country]), [['Hat Yai', 'TH'], ['Johor Bahru', 'MY']]);
 });
 
 test('understands pasted coordinates', () => {
@@ -38,12 +38,12 @@ test('understands pasted coordinates', () => {
   assert.equal(parseCoordinates('95.0, 101.0'), null);
 });
 
-test('asks for places inside the region and near you', async () => {
+test('asks for places anywhere in the world, those near you first', async () => {
   let url;
   const fetchImpl = async (u) => { url = new URL(u); return new Response(JSON.stringify({ features: [] })); };
   await searchPlaces('KLCC', { near: { lat: 2.7258, lng: 101.9378 }, fetchImpl });
   assert.equal(url.searchParams.get('q'), 'KLCC');
-  assert.equal(url.searchParams.get('bbox'), '99.6,0.85,119.3,7.4');
+  assert.equal(url.searchParams.get('bbox'), null, 'not only Malaysia');
   assert.equal(url.searchParams.get('lat'), '2.7258');
   assert.equal(url.searchParams.get('lon'), '101.9378');
 });
