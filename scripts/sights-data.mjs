@@ -114,15 +114,23 @@ async function ask(server) {
 }
 
 async function main(out = new URL('../data/sights.json', import.meta.url)) {
+  // The public servers are often full: each tried in turn, three rounds, a few
+  // minutes apart.
   let json = null;
-  for (const server of SERVERS) {
-    const started = Date.now();
-    try {
-      json = await ask(server);
-      console.log(`${new URL(server).host}: answered in ${Math.round((Date.now() - started) / 1000)} s`);
-      break;
-    } catch (err) {
-      console.log(`${new URL(server).host}: ${err.message}`);
+  for (let round = 1; round <= 3 && !json; round++) {
+    if (round > 1) {
+      console.log('waiting 3 minutes before trying again');
+      await new Promise((r) => setTimeout(r, 180000));
+    }
+    for (const server of SERVERS) {
+      const started = Date.now();
+      try {
+        json = await ask(server);
+        console.log(`${new URL(server).host}: answered in ${Math.round((Date.now() - started) / 1000)} s`);
+        break;
+      } catch (err) {
+        console.log(`${new URL(server).host}: ${err.message}`);
+      }
     }
   }
   if (!json) throw new Error('no server answered');
