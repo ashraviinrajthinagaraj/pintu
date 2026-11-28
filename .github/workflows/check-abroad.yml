@@ -4,6 +4,13 @@ name: Check abroad
 
 on:
   workflow_dispatch:
+    inputs:
+      from:
+        description: 'Worth a stop from (lng,lat)'
+        default: '100.5018,13.7563'
+      to:
+        description: 'Worth a stop to (lng,lat)'
+        default: '99.8325,19.9105'
 
 jobs:
   check:
@@ -14,5 +21,6 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - run: node tests/live/sights-abroad.mjs "${{ inputs.from }}" "${{ inputs.to }}"
       - run: node tests/live/abroad.mjs
       - run: node tests/live/abroad-search.mjs
