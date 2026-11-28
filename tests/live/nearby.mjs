@@ -5,7 +5,7 @@
 //   node tests/live/nearby.mjs [lng,lat ...]
 // KINDS=hospital,food to ask about only those; NO_OSM=1 to leave out Overpass.
 import { CONFIG } from '../../js/config.js';
-import { NEARBY, NEARBY_ORDER, nearbyQuery, parseNearby, rankNearby } from '../../js/nearby.js';
+import { NEARBY, NEARBY_ORDER, findNearby, nearbyQuery, parseNearby, rankNearby } from '../../js/nearby.js';
 import { tilesAround } from '../../js/parking.js';
 import { readPlaces, tileAddress } from '../../js/tiles.js';
 import { haversine } from '../../js/geo.js';
@@ -50,6 +50,14 @@ for (const c of centres) {
   for (const cat of (process.env.KINDS ? process.env.KINDS.split(',') : NEARBY_ORDER)) {
     const def = NEARBY[cat];
     console.log(`\n${cat} (within ${def.radius / 1000} km):`);
+    // As the app does it: everything at once, each answer shown as it comes.
+    {
+      const t0 = Date.now();
+      let first = null;
+      const r = await timed(40000, (s) => findNearby(c, cat, { signal: s, tileUrl, fetchImpl: (url, init) => get(url, init?.signal || s, init), onPart: (l) => { if (first == null && l.length) first = { ms: Date.now() - t0, n: l.length }; } }));
+      console.log(`  the app: ${first ? `first ${first.n} shown after ${first.ms} ms, ` : ''}${r.error || `${r.value.length} in the end`} (${r.ms} ms)${r.value?.length ? `: ${r.value.slice(0, 4).map((p) => `${p.name || '?'} ${(p.distance / 1000).toFixed(1)} km`).join('; ')}` : ''}`);
+      await new Promise((res) => setTimeout(res, 1500));
+    }
     // The map's tiles.
     if (tileUrl && !def.queries && !def.overpassOnly) {
       const tiles = tilesAround(c.lng, c.lat, 2500);
