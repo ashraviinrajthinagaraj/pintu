@@ -44,6 +44,9 @@
       addEventListener('resize', () => this.draw());
     }
     on(ev, a, b) { const fn = b || a; (this.handlers[ev] ||= []).push(fn); return this; }
+    once(ev, fn) { const list = (this.handlers[ev] ||= []); const w = (e) => { list.splice(list.indexOf(w), 1); fn(e); }; list.push(w); return this; }
+    loaded() { return !!this.ready; }
+    getCanvasContainer() { return this.container; }
     _fire(ev, e) { for (const fn of this.handlers[ev] || []) fn(e); }
     getStyle() { return { layers: [{ id: 'bg', type: 'background' }, { id: 'early-label', type: 'symbol' }, { id: 'road', type: 'line', 'source-layer': 'transportation' }, { id: 'labels', type: 'symbol' }] }; }
     getLayer(id) { return this.layers.find((l) => l.id === id); }

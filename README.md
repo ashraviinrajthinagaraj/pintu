@@ -1800,9 +1800,14 @@ painted arrows, a stop line, and a blue carpet leading into the lane you want.
   recommended lane, and are the only source for spoken lane advice.
 - Lane counts come from a separate request for the road ahead (`trace_attributes`). With a
   count but no arrows, a turn uses the matching side: right turns from the right, left
-  from the left. That's an estimate for a keep-left country, not mapped data.
+  from the left. That's an estimate for a keep-left country, not mapped data. The first 6 km
+  are asked for as soon as a route is shown, so the lanes are there when you set off; then 30
+  km at a time, well ahead. A first stretch that doesn't come is tried again after 8 seconds.
 - A phone's GPS isn't accurate enough to tell lanes apart. **The car on the map shows the
   lane to be in, not the lane you're in**, and the app says so the first time it appears.
+- The map can be dragged or pinched while driving, in the lane view too; recentre (or 15
+  seconds) brings it back to the car. While a finger is on the map, the camera isn't moved for
+  following: each such move stops the map's own gesture handling, so a drag never got going.
 
 The other roads around, at a junction ahead, are drawn as roads too while you drive in 3D:
 asphalt as wide as their lanes, white edges, dashed lane lines, and a shadow under flyovers.
@@ -1859,6 +1864,26 @@ The models in the "my car" panel are starting points, not measurements of anyone
 - Electric range: WLTP figures from [paultan.org](https://paultan.org/2026/06/11/2026-proton-emas-7-premium-plus-launched-with-68-39-kwh-battery-115-kw-dc-450-km-wltp-rm119k-otr/)
   and [Motorist](https://www.motorist.my/article/6007/proton-e-mas-5-vs-byd-atto-3-2026-which-ev-should-you-buy-in-malaysia).
   Energy use is battery size divided by that range.
+
+## Opening quickly
+
+`sw.js` keeps every one of the app's own files when a version is installed, and Pintu then opens
+from those copies without asking the site: asking for each of its 150 or so files, one after
+another as they import each other, kept every opening waiting on the network. A new version is a
+new service worker (its `VERSION` changes), which keeps the new files before it takes over; when
+it does in the first minute and you're only looking at the map, Pintu opens itself again with
+it, otherwise it's there the next time. The data files rebuilt each week (`data/*.json`) come
+from the last copy at once, with the site asked behind it for next time. The map library is
+asked for in the page's head, alongside the app's files, rather than once they've run.
+
+Measured with the real map library, a phone network (150 ms each way) and the CPU slowed four
+times (`BENCH=1 BENCH_RTT=150 node tests/e2e/real-map.js`): opening again went from about 4.8
+seconds to the words on screen and 6.6 to the map, to about 0.8 and 1.9.
+
+An opening screen covers the start: the green sign with its door, and a bar while it loads (in
+`index.html`, so it's there from the first paint). When the map has drawn itself, or after 5
+seconds whatever it's doing, the door swings open and it gives way (just fading with reduced
+motion).
 
 ## No signal
 

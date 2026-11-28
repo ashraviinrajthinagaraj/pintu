@@ -56,13 +56,13 @@ import vm from 'node:vm';
 import { AREAS, areaKey } from '../js/areas.js';
 import { fakeCaches } from './helpers/fake-caches.js';
 
-function runWorker({ online }) {
+function runWorker({ online, href }) {
   const listeners = {};
   const caches = fakeCaches();
   const fetched = [];
   const self = {
     addEventListener: (type, fn) => { listeners[type] = fn; },
-    location: { origin: 'https://ashraviinrajthinagaraj.github.io' },
+    location: { origin: 'https://ashraviinrajthinagaraj.github.io', ...(href ? { href } : {}) },
     clients: { claim: async () => {} },
     skipWaiting: () => {},
     registration: {},
@@ -116,4 +116,45 @@ test('a piece of map not saved anywhere is fetched and kept as before', async ()
   assert.equal(res.status, 200);
   assert.deepEqual(fetched, [url]);
   assert.ok(await (await caches.open('pintu-tiles-1')).match(url));
+});
+
+const SITE = 'https://ashraviinrajthinagaraj.github.io/pintu/';
+const SHELL = `pintu-${CONFIG.version}-shell`;
+const body = async (res) => new TextDecoder().decode(await res.arrayBuffer());
+
+test('the app\'s own files come straight from the copy kept with this version, the site not asked', async () => {
+  const { caches, ask, fetched } = runWorker({ online: true, href: `${SITE}sw.js` });
+  const shell = await caches.open(SHELL);
+  await shell.put(`${SITE}js/app.js`, new Response('kept app'));
+  await shell.put(SITE, new Response('kept page'));
+  assert.equal(await body(await ask(`${SITE}js/app.js`)), 'kept app');
+  // Opened from a notification or a shared link: the same page.
+  assert.equal(await body(await ask(`${SITE}?go=work`)), 'kept page');
+  assert.deepEqual(fetched, []);
+  // Not one of them: the site, as before.
+  await ask(`${SITE}README.md`);
+  assert.deepEqual(fetched, [`${SITE}README.md`]);
+});
+
+test('the week\'s data at once from what was last fetched, the site asked behind it for next time', async () => {
+  const { caches, ask, fetched } = runWorker({ online: true, href: `${SITE}sw.js` });
+  await (await caches.open('pintu-data-1')).put(`${SITE}data/sights.json`, new Response('last week'));
+  assert.equal(await body(await ask(`${SITE}data/sights.json`)), 'last week');
+  await new Promise((r) => setTimeout(r, 10));
+  assert.deepEqual(fetched, [`${SITE}data/sights.json`]);
+  assert.deepEqual([...new Uint8Array(await (await (await caches.open('pintu-data-1')).match(`${SITE}data/sights.json`)).arrayBuffer())], [1, 2, 3], 'this week\'s kept for next time');
+  // Never fetched before: the site.
+  const res = await ask(`${SITE}data/drivethru.json`);
+  assert.equal(res.status, 200);
+});
+
+test('the map library asked for early in the page is the one the app loads, from its first CDN', () => {
+  const page = readFileSync(new URL('../index.html', import.meta.url), 'utf8');
+  const href = /<link rel="preload" as="script" crossorigin="anonymous" href="([^"]+)">/.exec(page)?.[1];
+  assert.equal(href, `${CONFIG.maplibre.cdns[0]}${CONFIG.maplibre.version}/dist/maplibre-gl.js`);
+  // Before the app's own script, so the two come together.
+  assert.ok(page.indexOf(href) < page.indexOf('js/app.js'));
+  // The opening screen is in the page itself, and its fallback never leaves it up.
+  assert.match(page, /<div id="splash" class="splash"/);
+  assert.match(page, /setTimeout\(function \(\) \{ var s = document\.getElementById\('splash'\)/);
 });

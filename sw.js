@@ -1,12 +1,19 @@
-// Keeps Pintu opening with poor signal. The app's own files come from the
-// network when possible so updates arrive by themselves. Searches, routes and
-// stops are never stored here.
-const VERSION = 'pintu-0.10.68';
+// Keeps Pintu opening quickly, and with poor signal. The app's own files, kept
+// when this version was installed, come straight from here: asking the site for
+// each of 150 of them, one after another as they import each other, made every
+// opening wait seconds on the network. A new version is a new worker (its
+// VERSION changes), which keeps the new files before it takes over, so updates
+// still arrive by themselves; the app opens itself again with them if you're
+// only looking at the map (see watchUpdates in js/app.js). The data files,
+// rebuilt each week without a new version, come from here at once and are
+// checked with the site behind. Searches, routes and stops are never stored here.
+const VERSION = 'pintu-0.10.69';
 const SHELL = `${VERSION}-shell`;
 const LIBS = `${VERSION}-libs`;
 const TILES = 'pintu-tiles-1';
 const VOICE = 'pintu-voice-2';   // recordings of spoken lines, kept by voice.js
 const AREAS = 'pintu-areas-1';   // whole areas saved for no signal, by js/areas.js
+const DATA = 'pintu-data-1';     // data/*.json, as last fetched
 const MAX_TILES = 4000;   // room for a long trip's map, kept for when there's no signal
 
 const FILES = [
@@ -28,7 +35,7 @@ self.addEventListener('install', (e) => {
 
 self.addEventListener('activate', (e) => {
   e.waitUntil((async () => {
-    const keep = new Set([SHELL, LIBS, TILES, VOICE, AREAS]);
+    const keep = new Set([SHELL, LIBS, TILES, VOICE, AREAS, DATA]);
     for (const name of await caches.keys()) if (!keep.has(name)) await caches.delete(name);
     await self.clients.claim();
   })());
@@ -51,6 +58,37 @@ async function networkFirst(request) {
     }
     throw err;
   }
+}
+
+// One of the files kept with this version: its name as listed in FILES, from
+// where this worker lives; null for anything else.
+const LISTED = new Set(FILES);
+const HERE = new URL('./', self.location.href || `${self.location.origin}/`);
+function listedAs(url) {
+  if (!url.pathname.startsWith(HERE.pathname)) return null;
+  const name = url.pathname.slice(HERE.pathname.length) || './';
+  return LISTED.has(name) ? name : null;
+}
+
+// The copy kept with this version; the site only if it somehow isn't there.
+async function kept(request, name) {
+  const hit = await (await caches.open(SHELL)).match(new URL(name, HERE).href);
+  return hit || networkFirst(request);
+}
+
+// What was last fetched, at once; the site asked behind it for next time.
+async function keptThenChecked(request) {
+  const cache = await caches.open(DATA);
+  const fresh = fetch(request, { cache: 'no-cache' }).then((res) => {
+    if (res.ok) cache.put(request, res.clone());
+    return res;
+  });
+  const hit = (await cache.match(request, { ignoreSearch: true })) || (await caches.match(request, { ignoreSearch: true }));
+  if (hit) {
+    fresh.catch(() => {});
+    return hit;
+  }
+  return fresh;
 }
 
 async function cacheFirst(cacheName, request) {
@@ -94,7 +132,10 @@ self.addEventListener('fetch', (e) => {
   const url = new URL(request.url);
 
   if (url.origin === location.origin) {
-    e.respondWith(networkFirst(request));
+    const name = listedAs(url);
+    if (/\/data\/[^/]+\.json$/.test(url.pathname)) e.respondWith(keptThenChecked(request));
+    else if (name) e.respondWith(kept(request, name));
+    else e.respondWith(networkFirst(request));
   } else if (/\/maplibre-gl@/.test(url.pathname)) {
     e.respondWith(cacheFirst(LIBS, request));
   } else if (url.hostname === 's3.amazonaws.com' && url.pathname.startsWith('/elevation-tiles-prod/terrarium/')) {

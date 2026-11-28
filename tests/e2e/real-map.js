@@ -35,7 +35,10 @@ const wrapper = `;(() => {
 })();`;
 
 const TYPES = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.png': 'image/png', '.woff': 'font/woff', '.webmanifest': 'application/manifest+json' };
+// BENCH_RTT=ms: each of Pintu's own files that long in coming, as from a phone network.
+const RTT = Number(process.env.BENCH_RTT || 0);
 const server = createServer(async (req, res) => {
+  if (RTT) await new Promise((r) => setTimeout(r, RTT));
   let p = decodeURIComponent(new URL(req.url, 'http://x').pathname);
   if (p.endsWith('/')) p += 'index.html';
   try {
@@ -219,7 +222,11 @@ async function open(browser, { styleFor, viewport = { width: 390, height: 844 },
   ctx.route(/^https?:\/\/(?!127\.0\.0\.1)/, async (route) => {
     const url = route.request().url();
     const host = new URL(url).hostname;
-    if (/maplibre-gl\.js$/.test(url)) return route.fulfill({ contentType: 'text/javascript', headers: CORS, body: realJs + wrapper });
+    // The map library from a CDN: about a second away on a phone network when benchmarking.
+    if (/maplibre-gl\.js$/.test(url)) {
+      if (RTT) await new Promise((r) => setTimeout(r, RTT + 600));
+      return route.fulfill({ contentType: 'text/javascript', headers: CORS, body: realJs + wrapper });
+    }
     if (/maplibre-gl\.css$/.test(url)) return route.fulfill({ contentType: 'text/css', headers: CORS, body: realCss });
     if (host === 'tiles.openfreemap.org') {
       const m = url.match(/\/styles\/(\w+)/);
@@ -914,6 +921,75 @@ await check('real library and Pintu read the same tile the same way', async () =
 
 // How smoothly a long highway trip runs: frame times and long pauses, at a phone's
 // pixel density. Only on request (BENCH=1), as it's slow and prints numbers.
+// How long Pintu takes to open: its own words on the screen, then the map
+// drawn. BENCH=1 BENCH_RTT=150 for a phone network, with the CPU slowed four times.
+await check('the opening screen: there from the first paint, gone once the map is drawn', async () => {
+  const ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 2, serviceWorkers: 'block', locale: 'ms-MY' });
+  let release;
+  const held = new Promise((r) => { release = r; });
+  await ctx.route(/^https?:\/\/(?!127\.0\.0\.1)/, async (route) => {
+    const url = route.request().url();
+    // The map library held back, so the opening screen can be seen.
+    if (/maplibre-gl\.js$/.test(url)) { await held; return route.fulfill({ contentType: 'text/javascript', headers: CORS, body: realJs + wrapper }); }
+    if (/maplibre-gl\.css$/.test(url)) return route.fulfill({ contentType: 'text/css', headers: CORS, body: realCss });
+    if (/\/styles\//.test(url)) return route.fulfill({ json: demoCity('day'), headers: CORS });
+    return route.fulfill({ status: 204, headers: CORS });
+  });
+  const page = await ctx.newPage();
+  await page.goto(ORIGIN, { waitUntil: 'domcontentloaded' });
+  await page.waitForFunction(() => document.getElementById('where')?.textContent.trim().length > 0);
+  assert.equal(await page.locator('#splash').isVisible(), true);
+  await page.waitForTimeout(300);
+  await page.screenshot({ path: `${shots}/opening.png` });
+  release();
+  await page.waitForFunction(() => window.__map?.loaded());
+  await page.waitForTimeout(150);
+  await page.screenshot({ path: `${shots}/opening-door.png` });
+  await page.waitForFunction(() => !document.getElementById('splash'), null, { timeout: 3000 });
+  await ctx.close();
+});
+
+if (process.env.BENCH) await check('real library: how long it takes to open', async () => {
+  const lib = async (route) => {
+    const url = route.request().url();
+    if (/maplibre-gl\.js$/.test(url)) {
+      if (RTT) await new Promise((r) => setTimeout(r, RTT + 600));
+      return route.fulfill({ contentType: 'text/javascript', headers: CORS, body: realJs + wrapper });
+    }
+    if (/maplibre-gl\.css$/.test(url)) return route.fulfill({ contentType: 'text/css', headers: CORS, body: realCss });
+    const m = url.match(/tiles\.openfreemap\.org\/styles\/(\w+)/);
+    if (RTT) await new Promise((r) => setTimeout(r, RTT));
+    if (m) return route.fulfill({ json: demoCity('day'), headers: CORS });
+    return route.fulfill({ status: 204, headers: CORS });
+  };
+  const measure = async (page) => {
+    const cdp = await page.context().newCDPSession(page);
+    await cdp.send('Emulation.setCPUThrottlingRate', { rate: 4 });
+    const t0 = Date.now();
+    await page.goto(ORIGIN, { waitUntil: 'commit' });
+    await page.waitForFunction(() => document.getElementById('where')?.textContent.trim().length > 0, null, { timeout: 60000, polling: 20 });
+    const words = Date.now() - t0;
+    await page.waitForFunction(() => window.__map?.loaded(), null, { timeout: 60000, polling: 20 });
+    const map = Date.now() - t0;
+    await cdp.send('Emulation.setCPUThrottlingRate', { rate: 1 });
+    return `words ${words} ms, map ${map} ms`;
+  };
+  const first = [], again = [];
+  for (let i = 0; i < 3; i++) {
+    const ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 2, serviceWorkers: 'allow', locale: 'ms-MY' });
+    await ctx.route(/^https?:\/\/(?!127\.0\.0\.1)/, lib);
+    const page = await ctx.newPage();
+    first.push(await measure(page));
+    // Opened again, once the service worker has kept the app.
+    await page.evaluate(() => navigator.serviceWorker.ready);
+    await page.waitForFunction(async () => { for (const n of await caches.keys()) if (n.endsWith('-shell') && (await (await caches.open(n)).keys()).length > 100) return true; return false; }, null, { timeout: 60000 });
+    again.push(await measure(page));
+    await ctx.close();
+  }
+  console.log(`     first time: ${first.join('; ')}`);
+  console.log(`     opened again: ${again.join('; ')}`);
+});
+
 if (process.env.BENCH) await check('real library: smoothness on a long trip', async () => {
   const { buildTrip } = await import('../helpers/fixtures.js');
   const longTrip = () => buildTrip(P.a, [

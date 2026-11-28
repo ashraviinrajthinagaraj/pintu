@@ -370,6 +370,11 @@ export class MapView {
     this.map.on('click', (e) => this._placeTap(e));
   }
 
+  // Resolves once the map has drawn itself the first time.
+  whenDrawn() {
+    return new Promise((resolve) => { if (this.map?.loaded()) resolve(); else this.map?.once('load', () => resolve()); });
+  }
+
   // A tap on a named place on the map, as in other map apps. A little leeway around
   // the finger, because labels are small.
   _placeTap(e) {
@@ -1278,7 +1283,8 @@ export class MapView {
   // for following. Moving it stops the map's own gesture handling, so a drag
   // while driving never got going: every frame's move cancelled it.
   _wireHeld() {
-    const box = this.map.getCanvasContainer();
+    const box = this.map.getCanvasContainer?.();
+    if (!box) return;
     const press = () => { this.held = true; };
     const lift = (e) => { if (!e.touches?.length) this.held = false; };
     box.addEventListener('touchstart', press, { passive: true });

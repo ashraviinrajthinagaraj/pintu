@@ -154,6 +154,7 @@ const NO_GPS_STILL = 60000;
 const LANDSCAPE = '(orientation: landscape) and (max-height: 520px)';
 const LANE_RANGE_HIGHWAY = 2000;
 const LANE_RANGE_ROAD = 600;
+const SPLASH_MAX_MS = 5000;      // the opening screen gives way by then, map drawn or not
 const LANE_CHUNK_M = 30000;
 const LANE_FIRST_M = 6000;       // the first stretch small, so the lanes show soon after you set off
 const LANE_RETRY_MS = 60000;
@@ -14455,6 +14456,7 @@ async function startMap() {
       satellite: S.settings.satellite,
     });
     await mapView.init();
+    mapView.whenDrawn().then(openSplash);
     mapView.setSaver(S.saving);
     mapView.setCarOn(S.settings.view3d);
     syncTrafficMap();
@@ -14464,7 +14466,31 @@ async function startMap() {
   } catch {
     $('map-problem-text').textContent = t('mapFailed');
     $('map-problem').hidden = false;
+    openSplash();
   }
+}
+
+// The opening screen gives way: when the map is drawn, or after a few seconds
+// whatever it's doing (the app works before the map does). See index.html.
+function openSplash() {
+  const el = document.getElementById('splash');
+  if (!el || el.classList.contains('is-open')) return;
+  el.classList.add('is-open');
+  setTimeout(() => el.remove(), 600);
+}
+
+// A new version of Pintu, kept by the service worker while this one opened:
+// opened again with it straight away, if you've only just opened it and are
+// looking at the map; otherwise it's there the next time.
+function watchUpdates() {
+  const had = !!navigator.serviceWorker.controller;
+  navigator.serviceWorker.addEventListener('controllerchange', () => {
+    if (!had || S.reloading) return;
+    if (S.view === 'idle' && !S.overlay && performance.now() < 60000) {
+      S.reloading = true;
+      location.reload();
+    }
+  });
 }
 
 function onUserMove() {
@@ -14526,10 +14552,12 @@ async function main() {
   requestAnimationFrame(frame);
   loadFuelPrices();
   loadWild();
+  setTimeout(openSplash, SPLASH_MAX_MS);
   await startMap();
   openIncoming();
 
   if ('serviceWorker' in navigator) {
+    watchUpdates();
     navigator.serviceWorker.register('sw.js').catch(() => {});
   }
 }
