@@ -15,3 +15,4 @@ jobs:
         with:
           node-version: 22
       - run: node tests/live/abroad.mjs
+      - run: node tests/live/abroad-search.mjs
