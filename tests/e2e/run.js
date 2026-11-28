@@ -4269,7 +4269,8 @@ await check('off the train: which exit, in the steps and when it\'s time to get 
   await page.waitForSelector('.step-exit');
   assert.equal(await text(page, '.step-exit'), 'Ikut pintu keluar A (Suria KLCC).');
   assert.ok(log.overpass.map((b) => decodeURIComponent(b.replace(/\+/g, ' '))).some((q) => /subway_entrance[\s\S]*around:350,3\.15894,101\.71362/.test(q)));
-  await page.locator('.step-exit').scrollIntoViewIfNeeded();
+  // The steps may be drawn again as the rest comes in: scrolled to whichever is there.
+  await page.evaluate(() => document.querySelector('.step-exit')?.scrollIntoView({ block: 'center' }));
   await page.screenshot({ path: `${shots}/station-exit.png` });
   await page.click('#journey-ride');
   await page.waitForSelector('#ride:not([hidden])');
