@@ -62,7 +62,8 @@ export function parseSightsFound(json) {
     if (!p.name || !Number.isFinite(lat) || !Number.isFinite(lng)) return;
     if (!SIGHT_KINDS.includes(`osm.${p.osm_key}.${p.osm_value}`)) return;
     const type = { N: 'node', W: 'way', R: 'relation' }[p.osm_type] || 'node';
-    out.push({ id: `${type}/${p.osm_id}`, name: p.name, kind: sightKind(p.osm_key, p.osm_value), lat, lng, wiki: null, known: i < KNOWN_FIRST });
+    // A name only in Thai or Japanese letters (none in English): not one of the better known here.
+    out.push({ id: `${type}/${p.osm_id}`, name: p.name, kind: sightKind(p.osm_key, p.osm_value), lat, lng, wiki: null, known: i < KNOWN_FIRST && /[a-z]/i.test(p.name) });
   });
   return out;
 }

@@ -13,10 +13,14 @@ const ROUGH = [[99.6, 1.2, 104.5, 6.5], [109.5, 0.85, 119.3, 7.4]];
 const NEAR = 0.06;
 const AROUND = [[NEAR, 0], [-NEAR, 0], [0, NEAR], [0, -NEAR]];
 
-// A test for whether a point is somewhere the kept copies cover: (lng, lat) => boolean.
+// A test for whether a point is somewhere the kept copies cover: (lng, lat) =>
+// boolean. Its `inside` is the same without the 6 km to spare: for a place, not
+// the road.
 export async function keptCover({ fetchImpl } = {}) {
   const states = await loadStates(fetchImpl ? { fetchImpl } : {}).catch(() => null);
   const inside = (lng, lat) => BOXES.some((b) => inBox(b, lng, lat))
     || (states ? !!stateAt(states, lng, lat) : ROUGH.some((b) => inBox(b, lng, lat)));
-  return (lng, lat) => inside(lng, lat) || AROUND.some(([dx, dy]) => inside(lng + dx, lat + dy));
+  const covered = (lng, lat) => inside(lng, lat) || AROUND.some(([dx, dy]) => inside(lng + dx, lat + dy));
+  covered.inside = inside;
+  return covered;
 }

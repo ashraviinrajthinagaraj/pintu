@@ -24,6 +24,8 @@ test('what the kept copies cover: Malaysia by its states, Singapore and Brunei; 
   assert.equal(covered(114.94, 4.89), true, 'Bandar Seri Begawan');
   assert.equal(covered(116.07, 5.98), true, 'Kota Kinabalu');
   assert.equal(covered(100.345, 5.355), true, 'on the Penang Bridge, off the shore');
+  assert.equal(covered.inside(101.69, 3.14), true);
+  assert.equal(covered.inside(100.47, 7.01), false);
   assert.equal(covered(100.47, 7.01), false, 'Hat Yai');
   assert.equal(covered(101.82, 6.43), false, 'Narathiwat, just over the border');
   assert.equal(covered(106.85, -6.2), false, 'Jakarta');
@@ -68,6 +70,8 @@ test('worth a stop abroad: the search server by kind, a stretch at a time, the b
   // Down: counted, not thrown.
   const down = await sightsAbroad(stretches.slice(0, 1), { fetchImpl: async () => new Response('', { status: 503 }) });
   assert.deepEqual([down.found, down.failed], [[], 1]);
+  // Named only in Thai: not counted as well known here.
+  assert.equal(parseSightsFound({ features: [{ geometry: { coordinates: [100, 7] }, properties: { osm_type: 'N', osm_id: 1, osm_key: 'amenity', osm_value: 'place_of_worship', name: 'วัดยางทอง' } }] })[0].known, false);
   // Beyond the first dozen of a stretch: not counted as well known.
   const many = parseSightsFound({ features: Array.from({ length: 15 }, (_, i) => ({ geometry: { coordinates: [100, 7] }, properties: { osm_type: 'N', osm_id: i, osm_key: 'tourism', osm_value: 'attraction', name: `P${i}` } })) });
   assert.deepEqual([many[11].known, many[12].known], [true, false]);

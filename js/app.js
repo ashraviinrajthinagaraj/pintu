@@ -5644,9 +5644,10 @@ function loadTour(route) {
       if (failed === asked) throw new Error('no answer');
       return parseTour({ elements });
     }));
-  const away = keptCover().then((covered) => {
+  const away = keptCover().then(async (covered) => {
     const stretches = outsideStretches(route, covered, TOUR_PAD_M);
-    return stretches.length ? tourAbroad(samplePoints(stretches), lang) : [];
+    // Those in Malaysia are kept already.
+    return stretches.length ? (await tourAbroad(samplePoints(stretches), lang)).filter((p) => !covered.inside(p.lng, p.lat)) : [];
   });
   Promise.allSettled([kept, away]).then(([k, a]) => {
     if (k.status === 'rejected' && !a.value?.length) { route.tourAsked = false; return; }
@@ -8172,12 +8173,15 @@ async function findSights() {
       asked = live.asked;
     }
     // Anywhere else in the world: the search server, a stretch at a time (see abroad.js).
-    const away = outsideStretches(route, await keptCover(), FAR_M);
+    const covered = await keptCover();
+    const away = outsideStretches(route, covered, FAR_M);
     if (away.length && !ctrl.signal.aborted) {
       const more = await sightsAbroad(away, { signal: ctrl.signal });
       if (ctrl.signal.aborted) return;
       if (more.failed === more.asked && !sights.length) throw new Error('no answer');
-      sights = [...sights, ...more.found];
+      // Those in Malaysia (a stretch's box reaches back over the border) are kept already.
+      const have = new Set(sights.map((p) => p.id));
+      sights = [...sights, ...more.found.filter((p) => !have.has(p.id) && !covered.inside(p.lng, p.lat))];
       failed += more.failed;
       asked += more.asked;
     }

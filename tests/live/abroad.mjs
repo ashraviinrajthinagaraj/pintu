@@ -71,10 +71,11 @@ for (const [name, from, to] of [['Kuala Lumpur to Hat Yai', [101.6869, 3.139], [
   console.log(`  ${name}: ${(route.length / 1000).toFixed(0)} km (${Date.now() - t0} ms); ${away.length} stretches outside the kept copies`);
   const t1 = Date.now();
   const { found, asked, failed } = await sightsAbroad(away, { fetchImpl: withUa });
-  const picked = pickSights(route, found);
+  // As the app does: those in Malaysia are kept already.
+  const picked = pickSights(route, found.filter((p) => !covered.inside(p.lng, p.lat)));
   console.log(`    worth a stop: ${found.length} found in ${asked} asks (${failed} failed, ${Date.now() - t1} ms); picked ${picked.length}: ${picked.slice(0, 10).map((p) => `${p.name} [${p.kind}${p.known ? ', known' : ''}]`).join('; ')}`);
   const t2 = Date.now();
-  const tour = await tourAbroad(samplePoints(outsideStretches(route, covered, 3500)), 'en', { fetchImpl: withUa });
+  const tour = (await tourAbroad(samplePoints(outsideStretches(route, covered, 3500)), 'en', { fetchImpl: withUa })).filter((p) => !covered.inside(p.lng, p.lat));
   console.log(`    tour guide (en): ${tour.length} articles (${Date.now() - t2} ms): ${tour.slice(0, 8).map((p) => p.name).join('; ')}`);
 }
 for (const [name, lat, lng] of [['Hat Yai', 7.0086, 100.4747], ['Singapore', 1.2903, 103.852], ['Kuala Lumpur', 3.139, 101.6869]]) {
