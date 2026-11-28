@@ -2,9 +2,11 @@
 // Malaysia, Singapore and Brunei that OpenStreetMap knows: named waterfalls,
 // viewpoints, caves and hot springs, and the better-known attractions,
 // museums, historic places, beaches and places of worship (those with a
-// Wikidata or Wikipedia entry). The plan then finds what's along any drive at
-// once, with no map server to wait for (a long drive was too big a question
-// for one). Run by .github/workflows/sights-data.yml each week.
+// Wikidata or Wikipedia entry); and for the tour guide, the towns and peaks
+// with a Wikipedia article, with its title in each language there is. The plan
+// then finds what's along any drive at once, with no map server to wait for
+// (the public ones were too busy to answer for a long drive, even a stretch at
+// a time). Run by .github/workflows/sights-data.yml each week.
 //
 //   node scripts/sights-data.mjs [out-file]
 //
@@ -26,16 +28,21 @@ export const QUERY = '[out:json][timeout:300];'
   + 'nwr["historic"~"^(castle|fort|monument|ruins|archaeological_site|memorial|building)$"]["name"]["wikidata"](area.a);'
   + 'nwr["natural"="beach"]["name"]["wikidata"](area.a);'
   + 'nwr["amenity"="place_of_worship"]["name"]["wikipedia"](area.a);'
+  + 'nwr["historic"]["name"]["wikipedia"](area.a);'
+  + 'nwr["place"~"^(city|town)$"]["name"]["wikipedia"](area.a);'
+  + 'nwr["natural"="peak"]["name"]["wikipedia"](area.a);'
   + ');out center tags;';
 
 // Fewer than this means something went wrong, not that they were all removed.
-export const AT_LEAST = 1500;
+export const AT_LEAST = 1000;
 
 const round = (x) => Math.round(x * 1e5) / 1e5;
 const short = (type) => ({ node: 'n', way: 'w', relation: 'r' }[type] || 'n');
 
 // What sort of place, as a letter: the same sorts as js/sights.js.
 export function kindLetter(tags) {
+  if (tags.place === 'city' || tags.place === 'town') return 't';
+  if (tags.natural === 'peak') return 'k';
   if (tags.waterway === 'waterfall') return 'w';
   if (tags.natural === 'cave_entrance') return 'c';
   if (tags.natural === 'hot_spring') return 'h';
@@ -47,7 +54,20 @@ export function kindLetter(tags) {
   return 'a';
 }
 
-// The server's answer as short lists: [id, lat, lng, kind, name, wikipedia, known].
+// The other languages' articles: { en: 'Ipoh' }, from the wikipedia:xx tags.
+const LANGS = ['ms', 'en', 'zh', 'ta'];
+function otherWikis(tags) {
+  const main = /^([a-z]{2,3}):/.exec(String(tags.wikipedia || ''))?.[1];
+  const out = {};
+  for (const l of LANGS) {
+    const v = tags[`wikipedia:${l}`];
+    if (v && l !== main) out[l] = String(v).replace(/^[a-z]{2,3}:/, '');
+  }
+  return out;
+}
+
+// The server's answer as short lists: [id, lat, lng, kind, name, wikipedia,
+// known], and the other languages' articles after, when there are any.
 export function compact(json, updated) {
   const rows = [];
   const seen = new Set();
@@ -59,7 +79,10 @@ export function compact(json, updated) {
     const id = `${short(el.type)}${el.id}`;
     if (seen.has(id)) continue;
     seen.add(id);
-    rows.push([id, round(lat), round(lng), kindLetter(tags), name, String(tags.wikipedia || ''), tags.wikipedia || tags.wikidata ? 1 : 0]);
+    const row = [id, round(lat), round(lng), kindLetter(tags), name, String(tags.wikipedia || ''), tags.wikipedia || tags.wikidata ? 1 : 0];
+    const others = otherWikis(tags);
+    if (Object.keys(others).length) row.push(others);
+    rows.push(row);
   }
   rows.sort((a, b) => (a[0] < b[0] ? -1 : a[0] > b[0] ? 1 : 0));
   return { source: '© OpenStreetMap contributors, ODbL', updated, sights: rows };
