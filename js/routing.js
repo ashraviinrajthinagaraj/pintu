@@ -297,9 +297,11 @@ async function fetchInPieces(opts, provider, providers, fetchImpl) {
 // columns in the same order (or, given `targets`, from each of `points` to
 // each of those): null where there's no way through.
 export async function fetchDriveTimes(points, { fetchImpl = (...a) => fetch(...a), providers = CONFIG.routing, signal, mode = 'car', avoidTolls = false, targets } = {}) {
-  const locations = points.map((p) => ({ lat: p.lat, lon: p.lng }));
+  // A heading, when given, keeps a point on the side of the road going that way.
+  const where = (p) => (Number.isFinite(p.heading) ? { lat: p.lat, lon: p.lng, heading: p.heading, heading_tolerance: 45 } : { lat: p.lat, lon: p.lng });
+  const locations = points.map(where);
   const columns = targets || points;
-  const body = { sources: locations, targets: columns.map((p) => ({ lat: p.lat, lon: p.lng })), costing: COSTING[mode] || 'auto' };
+  const body = { sources: locations, targets: columns.map(where), costing: COSTING[mode] || 'auto' };
   if (mode === 'car' && avoidTolls) body.costing_options = { auto: { use_tolls: 0 } };
   for (const provider of providers) {
     if (skipped.has(provider.name) || !provider.matrixUrl) continue;

@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { sightsQuery, parseSights, pickSights, wikiOf, summaryUrl, articleUrl, shortSummary, detourOf, routeLine, inBand, detourGroups, guessDetour, FAR_M } from '../js/sights.js';
+import { sightsQuery, parseSights, pickSights, wikiOf, summaryUrl, articleUrl, shortSummary, detourOf, routeLine, inBand, detourGroups, guessDetour, detourAsk, detourTimes, DETOUR_SIDE_M, FAR_M } from '../js/sights.js';
 import { routeBoxes, routeStretches } from '../js/places.js';
 import { parseResponse } from '../js/routing.js';
 import { buildTrip } from './helpers/fixtures.js';
@@ -77,6 +77,26 @@ test('shown by the detour you\'d take: by the road, 10 to 30 minutes, or 30 to 6
   // Timed a few at a time, close together.
   const groups = detourGroups([...timed, { id: 'e', along: 400000 }]);
   assert.deepEqual(groups.map((g) => g.map((p) => p.id)), [['a', 'b', 'c', 'd'], ['e']]);
+});
+
+test('what it adds: off the road before it and back on after, less the drive between, each point facing the way you go', () => {
+  const route = north();
+  const group = [{ id: 'a', lng: 101.62, lat: 3.80, along: 60000 }, { id: 'b', lng: 101.70, lat: 3.81, along: 10000 }];
+  const { sources, targets } = detourAsk(route, group);
+  assert.equal(sources.length, 4);
+  assert.deepEqual(sources.slice(2), group);
+  assert.deepEqual(targets.slice(0, 2), group);
+  // Before and after, DETOUR_SIDE_M either side, but not off the ends of the route.
+  assert.ok(Math.abs(sources[0].lat - (route.coords[0][1] + (60000 - DETOUR_SIDE_M) / 111195)) < 0.01, String(sources[0].lat));
+  assert.equal(sources[1].lat, route.coords[0][1]);
+  assert.ok(Math.abs(targets[2].lat - (route.coords[0][1] + (60000 + DETOUR_SIDE_M) / 111195)) < 0.01);
+  assert.ok(sources.slice(0, 2).every((p) => p.heading === 0) && targets.slice(2).every((p) => p.heading === 0), 'facing north');
+  // Off the road (600 s), back on (700 s), less the 1000 s between: 300 s. One not known: null.
+  const rows = [[600, 0, 1000, 0], [0, null, 0, 1000], [0, 0, 700, 0], [0, 0, 0, 500]];
+  assert.deepEqual(detourTimes(rows, 2), [300, null]);
+  assert.deepEqual(detourTimes(null, 2), [null, null]);
+  // Never less than nothing.
+  assert.deepEqual(detourTimes([[500, 0, 1000, 0], [0, 0, 0, 0], [0, 0, 400, 0], [0, 0, 0, 0]], 2).slice(0, 1), [0]);
 });
 
 test('what it adds is there and back; summaries cut to a sentence or two', () => {

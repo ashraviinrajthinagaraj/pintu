@@ -7,9 +7,8 @@
 import { CONFIG } from '../../js/config.js';
 import { fetchRoutes, fetchDriveTimes } from '../../js/routing.js';
 import { routeStretches, overpassAlong } from '../../js/places.js';
-import { sightsQuery, parseSights, pickSights, inBand, detourGroups, detourOf, FAR_M, DETOURS } from '../../js/sights.js';
-import { pointAt } from '../../js/motion.js';
-import { expandSights, sightsNear } from '../../js/sights-data.js';
+import { sightsQuery, parseSights, pickSights, inBand, detourAsk, detourGroups, detourTimes, FAR_M, DETOURS } from '../../js/sights.js';
+import { expandSights, sightsNear, stopsOnly } from '../../js/sights-data.js';
 import { readFile } from 'node:fs/promises';
 
 const UA = 'Pintu (https://github.com/ashraviinrajthinagaraj/pintu)';
@@ -29,9 +28,10 @@ console.log(`${stretches.length} stretches`);
 const times = async (picked) => {
   const out = [];
   for (const group of detourGroups(picked)) {
-    const joins = group.map((p) => { const [lng, lat] = pointAt(route, p.along); return { lng, lat }; });
-    const rows = await fetchDriveTimes(joins, { targets: group, fetchImpl: ask, providers: CONFIG.routing.filter((p) => p.name === 'fossgis') }).catch((e) => { console.log(`  drive times failed: ${e.message}`); return null; });
-    group.forEach((p, i) => out.push({ ...p, detour: detourOf(rows?.[i]?.[i]) }));
+    const { sources, targets } = detourAsk(route, group);
+    const rows = await fetchDriveTimes(sources, { targets, fetchImpl: ask, providers: CONFIG.routing.filter((p) => p.name === 'fossgis') }).catch((e) => { console.log(`  drive times failed: ${e.message}`); return null; });
+    const adds = detourTimes(rows, group.length);
+    group.forEach((p, i) => out.push({ ...p, detour: adds[i] }));
   }
   return out;
 };
@@ -45,7 +45,7 @@ const show = (timed) => {
 try {
   const kept = expandSights(JSON.parse(await readFile(new URL('../../data/sights.json', import.meta.url), 'utf8')));
   const t2 = Date.now();
-  const picked = pickSights(route, sightsNear(route, kept, FAR_M + 5000));
+  const picked = pickSights(route, sightsNear(route, stopsOnly(kept), FAR_M + 5000));
   console.log(`\nFrom data/sights.json (${kept.length} places): ${picked.length} picked in ${Date.now() - t2} ms`);
   show(await times(picked));
 } catch (e) {

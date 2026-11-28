@@ -5153,7 +5153,7 @@ await check('worth a stop: asked a stretch at a time, sights by the road and det
     { type: 'node', id: 11, lat: P.a[1] + 0.5, lon: P.a[0] + 0.002, tags: { waterway: 'waterfall', name: 'Lata Kinjang', wikipedia: 'ms:Air Terjun Lata Kinjang', wikidata: 'Q1' } },
     { type: 'node', id: 12, lat: P.a[1] + 0.9, lon: P.a[0] + 0.01, tags: { natural: 'cave_entrance', name: 'Gua Tempurung', wikidata: 'Q2' } },
     { type: 'node', id: 13, lat: P.a[1] + 0.7, lon: P.a[0] + 0.3, tags: { waterway: 'waterfall', name: 'Jauh Sangat' } },
-    { type: 'node', id: 14, lat: P.a[1] + 1.1, lon: P.a[0] + 0.14, tags: { tourism: 'museum', name: 'Muzium Diraja', wikidata: 'Q4', wikipedia: 'ms:Muzium Diraja' } },
+    { type: 'node', id: 14, lat: P.a[1] + 1.1, lon: P.a[0] + 0.25, tags: { tourism: 'museum', name: 'Muzium Diraja', wikidata: 'Q4', wikipedia: 'ms:Muzium Diraja' } },
   ] };
   const { ctx, page, log } = await newApp(browser, {
     ...quiet,
@@ -5187,7 +5187,7 @@ await check('worth a stop: asked a stretch at a time, sights by the road and det
   await page.locator('.sight-budget', { hasText: '10–30' }).click();
   assert.equal(await text(page, '#plan-sights-detail'), 'Tiada yang sejauh ini. Cuba pilihan lain.');
   assert.deepEqual(await rows(), []);
-  // Up to an hour: the museum 15 km off the road, alone, and on the map.
+  // Up to an hour: the museum 28 km off the road, alone, and on the map.
   await page.locator('.sight-budget', { hasText: '1 j' }).click();
   assert.equal(await text(page, '#plan-sights-detail'), 'Lencongan 30 min hingga 1 j pergi balik, mengikut urutan:');
   got = await rows();
@@ -5195,6 +5195,10 @@ await check('worth a stop: asked a stretch at a time, sights by the road and det
   assert.match(got[0][1], /^Muzium · 1\d\d km dari mula · \+3\d min pergi balik$/);
   assert.equal(await page.locator('.map-pin').count(), 1);
   assert.equal(await page.evaluate(() => JSON.parse(localStorage.getItem('pintu.settings')).sightDetour), 60, 'kept for next time');
+  // Timed off the road before it and back on after, each point facing north, less the drive between.
+  const m = log.matrix.at(-1);
+  assert.equal(m.sources.length, m.targets.length);
+  assert.ok(m.sources.slice(0, m.sources.length / 2).every((x) => x.heading === 0 && x.heading_tolerance === 45));
   await page.locator('.sight-budget', { hasText: 'Tepi jalan' }).click();
   // What Wikipedia says, read when opened.
   await page.click('#plan-sights-list li:first-child .place');

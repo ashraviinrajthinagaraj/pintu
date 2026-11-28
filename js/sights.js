@@ -7,6 +7,8 @@
 // long a detour you'd take: 10 minutes, half an hour or an hour, there and back.
 
 import { placeOnRoute } from './places.js';
+import { pointAt } from './motion.js';
+import { bearing } from './geo.js';
 
 export const SIGHTS_FROM_KM = 60;     // a drive this long or longer
 export const NEAR_M = 4000;           // just off the road, as the crow flies
@@ -149,7 +151,9 @@ export function inBand(timed, upper, length, most = SHOWN) {
 
 // The places asked about together for their drive times: close together along
 // the route, as the routing server won't time pairs too far apart.
-export function detourGroups(picked, span = 150000, most = 10) {
+// Each one's way off and back on spans DETOUR_SIDE_M either side, so less than
+// the 150 km the server allows.
+export function detourGroups(picked, span = 150000 - 2 * DETOUR_SIDE_M, most = 10) {
   const groups = [];
   for (const p of [...picked].sort((a, b) => a.along - b.along)) {
     const g = groups.at(-1);
@@ -162,6 +166,32 @@ export function detourGroups(picked, span = 150000, most = 10) {
 // What a sight adds: there from the road and back, in seconds, from the drive
 // times one way (`there`, from where you'd turn off). Null when not known.
 export const detourOf = (there) => (Number.isFinite(there) ? Math.round(there * 2) : null);
+
+// What a sight adds to the drive, the way you'd really go: from a point on the
+// route before it, to it, and on to a point after it, less the drive between
+// those two points. From a single point on a highway and back, the routing
+// server would go on to the next exit and turn round, both ways, so a place a
+// kilometre off the road could seem to need most of an hour. Far enough either
+// side to take in the nearest exit; each point facing the way you're driving.
+export const DETOUR_SIDE_M = 15000;
+export function detourAsk(route, group, side = DETOUR_SIDE_M) {
+  const at = (s) => {
+    const x = Math.min(Math.max(s, 0), route.length);
+    const a = pointAt(route, Math.max(0, x - 25)), b = pointAt(route, Math.min(route.length, x + 25));
+    const [lng, lat] = pointAt(route, x);
+    return { lng, lat, heading: Math.round(bearing(a, b)) };
+  };
+  const before = group.map((p) => at(p.along - side));
+  const after = group.map((p) => at(p.along + side));
+  return { sources: [...before, ...group], targets: [...group, ...after] };
+}
+// Seconds added for each of the group, from the times asked for by detourAsk; null where not known.
+export function detourTimes(rows, n) {
+  return Array.from({ length: n }, (_, i) => {
+    const to = rows?.[i]?.[i], on = rows?.[n + i]?.[n + i], past = rows?.[i]?.[n + i];
+    return [to, on, past].every(Number.isFinite) ? Math.max(0, Math.round(to + on - past)) : null;
+  });
+}
 
 // Wikipedia's short summary of an article, for the place's card.
 export function summaryUrl(wiki) {

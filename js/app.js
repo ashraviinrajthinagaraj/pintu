@@ -20,7 +20,7 @@ import { GLARE_SAY_M, betterLeave, glareAlong, glareMetres, sunPosition } from '
 import { descentAhead, descentsOn } from './hills.js';
 import { PARK_S, compareParkRide, loadParkRide, parkRideOn, toAsk, verdict } from './parkride.js';
 import { loadSightsData, sightsNear, stopsOnly, tourPlaces } from './sights-data.js';
-import { DETOURS, DETOUR_FIRST, FAR_M, SIGHTS_FROM_KM, articleUrl, detourFor, detourGroups, detourOf, parseSights, pickSights, shortSummary, sightsQuery, summaryUrl, inBand } from './sights.js';
+import { DETOURS, DETOUR_FIRST, FAR_M, SIGHTS_FROM_KM, articleUrl, detourAsk, detourFor, detourGroups, detourTimes, parseSights, pickSights, shortSummary, sightsQuery, summaryUrl, inBand } from './sights.js';
 import { dayOf, dayOff, holidayName, holidayOnTrip, loadHolidays, noSchool, publicHoliday, schoolBreak } from './holidays.js';
 import { fetchWash, isWet, washDay } from './wash.js';
 import { fetchShade, shadeOf, shadiest, sunHigh, worthSwitching } from './shade.js';
@@ -8057,14 +8057,15 @@ async function findSights() {
     if (ctrl.signal.aborted) return;
     const picked = pickSights(route, sights);
     if (!picked.length) { done({ state: failed ? 'failed' : 'none' }); return; }
-    // How long each is there and back, from where you'd turn off the road;
+    // What each adds to the drive, off the road and back on (see detourAsk);
     // a few at a time, close together, as the routing server likes them.
     const timed = [];
     for (const group of detourGroups(picked)) {
-      const joins = group.map((p) => { const [lng, lat] = pointAt(route, p.along); return { lng, lat }; });
-      const rows = await fetchDriveTimes(joins, { targets: group, signal: ctrl.signal, mode: S.mode, avoidTolls: S.avoidTolls }).catch(() => null);
+      const { sources, targets } = detourAsk(route, group);
+      const rows = await fetchDriveTimes(sources, { targets, signal: ctrl.signal, mode: S.mode, avoidTolls: S.avoidTolls }).catch(() => null);
       if (ctrl.signal.aborted) return;
-      group.forEach((p, i) => timed.push({ ...p, detour: detourOf(rows?.[i]?.[i]) }));
+      const adds = detourTimes(rows, group.length);
+      group.forEach((p, i) => timed.push({ ...p, detour: adds[i] }));
     }
     done({ state: 'done', found: timed.sort((a, b) => a.along - b.along), someFailed: failed > 0 });
   } catch {

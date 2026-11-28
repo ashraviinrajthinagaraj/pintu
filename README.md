@@ -1467,9 +1467,13 @@ What's kept: anything of those kinds within 4 km of the road, and further off, u
 side, only the better known.
 
 Up to 14 near the road and 14 further off, not in the first or last 8 km, spread along the way,
-get what they add there and back from where you'd turn off, asked of the routing server a few at a
-time, close together (it won't time two places too far apart); where it can't say, a guess at
-50 km/h on a road 1.4 times as long as the crow flies, marked "lebih kurang". Then three choices,
+get what they add to the drive: from 15 km back along the route to the place and on to 15 km
+further, less the drive between those two points, each facing the way you're going (`detourAsk` in
+`js/sights.js`). Timed from one point on a highway and back, the routing server would go on to the
+next exit and turn round both ways, so a place a kilometre off could seem most of an hour away.
+They're asked of the routing server a few at a time, close together (it won't time two places too
+far apart); where it can't say, a guess at 50 km/h on a road 1.4 times as long as the crow flies,
+marked "lebih kurang". Then three choices,
 each its own places, with how many there are: **Tepi jalan** (under 10 minutes there and back, the
 best and nearest first), **10–30 min** and **30 min–1 j** (the best known first). Shopping centres
 are left out. The first with any is shown to begin with, and the choice is kept. Each shows up to
