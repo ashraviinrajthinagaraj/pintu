@@ -2447,3 +2447,9 @@ body.simple #btn-3d, body.simple #btn-dashcam, body.simple #btn-report, body.sim
 .sight-budgets { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0 2px; }
 .sight-budget { min-height: 36px; padding: 6px 12px; border-radius: 18px; background: var(--panel-2); font-weight: 600; font-size: 14px; }
 .sight-budget[aria-pressed="true"] { background: var(--sky); color: #0B1B2B; }
+
+/* The server working out what was meant (see ask-ai.js). */
+.ask-row.is-thinking { cursor: default; color: var(--mute); }
+.ask-row.is-thinking svg { animation: ask-think 1.2s ease-in-out infinite; }
+@keyframes ask-think { 50% { opacity: .35; transform: scale(.85); } }
+@media (prefers-reduced-motion: reduce) { .ask-row.is-thinking svg { animation: none; } }

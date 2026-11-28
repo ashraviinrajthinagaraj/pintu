@@ -80,6 +80,7 @@ import { DEFAULT_LOOKS, levelAfter, rangeLeft, rangeWarning, reserveKm, tripPlan
 import { initVehicleUI } from './vehicle-ui.js';
 import { GRADES, fetchFuelPrices, isStale, keptFuelPrices, priced } from './fuel-price.js';
 import { canListen, listen, understand, understandAsk } from './voice-search.js';
+import { askAi, worthAsking } from './ask-ai.js';
 import { CrawlClock, forgetTrips, keptTrips, markLastTrip, monthSummary, recordTrip, tripMonths } from './trips.js';
 import { DriveReport, MIN_KM as REPORT_MIN_KM, monthDriving } from './drive-report.js';
 import { BUDI_GRADE, budiAfter, budiUsed, cleanBudi } from './budi.js';
@@ -197,7 +198,7 @@ const S = {
   routeError: null,
   mode: load('mode', 'car'),
   avoidTolls: load('avoidTolls', false),
-  settings: { lang: 'ms', theme: 'auto', muted: false, view3d: true, solat: true, simSpeed: 4, voiceLevel: 'full', voiceCharacter: 'standard', speedLimit: true, newDriver: false, crashDetect: true, dashcam: false, weather: true, radarMap: false, halal: false, hudMirror: true, hudInk: 'white', speedCameras: true, camerasMap: true, satellite: false, transit: false, hiking: false, backSeat: true, quietKnown: true, corners: true, tour: false, photos: true, litAtNight: true, wheelchair: false, roadWarnings: true, sayLights: false, traffic: true, trafficMap: true, offlineMap: true, keepDrive: true, keepTrips: true, saver: 'auto', name: '', commute: { ...COMMUTE_DEFAULTS }, ...load('settings', {}) },
+  settings: { lang: 'ms', theme: 'auto', muted: false, view3d: true, solat: true, simSpeed: 4, voiceLevel: 'full', voiceCharacter: 'standard', speedLimit: true, newDriver: false, crashDetect: true, dashcam: false, weather: true, radarMap: false, halal: false, hudMirror: true, hudInk: 'white', speedCameras: true, camerasMap: true, satellite: false, transit: false, hiking: false, backSeat: true, quietKnown: true, corners: true, tour: false, photos: true, aiSearch: true, litAtNight: true, wheelchair: false, roadWarnings: true, sayLights: false, traffic: true, trafficMap: true, offlineMap: true, keepDrive: true, keepTrips: true, saver: 'auto', name: '', commute: { ...COMMUTE_DEFAULTS }, ...load('settings', {}) },
   vehicles: load('vehicles', {}),
   looks: { ...DEFAULT_LOOKS, ...load('looks', {}) },
   scene: null,
@@ -647,6 +648,9 @@ function applyStaticText() {
   $('plan-wheel-icon').innerHTML = UI.wheelchair;
   $('photos-text').textContent = t('photosText');
   $('photos-on-label').textContent = t('photosOn');
+  $('set-ai-title').textContent = t('setAiSearch');
+  $('ai-text').textContent = t('aiSearchText');
+  $('ai-on-label').textContent = t('aiSearchOn');
   label($('photoview-back'), t('back'), UI.close);
   label($('photoview-prev'), t('photoPrev'), UI.back);
   label($('photoview-next'), t('photoNext'), UI.chevron);
@@ -911,6 +915,7 @@ function renderSegments() {
   $('safe-name').value = S.settings.safeName || '';
   $('safe-phone').value = S.settings.safePhone || '';
   $('photos-on').checked = S.settings.photos;
+  $('ai-on').checked = S.settings.aiSearch;
   $('lit-on').checked = S.settings.litAtNight !== false;
   $('wheelchair-on').checked = !!S.settings.wheelchair;
   $('lockturns-on').checked = !!S.settings.lockTurns;
@@ -2681,17 +2686,65 @@ function askText(ask) {
 
 function renderAskRow() {
   const row = $('search-ask');
-  const ask = S.searchFor === 'destination' || !S.searchFor ? understandAsk($('search-input').value) : null;
+  const forPlace = S.searchFor === 'destination' || !S.searchFor;
+  const q = $('search-input').value.trim();
+  // The phone's own understanding first; else what the server made of the same words.
+  const ai = S.aiAsk?.q === q ? S.aiAsk : null;
+  const ask = forPlace ? (understandAsk(q) || ai?.found || null) : null;
   S.searchAsk = ask;
-  row.hidden = !ask;
+  const thinking = forPlace && !ask && ai?.state === 'asking';
+  row.hidden = !ask && !thinking;
+  row.classList.toggle('is-thinking', thinking);
+  row.disabled = thinking;
+  if (thinking) {
+    $('search-ask-icon').innerHTML = UI.sparkle;
+    $('search-ask-label').textContent = t('askThinking');
+    return;
+  }
   if (!ask) return;
-  $('search-ask-icon').innerHTML = CATEGORY_ICONS[ask.category] || UI.pin;
-  $('search-ask-label').textContent = t('askRow', { what: askText(ask) });
+  $('search-ask-icon').innerHTML = ask.kind === 'search' ? UI.sparkle : CATEGORY_ICONS[ask.category] || UI.pin;
+  $('search-ask-label').textContent = ask.kind === 'search' ? t('askSearchFor', { q: ask.query }) : t('askRow', { what: askText(ask) });
+}
+
+// Words the phone's own lists didn't follow: the server asked what they mean (see
+// ask-ai.js), once the typing has paused, unless that's turned off.
+const AI_PAUSE_MS = 800;
+function maybeAskAi(q) {
+  clearTimeout(S.aiTimer);
+  S.aiCtrl?.abort();
+  const forPlace = S.searchFor === 'destination' || !S.searchFor;
+  if (!forPlace || !CONFIG.server || !S.settings.aiSearch || navigator.onLine === false || understandAsk(q) || !worthAsking(q)) return;
+  if (S.aiAsk?.q === q) return;
+  S.aiTimer = setTimeout(async () => {
+    const ctrl = new AbortController();
+    S.aiCtrl = ctrl;
+    S.aiAsk = { q, state: 'asking' };
+    renderAskRow();
+    const found = await askAi(q, getLang(), { signal: ctrl.signal });
+    if (ctrl.signal.aborted || S.aiAsk?.q !== q) return;
+    // A name that's just what was typed adds nothing.
+    const useful = found && !(found.kind === 'search' && found.query.toLowerCase() === q.toLowerCase());
+    S.aiAsk = { q, state: 'done', found: useful ? found : null };
+    renderAskRow();
+  }, AI_PAUSE_MS);
 }
 
 async function runAsk(ask) {
   if (!ask) return;
   const status = $('search-status');
+  // A particular place, by the name the server picked out of the words.
+  if (ask.kind === 'search') {
+    $('search-input').value = ask.query;
+    S.aiAsk = { q: ask.query, state: 'done', found: null };
+    onSearchInput();
+    return;
+  }
+  // Kinds only found along a route (R&Rs, surau, open all night), with none: searched for by name.
+  if (!NEARBY_ORDER.includes(ask.category) && !(ask.where === 'route' && tripRoute())) {
+    $('search-input').value = t(CATEGORY_LABELS[ask.category] || 'search');
+    onSearchInput();
+    return;
+  }
   // On the way: the stops along the route, when there's a route.
   if (ask.where === 'route' && tripRoute() && CATEGORY_ORDER.includes(ask.category)) {
     S.afterBack = () => openStops(ask.category);
@@ -2749,6 +2802,7 @@ function onSearchInput(raw) {
   }
   $('search-status').textContent = t('searching');
   renderAskRow();
+  maybeAskAi(q);
   S.searchTimer = setTimeout(() => runSearch(q), 350);
 }
 
@@ -12133,6 +12187,7 @@ function wire() {
   $('backseat-on').addEventListener('change', (e) => setSetting('backSeat', e.target.checked));
   $('lit-on').addEventListener('change', (e) => setSetting('litAtNight', e.target.checked));
   $('wheelchair-on').addEventListener('change', (e) => setSetting('wheelchair', e.target.checked));
+  $('ai-on').addEventListener('change', (e) => setSetting('aiSearch', e.target.checked));
   $('photos-on').addEventListener('change', (e) => {
     setSetting('photos', e.target.checked);
     renderPlacePhotos();
@@ -13051,10 +13106,19 @@ function voiceFailed(why) {
 
 // What was said, done: home, work, your car and the nearest petrol station go
 // straight there, and anything else is searched for.
-function heard(words, forWhat) {
+async function heard(words, forWhat) {
   // The search was closed or changed while listening.
   if (S.searchFor !== forWhat || $('search').hidden) return;
-  const asked = understand(words);
+  let asked = understand(words);
+  // Not followed by the phone's own lists: the server asked what it means.
+  if (asked?.kind === 'search' && forWhat === 'destination' && CONFIG.server && S.settings.aiSearch && navigator.onLine !== false && worthAsking(words)) {
+    $('search-input').value = words;
+    $('search-status').textContent = t('askThinking');
+    const found = await askAi(words, getLang());
+    if (S.searchFor !== forWhat || $('search').hidden) return;
+    $('search-status').textContent = '';
+    if (found) asked = found;
+  }
   if (!asked) {
     voiceFailed('no-speech');
     return;
@@ -13063,6 +13127,8 @@ function heard(words, forWhat) {
   // Choosing a stop, a start or your home, what you said is only ever searched for.
   if (forWhat !== 'destination' || asked.kind === 'search') {
     input.value = asked.kind === 'search' ? asked.query : words;
+    // Already asked about: not again.
+    if (asked.ai) S.aiAsk = { q: asked.query, state: 'done', found: null };
     onSearchInput();
     return;
   }

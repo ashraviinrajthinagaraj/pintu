@@ -8262,6 +8262,75 @@ await check('voice search: a refused microphone says how to fix it; silence asks
   await ctx.close();
 });
 
+await check('AI search: words the phone doesn\'t follow are asked of the server, only the words, and what it understood is offered', async () => {
+  const asked = [];
+  let hold = null;
+  const appServer = async (url) => {
+    if (url.pathname !== '/ask') return null;
+    asked.push(Object.fromEntries(url.searchParams));
+    if (hold) await hold;
+    const q = url.searchParams.get('q');
+    if (/lunch/.test(q)) return { ask: { category: 'food', term: '', where: 'here', place: '', open: true, halal: true }, by: 'gemini-3.5-flash-lite' };
+    if (/Hospital/.test(q)) return { search: 'Hospital Kuala Lumpur', by: 'gemini-3.5-flash-lite' };
+    if (/solat/.test(q)) return { ask: { category: 'surau', term: '', where: 'here', place: '', open: false, halal: false } };
+    return { none: true };
+  };
+  const { ctx, page, log } = await newApp(browser, { ...quiet, scale: 2, appServer, init: FAKE_EAR });
+  await page.evaluate(([lng, lat]) => window.__gps.push(lng, lat, { accuracy: 10 }), P.a);
+  await page.click('#where');
+  // While the server thinks: said so.
+  let release;
+  hold = new Promise((r) => { release = r; });
+  await page.fill('#search-input', 'somewhere quiet for lunch not too far');
+  await page.waitForSelector('#search-ask.is-thinking:not([hidden])');
+  assert.equal(await text(page, '#search-ask-label'), 'Memahami maksud anda…');
+  assert.equal(await page.isDisabled('#search-ask'), true);
+  release();
+  hold = null;
+  await page.waitForFunction(() => /^Cari /.test(document.getElementById('search-ask-label').textContent));
+  assert.equal(await text(page, '#search-ask-label'), 'Cari tempat makan halal · dekat anda · buka sekarang');
+  // Only the words, and the language: not where you are.
+  assert.deepEqual(asked, [{ q: 'somewhere quiet for lunch not too far', lang: 'ms' }]);
+  await page.screenshot({ path: `${shots}/ask-ai.png` });
+  await page.click('#search-ask');
+  await page.waitForSelector('#explore:not([hidden])');
+  assert.equal(await page.locator('#explore-cats [aria-checked="true"]').innerText(), 'Makan');
+  // A particular place: searched for by the name the server picked out, and not asked about again.
+  await page.click('#explore-back');
+  await page.click('#where');
+  await page.fill('#search-input', 'tolong bawa saya ke Hospital Kuala Lumpur please');
+  await page.waitForFunction(() => /Hospital Kuala Lumpur/.test(document.getElementById('search-ask-label').textContent));
+  assert.equal(await text(page, '#search-ask-label'), 'Cari \u201cHospital Kuala Lumpur\u201d');
+  await page.click('#search-ask');
+  assert.equal(await page.inputValue('#search-input'), 'Hospital Kuala Lumpur');
+  await page.waitForTimeout(1200);
+  assert.equal(asked.length, 2);
+  // Something the phone already follows, or a short name: never asked.
+  await page.fill('#search-input', 'nasi lemak dekat KLCC');
+  await page.fill('#search-input', 'Sunway Pyramid');
+  await page.waitForTimeout(1200);
+  assert.equal(asked.length, 2);
+  // Said aloud: the same. A kind of place found only on the way, with no route, is searched for by name.
+  await page.click('#search-back');
+  await page.evaluate(() => Object.assign(window.__ear, { said: 'mana tempat nak solat zohor', error: null, hold: false }));
+  await page.click('#where-mic');
+  await page.waitForFunction(() => document.getElementById('search-input').value === 'Surau');
+  assert.equal(asked.at(-1).q, 'mana tempat nak solat zohor');
+  // Turned off in Settings: nothing is sent.
+  await page.click('#search-back');
+  await page.evaluate(() => { const s = JSON.parse(localStorage.getItem('pintu.settings') || '{}'); s.aiSearch = false; localStorage.setItem('pintu.settings', JSON.stringify(s)); });
+  await page.reload();
+  await page.waitForFunction(() => window.__map?.ready);
+  assert.equal(await page.isChecked('#ai-on'), false);
+  await page.click('#where');
+  await page.fill('#search-input', 'somewhere quiet for lunch again please');
+  await page.waitForTimeout(1500);
+  assert.equal(asked.length, 3);
+  assert.equal(await vis(page, '#search-ask'), false);
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
 await check('no microphone button where the phone can\'t listen', async () => {
   const { ctx, page } = await newApp(browser, { ...quiet, init: () => { delete window.webkitSpeechRecognition; delete window.SpeechRecognition; } });
   assert.equal(await vis(page, '#where-mic'), false);

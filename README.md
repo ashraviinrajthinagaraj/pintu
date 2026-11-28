@@ -1318,6 +1318,29 @@ OpenStreetMap says it serves), only those open now, with how many more have no h
 the way" opens the stops along the route. A name with a kind word in it ("Restoran Rebung", "Nasi
 Lemak Wanjo") is searched for as a name.
 
+### AI search, for what the word lists don't follow
+
+When what's typed or said isn't understood that way, and is a sentence rather than a name (three
+words or more, or four Chinese characters), Pintu asks its server what it means (`js/ask-ai.js`,
+`server/ask.js`): typing, once it pauses for 0.8 seconds; said, straight away. Only the words and
+the language are sent, never where you are, your route or your name, and the server keeps
+nothing. It answers with a search Pintu runs itself, offered at the top of the results as the
+word lists' own would be ("Cari tempat makan halal · dekat anda · buka sekarang"), or the name of a
+particular place to search for ("Cari “Hospital Kuala Lumpur”"); said aloud, it's run at
+once. "Memahami maksud anda…" shows while it's asked.
+
+The server asks Google's Gemini first, with the voices' key (`GEMINI_API_KEY`): Gemini 3.5
+Flash-Lite, then 3.1 Flash-Lite when the first has used its day (each has its own free daily
+allowance), told the kinds of place Pintu has and made to answer in that shape. When Gemini can't
+(no key, its day used, down), Cloudflare's own Workers AI does, through the Worker's `AI` binding
+(`wrangler.toml`), with SEA-LION v4, a model made for the languages of Southeast Asia; its free
+plan has 10,000 "neurons" a day, about 25 per ask. What comes back is checked against the kinds
+Pintu has, and cut short. Google's free plan may use what's sent to improve its products (its paid
+plan doesn't); Cloudflare doesn't train on what's sent to it. Settings → **Carian AI** turns it off.
+
+Checked from GitHub (`/ask?check`, in **Check the server**), five asks in English, Malay, Manglish
+and Chinese were each understood by both, Gemini in about 0.8 seconds and SEA-LION in 0.5 to 0.9.
+
 ## Pasar malam
 
 In Explore, "Pasar malam": markets from OpenStreetMap within 15 km, tonight's first (from their
