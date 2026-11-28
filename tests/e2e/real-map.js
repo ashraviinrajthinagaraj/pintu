@@ -567,6 +567,50 @@ await check('driving in 3D: the roads around drawn with their lanes, a light sta
   }
 });
 
+await check('the lane view: the map can be dragged by mouse or finger while driving, and recentre brings it back', async () => {
+  const { ctx, page, errors } = await open(browser, {
+    styleFor: async () => demoCity('day'), laneCount: 3, tiles: true,
+    routeResponse: () => ({ trip: cityTrip() }),
+  });
+  await toPreview(page);
+  await page.click('#start');
+  await page.waitForSelector('#nav-bar');
+  await drive(page, cityTrip(), { to: 780, kph: 45, liveMs: 12 });
+  await settle(page, 2200);
+  const centre = () => page.evaluate(() => { const c = window.__map.getCenter(); return [c.lng, c.lat]; });
+  const apart = (a, b) => Math.hypot((a[0] - b[0]) * 111320, (a[1] - b[1]) * 110540);
+  assert.equal(await page.evaluate(() => window.__map.getPitch() > 60), true, 'in the lane view');
+  const before = await centre();
+  // A mouse drag: every frame's camera move used to cancel it before it began.
+  const box = await page.locator('#map canvas').first().boundingBox();
+  await page.mouse.move(box.x + box.width / 2, box.y + box.height * 0.6);
+  await page.mouse.down();
+  for (let i = 1; i <= 10; i++) await page.mouse.move(box.x + box.width / 2 + i * 8, box.y + box.height * 0.6 - i * 15);
+  await page.mouse.up();
+  const dragged = await centre();
+  assert.ok(apart(before, dragged) > 30, `moved ${apart(before, dragged)} m`);
+  assert.equal(await page.locator('#btn-recenter').isVisible(), true);
+  // It stays where it was put while the car drives on.
+  await drive(page, cityTrip(), { from: 780, to: 820, kph: 45, liveMs: 12 });
+  await page.waitForTimeout(400);
+  assert.ok(apart(dragged, await centre()) < 1);
+  // A finger too.
+  const cdp = await ctx.newCDPSession(page);
+  const at = (x, y) => [{ x, y, id: 1 }];
+  await cdp.send('Input.dispatchTouchEvent', { type: 'touchStart', touchPoints: at(200, 500) });
+  for (let i = 1; i <= 10; i++) { await cdp.send('Input.dispatchTouchEvent', { type: 'touchMove', touchPoints: at(200 + i * 5, 500 - i * 20) }); await page.waitForTimeout(16); }
+  await cdp.send('Input.dispatchTouchEvent', { type: 'touchEnd', touchPoints: [] });
+  assert.ok(apart(dragged, await centre()) > 30);
+  // Back to the car.
+  await page.click('#btn-recenter');
+  await drive(page, cityTrip(), { from: 820, to: 840, kph: 45, liveMs: 12 });
+  await settle(page, 1200);
+  assert.equal(await page.locator('#btn-recenter').isVisible(), false);
+  assert.ok(apart(before, await centre()) < 200, 'following the car again');
+  await ctx.close();
+  assert.deepEqual(errors, []);
+});
+
 await check('satellite: photos under the roads and names, no drawn buildings, and an arrow on the road at the turn', async () => {
   const trip = prepareTrip(cityTrip());
   const turn = trip.maneuvers.find((m) => m.type === 10).beginDist;

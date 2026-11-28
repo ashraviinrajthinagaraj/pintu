@@ -361,6 +361,7 @@ export class MapView {
       this.map.on(ev, (e) => { if (e.originalEvent) this.onUserMove?.(); });
     }
     this._wireLongPress();
+    this._wireHeld();
     this.map.on('click', 'pintu-alt-hit', (e) => {
       const f = e.features && e.features[0];
       if (f) this.onAltTap?.(f.properties.index);
@@ -1273,6 +1274,20 @@ export class MapView {
     try { this.map?.setPixelRatio?.(mapPixelRatio(on)); } catch { /* an older map library: sharpness stays */ }
   }
 
+  // A finger (or the mouse) on the map: while it's there, the camera isn't moved
+  // for following. Moving it stops the map's own gesture handling, so a drag
+  // while driving never got going: every frame's move cancelled it.
+  _wireHeld() {
+    const box = this.map.getCanvasContainer();
+    const press = () => { this.held = true; };
+    const lift = (e) => { if (!e.touches?.length) this.held = false; };
+    box.addEventListener('touchstart', press, { passive: true });
+    box.addEventListener('touchend', lift, { passive: true });
+    box.addEventListener('touchcancel', lift, { passive: true });
+    box.addEventListener('mousedown', press);
+    addEventListener('mouseup', () => { this.held = false; });
+  }
+
   _wireLongPress() {
     const cancel = () => { clearTimeout(this.pressTimer); this.pressTimer = null; };
     this.map.on('touchstart', (e) => {
@@ -1574,6 +1589,7 @@ export class MapView {
   }
 
   pose(lng, lat, bearing, zoom, pitch, padding) {
+    if (this.held) return;
     this.map?.jumpTo({ center: [lng, lat], bearing: bearing ?? this.map.getBearing(), zoom, pitch, padding });
   }
 
