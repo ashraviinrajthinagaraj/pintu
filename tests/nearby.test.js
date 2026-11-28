@@ -1,10 +1,12 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { NEARBY, NEARBY_ORDER, findNearby, nearbyQuery, parseNearby, rankNearby } from '../js/nearby.js';
+import { NEARBY, NEARBY_ORDER, findNearby, fromSearch, nearbyQuery, parseNearby, rankNearby } from '../js/nearby.js';
 import { kindLabel } from '../js/kinds.js';
 import { clearPlacesCache } from '../js/places.js';
 import { tilesAround } from '../js/parking.js';
 import { encodeTile } from './helpers/mvt.js';
+import { CONFIG } from '../js/config.js';
+import { forgetDriveThrus } from '../js/drivethru-data.js';
 
 const here = { lng: 101.7, lat: 3.15 };
 const at = (dx, props) => ({ lng: here.lng + dx, lat: here.lat, props });
@@ -18,6 +20,7 @@ function tileServer(features) {
       const [, x, y] = String(url).match(/14\/(\d+)\/(\d+)/).map(Number);
       return new Response(encodeTile({ z: 14, x, y }, { poi: features.map((f, i) => ({ id: i + 1, ...f })) }));
     }
+    if (String(url).startsWith(CONFIG.search.url)) return fetchImpl.search ? fetchImpl.search(new URL(url)) : new Response('', { status: 500 });
     return fetchImpl.overpass ? fetchImpl.overpass(init) : new Response('', { status: 500 });
   };
   fetchImpl.asked = asked;
@@ -53,14 +56,89 @@ test('closest first, each once, and none too far', () => {
   assert.ok(list[0].distance > 100 && list[0].distance < 120);
 });
 
-test('enough in the tiles means nothing else is asked', async () => {
+test('enough from the tiles and the search server means OpenStreetMap isn\'t asked', async () => {
   clearPlacesCache();
   const fetchImpl = tileServer(Array.from({ length: 10 }, (_, i) => at(0.001 * (i + 1), { name: `Restoran ${i}`, class: 'restaurant', subclass: 'restaurant' })));
   const list = await findNearby(here, 'food', { fetchImpl, tileUrl: TILE_URL, servers: ['https://o.test/a'] });
   assert.equal(list[0].name, 'Restoran 0');
   assert.equal(list[0].kind, 'restaurant');
-  assert.ok(fetchImpl.asked.every((u) => u.startsWith('https://t.test/')));
-  assert.ok(fetchImpl.asked.length <= tilesAround(here.lng, here.lat, 2500).length);
+  assert.ok(!fetchImpl.asked.some((u) => u.startsWith('https://o.test/')));
+  assert.ok(fetchImpl.asked.filter((u) => u.startsWith('https://t.test/')).length <= tilesAround(here.lng, here.lat, 2500).length);
+});
+
+const feature = (id, dx, key, value, name) => ({ type: 'Feature', geometry: { type: 'Point', coordinates: [here.lng + dx, here.lat] }, properties: { osm_type: 'N', osm_id: id, osm_key: key, osm_value: value, name } });
+
+test('the search server\'s hospitals shown at once; OpenStreetMap\'s join them when it answers, each place once', async () => {
+  clearPlacesCache();
+  const fetchImpl = tileServer([]);
+  let asked;
+  fetchImpl.search = async (url) => {
+    asked = url;
+    return new Response(JSON.stringify({ features: [
+      feature(1, 0.05, 'amenity', 'hospital', 'Hospital Tuanku Ja\'afar'),
+      feature(2, 0.02, 'amenity', 'hospital', 'KPJ Seremban'),
+      // A clinic the server sent anyway: not asked for.
+      feature(3, 0.01, 'amenity', 'clinic', 'Klinik'),
+    ] }));
+  };
+  fetchImpl.overpass = async () => {
+    await new Promise((r) => setTimeout(r, 300));
+    return new Response(JSON.stringify({ elements: [
+      { type: 'node', id: 2, lat: here.lat, lon: here.lng + 0.0201, tags: { amenity: 'hospital', name: 'KPJ Seremban' } },
+      { type: 'way', id: 9, center: { lat: here.lat, lon: here.lng + 0.1 }, tags: { amenity: 'hospital', name: 'Hospital Rembau' } },
+    ] }));
+  };
+  const parts = [];
+  const list = await findNearby(here, 'hospital', { fetchImpl, tileUrl: TILE_URL, servers: ['https://o.test/a'], onPart: (l) => parts.push(l.map((p) => p.name)) });
+  assert.deepEqual(asked.searchParams.getAll('include'), ['osm.amenity.hospital']);
+  assert.equal(asked.searchParams.get('q'), null, 'by kind, not by name');
+  // Within 30 km: a box about 60 km across.
+  const [w, so, e, n] = asked.searchParams.get('bbox').split(',').map(Number);
+  assert.ok(Math.abs((e - w) * 111.32 * Math.cos((here.lat * Math.PI) / 180) - 60) < 1 && Math.abs((n - so) * 110.54 - 60) < 1);
+  assert.deepEqual(parts.find((x) => x.length), ['KPJ Seremban', 'Hospital Tuanku Ja\'afar'], 'shown before OpenStreetMap answered');
+  assert.deepEqual(list.map((p) => p.name), ['KPJ Seremban', 'Hospital Tuanku Ja\'afar', 'Hospital Rembau']);
+  clearPlacesCache();
+});
+
+test('several kinds asked for as any of them, in one "include", commas between', async () => {
+  let asked;
+  const fetchImpl = async (url) => { asked = new URL(url); return new Response(JSON.stringify({ features: [feature(4, 0.01, 'amenity', 'cafe', 'Kopitiam'), feature(5, 0.01, 'shop', 'bakery', 'Roti')] })); };
+  const list = await fromSearch(here, NEARBY.food.photon, { fetchImpl, radius: 3000 });
+  assert.deepEqual(asked.searchParams.getAll('include'), ['osm.amenity.restaurant,osm.amenity.fast_food,osm.amenity.cafe,osm.amenity.food_court']);
+  assert.deepEqual(list.map((p) => [p.id, p.name, p.kind]), [['node/4', 'Kopitiam', 'cafe']]);
+});
+
+test('drive-thrus from the copy kept with the app, nearest first, no server asked', async () => {
+  clearPlacesCache();
+  forgetDriveThrus();
+  const asked = [];
+  const fetchImpl = async (url) => {
+    asked.push(String(url));
+    if (String(url) === './data/drivethru.json') {
+      return new Response(JSON.stringify({ places: [
+        ['w1', here.lat, here.lng + 0.05, 'McDonald\'s Jalan Jauh', 'fast_food'],
+        ['n2', here.lat, here.lng + 0.01, 'KFC DT', 'fast_food', '24/7'],
+        ['n3', here.lat + 1, here.lng, 'Too far', 'fast_food'],
+      ] }));
+    }
+    return new Response('', { status: 500 });
+  };
+  const list = await findNearby(here, 'drivethru', { fetchImpl, tileUrl: TILE_URL, servers: ['https://o.test/a'] });
+  assert.deepEqual(list.map((p) => [p.name, p.hours]), [['KFC DT', '24/7'], ['McDonald\'s Jalan Jauh', undefined]]);
+  assert.deepEqual(asked, ['./data/drivethru.json'], 'no tiles, no OpenStreetMap');
+  forgetDriveThrus();
+});
+
+test('OpenStreetMap too slow: what the others found, not a wait without end', async () => {
+  clearPlacesCache();
+  const fetchImpl = tileServer([]);
+  fetchImpl.search = async () => new Response(JSON.stringify({ features: [feature(1, 0.01, 'amenity', 'toilets', 'Tandas Awam')] }));
+  fetchImpl.overpass = (init) => new Promise(() => {});
+  const t0 = Date.now();
+  const list = await findNearby(here, 'toilets', { fetchImpl, tileUrl: TILE_URL, servers: ['https://o.test/a'], osmWait: 300 });
+  assert.deepEqual(list.map((p) => p.name), ['Tandas Awam']);
+  assert.ok(Date.now() - t0 < 2000);
+  clearPlacesCache();
 });
 
 test('few in the tiles: OpenStreetMap fills in, further out', async () => {

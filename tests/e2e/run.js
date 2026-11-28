@@ -95,7 +95,7 @@ async function pickPlace(page, n = 0) {
   if (await page.locator('#placecard').isVisible()) await page.click('#placecard-go');
 }
 
-async function newApp(browser, { humanVoices = true, realAudio = false, tiles, hangAll = false, forecast, warnings, appServer, photonFeatures, url: startUrl, viewport = { width: 390, height: 844 }, stadia = 401, voices = [{ lang: 'ms-MY', name: 'Malay' }, { lang: 'en-GB', name: 'British' }], routeResponse, storage, mapFail, sw = 'block', scale = 1, locale = 'ms-MY', overpass = OVERPASS, alongData, solat, traffic, tomtom, fuel, init, hub, transit, terrain, radar, radarClock = () => Date.now(), haze, wiki, roads, roadways, corners, marine, sightsData } = {}) {
+async function newApp(browser, { humanVoices = true, realAudio = false, tiles, hangAll = false, forecast, warnings, appServer, photonFeatures, url: startUrl, viewport = { width: 390, height: 844 }, stadia = 401, voices = [{ lang: 'ms-MY', name: 'Malay' }, { lang: 'en-GB', name: 'British' }], routeResponse, storage, mapFail, sw = 'block', scale = 1, locale = 'ms-MY', overpass = OVERPASS, alongData, solat, traffic, tomtom, fuel, init, hub, transit, terrain, radar, radarClock = () => Date.now(), haze, wiki, roads, roadways, corners, marine, sightsData, photonNear, driveThrus } = {}) {
   const ctx = await browser.newContext({ viewport, deviceScaleFactor: scale, hasTouch: true, serviceWorkers: sw, locale, timezoneId: 'Asia/Kuala_Lumpur' });
   const log = { roadways: [], corners: [], hours: [], dropoff: [], marine: [], sightsData: 0, wiki: [], haze: 0, sea: [], stadia: 0, alongData: 0, sgCameras: 0, transit: [], fossgis: [], matrix: [], compare: [], photon: [], overpass: [], solat: [], trace: [], tiles: [], forecast: [], warnings: 0, server: [], traffic: [], tomtom: [], fuel: [], hub: [], terrain: [], radar: [], errors: [], external: new Set() };
   // Never the real server: a stand-in if the test wants one, and otherwise as if there were none.
@@ -120,6 +120,13 @@ async function newApp(browser, { humanVoices = true, realAudio = false, tiles, h
     log.sightsData++;
     if (!sightsData) return route.fulfill({ status: 404, body: 'not found' });
     return route.fulfill({ contentType: 'application/json', body: serialiseSights(compactSights(sightsData, '2026-11-28')) });
+  });
+  // The drive-thrus kept with the app: none unless a test gives them (rows as
+  // scripts/drivethru-data.mjs writes them).
+  await ctx.route('**/data/drivethru.json', async (route) => {
+    log.driveThrus = (log.driveThrus || 0) + 1;
+    if (!driveThrus) return route.fulfill({ status: 404, body: 'not found' });
+    return route.fulfill({ contentType: 'application/json', body: JSON.stringify({ updated: '2026-11-28', places: driveThrus }) });
   });
   // Land, ferries and airports for the way across the sea: the tests' rough world.
   await ctx.route('**/data/sea/**', async (route) => {
@@ -276,7 +283,7 @@ async function newApp(browser, { humanVoices = true, realAudio = false, tiles, h
       (/opening_hours|;(node|way|relation)\(\d+\);out tags center;/.test(plain) ? log.hours : /kiss_ride/.test(plain) ? log.dropoff : log.overpass).push(body);
       if (log.overpassFail) return route.abort();
       const asked = decodeURIComponent((route.request().postData() || '').replace(/\+/g, ' '));
-      const answer = typeof overpass === 'function' ? overpass(asked) : overpass;
+      const answer = await (typeof overpass === 'function' ? overpass(asked) : overpass);
       if (answer?.__status) return route.fulfill({ status: answer.__status, body: '', headers: CORS });
       return route.fulfill({ json: answer, headers: CORS });
     }
@@ -329,6 +336,7 @@ async function newApp(browser, { humanVoices = true, realAudio = false, tiles, h
       if (log.searchFail) return route.abort();
       const q = new URL(url).searchParams.get('q');
       if (url.includes('/reverse')) return route.fulfill({ json: { features: [PHOTON.features[0]] }, headers: CORS });
+      if (url.includes('include=') && photonNear) return route.fulfill({ json: { features: photonNear(new URL(url)) }, headers: CORS });
       if (url.includes('include=')) {
         log.photonStops = (log.photonStops || 0) + 1;
         if (log.photonStopsFail) return route.abort();
@@ -2453,6 +2461,13 @@ await check('stops: searches along the route, adds one, routes through it', asyn
   assert.match(first, /Petronas Ampang/);
   assert.match(first, /lagi, sampai \d+:\d\d/);
   assert.match(first, /ke kiri laluan/);
+  // What each adds to the drive: off the route before it and back on after, facing the way you go.
+  await page.waitForSelector('#stops-list .place .stop-adds');
+  const adds = await page.$$eval('#stops-list .stop-adds', (els) => els.map((e) => e.textContent));
+  assert.ok(adds.every((x) => /^(Menambah \d+ min pada perjalanan|Hampir tiada tambahan masa)$/.test(x)), adds.join(' | '));
+  const m = log.matrix.at(-1);
+  assert.equal(m.sources.length, m.targets.length);
+  assert.ok(Number.isFinite(m.sources[0].heading) && Number.isFinite(m.targets.at(-1).heading));
   assert.ok(await page.evaluate(() => document.querySelectorAll('.map-pin').length) >= 2, 'pins on the map');
   await noOverflow(page, 'stops');
   await page.waitForTimeout(300);
@@ -5106,9 +5121,20 @@ await check('drive-thrus and places open all night: on the way, and near you, wi
   await page.screenshot({ path: `${shots}/open-all-night.png` });
   await page.locator('.cat', { hasText: 'Pandu lalu' }).click();
   await page.waitForFunction(() => /McDonald/.test(document.getElementById('stops-list').textContent));
-  assert.ok(log.overpass.some((q) => /drive_through/.test(decodeURIComponent(q))));
+  assert.ok(log.overpass.some((q) => /drive_through/.test(decodeURIComponent(q))), 'none kept with the app here, so OpenStreetMap is asked');
   assert.deepEqual(log.errors, []);
   await ctx.close();
+  // Kept with the app: near you at once, with no server asked.
+  const kept = await newApp(browser, { ...quiet, overpass, driveThrus: [['n41', 3.1502, 101.7055, 'McDonald\'s Ampang', 'fast_food', '24/7'], ['n44', 3.40, 101.90, 'Jauh Sangat', 'fast_food']] });
+  await kept.page.evaluate(([lng, lat]) => window.__map.jumpTo({ center: [lng, lat], zoom: 14 }), P.a);
+  await kept.page.locator('.explore-chip', { hasText: 'Tempat menarik' }).click();
+  await kept.page.locator('#explore-cats .cat', { hasText: 'Pandu lalu' }).click();
+  await kept.page.waitForFunction(() => /McDonald's Ampang/.test(document.getElementById('explore-list').textContent));
+  assert.doesNotMatch(await text(kept.page, '#explore-list'), /Jauh Sangat/);
+  assert.equal(await text(kept.page, '#explore-status'), '');
+  assert.ok(!kept.log.overpass.some((q) => /drive_through/.test(decodeURIComponent(q))));
+  assert.deepEqual(kept.log.errors, []);
+  await kept.ctx.close();
 });
 
 await check('holidays by state: KL to Shah Alam on the Sultan of Selangor\'s birthday, a holiday there and not here', async () => {
@@ -7879,6 +7905,35 @@ await check('nearby: few in the map tiles, so OpenStreetMap is asked further out
   await page.click('#explore-back');
   await page.waitForSelector('#idle:not([hidden])');
   assert.equal(await page.locator('.map-pin').count(), 0);
+  await ctx.close();
+});
+
+await check('nearby: hospitals from the search server at once, while OpenStreetMap is slow, and its own added when it answers', async () => {
+  const hospital = (id, lng, lat, name) => ({ type: 'Feature', geometry: { type: 'Point', coordinates: [lng, lat] }, properties: { osm_type: 'W', osm_id: id, osm_key: 'amenity', osm_value: 'hospital', name } });
+  const asked = [];
+  let answer;
+  const { ctx, page, log } = await newApp(browser, {
+    ...quiet,
+    tiles: [],
+    photonNear: (url) => { asked.push(url.searchParams.getAll('include')); return [hospital(1, 101.72, 3.16, 'Hospital Kuala Lumpur'), hospital(2, 101.75, 3.12, 'Hospital Pantai')]; },
+    // OpenStreetMap: slow, till the test lets it answer.
+    overpass: (q) => (/"hospital"/.test(q) ? new Promise((r) => { answer = () => r({ elements: [{ type: 'way', id: 3, center: { lat: 3.10, lon: 101.65 }, tags: { amenity: 'hospital', name: 'Pusat Perubatan Universiti Malaya' } }] }); }) : { elements: [] }),
+  });
+  await page.evaluate(([lng, lat]) => window.__map.jumpTo({ center: [lng, lat], zoom: 14 }), P.a);
+  await page.locator('.explore-chip', { hasText: 'Tempat menarik' }).click();
+  await page.locator('#explore-cats .cat', { hasText: 'Hospital' }).click();
+  await page.waitForFunction(() => document.querySelectorAll('#explore-list .place').length === 2);
+  assert.deepEqual(asked.at(-1), ['osm.amenity.hospital']);
+  assert.equal(await text(page, '#explore-status'), 'Mencari lagi…');
+  assert.match(await text(page, '#explore-list'), /Hospital Kuala Lumpur[\s\S]*Hospital Pantai/);
+  // OpenStreetMap asked too, once the quick ones had too few.
+  for (let i = 0; i < 60 && !answer; i++) await page.waitForTimeout(100);
+  assert.ok(log.overpass.some((b) => /hospital/.test(decodeURIComponent(b))));
+  answer();
+  await page.waitForFunction(() => document.querySelectorAll('#explore-list .place').length === 3);
+  assert.match(await text(page, '#explore-list'), /Pusat Perubatan Universiti Malaya/);
+  assert.equal(await text(page, '#explore-status'), '');
+  assert.deepEqual(log.errors, []);
   await ctx.close();
 });
 

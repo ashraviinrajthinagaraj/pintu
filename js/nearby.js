@@ -1,5 +1,6 @@
-// Places worth going to near you: from the map's own tiles first, and from
-// OpenStreetMap when the tiles have too few.
+// Places worth going to near you: from the map's own tiles, the search server
+// (asked by kind) and OpenStreetMap all at once, each shown as it answers, so
+// a busy OpenStreetMap server never leaves you looking at nothing.
 import { CONFIG } from './config.js';
 import { haversine } from './geo.js';
 import { within } from './net.js';
@@ -7,6 +8,7 @@ import { tilesAround } from './parking.js';
 import { overpass } from './places.js';
 import { readPlaces, tileAddress } from './tiles.js';
 import { halalOf } from './halal.js';
+import { loadDriveThrus } from './drivethru-data.js';
 
 const FOOD = new Set(['restaurant', 'fast_food', 'food_court', 'cafe']);
 const SIGHTS = new Set(['attraction', 'museum', 'viewpoint', 'theme_park', 'zoo', 'aquarium', 'gallery', 'monument', 'memorial', 'castle', 'ruins', 'fort']);
@@ -18,23 +20,27 @@ export const NEARBY = {
     tile: (p) => !!p.name && (SIGHTS.has(p.subclass) || SIGHTS.has(p.class)),
     query: '["tourism"~"^(attraction|museum|viewpoint|theme_park|zoo|aquarium|gallery)$"]["name"]',
     radius: 10000,
+    photon: ['osm.tourism.attraction', 'osm.tourism.museum', 'osm.tourism.viewpoint', 'osm.tourism.theme_park', 'osm.tourism.zoo', 'osm.tourism.aquarium', 'osm.tourism.gallery'],
   },
   food: {
     tile: (p) => !!p.name && (FOOD.has(p.subclass) || FOOD.has(p.class)),
     query: '["amenity"~"^(restaurant|fast_food|cafe|food_court)$"]["name"]',
     radius: 3000,
+    photon: ['osm.amenity.restaurant', 'osm.amenity.fast_food', 'osm.amenity.cafe', 'osm.amenity.food_court'],
   },
-  drivethru: { tile: () => false, query: '["drive_through"="yes"]', radius: 10000 },
-  fuel: { tile: (p) => p.class === 'fuel' || p.subclass === 'fuel', query: '["amenity"="fuel"]', radius: 6000 },
-  ev: { tile: (p) => p.subclass === 'charging_station', query: '["amenity"="charging_station"]', radius: 15000 },
-  hospital: { tile: (p) => p.subclass === 'hospital', query: '["amenity"="hospital"]', radius: 30000 },
+  // The map's tiles don't say which have one: kept with the app (see drivethru-data.js).
+  drivethru: { tile: () => false, query: '["drive_through"="yes"]', radius: 10000, kept: loadDriveThrus },
+  fuel: { tile: (p) => p.class === 'fuel' || p.subclass === 'fuel', query: '["amenity"="fuel"]', radius: 6000, photon: ['osm.amenity.fuel'] },
+  ev: { tile: (p) => p.subclass === 'charging_station', query: '["amenity"="charging_station"]', radius: 15000, photon: ['osm.amenity.charging_station'] },
+  hospital: { tile: (p) => p.subclass === 'hospital', query: '["amenity"="hospital"]', radius: 30000, photon: ['osm.amenity.hospital'] },
   hotel: {
     tile: (p) => !!p.name && (p.class === 'lodging' || STAYS.has(p.subclass)),
     query: '["tourism"~"^(hotel|motel|guest_house|hostel|resort)$"]["name"]',
     radius: 10000,
+    photon: ['osm.tourism.hotel', 'osm.tourism.motel', 'osm.tourism.guest_house', 'osm.tourism.hostel'],
   },
   // Pasar malam: markets, with the nights they're on from their hours (see marketNights).
-  market: { tile: () => false, query: '["amenity"="marketplace"]', radius: 15000, overpassOnly: true },
+  market: { tile: () => false, query: '["amenity"="marketplace"]', radius: 15000, overpassOnly: true, photon: ['osm.amenity.marketplace'] },
   // Somewhere for the weekend, further out: waterfalls, beaches, forests, the
   // zoo, a viewpoint, a museum. Each kind asked as far as it's worth driving.
   ideas: {
@@ -45,22 +51,27 @@ export const NEARBY = {
       ['["tourism"="viewpoint"]["name"]', 40000], ['["tourism"="museum"]["name"]', 20000], ['["leisure"="park"]["name"]["wikidata"]', 25000],
     ],
     radius: 90000,
+    photon: ['osm.waterway.waterfall', 'osm.natural.waterfall', 'osm.natural.beach', 'osm.leisure.nature_reserve', 'osm.tourism.theme_park', 'osm.tourism.zoo', 'osm.tourism.aquarium', 'osm.tourism.viewpoint', 'osm.tourism.museum'],
   },
   // Toilets: mapped ones (in malls, R&Rs, parks), and playgrounds, for a break with children.
-  toilets: { tile: () => false, query: '["amenity"="toilets"]', radius: 3000, overpassOnly: true },
-  playground: { tile: () => false, query: '["leisure"="playground"]', radius: 5000, overpassOnly: true },
+  toilets: { tile: () => false, query: '["amenity"="toilets"]', radius: 3000, overpassOnly: true, photon: ['osm.amenity.toilets'] },
+  playground: { tile: () => false, query: '["leisure"="playground"]', radius: 5000, overpassOnly: true, photon: ['osm.leisure.playground'] },
   // Somewhere to watch the sun go down: viewpoints and beaches (see sunset.js).
   sunset: {
     tile: () => false,
     queries: [['["tourism"="viewpoint"]', 40000], ['["natural"="beach"]["name"]', 60000]],
     radius: 60000,
+    photon: ['osm.tourism.viewpoint', 'osm.natural.beach'],
   },
 };
 export const NEARBY_ORDER = ['sights', 'food', 'market', 'ideas', 'sunset', 'toilets', 'playground', 'drivethru', 'fuel', 'ev', 'hotel', 'hospital'];
 
 const TILE_RADIUS = 2500;
 const TILE_WAIT_MS = 6000;
-const ENOUGH = 8;
+const SEARCH_WAIT_MS = 6000;
+const QUICK_MS = 2500;       // the tiles and the search server, waited for this long before OpenStreetMap is asked too
+const ENOUGH = 8;            // that many from them, and OpenStreetMap isn't needed
+const OSM_WAIT_MS = 25000;   // OpenStreetMap's busy servers: no longer than this, with the others shown meanwhile
 const MAX_SHOWN = 30;
 
 const at = (center) => `${center.lat.toFixed(5)},${center.lng.toFixed(5)}`;
@@ -143,6 +154,37 @@ async function fromTiles(center, category, { signal, fetchImpl, tileUrl }) {
   return { found, ok: read >= tiles.length / 2 };
 }
 
+// The search server, asked for places of these kinds within `radius` of a
+// point (or with this in their name): [{ id, name, kind, lng, lat }]. The
+// kinds go in one "include", commas between, meaning any of them; given
+// separately it would want a place to be all of them, and find none.
+export const searchBox = (center, radius) => {
+  const dLat = radius / 110540, dLng = radius / (111320 * Math.cos((center.lat * Math.PI) / 180));
+  return [center.lng - dLng, center.lat - dLat, center.lng + dLng, center.lat + dLat].map((x) => x.toFixed(4)).join(',');
+};
+export async function fromSearch(center, include, { signal, fetchImpl, term = '', limit = 50, radius }) {
+  const params = new URLSearchParams({ lat: center.lat.toFixed(4), lon: center.lng.toFixed(4), limit: String(limit), include: include.join(',') });
+  if (term) params.set('q', term);
+  if (radius) params.set('bbox', searchBox(center, radius));
+  const json = await within(SEARCH_WAIT_MS, signal, async (s) => {
+    const res = await fetchImpl(`${CONFIG.search.url}?${params}`, { signal: s });
+    if (!res.ok) throw new Error(`search ${res.status}`);
+    return res.json();
+  });
+  const out = [];
+  for (const f of json.features || []) {
+    const p = f.properties || {};
+    // Only what was asked for, in case a server ignores the filter.
+    if (!include.includes(`osm.${p.osm_key}.${p.osm_value}`)) continue;
+    const [lng, lat] = f.geometry?.coordinates || [];
+    if (!Number.isFinite(lat) || !Number.isFinite(lng)) continue;
+    out.push({ id: `${p.osm_type === 'N' ? 'node' : p.osm_type === 'W' ? 'way' : 'relation'}/${p.osm_id}`, name: p.name || '', kind: p.osm_value, lng, lat });
+  }
+  return out;
+}
+
+// All the sources at once; `onPart(list)` with what's found so far, each time
+// one answers. Throws only when none could be asked.
 export async function findNearby(center, category, {
   signal = new AbortController().signal,
   fetchImpl = (...a) => fetch(...a),
@@ -150,28 +192,57 @@ export async function findNearby(center, category, {
   servers = CONFIG.overpass,
   tags = false,     // what OpenStreetMap says about each place is wanted (halal food), not only where
   term = '',        // one kind of food, by name
+  onPart,
+  osmWait = OSM_WAIT_MS,
 } = {}) {
-  if (term && category === 'food') {
-    const json = await overpass(termQuery(term, center), { signal, fetchImpl, servers });
-    if (!json) throw new Error('nothing answered');
-    return rankNearby(parseNearby(json), center, 5000);
-  }
-  const { radius } = NEARBY[category];
+  const cat = NEARBY[category];
+  const byName = !!(term && category === 'food');
+  const radius = byName ? 5000 : cat.radius;
+  const most = category === 'ideas' ? 400 : MAX_SHOWN;
+  const got = { osm: null, kept: null, search: null, tiles: null };
+  // OpenStreetMap's first: it says more about each place than the others do.
+  const ranked = () => rankNearby([...(got.osm || []), ...(got.kept || []), ...(got.search || []), ...(got.tiles || [])], center, radius, most);
+  const asks = [];
+  const ask = (key, run) => {
+    const done = run().then((list) => {
+      if (signal.aborted) return;
+      got[key] = list;
+      onPart?.(ranked());
+    }, () => {});
+    asks.push(done);
+    return done;
+  };
+  if (cat.kept && !byName) ask('kept', () => cat.kept({ fetchImpl }));
   // Nothing in the map's tiles says which nights a market is on, or where the waterfalls are.
-  if (NEARBY[category].queries || NEARBY[category].overpassOnly) {
-    const json = await overpass(nearbyQuery(category, center), { signal, fetchImpl, servers });
-    if (!json) throw new Error('nothing answered');
-    return rankNearby(parseNearby(json), center, radius, category === 'ideas' ? 400 : MAX_SHOWN);
+  if (!byName && !cat.queries && !cat.overpassOnly && !cat.kept) {
+    ask('tiles', async () => {
+      const t = await fromTiles(center, category, { signal, fetchImpl, tileUrl });
+      if (!t.ok && !t.found.length) throw new Error('no tiles');
+      return t.found;
+    });
   }
-  const tiles = await fromTiles(center, category, { signal, fetchImpl, tileUrl });
-  let ranked = rankNearby(tiles.found, center, radius);
-  if (ranked.length >= ENOUGH && !tags) return ranked;
-  // Too few close by, or the tiles couldn't be read: OpenStreetMap, further out.
-  const json = await overpass(nearbyQuery(category, center), { signal, fetchImpl, servers }).catch(() => null);
-  // OpenStreetMap's first: it says more about each place than the tiles do.
-  if (json) ranked = rankNearby([...parseNearby(json), ...tiles.found], center, radius);
-  else if (!tiles.ok) throw new Error('nothing answered');
-  return ranked;
+  if (cat.photon?.length) ask('search', () => fromSearch(center, cat.photon, { signal, fetchImpl, term: byName ? term : '', radius }));
+  // The quick ones first, for a moment: with enough from them, and nothing more
+  // wanted about each place that only OpenStreetMap says (whether food is
+  // halal, which nights a market is on), that's all.
+  const quickWill = !tags && !byName && !cat.overpassOnly && !cat.queries;
+  if (asks.length && quickWill) {
+    let timer;
+    await Promise.race([Promise.all(asks), new Promise((r) => { timer = setTimeout(r, QUICK_MS); })]);
+    clearTimeout(timer);
+    if (signal.aborted) return [];
+    // The kept copy has them all: OpenStreetMap would add nothing.
+    if (ranked().length >= ENOUGH || got.kept) { await Promise.all(asks); return ranked(); }
+  }
+  ask('osm', async () => {
+    const json = await within(osmWait, signal, (s) => overpass(byName ? termQuery(term, center) : nearbyQuery(category, center), { signal: s, fetchImpl, servers }));
+    if (!json) throw new Error('nothing answered');
+    return parseNearby(json);
+  });
+  await Promise.all(asks);
+  if (signal.aborted) return [];
+  if (!got.osm && !got.search && !got.tiles) throw new Error('nothing answered');
+  return ranked();
 }
 
 /* ---------- Pasar malam ---------- */

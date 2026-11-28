@@ -6,6 +6,7 @@ import { bearing, haversine, projectOnSegment } from './geo.js';
 import { cancelled, within } from './net.js';
 import { readPlaces, tileAddress, tilesAlongRoute } from './tiles.js';
 import { halalOf } from './halal.js';
+import { loadDriveThrus } from './drivethru-data.js';
 
 const MUSLIM_NAME = /masjid|surau|musolla|musalla|musala|mosque|madrasah|مسجد|\bal[- ]/i;
 const REST_NAME = /\br\s?&\s?r\b|\brnr\b|kawasan rehat|hentian rehat|rehat dan rawat|hentian sebelah|rest area/i;
@@ -38,8 +39,9 @@ export const CATEGORIES = {
   // Toilets, and playgrounds for a break with children: OpenStreetMap is asked.
   toilets: { filter: '["amenity"="toilets"]', radius: 1500, photon: [], tile: () => false, partial: true },
   playground: { filter: '["leisure"="playground"]', radius: 2000, photon: [], tile: () => false, partial: true },
-  // Drive-thrus: the map's tiles don't say which, so OpenStreetMap is asked.
-  drivethru: { filter: '["drive_through"="yes"]', radius: 1500, photon: [], tile: () => false, partial: true },
+  // Drive-thrus: the map's tiles don't say which, so the copy kept with the app
+  // (see drivethru-data.js), or else OpenStreetMap.
+  drivethru: { filter: '["drive_through"="yes"]', radius: 1500, photon: [], tile: () => false, partial: true, kept: loadDriveThrus },
   // Open all night, so lit and busy late: petrol stations and places to eat.
   night: {
     filter: '["opening_hours"="24/7"]["amenity"~"^(fuel|fast_food|restaurant|cafe)$"]', radius: 1500, photon: [],
@@ -378,6 +380,20 @@ export async function overpassAlong(route, queryFor, { padM, chunkM, signal, onP
   return { elements, asked: boxes.length, failed };
 }
 
+// From a copy kept with the app: those near the road ahead, roughly (rankInto
+// measures them properly). Null when it can't be had.
+async function fromKept(route, category, fromS, { fetchImpl }) {
+  const load = CATEGORIES[category].kept;
+  const all = await load({ fetchImpl }).catch(() => null);
+  if (!all) return null;
+  const pts = routeSample(route, fromS);
+  const m = (CATEGORIES[category].radius * 1.3) / 111000;
+  let w = Infinity, so = Infinity, e = -Infinity, n = -Infinity;
+  for (const [lng, lat] of pts) { w = Math.min(w, lng); e = Math.max(e, lng); so = Math.min(so, lat); n = Math.max(n, lat); }
+  return all.filter((p) => p.lng >= w - m && p.lng <= e + m && p.lat >= so - m && p.lat <= n + m)
+    .map((p) => ({ id: p.id, category, name: p.name, brand: '', lat: p.lat, lng: p.lng, ...(p.hours ? { hours: p.hours } : {}) }));
+}
+
 async function fromOverpass(route, category, fromS, { signal, fetchImpl, servers, waits }) {
   const json = await overpass(buildQuery(category, routeSample(route, fromS)), { signal, fetchImpl, servers, waits });
   return json ? parseElements(json, category) : null;
@@ -398,8 +414,9 @@ async function fromPhoton(route, category, fromS, { signal, fetchImpl, waits }) 
   let answered = false;
   for (const [lng, lat] of points) {
     if (signal.aborted) break;
-    const params = new URLSearchParams({ lat: lat.toFixed(4), lon: lng.toFixed(4), limit: '15' });
-    for (const include of photon) params.append('include', include);
+    // Any of the kinds: in one "include", commas between (given separately, a
+    // place would have to be all of them, and none is).
+    const params = new URLSearchParams({ lat: lat.toFixed(4), lon: lng.toFixed(4), limit: '15', include: photon.join(',') });
     try {
       const json = await within(waits.search, signal, async (s) => {
         const res = await fetchImpl(`${CONFIG.search.url}?${params}`, { signal: s });
@@ -459,10 +476,12 @@ export async function findAlongRoute(route, category, fromS, {
 
   const partial = CATEGORIES[category].partial || tags;
   const opts = { signal: ctrl.signal, fetchImpl, servers, tileUrl, waits };
+  // OpenStreetMap and the search server at once, each shown as it answers:
+  // OpenStreetMap's busy servers can take longer than the whole search may.
   const moreFromServers = async () => {
-    const found = (await fromOverpass(route, category, fromS, opts)) ?? (await fromPhoton(route, category, fromS, opts));
-    if (found) report(found);
-    return !!found;
+    const shown = (job) => job.catch(() => null).then((found) => { if (found) report(found); return found; });
+    const [osm, search] = await Promise.all([shown(fromOverpass(route, category, fromS, opts)), shown(fromPhoton(route, category, fromS, opts))]);
+    return !!(osm || search);
   };
 
   try {
@@ -470,9 +489,11 @@ export async function findAlongRoute(route, category, fromS, {
     const stopped = new Promise((resolve) => ctrl.signal.addEventListener('abort', () => resolve(false)));
     const settle = (job) => Promise.race([job.catch(() => false), stopped]);
     const tiles = settle(fromTiles(route, category, fromS, opts, report));
-    const others = partial ? settle(moreFromServers()) : null;
+    // Kept with the app: with that, the servers aren't needed.
+    const kept = CATEGORIES[category].kept ? await settle(fromKept(route, category, fromS, opts).then((found) => { if (found) report(found); return !!found; })) : false;
+    const others = partial && !kept ? settle(moreFromServers()) : null;
     const tilesOk = await tiles;
-    let sure = partial ? await others : tilesOk;
+    let sure = kept || (partial ? await others : tilesOk);
     // Nothing yet, or the tiles couldn't be read: worth asking elsewhere before giving up.
     if (!partial && !ranked.length && !ctrl.signal.aborted) sure = (await settle(moreFromServers())) || tilesOk;
 

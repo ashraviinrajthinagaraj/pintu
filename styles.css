@@ -2371,8 +2371,9 @@ label.field > span:first-child { display: block; font-weight: 600; margin-bottom
 .plan-note .plan-icon { align-self: flex-start; margin-top: 2px; }
 .stop-phone { display: block; width: 100%; height: 42px; margin-top: 6px; padding: 0 12px; border: 1px solid var(--line); border-radius: 10px; background: var(--panel-2); font-size: 16px; }
 .stop-pickup[aria-pressed="true"] { color: var(--sky); }
-.stop-open { display: block; font-size: 14px; color: #3FD47E; }
-.stop-open.is-shut { color: var(--red); }
+.place .stop-open { display: block; font-size: 14px; color: #3FD47E; }
+.place .stop-open.is-shut { color: var(--red); }
+.place .stop-adds { display: block; font-size: 15px; font-weight: 600; color: var(--sky); font-variant-numeric: tabular-nums; }
 .arrival-note { margin: 10px auto 0; max-width: 30em; padding: 10px 14px; border-radius: 12px; background: var(--panel-2); font-size: 17px; font-weight: 600; }
 .arrival-safe { margin-top: 14px; display: flex; justify-content: center; }
 

@@ -66,11 +66,21 @@ arrive. If the map shows, this works.
 
 - The tiles only say a place of worship is one, not which kind, so a surau or mosque is
   recognised by its name. An R&R is also recognised by its name.
-- Charging stations and R&Rs may be missing from the tiles, so those also ask Overpass and,
-  failing that, Photon. For anything else, those two are asked only if the tiles found nothing
-  or couldn't be read.
+- Charging stations and R&Rs may be missing from the tiles, so those also ask Overpass and Photon
+  (by kind), both at once, each shown as it answers: the public Overpass servers often take
+  longer than the whole search may. For anything else, those two are asked only if the tiles
+  found nothing or couldn't be read. Several kinds go to Photon in one `include`, commas between,
+  meaning any of them (given separately, a place would have to be all of them, and none is).
+- Drive-thrus come from a copy kept with the app (`data/drivethru.json`, see Drive-thrus), with
+  no server asked.
 - A whole search ends within about 22 seconds whatever the network does, with what it found,
   or an offer to try again.
+- **What each adds to the drive**: "Menambah 6 min pada perjalanan", or "Hampir tiada tambahan
+  masa", once the routing server has said: from a point on the route before it (not behind you),
+  to it, and on to a point 15 km past it, less the drive between those two points, each point
+  facing the way you're going (`js/detour.js`). Not there and back from one point: on a highway
+  the routing server would go on to the next exit and turn round, both ways. Asked nine at a
+  time, as the server times at most 100 pairs at once.
 
 ### The best order for errands
 
@@ -1427,8 +1437,10 @@ everything said at 85% of the usual speed. The warnings stay.
 
 ## Drive-thrus, and open all night
 
-Two more kinds of stop, asked of OpenStreetMap as the map's tiles don't say: **Pandu lalu**
-(`drive_through=yes`; near you too, in Explore) and **Buka 24 jam** (petrol stations and places to
+Two more kinds of stop the map's tiles don't say: **Pandu lalu** (`drive_through=yes`; near you
+too, in Explore), from a copy kept with the app, `data/drivethru.json`, rebuilt each Monday from
+OpenStreetMap by `scripts/drivethru-data.mjs` (`.github/workflows/drivethru-data.yml`), so it's
+found at once (OpenStreetMap is asked only if the copy can't be had); and **Buka 24 jam** (petrol stations and places to
 eat open 24/7: lit and busy late at night). Every stop or place found with opening hours now says
 whether it's open when you'd get there: "Buka 24 jam", "Buka hingga 11:00 mlm", or "Tutup · buka
 7:00 pg" (see Open when you get there).
@@ -1548,9 +1560,15 @@ flown to it close up (`_placeTap` in `js/map.js`, words from `js/kinds.js`). Not
 and airports: the names of towns, countries, islands, peaks and seas can be tapped too, anywhere in
 the world, and are flown to as a whole (a town about zoom 12, a country 5), never further out than
 the map already is. Where a place to go and a town's name are both under your finger, the place wins. The chips at the top find places to visit,
-food, petrol, EV charging and hotels near you, or near the middle of the map without a position:
-from the map's tiles within 2.5 km, and from Overpass further out when there are fewer than eight
-(`js/nearby.js`).
+food, petrol, EV charging and hotels near you, or near the middle of the map without a position
+(`js/nearby.js`). Every source is asked at once and each shown as it answers, with "Mencari lagi…"
+under them while the others are still at it: the map's tiles within 2.5 km, Photon by kind within
+the search's distance (any of the kinds, as for stops, in a box that size), and Overpass. Checked on
+the real servers (`tests/live/nearby.mjs`, the **Check nearby** workflow), the tiles and Photon
+answered in well under a second, while the public Overpass servers mostly took 25 seconds or
+didn't answer in 30; so Overpass is asked only when the tiles and Photon have fewer than eight
+between them after 2.5 seconds, or for what only it says (halal food, which nights a market is on,
+toilets' fees), and is waited for no longer than 25 seconds.
 
 ### Halal only
 
@@ -2008,7 +2026,10 @@ Neither talks to the real servers.
 `tests/live/sights.mjs` does talk to them: "Berbaloi singgah" on a real route (Kuala Lumpur to
 Kangar unless given others), each stretch asked of each map server with how long it took and what
 came back, then what the plan would show. It's run by hand on GitHub, as **Check worth a stop**
-(`.github/workflows/check-sights.yml`).
+(`.github/workflows/check-sights.yml`). `tests/live/nearby.mjs` does the same for Nearby: for each
+kind of place, how long the map's tiles, Photon and each Overpass server took and what each found,
+around Seremban and Kuala Lumpur unless given other places (**Check nearby**,
+`.github/workflows/check-nearby.yml`).
 
 Fonts are [Barlow](https://github.com/jpt/barlow), under the licence in `fonts/OFL.txt`.
 

@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { buildQuery, clearPlacesCache, findAlongRoute, parseElements, placeOnRoute, rankAlongRoute, thinAlong, routeSample } from '../js/places.js';
+import { forgetDriveThrus } from '../js/drivethru-data.js';
 import { prepareTrip } from '../js/routing.js';
 import { P, buildTrip, cityTrip } from './helpers/fixtures.js';
 import { lngLatToTile } from '../js/tiles.js';
@@ -76,17 +77,19 @@ test('the same place mapped twice appears once', () => {
 
 // The servers below are tested with the map tiles out of reach.
 const noTiles = (fetchImpl) => (u, init) => (String(u).includes('.pbf') ? Promise.reject(new TypeError('no tiles')) : fetchImpl(u, init));
+// And the search server, asked at the same time as OpenStreetMap, finding nothing.
+const noSearch = (fetchImpl) => (u, init) => (String(u).includes('photon') ? Promise.resolve(new Response('{"features":[]}')) : fetchImpl(u, init));
 
 test('a server that goes quiet is abandoned, and left alone afterwards', async () => {
   clearPlacesCache();
   const r = route();
   const calls = [];
-  const fetchImpl = noTiles((u, init) => {
+  const fetchImpl = noSearch(noTiles((u, init) => {
     calls.push(u);
     if (u.includes('quiet')) return new Promise((_, rej) => init.signal.addEventListener('abort', () => rej(new DOMException('aborted', 'AbortError'))));
     if (u.includes('b.test')) return Promise.reject(new TypeError('down'));
     return Promise.resolve(new Response(JSON.stringify(OSM)));
-  });
+  }));
   const servers = ['https://quiet.test/i', 'https://b.test/i', 'https://c.test/i'];
   const waits = { tile: 50, server: 40, search: 50, total: 2000 };
   const places = await findAlongRoute(r, 'fuel', 0, { fetchImpl, servers, waits });
@@ -100,11 +103,11 @@ test('"OK" with a time-out note counts as no answer', async () => {
   clearPlacesCache();
   const r = route();
   const calls = [];
-  const fetchImpl = noTiles(async (u) => {
+  const fetchImpl = noSearch(noTiles(async (u) => {
     calls.push(u);
     if (u.includes('late')) return new Response(JSON.stringify({ elements: [], remark: 'runtime error: Query timed out' }));
     return new Response(JSON.stringify(OSM));
-  });
+  }));
   const places = await findAlongRoute(r, 'fuel', 0, { fetchImpl, servers: ['https://late.test/i', 'https://b.test/i'] });
   assert.ok(places.length >= 2);
   assert.equal(calls.length, 2);
@@ -167,13 +170,13 @@ test('falls back to the next server, reusing results afterwards', async () => {
   clearPlacesCache();
   const r = route();
   const calls = [];
-  const fetchImpl = noTiles(async (u, init) => {
+  const fetchImpl = noSearch(noTiles(async (u, init) => {
     calls.push(u);
     assert.equal(init.method, 'POST');
     assert.match(init.body.toString(), /^data=/);
     if (u.includes('a.test')) return new Response('busy', { status: 429 });
     return new Response(JSON.stringify(OSM));
-  });
+  }));
   const servers = ['https://a.test/i', 'https://b.test/i'];
   const places = await findAlongRoute(r, 'fuel', 0, { fetchImpl, servers });
   assert.ok(places.length >= 2);
@@ -274,12 +277,28 @@ test('a kind of stop the tiles may not hold still asks another server', async ()
   const server = tileServer();
   const fetchImpl = async (u, init) => {
     if (String(u).includes('map.test')) return server(u, init);
+    if (String(u).includes('photon')) return new Response('{"features":[]}');
     calls.push(String(u));
     return new Response(JSON.stringify({ elements: [{ type: 'node', id: 1, lat: 3.1502, lon: 101.7055, tags: { amenity: 'charging_station', name: 'ChargEV' } }] }));
   };
   const found = await findAlongRoute(route(), 'ev', 0, { fetchImpl, tileUrl: 'https://map.test/{z}/{x}/{y}.pbf', servers: ['https://a.test/i'] });
   assert.deepEqual(found.map((p) => p.name), ['ChargEV']);
   assert.equal(calls.length, 1);
+});
+
+test('drive-thrus on the way from the copy kept with the app, with no server asked', async () => {
+  clearPlacesCache();
+  forgetDriveThrus();
+  const asked = [];
+  const fetchImpl = async (u) => {
+    asked.push(String(u));
+    if (String(u) === './data/drivethru.json') return new Response(JSON.stringify({ places: [['n9', 3.1502, 101.7055, 'McDonald\'s DT', 'fast_food'], ['n8', 3.30, 101.90, 'Elsewhere', 'fast_food']] }));
+    return new Response('', { status: 500 });
+  };
+  const found = await findAlongRoute(route(), 'drivethru', 0, { fetchImpl, tileUrl: 'https://map.test/{z}/{x}/{y}.pbf', servers: ['https://a.test/i'] });
+  assert.deepEqual(found.map((p) => [p.id, p.name, p.category]), [['node/9', 'McDonald\'s DT', 'drivethru']]);
+  assert.ok(!asked.some((u) => u.includes('a.test') || u.includes('photon')));
+  forgetDriveThrus();
 });
 
 test('no answer about a kind the tiles may not hold is a failure, not "none"', async () => {
@@ -317,6 +336,7 @@ test('finding nothing in the tiles still asks elsewhere before saying there is n
   const calls = [];
   const empty = async (u) => {
     if (String(u).includes('map.test')) return new Response(new Uint8Array(0));
+    if (String(u).includes('photon')) return new Response('{"features":[]}');
     calls.push(String(u));
     return new Response(JSON.stringify({ elements: [{ type: 'node', id: 1, lat: 3.1502, lon: 101.7055, tags: { amenity: 'place_of_worship', religion: 'muslim', name: 'Al-Hidayah' } }] }));
   };

@@ -20,6 +20,7 @@ import { GLARE_SAY_M, betterLeave, glareAlong, glareMetres, sunPosition } from '
 import { descentAhead, descentsOn } from './hills.js';
 import { PARK_S, compareParkRide, loadParkRide, parkRideOn, toAsk, verdict } from './parkride.js';
 import { loadSightsData, sightsNear, stopsOnly, tourPlaces } from './sights-data.js';
+import { timeDetours } from './detour.js';
 import { DETOURS, DETOUR_FIRST, FAR_M, SIGHTS_FROM_KM, articleUrl, detourAsk, detourFor, detourGroups, detourTimes, parseSights, pickSights, shortSummary, sightsQuery, summaryUrl, inBand } from './sights.js';
 import { dayOf, dayOff, holidayName, holidayOnTrip, loadHolidays, noSchool, publicHoliday, schoolBreak } from './holidays.js';
 import { fetchWash, isWet, washDay } from './wash.js';
@@ -7473,8 +7474,21 @@ async function loadNearby() {
   status.textContent = t('nearbySearching');
   $('explore-list').replaceChildren();
   mapView?.setPins([], pickNearby);
+  const named = (list) => list.map((p) => ({ ...p, name: p.name || t(`unnamed_${category}`), category, label: p.name || t(`unnamed_${category}`) }));
   try {
-    const found = await findNearby(center, category, { signal: ctrl.signal, tileUrl: mapView?.tileUrl(), tags: category === 'food' && S.settings.halal, term: ask?.term || '' });
+    const found = await findNearby(center, category, {
+      signal: ctrl.signal, tileUrl: mapView?.tileUrl(), tags: category === 'food' && S.settings.halal, term: ask?.term || '',
+      // Shown as each source answers, while the slower ones are still being asked.
+      onPart: (part) => {
+        if (ctrl.signal.aborted || !part.length) return;
+        const shaped = category === 'market' ? marketsTonight(part, Date.now(), { parseHours, isOpenAt })
+          : category === 'sunset' ? pickSunset(part) : category === 'ideas' ? pickIdeas(part) : part;
+        if (!shaped.length) return;
+        S.nearby = named(shaped);
+        renderNearby(center);
+        status.textContent = t('nearbyMore');
+      },
+    });
     if (ctrl.signal.aborted) return;
     let list = found;
     // Pasar malam: tonight's first. Weekend ideas: a few of each, with the weekend's weather.
@@ -7490,7 +7504,7 @@ async function loadNearby() {
       S.ideasWeather = wet;
       list = pickIdeas(found, { wet: !!wet?.both });
     }
-    S.nearby = list.map((p) => ({ ...p, name: p.name || t(`unnamed_${category}`), category, label: p.name || t(`unnamed_${category}`) }));
+    S.nearby = named(list);
     renderNearby(center);
     status.textContent = S.nearby.length ? '' : t(category === 'market' ? 'marketNone' : 'nearbyNone');
   } catch {
@@ -8623,9 +8637,30 @@ async function loadStops() {
   const status = $('stops-status');
   status.classList.remove('is-error');
   status.textContent = t('stopsSearching');
+  // What each adds to the drive (see detour.js), asked for those not yet asked
+  // about, one batch at a time, shown as each answer comes.
+  S.stopDetours = new Map();
+  const asked = new Set();
+  let timing = false;
+  const timeNew = () => {
+    if (timing || ctrl.signal.aborted || S.mode === 'transit') return;
+    const fresh = S.stopResults.filter((p) => !asked.has(p.id)).slice(0, 18);
+    if (!fresh.length) return;
+    fresh.forEach((p) => asked.add(p.id));
+    timing = true;
+    timeDetours(route, fresh, fromS, {
+      fetchDriveTimes, signal: ctrl.signal, mode: S.mode, avoidTolls: S.avoidTolls,
+      onPart: (adds) => {
+        if (ctrl.signal.aborted) return;
+        for (const [id, sec] of adds) S.stopDetours.set(id, sec);
+        renderStopResults(route, fromS);
+      },
+    }).catch(() => {}).finally(() => { timing = false; timeNew(); });
+  };
   const showFound = (found) => {
     S.stopResults = thinAlong(found).map((p) => ({ ...p, name: p.name || t(categoryName(p.category)) }));
     renderStopResults(route, fromS);
+    timeNew();
   };
   try {
     const found = await findAlongRoute(route, S.stopCat, fromS, {
@@ -8658,7 +8693,7 @@ async function loadStops() {
 
 function renderStopResults(route, fromS) {
   const list = halalFilter(S.stopResults, S.stopCat);
-  const shown = `${list.shown.map((p) => `${p.id}:${p.halal || ''}`).join()}|${list.unknown}`;
+  const shown = `${list.shown.map((p) => `${p.id}:${p.halal || ''}:${S.stopDetours?.get(p.id) ?? ''}`).join()}|${list.unknown}`;
   if (shown === S.stopsShown) return;
   S.stopsShown = shown;
   const v = vehicle();
@@ -8676,6 +8711,14 @@ function renderStopResults(route, fromS) {
     const b = document.createElement('span');
     b.textContent = p.side ? t(p.side === 'left' ? 'sideLeft' : 'sideRight', { distance: fmtDistance(p.off) }) : t('onRoute');
     btn.append(strong, a, b);
+    // What going there adds to the drive, once the routing server has said.
+    const adds = S.stopDetours?.get(p.id);
+    if (adds != null) {
+      const d = document.createElement('span');
+      d.className = 'stop-adds';
+      d.textContent = adds < 90 ? t('stopAddsNone') : t('stopAdds', { time: fmtDuration(adds, getLang()) });
+      btn.append(d);
+    }
     // Open then? From its hours on OpenStreetMap, when they're known.
     const open = openLine(p.hours, Date.now() + timeBetween(route, fromS, p.along) * 1000, p);
     if (open) {
