@@ -10005,12 +10005,9 @@ async function loadSosHospitals() {
   S.sosCtrl = ctrl;
   status.hidden = false;
   status.textContent = t('sosLooking');
-  let found = [];
-  try { found = await findNearby({ lng: center.lng, lat: center.lat }, 'hospital', { signal: ctrl.signal }); } catch { found = []; }
-  if (ctrl.signal.aborted || S.overlay !== 'sos') return;
-  status.hidden = found.length > 0;
-  status.textContent = found.length ? '' : t('sosNone');
-  list.replaceChildren(...found.slice(0, 3).map((p) => {
+  // The nearest three, shown as soon as any source has them; closer ones
+  // added as the others answer.
+  const show = (found) => list.replaceChildren(...found.slice(0, 3).map((p) => {
     const li = document.createElement('li');
     const what = document.createElement('span');
     what.className = 'sos-hosp';
@@ -10034,6 +10031,17 @@ async function loadSosHospitals() {
     li.append(what, go);
     return li;
   }));
+  let found = [];
+  try {
+    found = await findNearby({ lng: center.lng, lat: center.lat }, 'hospital', {
+      signal: ctrl.signal,
+      onPart: (part) => { if (!ctrl.signal.aborted && S.overlay === 'sos' && part.length) { status.hidden = true; show(part); } },
+    });
+  } catch { found = []; }
+  if (ctrl.signal.aborted || S.overlay !== 'sos') return;
+  status.hidden = found.length > 0;
+  status.textContent = found.length ? '' : t('sosNone');
+  show(found);
 }
 
 function shareSos() {
