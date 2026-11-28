@@ -12,7 +12,18 @@ import { expandSights, sightsNear, stopsOnly } from '../../js/sights-data.js';
 import { readFile } from 'node:fs/promises';
 
 const UA = 'Pintu (https://github.com/ashraviinrajthinagaraj/pintu)';
-const ask = (url, init = {}) => fetch(url, { ...init, headers: { ...(init.headers || {}), 'User-Agent': UA } });
+const ask = async (url, init = {}) => {
+  const t = Date.now();
+  try {
+    const res = await fetch(url, { ...init, headers: { ...(init.headers || {}), 'User-Agent': UA } });
+    // What the routing server said when it wouldn't time a group, and how long it took.
+    if (!res.ok && /sources_to_targets/.test(url)) console.log(`  matrix ${res.status} after ${Date.now() - t} ms, ${url.length} characters asked: ${(await res.clone().text()).slice(0, 300)}`);
+    return res;
+  } catch (e) {
+    if (/sources_to_targets/.test(url)) console.log(`  matrix failed after ${Date.now() - t} ms, ${url.length} characters asked: ${e.message}`);
+    throw e;
+  }
+};
 const pt = (s, d) => { const [lng, lat] = (s || d).split(',').map(Number); return { lng, lat, name: '' }; };
 const from = pt(process.argv[2], '101.6869,3.1390');
 const to = pt(process.argv[3], '100.1980,6.4414');
