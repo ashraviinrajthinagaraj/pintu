@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { buildQuery, clearPlacesCache, findAlongRoute, parseElements, placeOnRoute, rankAlongRoute, thinAlong, routeSample } from '../js/places.js';
+import { CATEGORIES, buildQuery, clearPlacesCache, findAlongRoute, parseElements, placeOnRoute, rankAlongRoute, thinAlong, routeSample } from '../js/places.js';
 import { forgetDriveThrus } from '../js/drivethru-data.js';
 import { prepareTrip } from '../js/routing.js';
 import { P, buildTrip, cityTrip } from './helpers/fixtures.js';
@@ -299,6 +299,12 @@ test('drive-thrus on the way from the copy kept with the app, with no server ask
   assert.deepEqual(found.map((p) => [p.id, p.name, p.category]), [['node/9', 'McDonald\'s DT', 'drivethru']]);
   assert.ok(!asked.some((u) => u.includes('a.test') || u.includes('photon')));
   forgetDriveThrus();
+});
+
+test('on the way, a charger in the map\'s tiles is EV, not petrol', () => {
+  assert.equal(CATEGORIES.fuel.tile({ class: 'fuel', subclass: 'fuel' }), true);
+  assert.equal(CATEGORIES.fuel.tile({ class: 'fuel', subclass: 'charging_station' }), false);
+  assert.equal(CATEGORIES.ev.tile({ class: 'fuel', subclass: 'charging_station' }), true);
 });
 
 test('no answer about a kind the tiles may not hold is a failure, not "none"', async () => {

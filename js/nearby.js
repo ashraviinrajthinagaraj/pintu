@@ -30,7 +30,8 @@ export const NEARBY = {
   },
   // The map's tiles don't say which have one: kept with the app (see drivethru-data.js).
   drivethru: { tile: () => false, query: '["drive_through"="yes"]', radius: 10000, kept: loadDriveThrus },
-  fuel: { tile: (p) => p.class === 'fuel' || p.subclass === 'fuel', query: '["amenity"="fuel"]', radius: 6000, photon: ['osm.amenity.fuel'] },
+  // The map's tiles put charging stations under "fuel" too: those are EV.
+  fuel: { tile: (p) => (p.class === 'fuel' || p.subclass === 'fuel') && p.subclass !== 'charging_station', query: '["amenity"="fuel"]', radius: 6000, photon: ['osm.amenity.fuel'] },
   ev: { tile: (p) => p.subclass === 'charging_station', query: '["amenity"="charging_station"]', radius: 15000, photon: ['osm.amenity.charging_station'] },
   hospital: { tile: (p) => p.subclass === 'hospital', query: '["amenity"="hospital"]', radius: 30000, photon: ['osm.amenity.hospital'] },
   hotel: {

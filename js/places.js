@@ -18,7 +18,8 @@ const FOOD = new Set(['restaurant', 'fast_food', 'food_court', 'cafe']);
 export const CATEGORIES = {
   fuel: {
     filter: '["amenity"="fuel"]', radius: 1500, photon: ['osm.amenity.fuel'],
-    tile: (p) => p.class === 'fuel' || p.subclass === 'fuel',
+    // The map's tiles put charging stations under "fuel" too: those are EV.
+    tile: (p) => (p.class === 'fuel' || p.subclass === 'fuel') && p.subclass !== 'charging_station',
   },
   ev: {
     filter: '["amenity"="charging_station"]', radius: 2500, photon: ['osm.amenity.charging_station'],

@@ -43,6 +43,8 @@ test('twelve kinds of place, each with what to look for', () => {
   assert.equal(NEARBY.sights.tile({ name: 'Kedai', class: 'shop', subclass: 'convenience' }), false);
   assert.equal(NEARBY.food.tile({ name: 'Nasi Kandar', class: 'restaurant', subclass: 'restaurant' }), true);
   assert.equal(NEARBY.fuel.tile({ name: '', class: 'fuel', subclass: 'fuel' }), true);
+  assert.equal(NEARBY.fuel.tile({ name: 'GoEV', class: 'fuel', subclass: 'charging_station' }), false, 'a charger is EV, not petrol');
+  assert.equal(NEARBY.ev.tile({ name: 'GoEV', class: 'fuel', subclass: 'charging_station' }), true);
 });
 
 test('closest first, each once, and none too far', () => {
