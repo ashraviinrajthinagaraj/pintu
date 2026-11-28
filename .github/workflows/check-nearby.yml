@@ -8,6 +8,13 @@ on:
       places:
         description: 'Where, as lng,lat (several with spaces between)'
         default: '101.9424,2.7258 101.6869,3.1390'
+      kinds:
+        description: 'Only these kinds (comma between), or all'
+        default: ''
+      osm:
+        description: 'Ask the Overpass servers too'
+        type: boolean
+        default: true
 
 jobs:
   check:
@@ -20,4 +27,6 @@ jobs:
           node-version: 22
       - env:
           PLACES: ${{ inputs.places }}
+          KINDS: ${{ inputs.kinds }}
+          NO_OSM: ${{ inputs.osm && '' || '1' }}
         run: node tests/live/nearby.mjs $PLACES

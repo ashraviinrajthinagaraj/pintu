@@ -3,6 +3,7 @@
 // (Photon, by kind), and each Overpass server. Run by hand, or by the "Check
 // nearby" workflow: it needs the internet, so it's not one of the usual tests.
 //   node tests/live/nearby.mjs [lng,lat ...]
+// KINDS=hospital,food to ask about only those; NO_OSM=1 to leave out Overpass.
 import { CONFIG } from '../../js/config.js';
 import { NEARBY, NEARBY_ORDER, nearbyQuery, parseNearby, rankNearby } from '../../js/nearby.js';
 import { tilesAround } from '../../js/parking.js';
@@ -47,7 +48,7 @@ const spread = (list, c) => {
 const centres = (process.argv.slice(2).length ? process.argv.slice(2) : ['101.9424,2.7258', '101.6869,3.1390']).map((s) => { const [lng, lat] = s.split(',').map(Number); return { lng, lat }; });
 for (const c of centres) {
   console.log(`\n=== Around ${c.lat}, ${c.lng}`);
-  for (const cat of NEARBY_ORDER) {
+  for (const cat of (process.env.KINDS ? process.env.KINDS.split(',') : NEARBY_ORDER)) {
     const def = NEARBY[cat];
     console.log(`\n${cat} (within ${def.radius / 1000} km):`);
     // The map's tiles.
@@ -65,9 +66,11 @@ for (const c of centres) {
       console.log(`  tiles: ${r.error || `${r.value.length} found${spread(r.value, c)}`} (${r.ms} ms)`);
     }
     // The search server, by kind.
-    if (PHOTON[cat].length) {
+    // Each kind as its own "include", and all of them in one, comma between.
+    for (const form of PHOTON[cat].length > 1 ? ['repeated', 'comma'] : PHOTON[cat].length ? ['one'] : []) {
       const params = new URLSearchParams({ lat: c.lat.toFixed(4), lon: c.lng.toFixed(4), limit: '50' });
-      for (const inc of PHOTON[cat]) params.append('include', inc);
+      if (form === 'comma') params.set('include', PHOTON[cat].join(','));
+      else for (const inc of PHOTON[cat]) params.append('include', inc);
       const r = await timed(10000, async (s) => {
         const res = await get(`${CONFIG.search.url}?${params}`, s);
         if (!res.ok) throw new Error(`${res.status} ${(await res.text()).slice(0, 200)}`);
@@ -75,11 +78,11 @@ for (const c of centres) {
         return (json.features || []).map((f) => ({ name: f.properties?.name, kind: `${f.properties?.osm_key}=${f.properties?.osm_value}`, lng: f.geometry.coordinates[0], lat: f.geometry.coordinates[1] }));
       });
       const within = r.value ? rankNearby(r.value, c, def.radius, 1000) : [];
-      console.log(`  photon: ${r.error || `${r.value.length} found, ${within.length} within ${def.radius / 1000} km${spread(r.value, c)}; kinds ${[...new Set(r.value.map((p) => p.kind))].slice(0, 6).join(' ')}`} (${r.ms} ms)`);
+      console.log(`  photon (${form}): ${r.error || `${r.value.length} found, ${within.length} within ${def.radius / 1000} km${spread(r.value, c)}; kinds ${[...new Set(r.value.map((p) => p.kind))].slice(0, 6).join(' ')}`} (${r.ms} ms)`);
       if (r.value?.length) console.log(`    first: ${r.value.slice(0, 5).map((p) => `${p.name} ${(haversine([c.lng, c.lat], [p.lng, p.lat]) / 1000).toFixed(1)} km`).join('; ')}`);
     }
     // Each Overpass server.
-    for (const server of CONFIG.overpass) {
+    for (const server of process.env.NO_OSM ? [] : CONFIG.overpass) {
       const r = await timed(30000, async (s) => {
         const res = await get(server, s, { method: 'POST', body: new URLSearchParams({ data: nearbyQuery(cat, c) }) });
         if (!res.ok) throw new Error(`${res.status}`);
