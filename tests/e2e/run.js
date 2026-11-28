@@ -6247,7 +6247,7 @@ await check('human voice: recordings stay on the phone, through a reload and an 
   await page.waitForFunction(async () => (await (await caches.open('pintu-voice-2')).keys()).length > 0);
   const sw = await readFile(path.join(root, 'sw.js'), 'utf8');
   assert.match(sw, /VOICE = 'pintu-voice-2'/);
-  assert.match(sw, /new Set\(\[SHELL, LIBS, TILES, VOICE, AREAS\]\)/);
+  assert.match(sw, /new Set\(\[SHELL, LIBS, TILES, VOICE, AREAS, DATA\]\)/, 'kept through an update');
   await page.reload();
   await page.waitForFunction(() => window.__map?.ready);
   const count = asked(log).length;
