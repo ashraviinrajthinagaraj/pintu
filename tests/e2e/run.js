@@ -97,7 +97,7 @@ async function pickPlace(page, n = 0) {
 
 async function newApp(browser, { humanVoices = true, realAudio = false, tiles, hangAll = false, forecast, warnings, appServer, photonFeatures, url: startUrl, viewport = { width: 390, height: 844 }, stadia = 401, voices = [{ lang: 'ms-MY', name: 'Malay' }, { lang: 'en-GB', name: 'British' }], routeResponse, storage, mapFail, sw = 'block', scale = 1, locale = 'ms-MY', overpass = OVERPASS, alongData, solat, traffic, tomtom, fuel, init, hub, transit, terrain, radar, radarClock = () => Date.now(), haze, wiki, roads, roadways, corners, marine, sightsData, photonNear, driveThrus } = {}) {
   const ctx = await browser.newContext({ viewport, deviceScaleFactor: scale, hasTouch: true, serviceWorkers: sw, locale, timezoneId: 'Asia/Kuala_Lumpur' });
-  const log = { roadways: [], corners: [], hours: [], dropoff: [], marine: [], sightsData: 0, wiki: [], haze: 0, sea: [], stadia: 0, alongData: 0, sgCameras: 0, transit: [], fossgis: [], matrix: [], compare: [], photon: [], overpass: [], solat: [], trace: [], tiles: [], forecast: [], warnings: 0, server: [], traffic: [], tomtom: [], fuel: [], hub: [], terrain: [], radar: [], errors: [], external: new Set() };
+  const log = { detours: [], roadways: [], corners: [], hours: [], dropoff: [], marine: [], sightsData: 0, wiki: [], haze: 0, sea: [], stadia: 0, alongData: 0, sgCameras: 0, transit: [], fossgis: [], matrix: [], compare: [], photon: [], overpass: [], solat: [], trace: [], tiles: [], forecast: [], warnings: 0, server: [], traffic: [], tomtom: [], fuel: [], hub: [], terrain: [], radar: [], errors: [], external: new Set() };
   // Never the real server: a stand-in if the test wants one, and otherwise as if there were none.
   await ctx.route('**/js/config.js', async (route) => {
     const original = await readFile(path.join(root, 'js/config.js'), 'utf8');
@@ -306,8 +306,10 @@ async function newApp(browser, { humanVoices = true, realAudio = false, tiles, h
       // Drive times between places: by `log.matrixAt` (a position along a line
       // for each place) if a test gives one, else as the crow flies at 60 km/h.
       const body = JSON.parse(new URL(url).searchParams.get('json'));
-      log.matrix.push(body);
-      const at = log.matrixAt || ((p) => [p.lon * 111, p.lat * 111]);
+      // What a place adds to a drive (points on the route with a heading) is kept apart, always as the crow flies.
+      const detour = body.sources.some((p) => p.heading != null);
+      (detour ? log.detours : log.matrix).push(body);
+      const at = (!detour && log.matrixAt) || ((p) => [p.lon * 111, p.lat * 111]);
       const where = body.sources.map((p, i) => [].concat(at(p, i, body)));
       const to = body.targets === undefined ? where : body.targets.map((p, i) => [].concat(at(p, i, body)));
       const rows = where.map((a) => to.map((b, j) => ({ to_index: j, time: Math.hypot(...a.map((v, k) => v - (b[k] ?? 0))) * 60 })));
@@ -340,6 +342,8 @@ async function newApp(browser, { humanVoices = true, realAudio = false, tiles, h
       if (url.includes('include=')) {
         log.photonStops = (log.photonStops || 0) + 1;
         if (log.photonStopsFail) return route.abort();
+        // Asked alongside OpenStreetMap: a station of its own only when a test wants one.
+        if (!log.photonStation) return route.fulfill({ json: { features: [] }, headers: CORS });
         return route.fulfill({ json: { features: [{ type: 'Feature', geometry: { type: 'Point', coordinates: [101.7055, 3.1503] }, properties: { name: 'Stesen Dari Photon', osm_type: 'N', osm_id: 9, osm_key: 'amenity', osm_value: 'fuel' } }] }, headers: CORS });
       }
       return route.fulfill({ json: q === 'zzzz' ? { features: [] } : (photonFeatures ? { features: photonFeatures } : PHOTON), headers: CORS });
@@ -2465,14 +2469,14 @@ await check('stops: searches along the route, adds one, routes through it', asyn
   await page.waitForSelector('#stops-list .place .stop-adds');
   const adds = await page.$$eval('#stops-list .stop-adds', (els) => els.map((e) => e.textContent));
   assert.ok(adds.every((x) => /^(Menambah \d+ min pada perjalanan|Hampir tiada tambahan masa)$/.test(x)), adds.join(' | '));
-  const m = log.matrix.at(-1);
+  const m = log.detours.at(-1);
   assert.equal(m.sources.length, m.targets.length);
   assert.ok(Number.isFinite(m.sources[0].heading) && Number.isFinite(m.targets.at(-1).heading));
   assert.ok(await page.evaluate(() => document.querySelectorAll('.map-pin').length) >= 2, 'pins on the map');
   await noOverflow(page, 'stops');
   await page.waitForTimeout(300);
   await page.screenshot({ path: `${shots}/13-stops.png` });
-  await page.locator('#stops-list .place').nth(1).click();
+  await page.locator('#stops-list .place', { hasText: 'Shell' }).click();
   await page.waitForFunction(() => document.querySelectorAll('.stop-row').length === 1);
   await page.waitForSelector('.route-opt');
   assert.equal(await page.evaluate(() => document.querySelectorAll('.map-pin:not(.is-stop)').length), 0, 'choices cleared');
@@ -2544,6 +2548,7 @@ await check('stops: nothing found, and failure, are both explained', async () =>
   assert.ok(bad.log.photonStops >= 1, 'and the search service');
   // Things recover, and the retry button finds them.
   bad.log.photonStopsFail = false;
+  bad.log.photonStation = true;
   await bad.page.locator('#stops-status button').click();
   await bad.page.waitForSelector('#stops-list .place');
   assert.match(await text(bad.page, '#stops-list'), /Stesen Dari Photon/);
@@ -5222,7 +5227,7 @@ await check('worth a stop: asked a stretch at a time, sights by the road and det
   assert.equal(await page.locator('.map-pin').count(), 1);
   assert.equal(await page.evaluate(() => JSON.parse(localStorage.getItem('pintu.settings')).sightDetour), 60, 'kept for next time');
   // Timed off the road before it and back on after, each point facing north, less the drive between.
-  const m = log.matrix.at(-1);
+  const m = log.detours.at(-1);
   assert.equal(m.sources.length, m.targets.length);
   assert.ok(m.sources.slice(0, m.sources.length / 2).every((x) => x.heading === 0 && x.heading_tolerance === 45));
   await page.locator('.sight-budget', { hasText: 'Tepi jalan' }).click();
