@@ -19,16 +19,15 @@ const timed = async (ms, fn) => {
 };
 const get = (url, signal, init = {}) => fetch(url, { ...init, signal, headers: { ...(init.headers || {}), 'User-Agent': UA } });
 
-// What the search server is asked for, by kind.
-const PHOTON = {
+// What the search server is asked for, by kind (as js/nearby.js has it).
+const KINDS_ASKED = {
   sights: ['osm.tourism.attraction', 'osm.tourism.museum', 'osm.tourism.viewpoint', 'osm.tourism.theme_park', 'osm.tourism.zoo', 'osm.tourism.aquarium', 'osm.tourism.gallery'],
   food: ['osm.amenity.restaurant', 'osm.amenity.fast_food', 'osm.amenity.cafe', 'osm.amenity.food_court'],
   market: ['osm.amenity.marketplace'],
-  ideas: ['osm.waterway.waterfall', 'osm.natural.waterfall', 'osm.natural.beach', 'osm.leisure.nature_reserve', 'osm.tourism.theme_park', 'osm.tourism.zoo', 'osm.tourism.viewpoint', 'osm.tourism.museum', 'osm.leisure.park'],
+  ideas: ['osm.waterway.waterfall', 'osm.natural.waterfall', 'osm.natural.beach', 'osm.leisure.nature_reserve', 'osm.tourism.theme_park', 'osm.tourism.zoo', 'osm.tourism.aquarium', 'osm.tourism.viewpoint', 'osm.tourism.museum'],
   sunset: ['osm.tourism.viewpoint', 'osm.natural.beach'],
   toilets: ['osm.amenity.toilets'],
   playground: ['osm.leisure.playground'],
-  drivethru: [],
   fuel: ['osm.amenity.fuel'],
   ev: ['osm.amenity.charging_station'],
   hotel: ['osm.tourism.hotel', 'osm.tourism.motel', 'osm.tourism.guest_house', 'osm.tourism.hostel'],
@@ -66,14 +65,17 @@ for (const c of centres) {
       console.log(`  tiles: ${r.error || `${r.value.length} found${spread(r.value, c)}`} (${r.ms} ms)`);
     }
     // The search server, by kind.
-    // Each kind as its own "include", and all of them in one, comma between.
-    for (const form of PHOTON[cat].length > 1 ? ['repeated', 'comma'] : PHOTON[cat].length ? ['one'] : []) {
-      const params = new URLSearchParams({ lat: c.lat.toFixed(4), lon: c.lng.toFixed(4), limit: '50' });
-      if (form === 'comma') params.set('include', PHOTON[cat].join(','));
-      else for (const inc of PHOTON[cat]) params.append('include', inc);
+    // As the app asks: every kind in one "include", within a box the size of the search.
+    const include = def.photon || KINDS_ASKED[cat] || [];
+    if (include.length) {
+      const form = 'as the app asks';
+      await new Promise((r) => setTimeout(r, 1500));   // the search server turns away quick repeats
       const r = await timed(10000, async (s) => {
+        const dLat = def.radius / 110540, dLng = def.radius / (111320 * Math.cos((c.lat * Math.PI) / 180));
+        const bbox = [c.lng - dLng, c.lat - dLat, c.lng + dLng, c.lat + dLat].map((x) => x.toFixed(4)).join(',');
+        const params = new URLSearchParams({ lat: c.lat.toFixed(4), lon: c.lng.toFixed(4), limit: '50', include: include.join(','), bbox });
         const res = await get(`${CONFIG.search.url}?${params}`, s);
-        if (!res.ok) throw new Error(`${res.status} ${(await res.text()).slice(0, 200)}`);
+        if (!res.ok) throw new Error(`${res.status} ${(await res.text()).slice(0, 120).replace(/\s+/g, ' ')}`);
         const json = await res.json();
         return (json.features || []).map((f) => ({ name: f.properties?.name, kind: `${f.properties?.osm_key}=${f.properties?.osm_value}`, lng: f.geometry.coordinates[0], lat: f.geometry.coordinates[1] }));
       });
