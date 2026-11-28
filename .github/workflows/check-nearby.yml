@@ -1,0 +1,23 @@
+# Nearby, against the real servers, by hand: how long each source takes for
+# each kind of place, and what comes back.
+name: Check nearby
+
+on:
+  workflow_dispatch:
+    inputs:
+      places:
+        description: 'Where, as lng,lat (several with spaces between)'
+        default: '101.9424,2.7258 101.6869,3.1390'
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - env:
+          PLACES: ${{ inputs.places }}
+        run: node tests/live/nearby.mjs $PLACES
