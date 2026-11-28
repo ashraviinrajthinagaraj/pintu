@@ -62,6 +62,9 @@ test('the second model when the first has used its day, then Workers AI when Gem
   assert.equal(got.ask.category, 'ev');
   assert.equal(ran[0].model, BACKUP_MODEL);
   assert.equal(ran[0].input.messages[1].content.startsWith('where can I charge my car'), true);
+  // Some models answer as a chat does.
+  got = await (await ask(words('nak tidur malam ni'), { AI: { run: async () => ({ choices: [{ message: { content: '```json\n{"kind":"hotel","food":"","where":"here","place":"","open":false,"halal":false,"search":""}\n```' } }] }) } })).json();
+  assert.equal(got.ask.category, 'hotel');
   // No Gemini key at all: straight to Workers AI.
   google(() => { throw new Error('Gemini asked without a key'); });
   got = await (await ask(words('mana nak solat'), { AI: { run: async () => ({ response: { kind: 'surau', food: '', where: 'here', place: '', open: false, halal: false, search: '' } }) } })).json();

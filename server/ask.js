@@ -12,10 +12,12 @@
 // Asia. Cloudflare doesn't train on what's sent to it.
 
 const GEMINI = 'https://generativelanguage.googleapis.com/v1beta';
-// Each has its own daily allowance, so the second carries on when the first runs out.
-export const ASK_MODELS = ['gemini-3.1-flash-lite', 'gemini-3.5-flash-lite'];
+// Each has its own daily allowance, so the second carries on when the first runs
+// out. Checked from GitHub, the newer answered in well under a second, the older
+// in two or three.
+export const ASK_MODELS = ['gemini-3.5-flash-lite', 'gemini-3.1-flash-lite'];
 export const BACKUP_MODEL = '@cf/aisingapore/gemma-sea-lion-v4-27b-it';
-const WAIT_MS = 6000;
+const WAIT_MS = 5000;
 const MAX_WORDS = 200;
 
 // The kinds of place Pintu can find. The last three only on the way, with a route.
@@ -151,9 +153,10 @@ async function fromWorkersAi(q, ai, trace) {
       max_tokens: 200,
       temperature: 0,
     });
-    const text = typeof out?.response === 'string' ? out.response : JSON.stringify(out?.response ?? out?.choices?.[0]?.message?.content ?? '');
-    trace?.push({ by: BACKUP_MODEL, ms: Date.now() - started });
-    const found = typeof out?.response === 'object' && out.response ? out.response : firstObject(text);
+    // Its words come back as `response`, or as a chat answer's message, by model.
+    const said = out?.response ?? out?.choices?.[0]?.message?.content ?? out?.result?.response ?? '';
+    const found = said && typeof said === 'object' ? said : firstObject(String(said));
+    trace?.push({ by: BACKUP_MODEL, ms: Date.now() - started, ...(found ? {} : { said: String(typeof said === 'string' ? said : JSON.stringify(out)).replace(/\s+/g, ' ').slice(0, 200) }) });
     return found ? { found, by: BACKUP_MODEL } : null;
   } catch (err) {
     trace?.push({ by: BACKUP_MODEL, ms: Date.now() - started, why: String(err.message).slice(0, 120) });
