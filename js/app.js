@@ -155,7 +155,9 @@ const LANDSCAPE = '(orientation: landscape) and (max-height: 520px)';
 const LANE_RANGE_HIGHWAY = 2000;
 const LANE_RANGE_ROAD = 600;
 const LANE_CHUNK_M = 30000;
+const LANE_FIRST_M = 6000;       // the first stretch small, so the lanes show soon after you set off
 const LANE_RETRY_MS = 60000;
+const LANE_RETRY_FIRST_MS = 8000;
 const CAR_PX = 64;             // how long the car looks when the map is zoomed out
 const CAR_LANE_M = 7.6;        // and in the lane view, where it's drawn to scale with the road
 const START_NEAR_M = 300;      // this close to a chosen start, you're there
@@ -2470,8 +2472,41 @@ function laneZoom(speed) {
 
 function startScene(route) {
   S.scene = new LaneScene(route);
-  S.laneFetch = { routeId: route.id, until: 0, busy: false, retryAt: 0, failures: 0, counts: [], limits: [] };
+  const f = { routeId: route.id, until: 0, busy: false, retryAt: 0, failures: 0, counts: [], limits: [] };
+  S.laneFetch = f;
   mapView?.setLanes(NO_LANES);
+  // The first stretch, asked for while the route was being looked at: there
+  // already, or on its way.
+  const ahead = route.roadAhead;
+  if (!ahead) return;
+  f.busy = true;
+  ahead.then((got) => {
+    if (S.laneFetch !== f || !got) return;
+    takeRoadDetails(f, got, got.until);
+  }).finally(() => { f.busy = false; });
+}
+
+// Lanes and speed limits for the start of a route, asked for as soon as it's
+// shown, so they're there when you set off.
+function prefetchRoadDetails(route) {
+  if (!route?.coords || route.roadAhead || onFoot() || S.mode === 'transit' || !(S.settings.view3d || S.settings.speedLimit)) return;
+  const until = Math.min(route.length, LANE_FIRST_M);
+  route.roadAhead = fetchRoadDetails(route, 0, until, { mode: S.mode })
+    .then((got) => ({ ...got, until }))
+    .catch(() => { route.roadAhead = null; return null; });
+}
+
+function takeRoadDetails(f, { counts, limits }, until) {
+  f.counts.push(...counts);
+  f.limits.push(...limits);
+  f.until = until;
+  f.failures = 0;
+  S.scene?.setCounts(f.counts);
+  if (S.lastState && S.fix) {
+    updateScene(S.lastState, S.fix);
+    renderSpeed(S.fix, S.lastState);
+    if (S.overlay === 'hudmode') renderHud(S.lastState, S.fix);
+  }
 }
 
 // Lane counts and speed limits come a stretch at a time, as the road ahead needs them.
@@ -2483,23 +2518,16 @@ async function loadRoadDetails(s) {
   if (s < f.until - 3000 || f.until >= route.length) return;
   f.busy = true;
   const from = Math.max(0, Math.max(s, f.until) - 50);
-  const to = Math.min(route.length, from + LANE_CHUNK_M);
+  // A small first stretch, answered sooner; then longer ones, well ahead.
+  const to = Math.min(route.length, from + (f.until === 0 ? LANE_FIRST_M : LANE_CHUNK_M));
   try {
-    const { counts, limits } = await fetchRoadDetails(route, from, to, { mode: S.mode });
+    const got = await fetchRoadDetails(route, from, to, { mode: S.mode });
     if (S.laneFetch !== f || !S.scene) return;
-    f.counts.push(...counts);
-    f.limits.push(...limits);
-    f.until = to;
-    f.failures = 0;
-    S.scene.setCounts(f.counts);
-    if (S.lastState && S.fix) {
-      updateScene(S.lastState, S.fix);
-      renderSpeed(S.fix, S.lastState);
-      if (S.overlay === 'hudmode') renderHud(S.lastState, S.fix);
-    }
+    takeRoadDetails(f, got, to);
   } catch {
     f.failures++;
-    f.retryAt = Date.now() + LANE_RETRY_MS;
+    // Tried again soon at first: without the first stretch there are no lanes at all.
+    f.retryAt = Date.now() + (f.until === 0 ? LANE_RETRY_FIRST_MS : LANE_RETRY_MS);
   } finally {
     f.busy = false;
   }
@@ -3361,6 +3389,7 @@ async function loadRoutes() {
     S.routeState = 'ready';
     stopsAlong(routes[S.selected]);
     renderRoutes();
+    prefetchRoadDetails(routes[S.selected]);
     loadRouteTraffic(routes);
     checkStopOrder();
     checkCrossings(routes);
@@ -3991,6 +4020,7 @@ function selectRoute(i) {
   S.routePicked = true;
   renderRoutes();
   mapView?.showRoutes(S.routes, i);
+  prefetchRoadDetails(S.routes[i]);
 }
 
 // The clock time you'd arrive, leaving now.

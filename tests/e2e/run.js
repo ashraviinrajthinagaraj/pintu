@@ -2005,7 +2005,7 @@ await check('lane view: road lane counts draw the lanes, and the camera moves in
   await driveTo(page, tr, { to: 200 });
   await page.waitForFunction(() => window.__map.getSource('pintu-lanes')?.data?.features?.length > 50, null, { timeout: 8000 });
   assert.ok(log.trace.length >= 1, 'asked for lane counts');
-  assert.equal(log.trace.length, 1, 'one request for this stretch');
+  assert.equal(log.trace.length, 1, 'one request for this stretch: asked while the route was shown, and used when you set off');
   const body = JSON.parse(new URL(log.trace[0]).searchParams.get('json'));
   assert.deepEqual(body.filters.attributes, ['edge.lane_count', 'edge.length', 'edge.speed_limit']);
   const f = await page.evaluate(() => window.__map.getSource('pintu-lanes').data.features.reduce((m, x) => { m[x.properties.k] = (m[x.properties.k] || 0) + 1; return m; }, {}));
@@ -5808,6 +5808,10 @@ await check('walking: chosen as a mode, with nothing about cars', async () => {
   const { ctx, page, log } = await newApp(browser, { ...quiet, scale: 2, viewport: { width: 320, height: 568 }, forecast: dryForecast, warnings: () => [] });
   await toPreview(page);
   assert.equal(await vis(page, '#toll-wrap'), true);
+  // The car's route had its first lanes asked for as soon as it was shown.
+  for (let i = 0; i < 60 && !log.trace.length; i++) await page.waitForTimeout(100);
+  const lanesAsked = log.trace.length;
+  assert.equal(lanesAsked, 1);
   await page.click('#mode-walk');
   await page.waitForFunction(() => document.getElementById('mode-walk').getAttribute('aria-checked') === 'true');
   await page.waitForSelector('.route-opt');
@@ -5822,7 +5826,7 @@ await check('walking: chosen as a mode, with nothing about cars', async () => {
   await page.waitForSelector('#sim-panel:not([hidden])');
   await page.waitForTimeout(400);
   assert.equal(await vis(page, '#speed'), false, 'no speedometer on foot');
-  assert.equal(log.trace.length, 0, 'no lane or speed limit requests');
+  assert.equal(log.trace.length, lanesAsked, 'no lane or speed limit requests on foot');
   assert.equal(await page.evaluate(() => JSON.parse(localStorage.getItem('pintu.mode') || '"car"')), 'car', 'not remembered for next time');
   await page.screenshot({ path: `${shots}/38-walking.png` });
   assert.deepEqual(log.errors, []);
