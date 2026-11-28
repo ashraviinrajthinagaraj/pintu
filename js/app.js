@@ -22,6 +22,8 @@ import { PARK_S, compareParkRide, loadParkRide, parkRideOn, toAsk, verdict } fro
 import { loadSightsData, sightsNear, stopsOnly, tourPlaces } from './sights-data.js';
 import { timeDetours } from './detour.js';
 import { keptCover, outsideStretches, samplePoints, sightsAbroad, tourAbroad } from './abroad.js';
+import { farSide, findSides, sideAhead } from './sides.js';
+import { holidayAbroad, loadHolidaysAbroad } from './holidays-abroad.js';
 import { DETOURS, DETOUR_FIRST, FAR_M, SIGHTS_FROM_KM, articleUrl, detourAsk, detourFor, detourGroups, detourTimes, parseSights, pickSights, shortSummary, sightsQuery, summaryUrl, inBand } from './sights.js';
 import { dayOf, dayOff, holidayName, holidayOnTrip, loadHolidays, noSchool, publicHoliday, schoolBreak } from './holidays.js';
 import { fetchWash, isWet, washDay } from './wash.js';
@@ -1789,6 +1791,51 @@ function sayFill(st) {
   S.navFill.said = true;
   const lang = getLang();
   speakText(t(`fillSay_${near.into}`, { name: near.station.name || t('shelterFuel'), distance: sayDistance(near.ahead, lang) }), { wait: voice.WAIT_TURN_MS });
+}
+
+// Over a border where traffic keeps to the other side of the road (Laos,
+// Cambodia, Myanmar; see sides.js): on the plan, worked out once per route.
+function renderPlanSide(route) {
+  const row = $('plan-side');
+  if (!route || onFoot() || S.mode === 'transit') { row.hidden = true; return; }
+  if (!route.sides) {
+    row.hidden = true;
+    if (!route.sidesAsked) {
+      route.sidesAsked = true;
+      findSides(route).then((spans) => {
+        if (!spans || S.view !== 'preview' || S.routes[S.selected]?.id !== route.id) return;
+        renderPlanSide(route);
+        if (newDriver()) renderRoutes();
+      });
+    }
+    return;
+  }
+  const right = route.sides.find((x) => x.side === 'right');
+  row.hidden = !right;
+  if (!right) return;
+  $('plan-side-icon').innerHTML = UI.card;
+  $('plan-side-title').textContent = t('sideRightTitle');
+  const back = route.sides.find((x) => x.side === 'left' && x.from > right.from);
+  $('plan-side-detail').textContent = [t('sideRightDetail', { at: fmtDistance(right.from) }), ...(back ? [t('sideBackLeft', { at: fmtDistance(back.from) })] : [])].join(' ');
+}
+
+// While driving: about 20 km before the side changes, and as it does.
+function saySide(st) {
+  if (S.settings.voiceLevel === 'off' || S.simScrub || (S.sim && S.sim.factor >= SIM_FAST) || !S.route || onFoot()) return;
+  const route = S.route;
+  if (!route.sides) { if (!route.sidesAsked) { route.sidesAsked = true; findSides(route).catch(() => {}); } return; }
+  const near = sideAhead(route, st.s);
+  if (!near || st.distanceToNext < 400) return;
+  S.sideSaid ??= new Set();
+  const key = `${route.id}:${near.change.s}:${near.kind}`;
+  if (S.sideSaid.has(key)) return;
+  S.sideSaid.add(key);
+  const side = near.change.side === 'right' ? 'Right' : 'Left';
+  const text = near.kind === 'before'
+    ? t(`sideSay${side}Before`, { distance: sayDistance(near.ahead, getLang()) })
+    : t(`sideSay${side}Now`);
+  speakText(text, { wait: voice.WAIT_TURN_MS });
+  toast(text, 8000);
 }
 
 function sayBorder(st) {
@@ -4042,7 +4089,7 @@ function renderRoutes() {
     // New to driving: the turns across the traffic on each, and the calmest.
     if (calm) {
       if (!calm.quickest && i === calm.index) tags.append(tag(t('calmer'), 'tag-calm'));
-      tags.append(tag(hardTag(calm.hard[i]), 'tag-cost'));
+      tags.append(tag(hardTag(calm.hard[i], (r.sides || []).some((x) => x.side === 'right')), 'tag-cost'));
     }
     btn.append(tags);
     btn.addEventListener('click', () => selectRoute(i));
@@ -4062,10 +4109,12 @@ function renderRoutes() {
   updateBottomInset();
 }
 
-function hardTag({ right, uturn }) {
-  if (!right && !uturn) return t('hardNone');
+// Where traffic keeps right, it's the left turns that cross it (see sides.js).
+function hardTag({ right, left = 0, uturn }, rightHand = false) {
+  if (!right && !left && !uturn) return t(rightHand ? 'hardNoneLeft' : 'hardNone');
   const parts = [];
   if (right) parts.push(right === 1 ? t('hardRightOne') : t('hardRight', { n: right }));
+  if (left) parts.push(left === 1 ? t('hardLeftOne') : t('hardLeft', { n: left }));
   if (uturn) parts.push(uturn === 1 ? t('hardUturnOne') : t('hardUturn', { n: uturn }));
   return parts.join(', ');
 }
@@ -4338,6 +4387,7 @@ function renderPlan() {
   renderPlanWild(route);
   renderPlanSun(route);
   renderPlanBorder(route);
+  renderPlanSide(route);
   renderPlanSg(route);
   renderPlanFly(route);
   renderPlanFerry(route);
@@ -7727,8 +7777,8 @@ function renderPlanHoliday(route) {
   const to = data ? stateOf(S.dest) : null;
   const times = data && (from || to) ? tripTimes(route) : null;
   const h = times ? holidayOnTrip(data, { leave: times.leave, arrive: times.arrive, from, to }) : null;
-  row.hidden = !h;
-  if (!h) return;
+  if (!h) { row.hidden = !renderHolidayAbroad(route); return; }
+  row.hidden = false;
   const lang = getLang();
   const name = holidayName(h.holiday, lang);
   const split = h.at !== 'both' && h.other && h.other !== h.state;
@@ -7739,6 +7789,40 @@ function renderPlanHoliday(route) {
   if (split) bits.push(t('holTraffic'));
   if (schoolBreak(data, times.arrive, to)) bits.push(t('holSchool'));
   $('plan-holiday-detail').textContent = bits.join(' ');
+}
+
+// Going to (or setting off from) another country on one of its public holidays:
+// Songkran in Thailand, say. See holidays-abroad.js. Whether it was shown.
+function renderHolidayAbroad(route) {
+  if (!route || onFoot()) return false;
+  const away = (p) => (p && /^[A-Z]{2}$/.test(p.country || '') && p.country !== 'MY' ? p.country : null);
+  const ends = [[S.dest, 'arrive'], [S.routeFrom, 'leave']].filter(([p]) => away(p));
+  if (!ends.length) return false;
+  const data = holidaysAbroad();
+  if (!data) return false;
+  const times = tripTimes(route);
+  for (const [p, when] of ends) {
+    const h = holidayAbroad(data, p.country, times[when], p.lng);
+    if (!h) continue;
+    $('plan-holiday-icon').innerHTML = UI.calendar;
+    $('plan-holiday-title').textContent = t('holTitleState', { name: h.name, state: countryName(p.country) });
+    $('plan-holiday-detail').textContent = t('holAbroad');
+    return true;
+  }
+  return false;
+}
+function holidaysAbroad() {
+  if (!S.holidaysAbroad && !S.holidaysAbroadAsked) {
+    S.holidaysAbroadAsked = true;
+    loadHolidaysAbroad().then((data) => { S.holidaysAbroad = data; rerenderPlan(); }).catch(() => { S.holidaysAbroadAsked = false; });
+  }
+  return S.holidaysAbroad || null;
+}
+// A country's name in the language in use: Pintu's own for its neighbours, else the phone's.
+function countryName(cc) {
+  const own = t(`country_${cc}`);
+  if (own !== `country_${cc}`) return own;
+  try { return new Intl.DisplayNames([localeOf(getLang())], { type: 'region' }).of(cc) || cc; } catch { return cc; }
 }
 
 /* ---------- Open then? ---------- */
@@ -7897,6 +7981,11 @@ function hoursOf(place) {
 
 // Whether a day is a public holiday where a place is, for its opening hours.
 function holidayThere(place) {
+  // Abroad: that country's (see holidays-abroad.js).
+  if (place && /^[A-Z]{2}$/.test(place.country || '') && place.country !== 'MY') {
+    const abroad = holidaysAbroad();
+    return abroad ? (ms) => !!holidayAbroad(abroad, place.country, ms, place.lng) : null;
+  }
   const data = holidays();
   const state = stateOf(place);
   return data && state ? (ms) => !!publicHoliday(data, ms, state) : null;
@@ -8075,7 +8164,8 @@ function renderPlanSights(route) {
     const strong = document.createElement('strong');
     strong.textContent = p.name;
     const span = document.createElement('span');
-    const bits = [t(`sightKind_${p.kind}`), t('sightAt', { at: fmtDistance(p.along) })];
+    // Its name in Thai too, as the signs there write it.
+    const bits = [...(p.local ? [p.local] : []), t(`sightKind_${p.kind}`), t('sightAt', { at: fmtDistance(p.along) })];
     const time = fmtDuration(Math.max(60, detourFor(p)), lang);
     bits.push(p.off <= 300 ? t('sightOnRoad') : t(p.detour != null ? 'sightAdds' : 'sightAddsAbout', { time }));
     span.textContent = bits.join(' · ');
@@ -9130,6 +9220,7 @@ function onNavFix(fix, takenAt) {
   if (!st.prompts.length) sayTour(st);
   if (!st.prompts.length) sayHaze(st);
   if (!st.prompts.length) sayBorder(st);
+  if (!st.prompts.length) saySide(st);
   if (!st.prompts.length) sayFill(st);
   checkShelter(st, fix);
   checkPickup(st);
@@ -9922,7 +10013,7 @@ async function findShelter(fromS, rain) {
   S.shelterLooking = false;
   if (S.route !== route || S.view !== 'nav') return;
   const s = S.lastState?.s ?? fromS;
-  const pick = pickShelter([...rests, ...fuel.map((p) => ({ ...p, shelter: 'fuel' }))], { s, rainS: rain.s });
+  const pick = pickShelter([...rests, ...fuel.map((p) => ({ ...p, shelter: 'fuel' }))], { s, rainS: rain.s, farSide: (along) => farSide(route, along) });
   offerShelter(pick, rain, s);
 }
 

@@ -7,6 +7,10 @@ import { overpass, placeOnRoute } from './places.js';
 import { tollsOnRoute } from './tolls.js';
 import { BUMPS, featuresOnRoute, parseFeature } from './road-features.js';
 import { dataNear, loadAlongData, nearRoute } from './along-data.js';
+import { readableName } from './thai.js';
+import { keptCover } from './kept-area.js';
+import { cumulative } from './geo.js';
+import { farSide } from './sides.js';
 
 const MAX_POINTS = 220;       // per route, to keep one request a sensible size
 const TOLL_NEAR_M = 120;
@@ -96,7 +100,7 @@ export function parseAlong(json) {
     if (!Number.isFinite(lat) || !Number.isFinite(lng)) continue;
     const id = `${el.type}/${el.id}`;
     if (tags.barrier === 'toll_booth' || tags.highway === 'toll_gantry') {
-      tolls.push({ id, lat, lng, name: tags.name || null, gantry: tags.highway === 'toll_gantry' });
+      tolls.push({ id, lat, lng, name: tags.name ? readableName(tags.name, tags['name:en']) : null, gantry: tags.highway === 'toll_gantry' });
     } else if (tags.highway === 'speed_camera') {
       const limit = parseInt(tags.maxspeed, 10);
       cameras.push({ id, lat, lng, limit: limit >= 5 && limit <= 130 ? limit : null });
@@ -104,7 +108,7 @@ export function parseAlong(json) {
       rests.push({
         id, lat, lng,
         kind: tags.highway === 'services' ? 'rnr' : 'layby',
-        name: tags.name || tags['name:ms'] || tags['name:en'] || '',
+        name: readableName(tags.name || tags['name:ms'] || tags['name:en'] || '', tags['name:en']),
       });
     }
   }
@@ -113,13 +117,13 @@ export function parseAlong(json) {
 
 // R&Rs you can drive into from this route. Malaysia drives on the left, so the
 // ones for your direction are on your left; those on the right are for traffic
-// coming the other way.
+// coming the other way. Where traffic keeps right (see sides.js), the other way round.
 export function restsOnRoute(route, rests) {
   const out = [];
   for (const rest of rests) {
     const where = placeOnRoute(route, rest, 0);
     if (!where || where.off > REST_OFF_M) continue;
-    if (where.off > ON_ROAD_M && where.side === 'right') continue;
+    if (where.off > ON_ROAD_M && where.side === farSide(route, where.along)) continue;
     // At the very start or end, it's where you are or where you're going.
     if (where.along < 300 || where.along > route.length - 300) continue;
     const same = out.find((r) => Math.abs(r.along - where.along) < SAME_REST_M);
@@ -147,16 +151,57 @@ export function alongRoute(route, found) {
 const cache = new Map();
 export const clearAlongCache = () => cache.clear();
 
+// The parts of these routes beyond what the kept copy covers (outside Malaysia,
+// Singapore and Brunei; `covered` from keptCover), each as a route of its own,
+// 1 km or more.
+const AWAY_LOOK_M = 500;
+export function partsAway(routes, covered) {
+  const out = [];
+  for (const route of routes) {
+    const { coords, cum } = route;
+    let from = null, next = 0, away = false;
+    const close = (to) => {
+      const line = coords.slice(from, to + 1);
+      const c = cumulative(line);
+      if (c.at(-1) >= 1000) out.push({ id: `${route.id}~${out.length}`, coords: line, cum: c, length: c.at(-1) });
+      from = null;
+    };
+    for (let i = 0; i < coords.length; i++) {
+      if (cum[i] < next && i !== coords.length - 1) continue;
+      next = cum[i] + AWAY_LOOK_M;
+      away = !covered(coords[i][0], coords[i][1]);
+      if (away && from == null) from = Math.max(0, i - 1);
+      else if (!away && from != null) close(i);
+    }
+    if (from != null) close(coords.length - 1);
+  }
+  return out;
+}
+
 // Tolls, cameras and R&Rs: from the copy kept with the app, or, if that can't be
-// had, from a map server. Lights, bumps and crossings always come from a server.
+// had, from a map server; and the road beyond Malaysia, Singapore and Brunei,
+// which the copy doesn't cover, from a map server too. Lights, bumps and
+// crossings always come from a server.
 export async function findAlong(routes, { tolls = true, cameras = true, rests = true, ...opts } = {}) {
+  let kept = null;
   try {
     const data = await loadAlongData(opts);
-    return { ...dataNear(data, routes, { tolls, cameras, rests }), fromData: true };
+    kept = { ...dataNear(data, routes, { tolls, cameras, rests }), fromData: true };
   } catch (err) {
     if (opts.signal?.aborted) throw err;
   }
-  return fetchAlong(routes, { ...opts, tolls, cameras, rests, features: false });
+  if (!kept) return fetchAlong(routes, { ...opts, tolls, cameras, rests, features: false });
+  const covered = await keptCover(opts.fetchImpl ? { fetchImpl: opts.fetchImpl } : {}).catch(() => null);
+  const away = covered ? partsAway(routes, covered) : [];
+  if (!away.length) return kept;
+  try {
+    const more = await fetchAlong(away, { ...opts, tolls, cameras, rests, features: false });
+    return { tolls: [...kept.tolls, ...more.tolls], cameras: [...kept.cameras, ...more.cameras], rests: [...kept.rests, ...more.rests], features: [], fromData: true };
+  } catch (err) {
+    if (opts.signal?.aborted) throw err;
+    // What's kept, still; the rest unknown.
+    return { ...kept, awayFailed: true };
+  }
 }
 
 export async function fetchAlong(routes, { signal, fetchImpl, servers = CONFIG.overpass, waits = WAITS, tolls = true, cameras = true, rests = true, features = true } = {}) {

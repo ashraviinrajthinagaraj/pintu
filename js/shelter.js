@@ -19,10 +19,11 @@ export const LEFT_M = 400;          // this far again: on your way
 export const WATCH_MS = 2 * 3600e3; // waited this long: Pintu stops watching
 
 // The best place to shelter, from places along the route ({ along, off, side,
-// ... }) and where the rain starts, or null.
-export function pickShelter(places, { s, rainS }) {
+// ... }) and where the rain starts, or null. Not across the road: on the right
+// where traffic keeps left (`farSide`, by where along the route; see sides.js).
+export function pickShelter(places, { s, rainS, farSide = () => 'right' }) {
   const ok = (places || []).filter((p) => Number.isFinite(p.along) && p.along >= s + MIN_AHEAD_M
-    && (p.off ?? 0) <= OFF_M && p.side !== 'right');
+    && (p.off ?? 0) <= OFF_M && p.side !== farSide(p.along));
   const before = ok.filter((p) => p.along <= rainS - SPARE_M);
   if (before.length) return before.reduce((a, b) => (b.along > a.along ? b : a));
   return ok.filter((p) => p.along <= rainS + EDGE_M).sort((a, b) => a.along - b.along)[0] || null;

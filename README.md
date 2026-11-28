@@ -32,6 +32,8 @@ folder as it is.
 | Trips by bus and train | [Transitous](https://transitous.org/sources/), a free community journey planner fed with the operators' timetables (Prasarana, KTMB, BAS.MY, Rapid Penang, Singapore's LTA and more) and OpenStreetMap, asked through Pintu's server | For open-source, non-commercial apps; each request names Pintu and links here; no more than 600 searches a day from the server. Credited under the trips |
 | Buses and trains (if shown) | Lines, stations and route names in `data/transit.json`, from the [GTFS timetables](https://developer.data.gov.my/realtime-api/gtfs-static) on data.gov.my, refreshed every Monday (`scripts/transit-data.mjs`); live positions from the [GTFS Realtime feeds](https://developer.data.gov.my/realtime-api/gtfs-realtime), asked for by the phone | Prasarana, KTMB and BAS.MY, CC BY 4.0, credited on the map. 4 requests a minute, so no more than one every 16 s |
 | Solat times | [Waktu Solat API](https://api.waktusolat.app/), from JAKIM e-Solat; outside Malaysia (or if that's down), [AlAdhan](https://aladhan.com/prayer-times-api) | Neither run by JAKIM. AlAdhan works the times out by the method of the authority where you are. If neither answers, Pintu shows no times |
+| Driving side | `data/sides.json`: the countries that keep left, simplified from [Natural Earth](https://www.naturalearthdata.com/)'s 1:50m countries | Public domain. Rebuilt each quarter |
+| Public holidays abroad | `data/holidays-abroad.json`, from the [holidays](https://github.com/vacanza/holidays) library | MIT licence. Rebuilt each month |
 | Exchange rates | Bank Negara's middle rate at noon, from [data.gov.my](https://data.gov.my/data-catalogue/exchangerates_daily_1200) | CC BY 4.0. Kept for 12 hours |
 | Haze (the API) | The Department of Environment's APIMS readings, as the [Malaysia IPU](https://github.com/ashraviinrajthinagaraj/malaysia-ipu) dashboard publishes them each hour (`data/readings.json` there) | The latest reading at each of 68 stations; nothing is said from readings over three hours old |
 | Ways across the sea | `data/sea/`: land from Natural Earth, ferries from OpenStreetMap and checked by hand in Southeast Asia, airports from OurAirports, rebuilt monthly (`scripts/sea-data.mjs`) | See Ferries |
@@ -477,11 +479,41 @@ Pintu was made for Malaysia, but finding a place and going there work anywhere i
   so AlAdhan picks it. It's asked when JAKIM's has no times (outside Malaysia it says there's no
   zone) or can't be reached.
 - **Satellite photos** and TomTom's **address search** work anywhere.
+- **Speed cameras, toll booths and R&Rs** on the road beyond Malaysia, Singapore and Brunei, which
+  the copy kept with the app doesn't cover, are asked of a map server (Overpass) for just that part
+  of the road (`partsAway` and `findAlong` in `js/along.js`), as one request; if it can't answer,
+  the kept ones still show.
+- **Driving on the right.** Thailand keeps left like Malaysia, but Laos, Cambodia, Myanmar, Vietnam
+  and most of the world keep right (`js/sides.js`). On a route over such a border (the Friendship
+  Bridge into Laos, say), the plan says from where traffic keeps right ("Pandu di sebelah kanan
+  jalan selepas sempadan"), and it's said about 20 km before the border and again at it ("Mulai
+  sini, pandu di sebelah kanan jalan. Belok kiri melintasi lalu lintas."). On that side the R&Rs
+  and shelters you can turn into are on the right, the turns that cross the traffic (counted for a
+  new driver's calmer route) are the left ones, a U-turn is made from the left lane, and at a
+  roundabout it's the traffic from the left that goes first. Which countries keep left comes from
+  `data/sides.json`: their outlines, simplified to about a kilometre from Natural Earth's 1:50m
+  countries (public domain), with the list of countries checked against Wikipedia's "Left- and
+  right-hand traffic" (`scripts/sides-data.mjs`, `.github/workflows/sides-data.yml`). It's asked
+  for only when a route leaves Malaysia, Singapore and Brunei (all of which keep left); a stretch
+  under 5 km either way is taken as the outline's roughness, not a border.
+- **Public holidays abroad:** a drive that ends (or starts) in another country on one of its public
+  holidays says so on the plan ("Cuti umum di Thailand: Songkran Festival"), and opening hours there
+  use it. Each country's national holidays for this year and next are in
+  `data/holidays-abroad.json`, worked out each month by the `holidays` library (vacanza/holidays,
+  MIT licence; `scripts/holidays-abroad.py`, `.github/workflows/holidays-abroad.yml`), which follows
+  each country's own rules, lunar ones too. The day is the one there: Thailand is an hour behind.
+- **Thai names you can read.** A place in Thailand with no English name in OpenStreetMap is shown
+  and said in English letters, as Thailand's road signs write them (the Royal Thai General System):
+  วัดยางทอง is Wat Yang Thong, with the Thai beside it to match the signs (`js/thai.js`). The words
+  most often in place names (วัด Wat, น้ำตก Namtok, ถ้ำ Tham, the provinces) are known by heart and
+  the rest is read a syllable at a time by the rules of the script, so a rare name can be a letter
+  or two from how it's said. Road names in directions, search results, Nearby, stops on the way
+  and worth a stop all get it.
 
-What stays Malaysian, because the data is: pump prices, tolls, speed cameras, MET Malaysia's
-warnings, haze, public holidays, the buses and trains kept with the app, and drive-thrus kept with
-the app (outside Malaysia, Singapore and Brunei, those come from the map servers like any other
-kind of place).
+What stays Malaysian, because the data is: pump prices, toll fares, MET Malaysia's warnings, haze,
+public holidays by state and the schools' breaks, the buses and trains kept with the app, and
+drive-thrus kept with the app (outside Malaysia, Singapore and Brunei, those come from the map
+servers like any other kind of place).
 
 ## Over a land border
 

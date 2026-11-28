@@ -11,6 +11,7 @@ import { toSegment } from './roadlines.js';
 import { sunPosition } from './glare.js';
 import { timeBetween, roadOver } from './routing.js';
 import { CONFIG } from './config.js';
+import { readableName } from './thai.js';
 
 const NEAR_M = 30;             // asked for generously, then matched properly here
 const MOSQUE_NEAR_M = 80;      // a mosque this close, its cars are on your road
@@ -53,12 +54,12 @@ export function parseRoadways(json) {
     const tags = el.tags || {};
     if (tags.amenity === 'marketplace') {
       const lat = el.lat ?? el.center?.lat, lng = el.lon ?? el.center?.lon;
-      if (Number.isFinite(lat) && Number.isFinite(lng) && tags.opening_hours) markets.push({ id: `${el.type}/${el.id}`, lng, lat, name: tags.name || '', hours: tags.opening_hours });
+      if (Number.isFinite(lat) && Number.isFinite(lng) && tags.opening_hours) markets.push({ id: `${el.type}/${el.id}`, lng, lat, name: readableName(tags.name || '', tags['name:en']), hours: tags.opening_hours });
       continue;
     }
     if (tags.amenity === 'place_of_worship') {
       const lat = el.lat ?? el.center?.lat, lng = el.lon ?? el.center?.lon;
-      if (Number.isFinite(lat) && Number.isFinite(lng)) mosques.push({ id: `${el.type}/${el.id}`, lng, lat, name: tags.name || '' });
+      if (Number.isFinite(lat) && Number.isFinite(lng)) mosques.push({ id: `${el.type}/${el.id}`, lng, lat, name: readableName(tags.name || '', tags['name:en']) });
       continue;
     }
     if (el.type !== 'way' || !Array.isArray(el.geometry) || el.geometry.length < 2) continue;

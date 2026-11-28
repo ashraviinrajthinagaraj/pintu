@@ -1,0 +1,46 @@
+# Keeps data/holidays-abroad.json up to date: national public holidays outside
+# Malaysia for this year and next. Runs on the 1st of each month.
+name: Holidays abroad
+
+on:
+  schedule:
+    - cron: '29 20 1 * *'    # the 2nd of each month, 04:29 in Malaysia
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/holidays-abroad.py'
+      - '.github/workflows/holidays-abroad.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: holidays-abroad
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Work out the holidays
+        run: |
+          pip install holidays
+          python3 scripts/holidays-abroad.py
+      - name: Save if changed
+        run: |
+          if git diff --quiet -- data/holidays-abroad.json && git ls-files --error-unmatch data/holidays-abroad.json >/dev/null 2>&1; then
+            echo "No change."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/holidays-abroad.json
+          git commit -m "Update holidays abroad"
+          git pull --rebase origin main
+          git push origin HEAD:main

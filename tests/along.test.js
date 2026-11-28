@@ -2,7 +2,9 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { prepareTrip } from '../js/routing.js';
-import { alongQuery, alongRoute, fetchAlong, findAlong, clearAlongCache, linePoints, parseAlong, restsOnRoute, routeBoxes, REST_OFF_M } from '../js/along.js';
+import { alongQuery, alongRoute, fetchAlong, findAlong, clearAlongCache, linePoints, parseAlong, partsAway, restsOnRoute, routeBoxes, REST_OFF_M } from '../js/along.js';
+import { readFileSync } from 'node:fs';
+import { forgetStates } from '../js/states.js';
 import { FARES, fareAt, priceTolls, tollTotal } from '../js/toll-fares.js';
 import { buildTrip, P, along } from './helpers/fixtures.js';
 
@@ -230,11 +232,50 @@ test('the kept copy first; a map server only if it can’t be had', async () => 
   const a = await findAlong([r], { fetchImpl, servers: ['https://a.test/api'] });
   assert.equal(a.fromData, true);
   assert.deepEqual(a.tolls.map((t) => t.name), ['Plaza Kept']);
-  assert.deepEqual(asked, ['./data/along.json']);
+  assert.deepEqual(asked.filter((u) => !u.endsWith('states.json')), ['./data/along.json'], 'all in Malaysia: no map server asked');
 
   forgetAlongData();
   const missing = async (u) => (String(u).endsWith('data/along.json') ? new Response('', { status: 404 }) : fetchImpl(u));
   const b = await findAlong([r], { fetchImpl: missing, servers: ['https://a.test/api'] });
   assert.deepEqual(b.tolls.map((t) => t.name), ['Plaza From Server']);
   forgetAlongData();
+});
+
+test('over the border, the cameras, tolls and R&Rs there are asked of a map server; the kept ones as before', async () => {
+  forgetAlongData();
+  forgetStates();
+  clearAlongCache();
+  // Alor Setar to Hat Yai, over the border at Bukit Kayu Hitam.
+  const r = prepareTrip(buildTrip([100.37, 6.12], [
+    { to: [100.42, 6.50], type: 1, street: 'E1', kph: 100, highway: true },
+    { to: [100.47, 7.00], type: 1, street: '4', kph: 90 },
+  ]));
+  const states = readFileSync(new URL('../data/states.json', import.meta.url), 'utf8');
+  const asked = [];
+  const fetchImpl = async (u, init) => {
+    const url = String(u);
+    if (url.endsWith('states.json')) return new Response(states);
+    if (url.endsWith('data/along.json')) return new Response(serialise(compact({ elements: [node(1, [100.4, 6.3], { highway: 'speed_camera', maxspeed: '110' })] }, '2026-11-15')));
+    asked.push(decodeURIComponent(String(init?.body || '')));
+    return new Response(JSON.stringify({ elements: [node(9, [100.46, 6.9], { highway: 'speed_camera', maxspeed: '90' }), node(8, [100.45, 6.8], { highway: 'services', name: 'ปั๊มน้ำมัน ปตท.' })] }));
+  };
+  const parts = partsAway([r], (lng, lat) => lat < 6.6);
+  assert.equal(parts.length, 1);
+  assert.ok(parts[0].coords.every(([, lat]) => lat >= 6.55), 'only the road over the border, and the point before it');
+  const found = await findAlong([r], { fetchImpl, servers: ['https://a.test/api'] });
+  assert.equal(asked.length, 1, 'one map server request');
+  // Only boxes over the border.
+  const lats = [...asked[0].matchAll(/\((\d+\.\d+),\d+\.\d+,(\d+\.\d+),\d+\.\d+\)/g)].map((m) => Number(m[1]));
+  assert.ok(lats.length && lats.every((lat) => lat > 6.3), String(lats.slice(0, 5)));
+  assert.deepEqual(found.cameras.map((c) => c.limit).sort(), [110, 90].sort());
+  assert.deepEqual(found.rests.map((x) => x.name), ['Pam Nam Man PTT.'], 'its name in English letters');
+  // That server down: the kept ones still.
+  clearAlongCache();
+  forgetAlongData();
+  const down = await findAlong([r], { fetchImpl: async (u, init) => (init?.body ? new Response('', { status: 504 }) : fetchImpl(u, init)), servers: ['https://a.test/api'], waits: { server: 2000 } });
+  assert.deepEqual(down.cameras.map((c) => c.limit), [110]);
+  assert.equal(down.awayFailed, true);
+  forgetAlongData();
+  forgetStates();
+  clearAlongCache();
 });

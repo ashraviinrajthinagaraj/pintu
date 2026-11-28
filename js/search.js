@@ -1,4 +1,5 @@
 import { CONFIG } from './config.js';
+import { readableName } from './thai.js';
 
 const uniq = (list) => [...new Set(list.filter(Boolean))];
 
@@ -6,14 +7,16 @@ export function toPlace(feature) {
   const p = feature.properties || {};
   const [lng, lat] = feature.geometry.coordinates;
   const street = [p.street, p.housenumber].filter(Boolean).join(' ');
-  const name = p.name || street || p.city || p.county || p.state || '';
-  const detail = uniq([p.name ? street : '', p.district || p.locality, p.city, p.state || p.county])
+  const own = p.name || street || p.city || p.county || p.state || '';
+  // In Thai: in English letters, with the Thai first in the detail, to match the signs.
+  const name = readableName(own);
+  const detail = uniq([own !== name ? own : '', ...uniq([p.name ? street : '', p.district || p.locality, p.city, p.state || p.county]).filter((x) => x !== own).map((x) => readableName(x))])
     .filter((x) => x !== name)
     .join(', ');
   // What sort of place: a station or a bus stop gets its departures shown.
   const kind = [p.osm_value, p.osm_key].filter((k) => typeof k === 'string' && k);
   // Its town, for the year's summary of where you went.
-  const town = p.city || p.county || '';
+  const town = readableName(p.city || p.county || '');
   // Its OpenStreetMap id: its opening hours can be asked for by it.
   const type = { N: 'node', W: 'way', R: 'relation' }[p.osm_type];
   const osm = type && Number.isFinite(+p.osm_id) ? `${type}/${p.osm_id}` : '';

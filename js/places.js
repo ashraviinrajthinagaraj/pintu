@@ -8,6 +8,7 @@ import { readPlaces, tileAddress, tilesAlongRoute } from './tiles.js';
 import { halalOf } from './halal.js';
 import { loadDriveThrus } from './drivethru-data.js';
 import { keptCover } from './kept-area.js';
+import { readableName } from './thai.js';
 
 const MUSLIM_NAME = /masjid|surau|musolla|musalla|musala|mosque|madrasah|مسجد|\bal[- ]/i;
 const REST_NAME = /\br\s?&\s?r\b|\brnr\b|kawasan rehat|hentian rehat|rehat dan rawat|hentian sebelah|rest area/i;
@@ -97,7 +98,7 @@ export function parseElements(json, category) {
     out.push({
       id: `${el.type}/${el.id}`,
       category,
-      name: tags.name || tags['name:ms'] || tags['name:en'] || tags.brand || tags.operator || '',
+      name: readableName(tags.name || tags['name:ms'] || tags['name:en'] || tags.brand || tags.operator || '', tags['name:en']),
       brand: tags.brand || '',
       lat,
       lng,
@@ -437,7 +438,7 @@ async function fromPhoton(route, category, fromS, { signal, fetchImpl, waits }) 
         // This source can't tell a mosque from any other place of worship by tag.
         if (category === 'surau' && !MUSLIM_NAME.test(p.name || '')) continue;
         const [fLng, fLat] = f.geometry.coordinates;
-        found.push({ id: `${p.osm_type}/${p.osm_id}`, category, name: p.name || '', brand: '', lat: fLat, lng: fLng });
+        found.push({ id: `${p.osm_type}/${p.osm_id}`, category, name: readableName(p.name || ''), brand: '', lat: fLat, lng: fLng });
       }
     } catch { /* this point stays unknown */ }
   }

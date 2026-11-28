@@ -3,6 +3,7 @@
 // whenever the map does. Vector tiles are small protocol buffers, and only a
 // little of the format is needed to get points and names out of them.
 import { pointAt } from './motion.js';
+import { readableName } from './thai.js';
 
 // The deepest level the map server has, and the only one with every place on it.
 export const TILE_Z = 14;
@@ -176,7 +177,7 @@ export function readPlaces(buffer, tile, layerName = 'poi') {
         id: `t${f.id ?? `${tile.x}/${tile.y}/${f.x}/${f.y}`}`,
         lng,
         lat,
-        name: p.name || p['name:latin'] || p.name_en || p['name:en'] || '',
+        name: readableName(p.name || p['name:latin'] || p.name_en || p['name:en'] || '', p['name:latin'] || p.name_en || p['name:en']),
         class: p.class || '',
         subclass: p.subclass || '',
       });

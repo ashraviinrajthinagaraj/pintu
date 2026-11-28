@@ -29,7 +29,7 @@ test('the calmest route is offered when it is clearly calmer and not much slower
   const c = calmest([quick, calm, slow]);
   assert.equal(c.index, 1);
   assert.equal(c.quickest, false);
-  assert.deepEqual(c.fewer, { right: 2, uturn: 1, merge: 0 });
+  assert.deepEqual(c.fewer, { right: 2, left: 0, uturn: 1, merge: 0 });
   assert.equal(c.slower, 180);
   // More than a quarter longer, or more than 12 minutes: not worth it.
   assert.equal(calmest([quick, slow]).index, 0);

@@ -2913,6 +2913,123 @@ await check('a new version: looked for on coming back to the app, and started th
   await ctx.close();
 });
 
+await check('Thai names readable: a temple with only a Thai name, in English letters, with the Thai beside it', async () => {
+  const { ctx, page, log } = await newApp(browser, {
+    ...quiet,
+    photonFeatures: [{ type: 'Feature', geometry: { type: 'Point', coordinates: [100.48, 7.02] }, properties: { name: 'วัดยางทอง', osm_type: 'W', osm_id: 7, osm_key: 'amenity', osm_value: 'place_of_worship', countrycode: 'TH', city: 'หาดใหญ่', state: 'จังหวัดสงขลา' } }],
+  });
+  await page.evaluate(([lng, lat]) => window.__gps.push(lng, lat), P.a);
+  await page.click('#where');
+  await page.fill('#search-input', 'wat yang thong');
+  await page.waitForSelector('#search-results .place');
+  const shown = await page.locator('#search-results .place').first().innerText();
+  assert.match(shown, /^Wat Yang Thong\n/);
+  assert.match(shown, /วัดยางทอง, Hat Yai, Changwat Songkhla/);
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
+// Udon Thani to Vientiane, over the Friendship Bridge (the Mekong, at about 17.88°N).
+const toLaos = () => buildTrip([102.79, 17.41], [{ to: [102.72, 17.87], type: 1, street: '2', kph: 90 }, { to: [102.62, 17.97], type: 10, street: 'Thanon Tha Deua', kph: 60 }]);
+const thaiOutline = { shapes: [{ cc: 'TH', rings: [[97.5, 5.6, 105.6, 5.6, 105.6, 17.85, 97.5, 17.85, 97.5, 5.6]] }] };
+
+await check('driving on the right: over the Friendship Bridge into Laos, on the plan, and said before and at the border', async () => {
+  const { ctx, page, log } = await newApp(browser, {
+    ...quiet,
+    routeResponse: () => ({ trip: toLaos() }),
+    photonFeatures: [{ type: 'Feature', geometry: { type: 'Point', coordinates: [102.62, 17.97] }, properties: { name: 'Vientiane', osm_key: 'place', osm_value: 'city', countrycode: 'LA' } }],
+  });
+  let sidesAsked = 0;
+  await page.route('**/data/sides.json', (r) => { sidesAsked++; return r.fulfill({ contentType: 'application/json', body: JSON.stringify(thaiOutline) }); });
+  await page.evaluate(() => window.__gps.push(102.79, 17.41, { accuracy: 10 }));
+  await page.click('#where');
+  await page.fill('#search-input', 'vientiane');
+  await page.waitForSelector('#search-results .place');
+  await pickPlace(page);
+  await page.waitForSelector('.route-opt');
+  await page.waitForSelector('#plan-side:not([hidden])');
+  assert.equal(await text(page, '#plan-side-title'), 'Pandu di sebelah kanan jalan selepas sempadan');
+  assert.match(await text(page, '#plan-side-detail'), /^Kira-kira 5\d km lagi, kenderaan bergerak di sebelah kanan/);
+  assert.equal(sidesAsked, 1);
+  await page.click('#start');
+  if (await page.locator('#safety').isVisible()) await page.click('#safety-ok');
+  await page.waitForSelector('#nav-bar');
+  const { cum } = prepareTrip(toLaos());
+  // The side changes where the route reaches 17.85°N (and the 3 km to spare): about 50 km in.
+  await driveTo(page, toLaos(), { from: 28000, to: 40000, kph: 90 });
+  await page.waitForFunction(() => window.__said.some((x) => /selepas sempadan, pandu di sebelah kanan jalan/.test(x.text)), null, { timeout: 8000 });
+  await driveTo(page, toLaos(), { from: 40000, to: Math.min(cum.at(-1) - 3000, 58000), kph: 90 });
+  await page.waitForFunction(() => window.__said.some((x) => /^Mulai sini, pandu di sebelah kanan jalan/.test(x.text)), null, { timeout: 8000 });
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
+await check('a drive in Malaysia doesn\'t ask which side the traffic keeps to', async () => {
+  const { ctx, page, log } = await newApp(browser, { ...quiet });
+  let sidesAsked = 0;
+  await page.route('**/data/sides.json', (r) => { sidesAsked++; return r.fulfill({ contentType: 'application/json', body: JSON.stringify(thaiOutline) }); });
+  await toPreview(page);
+  await page.waitForTimeout(500);
+  assert.equal(sidesAsked, 0);
+  assert.equal(await vis(page, '#plan-side'), false);
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
+await check('a public holiday where you\'re going abroad: Songkran in Hat Yai', async () => {
+  const trip = () => buildTrip([100.40, 6.50], [{ to: [100.47, 7.01], type: 1, street: '4', kph: 90 }]);
+  const { ctx, page, log } = await newApp(browser, {
+    ...quiet,
+    routeResponse: () => ({ trip: trip() }),
+    photonFeatures: [{ type: 'Feature', geometry: { type: 'Point', coordinates: [100.47, 7.01] }, properties: { name: 'Hat Yai', osm_key: 'place', osm_value: 'city', countrycode: 'TH', state: 'Songkhla Province' } }],
+  });
+  // Today, tomorrow and the day after, there.
+  const day = (n) => new Date(Date.now() + n * 86400000 + 7 * 3600e3).toISOString().slice(0, 10);
+  await page.route('**/data/holidays-abroad.json', (r) => r.fulfill({ contentType: 'application/json', body: JSON.stringify({ years: [2026, 2027], countries: { TH: [0, 1, 2].map((n) => [day(n), 'Songkran Festival']) } }) }));
+  await page.evaluate(() => window.__gps.push(100.40, 6.50, { accuracy: 10 }));
+  await page.click('#where');
+  await page.fill('#search-input', 'hat yai');
+  await page.waitForSelector('#search-results .place');
+  await pickPlace(page);
+  await page.waitForSelector('.route-opt');
+  await page.waitForSelector('#plan-holiday:not([hidden])');
+  assert.equal(await text(page, '#plan-holiday-title'), 'Cuti umum di Thailand: Songkran Festival');
+  assert.match(await text(page, '#plan-holiday-detail'), /sempadan/);
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
+await check('speed cameras over the border: asked of a map server for the road in Thailand only', async () => {
+  // Alor Setar to Hat Yai.
+  const trip = () => buildTrip([100.37, 6.12], [{ to: [100.42, 6.50], type: 1, street: 'E1', kph: 100 }, { to: [100.47, 7.00], type: 1, street: '4', kph: 90 }]);
+  const asked = [];
+  const { ctx, page, log } = await newApp(browser, {
+    ...quiet,
+    routeResponse: () => ({ trip: trip() }),
+    alongData: () => ({ elements: [] }),
+    overpass: (q) => {
+      if (!/speed_camera/.test(q)) return { elements: [] };
+      asked.push(q);
+      return { elements: [{ type: 'node', id: 77, lat: 6.8, lon: 100.45, tags: { highway: 'speed_camera', maxspeed: '90' } }] };
+    },
+    photonFeatures: [{ type: 'Feature', geometry: { type: 'Point', coordinates: [100.47, 7.00] }, properties: { name: 'Hat Yai', osm_key: 'place', osm_value: 'city', countrycode: 'TH' } }],
+  });
+  await page.evaluate(() => window.__gps.push(100.37, 6.12, { accuracy: 10 }));
+  await page.click('#where');
+  await page.fill('#search-input', 'hat yai');
+  await page.waitForSelector('#search-results .place');
+  await pickPlace(page);
+  await page.waitForSelector('.route-opt');
+  await page.waitForFunction(() => /1 kamera/.test(document.querySelector('.route-opt .route-tags')?.innerText || ''), null, { timeout: 15000 }).catch(async (e) => {
+    throw new Error(`${e.message}; asked ${asked.length}; tags: ${await page.locator('.route-opt .route-tags').first().innerText().catch(() => '?')}; overpass ${log.overpass.length}`);
+  });
+  assert.ok(asked.length >= 1);
+  const souths = asked.flatMap((q) => [...q.matchAll(/speed_camera"\]\((\d+\.\d+),/g)].map((m) => Number(m[1])));
+  assert.ok(souths.length && souths.every((lat) => lat > 6.4), String(souths.slice(0, 4)));
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
 await check('installable, and opens with no signal once visited', async () => {
   const { ctx, page } = await newApp(browser, { sw: 'allow' });
   const manifest = await (await page.request.get(`${ORIGIN}manifest.webmanifest`)).json();

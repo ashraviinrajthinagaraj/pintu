@@ -1,6 +1,7 @@
 // Valhalla has no Malay directions, so Pintu writes its own in each language
 // from the numbered manoeuvre types. Server text is only a last resort.
 import { sayDistance } from './format.js';
+import { readableName } from './thai.js';
 
 const ORD = {
   ms: ['pertama', 'kedua', 'ketiga', 'keempat', 'kelima', 'keenam', 'ketujuh', 'kelapan', 'kesembilan', 'kesepuluh'],
@@ -14,15 +15,16 @@ const REF = /^[A-Z]{0,3}[\s-]?\d{1,4}[A-Z]?$/;
 
 export function roadNames(m) {
   const names = (m.street_names && m.street_names.length ? m.street_names : m.begin_street_names) || [];
+  // In Thailand, Thai names in English letters, so they can be read and said.
   return {
-    name: names.find((n) => !REF.test(n)) || '',
+    name: readableName(names.find((n) => !REF.test(n)) || ''),
     ref: names.find((n) => REF.test(n)) || '',
   };
 }
 
 function signText(m, key) {
   const list = m.sign && m.sign[key];
-  return list && list[0] ? list[0].text : '';
+  return list && list[0] ? readableName(list[0].text) : '';
 }
 
 const ACTIONS = {
@@ -208,22 +210,22 @@ const SAY = {
 const TIPS = {
   ms: {
     laneRight: 'Masuk ke lorong kanan awal-awal.', laneLeft: 'Masuk ke lorong kiri awal-awal.',
-    giveWay: 'Beri laluan kepada kenderaan dari kanan.', oncoming: 'Awas kenderaan dari depan.',
+    giveWay: 'Beri laluan kepada kenderaan dari kanan.', giveWayLeft: 'Beri laluan kepada kenderaan dari kiri.', oncoming: 'Awas kenderaan dari depan.',
     mirror: 'Semak cermin dan titik buta.',
   },
   en: {
     laneRight: 'Move into the right lane early.', laneLeft: 'Move into the left lane early.',
-    giveWay: 'Give way to traffic from the right.', oncoming: 'Watch for oncoming traffic.',
+    giveWay: 'Give way to traffic from the right.', giveWayLeft: 'Give way to traffic from the left.', oncoming: 'Watch for oncoming traffic.',
     mirror: 'Check your mirror and blind spot.',
   },
   zh: {
     laneRight: '请提早换到右边车道。', laneLeft: '请提早换到左边车道。',
-    giveWay: '请让右边来的车先行。', oncoming: '注意对面来车。',
+    giveWay: '请让右边来的车先行。', giveWayLeft: '请让左边来的车先行。', oncoming: '注意对面来车。',
     mirror: '请看后视镜和盲点。',
   },
   ta: {
     laneRight: 'முன்கூட்டியே வலது வழித்தடத்திற்கு மாறுங்கள்.', laneLeft: 'முன்கூட்டியே இடது வழித்தடத்திற்கு மாறுங்கள்.',
-    giveWay: 'வலதுபுறத்திலிருந்து வரும் வாகனங்களுக்கு வழிவிடுங்கள்.', oncoming: 'எதிரே வரும் வாகனங்களைக் கவனியுங்கள்.',
+    giveWay: 'வலதுபுறத்திலிருந்து வரும் வாகனங்களுக்கு வழிவிடுங்கள்.', giveWayLeft: 'இடதுபுறத்திலிருந்து வரும் வாகனங்களுக்கு வழிவிடுங்கள்.', oncoming: 'எதிரே வரும் வாகனங்களைக் கவனியுங்கள்.',
     mirror: 'கண்ணாடியையும் பார்வை மறைவுப் பகுதியையும் பாருங்கள்.',
   },
 };

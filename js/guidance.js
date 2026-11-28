@@ -3,6 +3,7 @@
 // It has no idea the browser exists, so all of it can be tested without one.
 import { angleDiff, bearing, clamp, haversine, projectOnSegment } from './geo.js';
 import { tipFor } from './calm.js';
+import { sideAt } from './sides.js';
 
 const BACK_SLACK = 25;      // metres progress may slip back from GPS jitter
 const DEST_RADIUS = 25;     // metres from the destination that count as arrived
@@ -142,7 +143,8 @@ export class Guidance {
   // For a new driver, what to do at this one: a word said after the direction.
   _tip(prompt) {
     if (!this.newDriver) return prompt;
-    const tip = tipFor(prompt.kind, this.route.maneuvers[prompt.index]);
+    const m = this.route.maneuvers[prompt.index];
+    const tip = tipFor(prompt.kind, m, sideAt(this.route, m?.beginDist ?? 0));
     return tip ? { ...prompt, tip } : prompt;
   }
 

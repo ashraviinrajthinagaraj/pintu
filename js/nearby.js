@@ -10,6 +10,7 @@ import { readPlaces, tileAddress } from './tiles.js';
 import { halalOf } from './halal.js';
 import { loadDriveThrus } from './drivethru-data.js';
 import { keptCover } from './kept-area.js';
+import { readableName } from './thai.js';
 
 const FOOD = new Set(['restaurant', 'fast_food', 'food_court', 'cafe']);
 const SIGHTS = new Set(['attraction', 'museum', 'viewpoint', 'theme_park', 'zoo', 'aquarium', 'gallery', 'monument', 'memorial', 'castle', 'ruins', 'fort']);
@@ -103,7 +104,7 @@ export function parseNearby(json) {
     const tags = el.tags || {};
     out.push({
       id: `${el.type}/${el.id}`,
-      name: tags.name || tags['name:ms'] || tags['name:en'] || tags.brand || tags.operator || '',
+      name: readableName(tags.name || tags['name:ms'] || tags['name:en'] || tags.brand || tags.operator || '', tags['name:en']),
       kind: tags.tourism || tags.amenity || tags.natural || tags.leisure || '',
       lng,
       lat,
@@ -180,7 +181,7 @@ export async function fromSearch(center, include, { signal, fetchImpl, term = ''
     if (!include.includes(`osm.${p.osm_key}.${p.osm_value}`)) continue;
     const [lng, lat] = f.geometry?.coordinates || [];
     if (!Number.isFinite(lat) || !Number.isFinite(lng)) continue;
-    out.push({ id: `${p.osm_type === 'N' ? 'node' : p.osm_type === 'W' ? 'way' : 'relation'}/${p.osm_id}`, name: p.name || '', kind: p.osm_value, lng, lat });
+    out.push({ id: `${p.osm_type === 'N' ? 'node' : p.osm_type === 'W' ? 'way' : 'relation'}/${p.osm_id}`, name: readableName(p.name || ''), kind: p.osm_value, lng, lat });
   }
   return out;
 }

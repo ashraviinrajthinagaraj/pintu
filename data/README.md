@@ -37,3 +37,14 @@ then every one OpenStreetMap has, except where it's known none sails. `sea/airpo
 the airports with scheduled flights, from [OurAirports](https://ourairports.com/data/) (public
 domain). The ferries, terminals and bridges are © OpenStreetMap contributors, under the same
 licence as above.
+
+`sides.json`: the countries where traffic keeps to the left, as outlines simplified to about a
+kilometre (flat lists of longitude, latitude) from [Natural Earth](https://www.naturalearthdata.com/)'s
+1:50m countries (public domain), by `scripts/sides-data.mjs` through `.github/workflows/sides-data.yml`.
+Which countries keep left is listed in that script, checked against Wikipedia's "Left- and right-hand
+traffic".
+
+`holidays-abroad.json`: each country's national public holidays (outside Malaysia) for this year
+and next, in English where there's an English name, from the
+[holidays](https://github.com/vacanza/holidays) library (MIT licence), by
+`scripts/holidays-abroad.py` through `.github/workflows/holidays-abroad.yml`, each month.
