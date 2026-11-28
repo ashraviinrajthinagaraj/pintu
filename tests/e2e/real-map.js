@@ -264,6 +264,13 @@ async function open(browser, { styleFor, viewport = { width: 390, height: 844 },
     if (host === 'valhalla1.openstreetmap.de' && url.includes('/trace_attributes')) {
       return route.fulfill({ json: { edges: [{ length: 30, lane_count: laneCount }] }, headers: CORS });
     }
+    // Drive times between places (what a stop adds to the drive): as the crow flies at 60 km/h.
+    if (host === 'valhalla1.openstreetmap.de' && url.includes('/sources_to_targets')) {
+      const body = JSON.parse(new URL(url).searchParams.get('json'));
+      const km = (a, b) => Math.hypot((a.lon - b.lon) * 111, (a.lat - b.lat) * 111);
+      const rows = body.sources.map((a) => (body.targets || body.sources).map((b, j) => ({ to_index: j, time: km(a, b) * 60 })));
+      return route.fulfill({ json: { sources_to_targets: rows }, headers: CORS });
+    }
     if (host === 'valhalla1.openstreetmap.de') {
       const body = JSON.parse(new URL(url).searchParams.get('json'));
       return route.fulfill({ json: routeResponse ? routeResponse(body) : { trip: cityTrip(), alternates: body.alternates ? [{ trip: altTrip() }] : [] }, headers: CORS });
