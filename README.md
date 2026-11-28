@@ -1450,15 +1450,19 @@ move a day when announced. Update the file each year.
 
 ## Worth a stop
 
-`js/sights.js`. On a drive of 60 km or more (by car, motorbike or bicycle), **Cari** under
-"Berbaloi singgah" asks OpenStreetMap a stretch of 80 km at a time (`overpassAlong` in
-`js/places.js`), as one question about a whole long drive took longer than the servers allow and
-came back with nothing. Along each stretch, within 4 km of the road: named waterfalls, viewpoints,
-caves and hot springs, and memorials, old buildings and places of worship with a Wikipedia article.
-Further off, up to 30 km either side, only the better known, with a Wikidata entry: attractions,
-museums, zoos, theme parks, forts, ruins and other historic places, beaches, caves, hot springs and
-waterfalls. A stretch the servers can't answer is asked once more at the end; if it still can't
-be, the list says part of the way couldn't be searched.
+`js/sights.js`, `js/sights-data.js`, `data/sights.json`. On a drive of 60 km or more (by car,
+motorbike or bicycle), **Cari** under "Berbaloi singgah" finds what's along the way in a copy kept
+with the app: every named waterfall, viewpoint, cave and hot spring in Malaysia, Singapore and
+Brunei that OpenStreetMap knows, and the better-known attractions, museums, zoos, theme parks,
+forts, ruins and other historic places, beaches and places of worship (with a Wikidata or Wikipedia
+entry), rebuilt each Monday by `scripts/sights-data.mjs` (`.github/workflows/sights-data.yml`).
+So a drive to Perlis is no harder than one to Seremban, and no map server is waited for: asking
+them about a whole long drive took longer than they allow, and came back with nothing. Only if the
+copy can't be had are the servers asked, 80 km of road at a time (`overpassAlong` in
+`js/places.js`), and a stretch that fails is asked once more at the end.
+
+What's kept: anything of those kinds within 4 km of the road, and further off, up to 30 km either
+side, only the better known.
 
 Up to 24, not in the first or last 8 km, the best known and nearest the road first and spread along
 the way, get what they add there and back from where you'd turn off, asked of the routing server a
@@ -1993,6 +1997,11 @@ MAPLIBRE_DIR=/path node tests/e2e/real-map.js   # the same on the real map libra
 `run.js` uses stand-ins for the map library and services. `real-map.js` uses the real
 library and real style files from a local folder, with stand-in map data and services.
 Neither talks to the real servers.
+
+`tests/live/sights.mjs` does talk to them: "Berbaloi singgah" on a real route (Kuala Lumpur to
+Kangar unless given others), each stretch asked of each map server with how long it took and what
+came back, then what the plan would show. It's run by hand on GitHub, as **Check worth a stop**
+(`.github/workflows/check-sights.yml`).
 
 Fonts are [Barlow](https://github.com/jpt/barlow), under the licence in `fonts/OFL.txt`.
 

@@ -7,6 +7,7 @@ import { createRequire } from 'node:module';
 import { DatabaseSync } from 'node:sqlite';
 import { Hub } from '../../server/hub.js';
 import { compact, serialise } from '../../scripts/along-data.mjs';
+import { compact as compactSights, serialise as serialiseSights } from '../../scripts/sights-data.mjs';
 import { built as seaBuilt } from '../helpers/sea-world.js';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -94,9 +95,9 @@ async function pickPlace(page, n = 0) {
   if (await page.locator('#placecard').isVisible()) await page.click('#placecard-go');
 }
 
-async function newApp(browser, { humanVoices = true, realAudio = false, tiles, hangAll = false, forecast, warnings, appServer, photonFeatures, url: startUrl, viewport = { width: 390, height: 844 }, stadia = 401, voices = [{ lang: 'ms-MY', name: 'Malay' }, { lang: 'en-GB', name: 'British' }], routeResponse, storage, mapFail, sw = 'block', scale = 1, locale = 'ms-MY', overpass = OVERPASS, alongData, solat, traffic, tomtom, fuel, init, hub, transit, terrain, radar, radarClock = () => Date.now(), haze, wiki, roads, roadways, corners, marine } = {}) {
+async function newApp(browser, { humanVoices = true, realAudio = false, tiles, hangAll = false, forecast, warnings, appServer, photonFeatures, url: startUrl, viewport = { width: 390, height: 844 }, stadia = 401, voices = [{ lang: 'ms-MY', name: 'Malay' }, { lang: 'en-GB', name: 'British' }], routeResponse, storage, mapFail, sw = 'block', scale = 1, locale = 'ms-MY', overpass = OVERPASS, alongData, solat, traffic, tomtom, fuel, init, hub, transit, terrain, radar, radarClock = () => Date.now(), haze, wiki, roads, roadways, corners, marine, sightsData } = {}) {
   const ctx = await browser.newContext({ viewport, deviceScaleFactor: scale, hasTouch: true, serviceWorkers: sw, locale, timezoneId: 'Asia/Kuala_Lumpur' });
-  const log = { roadways: [], corners: [], hours: [], dropoff: [], marine: [], wiki: [], haze: 0, sea: [], stadia: 0, alongData: 0, sgCameras: 0, transit: [], fossgis: [], matrix: [], compare: [], photon: [], overpass: [], solat: [], trace: [], tiles: [], forecast: [], warnings: 0, server: [], traffic: [], tomtom: [], fuel: [], hub: [], terrain: [], radar: [], errors: [], external: new Set() };
+  const log = { roadways: [], corners: [], hours: [], dropoff: [], marine: [], sightsData: 0, wiki: [], haze: 0, sea: [], stadia: 0, alongData: 0, sgCameras: 0, transit: [], fossgis: [], matrix: [], compare: [], photon: [], overpass: [], solat: [], trace: [], tiles: [], forecast: [], warnings: 0, server: [], traffic: [], tomtom: [], fuel: [], hub: [], terrain: [], radar: [], errors: [], external: new Set() };
   // Never the real server: a stand-in if the test wants one, and otherwise as if there were none.
   await ctx.route('**/js/config.js', async (route) => {
     const original = await readFile(path.join(root, 'js/config.js'), 'utf8');
@@ -112,6 +113,13 @@ async function newApp(browser, { humanVoices = true, realAudio = false, tiles, h
     const answer = typeof alongData === 'function' ? alongData()
       : typeof overpass === 'function' ? overpass('toll_booth toll_gantry speed_camera services rest_area') : overpass;
     return route.fulfill({ contentType: 'application/json', body: serialise(compact(answer, '2026-11-15')) });
+  });
+  // The worth-a-stop places kept with the app: none unless a test gives them
+  // (then the plan asks the map servers, as the tests' fakes answer).
+  await ctx.route('**/data/sights.json', async (route) => {
+    log.sightsData++;
+    if (!sightsData) return route.fulfill({ status: 404, body: 'not found' });
+    return route.fulfill({ contentType: 'application/json', body: serialiseSights(compactSights(sightsData, '2026-11-28')) });
   });
   // Land, ferries and airports for the way across the sea: the tests' rough world.
   await ctx.route('**/data/sea/**', async (route) => {
@@ -5197,6 +5205,28 @@ await check('worth a stop: asked a stretch at a time, sights by the road and det
   if (await page.locator('#safety').isVisible()) await page.click('#safety-ok');
   await page.waitForSelector('#nav-bar');
   assert.equal(await page.locator('.map-pin:not(.is-stop)').count(), 0);
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
+await check('worth a stop: the places kept with the app, found at once on a drive to Perlis, no map server asked', async () => {
+  // Kuala Lumpur to Kangar, about 480 km.
+  const trip = () => buildTrip([101.69, 3.14], [{ to: [100.37, 5.50], type: 1, street: 'Lebuhraya Utara–Selatan', kph: 100 }, { to: [100.20, 6.43], type: 1, street: 'Lebuhraya Utara–Selatan', kph: 100 }]);
+  const sightsData = { elements: [
+    { type: 'node', id: 21, lat: 4.13, lon: 101.27, tags: { waterway: 'waterfall', name: 'Lata Kinjang', wikidata: 'Q1' } },
+    { type: 'way', id: 22, center: { lat: 4.77, lon: 100.95 }, tags: { historic: 'fort', name: 'Kota Ngah Ibrahim', wikidata: 'Q2', wikipedia: 'ms:Kota Ngah Ibrahim' } },
+    { type: 'node', id: 23, lat: 5.9, lon: 102.4, tags: { natural: 'beach', name: 'Pantai Jauh Ke Timur', wikidata: 'Q3' } },
+  ] };
+  const { ctx, page, log } = await newApp(browser, { ...quiet, routeResponse: () => ({ trip: trip() }), sightsData, photonFeatures: [{ type: 'Feature', geometry: { type: 'Point', coordinates: [100.20, 6.43] }, properties: { name: 'Kangar', state: 'Perlis', countrycode: 'MY', osm_key: 'place', osm_value: 'town' } }] });
+  await toPreview(page);
+  await page.waitForSelector('#plan-sights:not([hidden])');
+  await page.click('#plan-sights-go');
+  await page.waitForSelector('#plan-sights-list .place');
+  await page.locator('.sight-budget', { hasText: '1 j' }).click();
+  const names = await page.$$eval('#plan-sights-list .place strong', (els) => els.map((e) => e.textContent));
+  assert.deepEqual(names, ['Lata Kinjang', 'Kota Ngah Ibrahim']);
+  assert.equal(log.sightsData, 1);
+  assert.ok(!log.overpass.some((q) => /waterfall/.test(decodeURIComponent(q))), 'no map server asked');
   assert.deepEqual(log.errors, []);
   await ctx.close();
 });

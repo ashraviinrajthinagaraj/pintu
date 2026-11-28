@@ -9,6 +9,8 @@ import { fetchRoutes, fetchDriveTimes } from '../../js/routing.js';
 import { routeStretches, overpassAlong } from '../../js/places.js';
 import { sightsQuery, parseSights, pickSights, withinDetour, detourGroups, detourOf, FAR_M, DETOURS } from '../../js/sights.js';
 import { pointAt } from '../../js/motion.js';
+import { expandSights, sightsNear } from '../../js/sights-data.js';
+import { readFile } from 'node:fs/promises';
 
 const UA = 'Pintu (https://github.com/ashraviinrajthinagaraj/pintu)';
 const ask = (url, init = {}) => fetch(url, { ...init, headers: { ...(init.headers || {}), 'User-Agent': UA } });
@@ -23,14 +25,43 @@ console.log(`Route: ${(route.length / 1000).toFixed(0)} km, ${route.coords.lengt
 const stretches = routeStretches(route, FAR_M);
 console.log(`${stretches.length} stretches`);
 
+// As the app does it first: the copy kept with it, if it's been built.
+const times = async (picked) => {
+  const out = [];
+  for (const group of detourGroups(picked)) {
+    const joins = group.map((p) => { const [lng, lat] = pointAt(route, p.along); return { lng, lat }; });
+    const rows = await fetchDriveTimes(joins, { targets: group, fetchImpl: ask, providers: CONFIG.routing.filter((p) => p.name === 'fossgis') }).catch((e) => { console.log(`  drive times failed: ${e.message}`); return null; });
+    group.forEach((p, i) => out.push({ ...p, detour: detourOf(rows?.[i]?.[i]) }));
+  }
+  return out;
+};
+const show = (timed) => {
+  for (const m of DETOURS) {
+    const shown = withinDetour(timed, m, route.length);
+    console.log(`\nWithin ${m} min (${shown.length}):`);
+    for (const p of shown) console.log(`  ${(p.along / 1000).toFixed(0)} km  ${p.name} (${p.kind}), ${(p.off / 1000).toFixed(1)} km off, +${p.detour != null ? Math.round(p.detour / 60) : '~?'} min`);
+  }
+};
+try {
+  const kept = expandSights(JSON.parse(await readFile(new URL('../../data/sights.json', import.meta.url), 'utf8')));
+  const t2 = Date.now();
+  const picked = pickSights(route, sightsNear(route, kept, FAR_M + 5000));
+  console.log(`\nFrom data/sights.json (${kept.length} places): ${picked.length} picked in ${Date.now() - t2} ms`);
+  show(await times(picked));
+} catch (e) {
+  console.log(`\nNo data/sights.json to use (${e.message})`);
+}
+if (process.env.ONLY_DATA) process.exit(0);
+
 // Each stretch, each server: status, time, how many, and any remark.
+console.log('\nThe map servers, stretch by stretch:');
 for (const [i, { box, line }] of stretches.entries()) {
   const body = new URLSearchParams({ data: sightsQuery(box, line) });
   for (const server of CONFIG.overpass) {
     const t = Date.now();
     let said;
     try {
-      const res = await ask(server, { method: 'POST', body, signal: AbortSignal.timeout(60000) });
+      const res = await ask(server, { method: 'POST', body, signal: AbortSignal.timeout(30000) });
       const text = await res.text();
       let json = null;
       try { json = JSON.parse(text); } catch { /* not JSON */ }
@@ -50,16 +81,5 @@ const { elements, asked, failed } = await overpassAlong(route, sightsQuery, {
   onPart: (p) => console.log(`  app: ${p.done}/${p.asked} done, ${p.failed} failed, ${p.elements.length} places so far (${Date.now() - t1} ms)`),
 });
 console.log(`App's way: ${asked} asked, ${failed} failed, ${elements.length} places (${Date.now() - t1} ms)`);
-const picked = pickSights(route, parseSights({ elements }));
-const timed = [];
-for (const group of detourGroups(picked)) {
-  const joins = group.map((p) => { const [lng, lat] = pointAt(route, p.along); return { lng, lat }; });
-  const rows = await fetchDriveTimes(joins, { targets: group, fetchImpl: ask, providers: CONFIG.routing.filter((p) => p.name === 'fossgis') }).catch((e) => { console.log(`  drive times failed: ${e.message}`); return null; });
-  group.forEach((p, i) => timed.push({ ...p, detour: detourOf(rows?.[i]?.[i]) }));
-}
-for (const m of DETOURS) {
-  const shown = withinDetour(timed, m, route.length);
-  console.log(`\nWithin ${m} min (${shown.length}):`);
-  for (const p of shown) console.log(`  ${(p.along / 1000).toFixed(0)} km  ${p.name} (${p.kind}), ${(p.off / 1000).toFixed(1)} km off, +${p.detour != null ? Math.round(p.detour / 60) : '~?'} min`);
-}
+show(await times(pickSights(route, parseSights({ elements }))));
 if (failed === asked) process.exit(1);

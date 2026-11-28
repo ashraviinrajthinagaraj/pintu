@@ -11,6 +11,10 @@ on:
       to:
         description: 'To, as lng,lat'
         default: '100.1980,6.4414'
+      servers:
+        description: 'Also ask the map servers stretch by stretch'
+        type: boolean
+        default: true
 
 jobs:
   check:
@@ -24,4 +28,5 @@ jobs:
       - env:
           FROM: ${{ inputs.from }}
           TO: ${{ inputs.to }}
+          ONLY_DATA: ${{ inputs.servers && '' || '1' }}
         run: node tests/live/sights.mjs "$FROM" "$TO"

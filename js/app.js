@@ -19,6 +19,7 @@ import { QUIET_KINDS, QUIET_SHARE, TripCells, knownAt, knownShare, withTrip } fr
 import { GLARE_SAY_M, betterLeave, glareAlong, glareMetres, sunPosition } from './glare.js';
 import { descentAhead, descentsOn } from './hills.js';
 import { PARK_S, compareParkRide, loadParkRide, parkRideOn, toAsk, verdict } from './parkride.js';
+import { loadSightsData, sightsNear } from './sights-data.js';
 import { DETOURS, DETOUR_FIRST, FAR_M, SIGHTS_FROM_KM, articleUrl, detourFor, detourGroups, detourOf, parseSights, pickSights, shortSummary, sightsQuery, summaryUrl, withinDetour } from './sights.js';
 import { dayOf, dayOff, holidayName, holidayOnTrip, loadHolidays, noSchool, publicHoliday, schoolBreak } from './holidays.js';
 import { fetchWash, isWet, washDay } from './wash.js';
@@ -8027,14 +8028,20 @@ async function findSights() {
     if (S.view === 'preview' && now?.id === id) renderPlanSights(now);
   };
   try {
-    const { elements, asked, failed } = await overpassAlong(route, sightsQuery, {
-      padM: FAR_M,
-      signal: ctrl.signal,
-      onPart: (part) => done({ part }),
-    });
+    // Kept with the app, found at once; asked of the map servers only if
+    // that can't be had (a stretch of road at a time).
+    let sights, failed = 0;
+    try {
+      sights = sightsNear(route, await loadSightsData(), FAR_M + 5000);
+    } catch {
+      const live = await overpassAlong(route, sightsQuery, { padM: FAR_M, signal: ctrl.signal, onPart: (part) => done({ part }) });
+      if (ctrl.signal.aborted) return;
+      if (live.failed === live.asked) throw new Error('no answer');
+      sights = parseSights({ elements: live.elements });
+      failed = live.failed;
+    }
     if (ctrl.signal.aborted) return;
-    if (failed === asked) throw new Error('no answer');
-    const picked = pickSights(route, parseSights({ elements }));
+    const picked = pickSights(route, sights);
     if (!picked.length) { done({ state: failed ? 'failed' : 'none' }); return; }
     // How long each is there and back, from where you'd turn off the road;
     // a few at a time, close together, as the routing server likes them.
