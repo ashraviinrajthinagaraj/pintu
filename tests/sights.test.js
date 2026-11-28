@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { sightsQuery, parseSights, pickSights, wikiOf, summaryUrl, articleUrl, shortSummary, detourOf, routeLine, withinDetour, detourGroups, guessDetour, FAR_M } from '../js/sights.js';
+import { sightsQuery, parseSights, pickSights, wikiOf, summaryUrl, articleUrl, shortSummary, detourOf, routeLine, inBand, detourGroups, guessDetour, FAR_M } from '../js/sights.js';
 import { routeBoxes, routeStretches } from '../js/places.js';
 import { parseResponse } from '../js/routing.js';
 import { buildTrip } from './helpers/fixtures.js';
@@ -62,7 +62,7 @@ test('picked: anything just off the road, only the better known further off, not
   assert.ok(picked[3].off > 15000 && picked[3].off < 25000, String(picked[3].off));
 });
 
-test('shown by the detour you\'d take: 10 minutes keeps to the road, an hour goes further; the routing server\'s times, or a guess', () => {
+test('shown by the detour you\'d take: by the road, 10 to 30 minutes, or 30 to 60, each its own; the routing server\'s times, or a guess', () => {
   const route = north();
   const timed = [
     { id: 'a', name: 'By the road', along: 40000, off: 200, score: 5, detour: 120 },
@@ -70,9 +70,9 @@ test('shown by the detour you\'d take: 10 minutes keeps to the road, an hour goe
     { id: 'c', name: 'Worth a detour', along: 90000, off: 20000, score: 6, detour: 2700 },
     { id: 'd', name: 'Not timed', along: 110000, off: 8000, score: 4, detour: null },
   ];
-  assert.deepEqual(withinDetour(timed, 10, route.length).map((p) => p.id), ['a']);
-  assert.deepEqual(withinDetour(timed, 30, route.length).map((p) => p.id), ['a', 'b', 'd']);
-  assert.deepEqual(withinDetour(timed, 60, route.length).map((p) => p.id), ['a', 'b', 'c', 'd']);
+  assert.deepEqual(inBand(timed, 10, route.length).map((p) => p.id), ['a']);
+  assert.deepEqual(inBand(timed, 30, route.length).map((p) => p.id), ['b', 'd'], 'not those by the road again');
+  assert.deepEqual(inBand(timed, 60, route.length).map((p) => p.id), ['c']);
   assert.equal(guessDetour(9000), 1814, '9 km off: about half an hour there and back');
   // Timed a few at a time, close together.
   const groups = detourGroups([...timed, { id: 'e', along: 400000 }]);

@@ -1466,13 +1466,14 @@ copy can't be had are the servers asked, 80 km of road at a time (`overpassAlong
 What's kept: anything of those kinds within 4 km of the road, and further off, up to 30 km either
 side, only the better known.
 
-Up to 24, not in the first or last 8 km, the best known and nearest the road first and spread along
-the way, get what they add there and back from where you'd turn off, asked of the routing server a
-few at a time, close together (it won't time two places too far apart); where it can't say, a
-guess at 50 km/h on a road 1.4 times as long as the crow flies, marked "lebih kurang". Then
-**Hingga 10 min**, **30 min** or **1 j** there and back (half an hour to begin with; the choice is
-kept), each with how many there are: up to eight within it, spread along the way, in the order
-you'd reach them, also pinned on the map. Opening one shows the first sentence or two of its
+Up to 14 near the road and 14 further off, not in the first or last 8 km, spread along the way,
+get what they add there and back from where you'd turn off, asked of the routing server a few at a
+time, close together (it won't time two places too far apart); where it can't say, a guess at
+50 km/h on a road 1.4 times as long as the crow flies, marked "lebih kurang". Then three choices,
+each its own places, with how many there are: **Tepi jalan** (under 10 minutes there and back, the
+best and nearest first), **10–30 min** and **30 min–1 j** (the best known first). Shopping centres
+are left out. The first with any is shown to begin with, and the choice is kept. Each shows up to
+eight, spread along the way, in the order you'd reach them, also pinned on the map. Opening one shows the first sentence or two of its
 Wikipedia article, when it has one (in the language OpenStreetMap names, asked for then and
 credited with a link), and **Singgah di sini** makes it a stop.
 

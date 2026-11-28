@@ -20,7 +20,7 @@ import { GLARE_SAY_M, betterLeave, glareAlong, glareMetres, sunPosition } from '
 import { descentAhead, descentsOn } from './hills.js';
 import { PARK_S, compareParkRide, loadParkRide, parkRideOn, toAsk, verdict } from './parkride.js';
 import { loadSightsData, sightsNear, stopsOnly, tourPlaces } from './sights-data.js';
-import { DETOURS, DETOUR_FIRST, FAR_M, SIGHTS_FROM_KM, articleUrl, detourFor, detourGroups, detourOf, parseSights, pickSights, shortSummary, sightsQuery, summaryUrl, withinDetour } from './sights.js';
+import { DETOURS, DETOUR_FIRST, FAR_M, SIGHTS_FROM_KM, articleUrl, detourFor, detourGroups, detourOf, parseSights, pickSights, shortSummary, sightsQuery, summaryUrl, inBand } from './sights.js';
 import { dayOf, dayOff, holidayName, holidayOnTrip, loadHolidays, noSchool, publicHoliday, schoolBreak } from './holidays.js';
 import { fetchWash, isWet, washDay } from './wash.js';
 import { fetchShade, shadeOf, shadiest, sunHigh, worthSwitching } from './shade.js';
@@ -7903,8 +7903,17 @@ function renderPlanSights(route) {
   }
   const f = S.sights;
   const lang = getLang();
-  const budget = DETOURS.includes(S.settings.sightDetour) ? S.settings.sightDetour : DETOUR_FIRST;
-  const shown = f.state === 'done' ? withinDetour(f.found, budget, route.length) : [];
+  // How far off: by the road, 10 to 30 minutes there and back, or 30 to 60.
+  // The one chosen last time, or else the first with any.
+  const counts = f.state === 'done' ? DETOURS.map((m) => inBand(f.found, m, route.length).length) : [];
+  const budget = DETOURS.includes(S.settings.sightDetour) ? S.settings.sightDetour : (DETOURS.find((m, i) => counts[i] > 0) ?? DETOUR_FIRST);
+  const lower = DETOURS[DETOURS.indexOf(budget) - 1];
+  const shown = f.state === 'done' ? inBand(f.found, budget, route.length) : [];
+  const bandName = (m) => {
+    const below = DETOURS[DETOURS.indexOf(m) - 1];
+    if (below == null) return t('sightBandRoad');
+    return `${below < 60 && m < 60 ? below : fmtDuration(below * 60, lang)}–${fmtDuration(m * 60, lang)}`;
+  };
   $('plan-sights-icon').innerHTML = UI.star;
   $('plan-sights-title').textContent = t('sightsTitle');
   const detail = {
@@ -7912,23 +7921,24 @@ function renderPlanSights(route) {
     searching: f.part ? `${t('sightsSearching')} ${f.part.done}/${f.part.asked}` : t('sightsSearching'),
     none: t('sightsNone'),
     failed: t('sightsFailed'),
-    done: shown.length ? t('sightsWithin', { time: fmtDuration(budget * 60, lang) }) : t('sightsNoneWithin', { time: fmtDuration(budget * 60, lang) }),
+    done: !shown.length ? t('sightsNoneWithin')
+      : lower == null ? t('sightsRoad', { time: fmtDuration(budget * 60, lang) })
+        : t('sightsWithin', { from: fmtDuration(lower * 60, lang), to: fmtDuration(budget * 60, lang) }),
   }[f.state];
   $('plan-sights-detail').textContent = f.state === 'done' && f.someFailed ? `${detail} ${t('sightsSomeFailed')}` : detail;
   const go = $('plan-sights-go');
   go.hidden = f.state === 'searching' || f.state === 'done';
   go.textContent = t(f.state === 'failed' ? 'retry' : 'sightsGo');
-  // How far you'd go: each choice with how many there are within it.
+  // How far you'd go: each choice with how many there are in it.
   const budgets = $('plan-sights-budget');
   budgets.hidden = f.state !== 'done';
   if (f.state === 'done') {
-    budgets.replaceChildren(...DETOURS.map((m) => {
+    budgets.replaceChildren(...DETOURS.map((m, i) => {
       const b = document.createElement('button');
       b.type = 'button';
       b.className = 'sight-budget';
       b.setAttribute('aria-pressed', String(m === budget));
-      const n = withinDetour(f.found, m, route.length).length;
-      b.textContent = `${t('sightUpTo', { time: fmtDuration(m * 60, lang) })} (${n})`;
+      b.textContent = `${bandName(m)} (${counts[i]})`;
       b.addEventListener('click', () => {
         setSetting('sightDetour', m);
         f.open = null;

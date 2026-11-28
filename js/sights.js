@@ -11,11 +11,12 @@ import { placeOnRoute } from './places.js';
 export const SIGHTS_FROM_KM = 60;     // a drive this long or longer
 export const NEAR_M = 4000;           // just off the road, as the crow flies
 export const FAR_M = 30000;           // as far as a detour of an hour goes
-export const DETOURS = [10, 30, 60];  // minutes there and back to choose from
-export const DETOUR_FIRST = 30;
+export const DETOURS = [10, 30, 60];  // by the road (up to 10 minutes there and back), 10 to 30, 30 to 60
+export const DETOUR_FIRST = 10;
 const POINTS = 120;                   // the route, thinned to this many points
 const ENDS_M = 8000;                  // not right at the start, nor at the end (you're there anyway)
-const TIMED = 24;                     // this many have their detours worked out
+const NEAR_TIMED = 14;                // this many just off the road have their detours worked out
+const FAR_TIMED = 14;                 // and this many further off
 export const SHOWN = 8;
 
 // Every few kilometres of the route.
@@ -81,6 +82,8 @@ export function parseSights(json) {
     const tags = el.tags || {};
     const name = tags['name:ms'] || tags.name || tags['name:en'];
     if (!name || !Number.isFinite(lat) || !Number.isFinite(lng)) continue;
+    // A shopping centre that calls itself an attraction isn't a sight.
+    if (tags.shop) continue;
     // The same waterfall mapped as a point and as its pool: once.
     const key = `${name.toLowerCase()}|${lat.toFixed(2)}|${lng.toFixed(2)}`;
     if (seen.has(key)) continue;
@@ -112,16 +115,21 @@ function spread(best, length, most) {
   return out.sort((a, b) => a.along - b.along);
 }
 
+// How well known: what sort it is, and whether it has a Wikidata entry and a
+// Wikipedia article. A detour is for the better known.
+const fame = (p) => WEIGHT[p.kind] + (p.known ? 2 : 0) + (p.wiki ? 2 : 0);
+
 // The ones worth working out a detour for: just off the road, any of these
-// kinds; further off, only the better known. Not at either end.
-export function pickSights(route, sights, most = TIMED) {
+// kinds, the best and nearest first; further off, only the better known, the
+// best known first. Each spread along the way. Not at either end.
+export function pickSights(route, sights, near = NEAR_TIMED, far = FAR_TIMED) {
   const placed = sights
     .map((p) => ({ ...p, where: placeOnRoute(route, p, 0) }))
     .filter((p) => p.where && p.where.along >= ENDS_M && p.where.along <= route.length - ENDS_M)
-    .filter((p) => p.where.off <= NEAR_M * 1.2 || (p.known && p.where.off <= FAR_M))
-    .map(({ where, ...p }) => ({ ...p, along: where.along, off: where.off, score: WEIGHT[p.kind] + (p.known ? 2 : 0) + (p.wiki ? 1 : 0) - where.off / 8000 }))
-    .sort((a, b) => b.score - a.score);
-  return spread(placed, route.length, most);
+    .map(({ where, ...p }) => ({ ...p, along: where.along, off: where.off, fame: fame(p), score: fame(p) - where.off / 8000 }));
+  const close = placed.filter((p) => p.off <= NEAR_M * 1.2).sort((a, b) => b.score - a.score);
+  const away = placed.filter((p) => p.off > NEAR_M * 1.2 && p.known && p.off <= FAR_M).sort((a, b) => b.fame - a.fame || a.off - b.off);
+  return [...spread(close, route.length, near), ...spread(away, route.length, far)].sort((a, b) => a.along - b.along);
 }
 
 // A detour's time when the routing server couldn't say: there and back at
@@ -129,10 +137,14 @@ export function pickSights(route, sights, most = TIMED) {
 export const guessDetour = (off) => Math.round((2 * off * 1.4) / (50 / 3.6));
 export const detourFor = (p) => p.detour ?? guessDetour(p.off);
 
-// Those within a detour of so many minutes, the best of them spread along the way.
-export function withinDetour(timed, minutes, length, most = SHOWN) {
-  const ok = timed.filter((p) => detourFor(p) <= minutes * 60).sort((a, b) => b.score - a.score);
-  return spread(ok, length, most);
+// Those in one band of detour (by the road: up to 10 minutes there and back;
+// then 10 to 30; then 30 to 60), spread along the way: by the road, the best
+// and nearest; the longer detours, the best known first.
+export function inBand(timed, upper, length, most = SHOWN) {
+  const lower = DETOURS[DETOURS.indexOf(upper) - 1] ?? 0;
+  const ok = timed.filter((p) => { const d = detourFor(p); return d <= upper * 60 && (lower === 0 || d > lower * 60); });
+  const rank = lower === 0 ? (a, b) => b.score - a.score : (a, b) => (b.fame ?? 0) - (a.fame ?? 0) || detourFor(a) - detourFor(b);
+  return spread(ok.sort(rank), length, most);
 }
 
 // The places asked about together for their drive times: close together along

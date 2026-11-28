@@ -19,6 +19,8 @@ test('built each week from OpenStreetMap: Malaysia, Singapore and Brunei, the sa
     { type: 'node', id: 3, lat: 4.2, lon: 101.2, tags: { tourism: 'viewpoint' } },
     { type: 'node', id: 2, lat: 4.123456, lon: 101.1, tags: { waterway: 'waterfall', name: 'Lata Kinjang' } },
     { type: 'node', id: 5, lat: 4.59, lon: 101.08, tags: { place: 'city', name: 'Ipoh', wikipedia: 'ms:Ipoh', 'wikipedia:en': 'Ipoh', 'wikipedia:zh': '怡保' } },
+    // A shopping centre that calls itself an attraction: left out.
+    { type: 'way', id: 6, center: { lat: 5.36, lon: 100.46 }, tags: { shop: 'mall', tourism: 'attraction', name: 'AEON MALL Bukit Mertajam', wikidata: 'Q6' } },
   ] }, '2026-11-28');
   assert.deepEqual(data.sights, [
     ['n2', 4.12346, 101.1, 'w', 'Lata Kinjang', 'ms:Air Terjun Lata Kinjang', 1],

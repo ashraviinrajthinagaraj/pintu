@@ -7,7 +7,7 @@
 import { CONFIG } from '../../js/config.js';
 import { fetchRoutes, fetchDriveTimes } from '../../js/routing.js';
 import { routeStretches, overpassAlong } from '../../js/places.js';
-import { sightsQuery, parseSights, pickSights, withinDetour, detourGroups, detourOf, FAR_M, DETOURS } from '../../js/sights.js';
+import { sightsQuery, parseSights, pickSights, inBand, detourGroups, detourOf, FAR_M, DETOURS } from '../../js/sights.js';
 import { pointAt } from '../../js/motion.js';
 import { expandSights, sightsNear } from '../../js/sights-data.js';
 import { readFile } from 'node:fs/promises';
@@ -36,11 +36,11 @@ const times = async (picked) => {
   return out;
 };
 const show = (timed) => {
-  for (const m of DETOURS) {
-    const shown = withinDetour(timed, m, route.length);
-    console.log(`\nWithin ${m} min (${shown.length}):`);
+  DETOURS.forEach((m, i) => {
+    const shown = inBand(timed, m, route.length);
+    console.log(`\n${i ? `${DETOURS[i - 1]} to ${m}` : `Under ${m}`} min there and back (${shown.length}):`);
     for (const p of shown) console.log(`  ${(p.along / 1000).toFixed(0)} km  ${p.name} (${p.kind}), ${(p.off / 1000).toFixed(1)} km off, +${p.detour != null ? Math.round(p.detour / 60) : '~?'} min`);
-  }
+  });
 };
 try {
   const kept = expandSights(JSON.parse(await readFile(new URL('../../data/sights.json', import.meta.url), 'utf8')));

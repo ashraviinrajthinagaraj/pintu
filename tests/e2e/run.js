@@ -5173,20 +5173,28 @@ await check('worth a stop: asked a stretch at a time, sights by the road and det
   assert.equal(asked.length, 2, 'two stretches');
   assert.ok(asked.every((q) => /\["wikidata"\]\([\d.]+,[\d.]+,[\d.]+,[\d.]+\);/.test(q) && q.split('around:')[1].split(')')[0].split(',').length <= 63));
   const rows = async () => page.$$eval('#plan-sights-list .place', (els) => els.map((b) => [b.querySelector('strong').textContent, b.querySelector('span').textContent]));
-  // Half an hour there and back, to begin with.
-  assert.equal(await text(page, '#plan-sights-detail'), 'Lencongan sehingga 30 min pergi balik, mengikut urutan:');
-  assert.deepEqual(await page.$$eval('.sight-budget', (els) => els.map((b) => [b.textContent, b.getAttribute('aria-pressed')])), [['Hingga 10 min (2)', 'false'], ['Hingga 30 min (2)', 'true'], ['Hingga 1 j (3)', 'false']]);
+  // By the road to begin with; each choice its own places, with how many.
+  const chips = () => page.$$eval('.sight-budget', (els) => els.map((b) => [b.textContent, b.getAttribute('aria-pressed')]));
+  assert.equal(await text(page, '#plan-sights-detail'), 'Di tepi jalan, lencongan kurang 10 min pergi balik, mengikut urutan:');
+  assert.deepEqual(await chips(), [['Tepi jalan (2)', 'true'], ['10–30 min (0)', 'false'], ['30 min–1 j (1)', 'false']]);
   let got = await rows();
   assert.deepEqual(got.map(([n]) => n), ['Lata Kinjang', 'Gua Tempurung'], 'not the unknown one 30 km off');
   assert.match(got[0][1], /^Air terjun · 5\d(\.\d)? km dari mula · di tepi jalan$/);
   assert.match(got[1][1], /^Gua · 1\d\d km dari mula · \+\d+ min pergi balik$/);
-  // An hour: the museum 15 km off the road too, and on the map with the rest.
+  assert.equal(await page.locator('.map-pin').count(), 2);
+  // None 10 to 30 minutes off: said.
+  await page.locator('.sight-budget', { hasText: '10–30' }).click();
+  assert.equal(await text(page, '#plan-sights-detail'), 'Tiada yang sejauh ini. Cuba pilihan lain.');
+  assert.deepEqual(await rows(), []);
+  // Up to an hour: the museum 15 km off the road, alone, and on the map.
   await page.locator('.sight-budget', { hasText: '1 j' }).click();
+  assert.equal(await text(page, '#plan-sights-detail'), 'Lencongan 30 min hingga 1 j pergi balik, mengikut urutan:');
   got = await rows();
-  assert.deepEqual(got.map(([n]) => n), ['Lata Kinjang', 'Gua Tempurung', 'Muzium Diraja']);
-  assert.match(got[2][1], /^Muzium · 1\d\d km dari mula · \+3\d min pergi balik$/);
-  assert.equal(await page.locator('.map-pin').count(), 3);
+  assert.deepEqual(got.map(([n]) => n), ['Muzium Diraja']);
+  assert.match(got[0][1], /^Muzium · 1\d\d km dari mula · \+3\d min pergi balik$/);
+  assert.equal(await page.locator('.map-pin').count(), 1);
   assert.equal(await page.evaluate(() => JSON.parse(localStorage.getItem('pintu.settings')).sightDetour), 60, 'kept for next time');
+  await page.locator('.sight-budget', { hasText: 'Tepi jalan' }).click();
   // What Wikipedia says, read when opened.
   await page.click('#plan-sights-list li:first-child .place');
   await page.waitForFunction(() => /Lata Kinjang ialah/.test(document.querySelector('.sight-more p')?.textContent || ''));
@@ -5222,9 +5230,13 @@ await check('worth a stop: the places kept with the app, found at once on a driv
   await page.waitForSelector('#plan-sights:not([hidden])');
   await page.click('#plan-sights-go');
   await page.waitForSelector('#plan-sights-list .place');
-  await page.locator('.sight-budget', { hasText: '1 j' }).click();
-  const names = await page.$$eval('#plan-sights-list .place strong', (els) => els.map((e) => e.textContent));
-  assert.deepEqual(names, ['Lata Kinjang', 'Kota Ngah Ibrahim']);
+  // Each choice in turn: those kept near the way, not the beach far to the east.
+  const names = [];
+  for (let i = 0; i < await page.locator('.sight-budget').count(); i++) {
+    await page.locator('.sight-budget').nth(i).click();
+    names.push(...await page.$$eval('#plan-sights-list .place strong', (els) => els.map((e) => e.textContent)));
+  }
+  assert.deepEqual(names.sort(), ['Kota Ngah Ibrahim', 'Lata Kinjang']);
   assert.equal(log.sightsData, 1);
   assert.ok(!log.overpass.some((q) => /waterfall/.test(decodeURIComponent(q))), 'no map server asked');
   assert.deepEqual(log.errors, []);
@@ -5250,7 +5262,7 @@ await check('worth a stop: a stretch the servers can\'t answer leaves the rest, 
   await page.waitForSelector('#plan-sights:not([hidden])');
   await page.click('#plan-sights-go');
   await page.waitForSelector('#plan-sights-list .place');
-  assert.equal(await text(page, '#plan-sights-detail'), 'Lencongan sehingga 30 min pergi balik, mengikut urutan: Sebahagian jalan tak dapat dicari.');
+  assert.equal(await text(page, '#plan-sights-detail'), 'Di tepi jalan, lencongan kurang 10 min pergi balik, mengikut urutan: Sebahagian jalan tak dapat dicari.');
   assert.deepEqual(log.errors, []);
   await ctx.close();
   // None answering: said, and it can be tried again.
