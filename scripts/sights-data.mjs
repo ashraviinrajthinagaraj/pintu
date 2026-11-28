@@ -76,6 +76,8 @@ export function compact(json, updated) {
     const lat = el.lat ?? el.center?.lat, lng = el.lon ?? el.center?.lon;
     const name = String(tags['name:ms'] || tags.name || tags['name:en'] || '').trim();
     if (!name || !Number.isFinite(lat) || !Number.isFinite(lng)) continue;
+    // A shopping centre that calls itself an attraction isn't a sight.
+    if (tags.shop && !tags.place) continue;
     const id = `${short(el.type)}${el.id}`;
     if (seen.has(id)) continue;
     seen.add(id);
