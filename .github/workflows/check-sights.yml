@@ -1,0 +1,27 @@
+# Worth a stop, against the real map servers, by hand: how each server answers
+# each stretch of a long drive, and what the app would show.
+name: Check worth a stop
+
+on:
+  workflow_dispatch:
+    inputs:
+      from:
+        description: 'From, as lng,lat'
+        default: '101.6869,3.1390'
+      to:
+        description: 'To, as lng,lat'
+        default: '100.1980,6.4414'
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - env:
+          FROM: ${{ inputs.from }}
+          TO: ${{ inputs.to }}
+        run: node tests/live/sights.mjs "$FROM" "$TO"
