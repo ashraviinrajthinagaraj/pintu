@@ -1,0 +1,45 @@
+# Keeps data/drivethru.json up to date: every drive-thru OpenStreetMap knows in
+# Malaysia, Singapore and Brunei, so Nearby finds them at once. Runs every
+# Monday morning.
+name: Drive-thru data
+
+on:
+  schedule:
+    - cron: '17 20 * * 0'    # Monday 04:17 in Malaysia
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/drivethru-data.mjs'
+      - '.github/workflows/drivethru-data.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: drivethru-data
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Fetch from OpenStreetMap
+        run: node scripts/drivethru-data.mjs
+      - name: Save if changed
+        run: |
+          if git diff --quiet -- data/drivethru.json && git ls-files --error-unmatch data/drivethru.json >/dev/null 2>&1; then
+            echo "No change."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/drivethru.json
+          git commit -m "Update drive-thrus from OpenStreetMap"
+          git pull --rebase origin main
+          git push origin HEAD:main
