@@ -19,7 +19,7 @@ import { QUIET_KINDS, QUIET_SHARE, TripCells, knownAt, knownShare, withTrip } fr
 import { GLARE_SAY_M, betterLeave, glareAlong, glareMetres, sunPosition } from './glare.js';
 import { descentAhead, descentsOn } from './hills.js';
 import { PARK_S, compareParkRide, loadParkRide, parkRideOn, toAsk, verdict } from './parkride.js';
-import { loadSightsData, sightsNear } from './sights-data.js';
+import { loadSightsData, sightsNear, stopsOnly, tourPlaces } from './sights-data.js';
 import { DETOURS, DETOUR_FIRST, FAR_M, SIGHTS_FROM_KM, articleUrl, detourFor, detourGroups, detourOf, parseSights, pickSights, shortSummary, sightsQuery, summaryUrl, withinDetour } from './sights.js';
 import { dayOf, dayOff, holidayName, holidayOnTrip, loadHolidays, noSchool, publicHoliday, schoolBreak } from './holidays.js';
 import { fetchWash, isWet, washDay } from './wash.js';
@@ -5541,10 +5541,14 @@ function renderPlanRules(route) {
 function loadTour(route) {
   if (!S.settings.tour || !route?.coords || onFoot() || S.mode === 'transit' || route.length < TOUR_FROM_M || route.tourAsked) return;
   route.tourAsked = true;
-  overpassAlong(route, tourQuery, { padM: TOUR_PAD_M }).then(({ elements, failed, asked }) => {
-    if (failed === asked) { route.tourAsked = false; return; }
-    route.tourStops = tourStops(route, parseTour({ elements }), getLang());
-  }).catch(() => { route.tourAsked = false; });
+  // From the places kept with the app; asked of the map servers only if that can't be had.
+  loadSightsData()
+    .then((all) => { route.tourStops = tourStops(route, sightsNear(route, tourPlaces(all), TOUR_PAD_M + 2000), getLang()); })
+    .catch(() => overpassAlong(route, tourQuery, { padM: TOUR_PAD_M }).then(({ elements, failed, asked }) => {
+      if (failed === asked) { route.tourAsked = false; return; }
+      route.tourStops = tourStops(route, parseTour({ elements }), getLang());
+    }))
+    .catch(() => { route.tourAsked = false; });
 }
 
 async function sayTour(st) {
@@ -8032,7 +8036,7 @@ async function findSights() {
     // that can't be had (a stretch of road at a time).
     let sights, failed = 0;
     try {
-      sights = sightsNear(route, await loadSightsData(), FAR_M + 5000);
+      sights = sightsNear(route, stopsOnly(await loadSightsData()), FAR_M + 5000);
     } catch {
       const live = await overpassAlong(route, sightsQuery, { padM: FAR_M, signal: ctrl.signal, onPart: (part) => done({ part }) });
       if (ctrl.signal.aborted) return;

@@ -1085,8 +1085,10 @@ language Pintu speaks (from their `wikipedia` tags in OpenStreetMap), at least 8
 up to one, when nothing else needs saying and no more than every 8 minutes, the first sentence of
 its article is said ("Di sebelah kanan, Rawang. Rawang ialah sebuah bandar di daerah Gombak,
 Selangor."), credited on screen to Wikipedia (CC BY-SA).
-They're asked for a stretch of 80 km at a time, as for "Berbaloi singgah", and those within 3.5 km
-of the road (towns) or 2.5 km (the rest) kept.
+They come from the same copy kept with the app as "Berbaloi singgah" (`data/sights.json`, which
+also keeps the towns and peaks with an article, and each place's title in every language there is
+one), and those within 3.5 km of the road (towns) or 2.5 km (the rest) are told about. Only if the
+copy can't be had are the map servers asked, 80 km of road at a time.
 
 ## The road sign quiz
 

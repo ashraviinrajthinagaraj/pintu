@@ -1,7 +1,8 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { compact, kindLetter, serialise, QUERY } from '../scripts/sights-data.mjs';
-import { expandSights, sightsNear } from '../js/sights-data.js';
+import { expandSights, sightsNear, stopsOnly, tourPlaces } from '../js/sights-data.js';
+import { tourStops } from '../js/tour.js';
 import { parseResponse } from '../js/routing.js';
 import { buildTrip } from './helpers/fixtures.js';
 
@@ -17,14 +18,22 @@ test('built each week from OpenStreetMap: Malaysia, Singapore and Brunei, the sa
     { type: 'way', id: 1, center: { lat: 4.6, lon: 100.9 }, tags: { historic: 'fort', name: 'Kota Ngah Ibrahim', wikidata: 'Q2' } },
     { type: 'node', id: 3, lat: 4.2, lon: 101.2, tags: { tourism: 'viewpoint' } },
     { type: 'node', id: 2, lat: 4.123456, lon: 101.1, tags: { waterway: 'waterfall', name: 'Lata Kinjang' } },
+    { type: 'node', id: 5, lat: 4.59, lon: 101.08, tags: { place: 'city', name: 'Ipoh', wikipedia: 'ms:Ipoh', 'wikipedia:en': 'Ipoh', 'wikipedia:zh': '怡保' } },
   ] }, '2026-11-28');
   assert.deepEqual(data.sights, [
     ['n2', 4.12346, 101.1, 'w', 'Lata Kinjang', 'ms:Air Terjun Lata Kinjang', 1],
+    ['n5', 4.59, 101.08, 't', 'Ipoh', 'ms:Ipoh', 1, { en: 'Ipoh', zh: '怡保' }],
     ['w1', 4.6, 100.9, 's', 'Kota Ngah Ibrahim', '', 1],
   ]);
   const back = expandSights(JSON.parse(serialise(data)));
-  assert.deepEqual(back[0], { id: 'node/2', name: 'Lata Kinjang', kind: 'waterfall', lat: 4.12346, lng: 101.1, wiki: { lang: 'ms', title: 'Air Terjun Lata Kinjang' }, known: true });
-  assert.equal(back[1].kind, 'historic');
+  assert.deepEqual(back[0], { id: 'node/2', name: 'Lata Kinjang', kind: 'waterfall', lat: 4.12346, lng: 101.1, wiki: { lang: 'ms', title: 'Air Terjun Lata Kinjang' }, known: true, wikis: { ms: 'Air Terjun Lata Kinjang' } });
+  assert.deepEqual(back[1].wikis, { en: 'Ipoh', zh: '怡保', ms: 'Ipoh' });
+  // Worth a stop leaves the town out; the tour guide has it, and the waterfall.
+  assert.deepEqual(stopsOnly(back).map((p) => p.name), ['Lata Kinjang', 'Kota Ngah Ibrahim']);
+  assert.deepEqual(tourPlaces(back).map((p) => [p.name, p.kind]), [['Lata Kinjang', 'sight'], ['Ipoh', 'town']]);
+  // On a drive north through Ipoh: told about it in Chinese too.
+  const route = parseResponse({ trip: buildTrip([101.08, 4.30], [{ to: [101.08, 4.90], type: 1, street: 'PLUS', kph: 100 }]) })[0];
+  assert.deepEqual(tourStops(route, tourPlaces(back), 'zh').map((p) => [p.name, p.wiki.title]), [['Ipoh', '怡保']]);
   assert.throws(() => expandSights({ nope: 1 }));
 });
 

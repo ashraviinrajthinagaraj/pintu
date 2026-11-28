@@ -6,16 +6,29 @@
 import { wikiOf } from './sights.js';
 
 const URL_ = './data/sights.json';
-const KINDS = { w: 'waterfall', v: 'viewpoint', c: 'cave', h: 'hotspring', b: 'beach', m: 'museum', s: 'historic', a: 'attraction', p: 'worship' };
+const KINDS = { w: 'waterfall', v: 'viewpoint', c: 'cave', h: 'hotspring', b: 'beach', m: 'museum', s: 'historic', a: 'attraction', p: 'worship', t: 'town', k: 'peak' };
 const LONG = { n: 'node', w: 'way', r: 'relation' };
 
-// As js/sights.js reads them from OpenStreetMap: { id, name, kind, lat, lng, wiki, known }.
+// As js/sights.js reads them from OpenStreetMap: { id, name, kind, lat, lng, wiki, known },
+// and every language's article for the tour guide: wikis { ms: 'Ipoh', en: 'Ipoh' }.
 export function expandSights(json) {
   if (!Array.isArray(json?.sights)) throw new Error('not sights data');
-  return json.sights.map(([id, lat, lng, kind, name, wikipedia, known]) => ({
-    id: `${LONG[id[0]] || 'node'}/${id.slice(1)}`, name, kind: KINDS[kind] || 'attraction', lat, lng, wiki: wikiOf(wikipedia), known: !!known,
-  }));
+  return json.sights.map(([id, lat, lng, kind, name, wikipedia, known, others]) => {
+    const wiki = wikiOf(wikipedia);
+    return {
+      id: `${LONG[id[0]] || 'node'}/${id.slice(1)}`, name, kind: KINDS[kind] || 'attraction', lat, lng, wiki, known: !!known,
+      wikis: { ...(others || {}), ...(wiki ? { [wiki.lang]: wiki.title } : {}) },
+    };
+  });
 }
+
+// Worth a stop leaves out the towns and peaks, kept for the tour guide.
+export const stopsOnly = (list) => list.filter((p) => p.kind !== 'town' && p.kind !== 'peak');
+
+// The tour guide's, as js/tour.js reads them: those with an article.
+export const tourPlaces = (list) => list.filter((p) => Object.keys(p.wikis).length).map((p) => ({
+  id: p.id, name: p.name, kind: p.kind === 'town' ? 'town' : 'sight', lng: p.lng, lat: p.lat, wikis: p.wikis,
+}));
 
 let loading = null;
 export function loadSightsData({ fetchImpl = (...a) => fetch(...a) } = {}) {
