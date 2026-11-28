@@ -4107,6 +4107,9 @@ await check('weekend ideas: a few of each kind, with the weekend\'s weather, ind
   await page.click('.explore-chip[data-cat="sights"]');
   await page.locator('#explore-cats .cat', { hasText: 'Hujung minggu' }).click();
   await page.waitForFunction(() => document.querySelectorAll('#explore-list .place').length === 4);
+  // Once the weekend's weather is in (it can come after the places), indoors first.
+  await page.waitForFunction(() => /mungkin hujan/.test(document.getElementById('explore-ask').textContent));
+  await page.waitForFunction(() => document.querySelector('#explore-list .place strong')?.textContent === 'Muzium Negara', null, { timeout: 3000 }).catch(() => {});
   const names = await page.$$eval('#explore-list .place strong', (b) => b.map((x) => x.textContent));
   assert.deepEqual(names, ['Muzium Negara', 'Zoo Negara', 'Air Terjun Sungai Gabai', 'Pantai Morib']);
   assert.match(await text(page, '#explore-list'), /Air terjun/);

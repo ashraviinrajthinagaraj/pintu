@@ -7,6 +7,9 @@ import { fetchRoutes } from '../../js/routing.js';
 import { FAR_M, pickSights } from '../../js/sights.js';
 import { keptCover, outsideStretches, samplePoints, sightsAbroad, tourAbroad } from '../../js/abroad.js';
 import { fetchMonth } from '../../js/prayer.js';
+import { findSides } from '../../js/sides.js';
+import { holidayAbroad, loadHolidaysAbroad } from '../../js/holidays-abroad.js';
+import { romanThai } from '../../js/thai.js';
 
 const UA = 'Pintu (https://github.com/ashraviinrajthinagaraj/pintu)';
 const get = async (url) => {
@@ -84,3 +87,24 @@ for (const [name, lat, lng] of [['Hat Yai', 7.0086, 100.4747], ['Singapore', 1.2
   console.log(`  prayer times, ${name}: ${data ? `${data.zone}${data.method ? ` (${data.method})` : ''}; today Maghrib ${today ? new Date(today.maghrib).toISOString() : '?'}` : 'none'}`);
   await pause();
 }
+
+console.log('\n== Which side traffic keeps to (data/sides.json), on real drives');
+for (const [name, from, to] of [['Udon Thani to Vientiane', [102.79, 17.41], [102.6, 17.96]], ['Aranyaprathet to Siem Reap', [102.5, 13.69], [103.86, 13.36]], ['Kuala Lumpur to Hat Yai', [101.6869, 3.139], [100.4747, 7.0086]]]) {
+  const [route] = await fetchRoutes({ from: { lng: from[0], lat: from[1], name: '' }, to: { lng: to[0], lat: to[1], name: '' }, stops: [], mode: 'car', alternates: 0 }, { fetchImpl: withUa, providers: CONFIG.routing.filter((p) => p.name === 'fossgis') }).catch((e) => { console.log(`  ${name}: no route, ${e.message}`); return []; });
+  if (!route) continue;
+  const spans = await findSides(route, { fetchImpl: withUa });
+  console.log(`  ${name}, ${(route.length / 1000).toFixed(0)} km: ${spans ? spans.map((x) => `${x.side} ${(x.from / 1000).toFixed(1)}–${(x.to / 1000).toFixed(1)} km`).join(', ') : 'no outlines yet'}`);
+}
+
+console.log('\n== Public holidays abroad (data/holidays-abroad.json)');
+const hols = await loadHolidaysAbroad({ fetchImpl: withUa }).catch(() => null);
+if (!hols) console.log('  not built yet');
+else for (const cc of ['TH', 'SG', 'ID', 'BN', 'LA', 'KH', 'VN', 'JP']) {
+  const days = hols.get(cc);
+  const next = days ? [...days].filter(([d]) => d >= new Date().toISOString().slice(0, 10)).slice(0, 3) : [];
+  console.log(`  ${cc}: ${days ? `${days.size} days; next ${next.map(([d, n]) => `${d} ${n}`).join('; ')}` : 'none'}`);
+}
+
+console.log('\n== Thai names in English letters, from the search server');
+const thai = await get(`https://photon.komoot.io/api?${new URLSearchParams({ q: 'วัด', lat: '7.0086', lon: '100.4747', limit: '15' })}`);
+for (const f of thai.json?.features || []) if (/[฀-๿]/.test(f.properties.name || '')) console.log(`  ${f.properties.name} -> ${romanThai(f.properties.name)}`);
