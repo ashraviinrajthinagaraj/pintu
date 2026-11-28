@@ -1940,7 +1940,11 @@ from those copies without asking the site: asking for each of its 150 or so file
 another as they import each other, kept every opening waiting on the network. A new version is a
 new service worker (its `VERSION` changes), which keeps the new files before it takes over; when
 it does in the first minute and you're only looking at the map, Pintu opens itself again with
-it, otherwise it's there the next time. The data files rebuilt each week (`data/*.json`) come
+it; otherwise the next time you come back to Pintu and it's on the map with nothing open, so a
+route being planned or a drive isn't lost. A phone can keep the app in the background for days
+without opening it afresh, and a browser only looks for a new version when a page is opened, so
+coming back to Pintu is also when it looks (at most every ten minutes; `watchUpdates` in
+`js/app.js`). The data files rebuilt each week (`data/*.json`) come
 from the last copy at once, with the site asked behind it for next time. The map library is
 asked for in the page's head, alongside the app's files, rather than once they've run.
 

@@ -2874,6 +2874,45 @@ await check('search anywhere: "Hat Yai" from Kuala Lumpur is the city, by its En
   await ctx.close();
 });
 
+await check('a new version: looked for on coming back to the app, and started there once on the main screen with nothing open', async () => {
+  const { ctx, page, log } = await newApp(browser, {
+    ...quiet,
+    // As if a version were already installed: a service worker in charge, one that can be asked to look for a new one.
+    init: () => {
+      window.__looked = 0;
+      Object.defineProperty(ServiceWorkerContainer.prototype, 'controller', { configurable: true, get: () => ({}) });
+      ServiceWorkerContainer.prototype.register = async () => ({});
+      ServiceWorkerContainer.prototype.getRegistration = async () => ({ update: async () => { window.__looked++; } });
+      let hidden = false;
+      Object.defineProperty(document, 'hidden', { configurable: true, get: () => hidden });
+      Object.defineProperty(document, 'visibilityState', { configurable: true, get: () => (hidden ? 'hidden' : 'visible') });
+      window.__away = (h) => { hidden = h; document.dispatchEvent(new Event('visibilitychange')); };
+    },
+  });
+  await page.evaluate(() => { window.__same = true; });
+  await toPreview(page);
+  // Away and back: not looked for again so soon after opening.
+  await page.evaluate(() => { window.__away(true); window.__away(false); });
+  assert.equal(await page.evaluate(() => window.__looked), 0);
+  // Ten minutes later: looked for.
+  await page.evaluate(() => { const now = Date.now; Date.now = () => now() + 11 * 60000; window.__away(true); window.__away(false); });
+  await page.waitForFunction(() => window.__looked === 1);
+  // One came in while planning a route: the plan isn't lost.
+  await page.evaluate(() => navigator.serviceWorker.dispatchEvent(new Event('controllerchange')));
+  await page.evaluate(() => { window.__away(true); window.__away(false); });
+  await page.waitForTimeout(300);
+  assert.equal(await page.evaluate(() => window.__same), true, 'not restarted on the route screen');
+  // Back on the main screen, then away and back: started.
+  await page.goBack();
+  await page.waitForFunction(() => document.getElementById('preview').hidden);
+  const reloaded = page.waitForEvent('load');
+  await page.evaluate(() => { window.__away(true); window.__away(false); });
+  await reloaded;
+  assert.equal(await page.evaluate(() => window.__same), undefined, 'started afresh');
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
 await check('installable, and opens with no signal once visited', async () => {
   const { ctx, page } = await newApp(browser, { sw: 'allow' });
   const manifest = await (await page.request.get(`${ORIGIN}manifest.webmanifest`)).json();

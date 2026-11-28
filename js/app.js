@@ -14580,14 +14580,29 @@ function openSplash() {
 // A new version of Pintu, kept by the service worker while this one opened:
 // opened again with it straight away, if you've only just opened it and are
 // looking at the map; otherwise it's there the next time.
+// A new version: started at once if it comes in just after opening, on the main
+// screen. Otherwise when you come back to Pintu and it's on the main screen with
+// nothing open, so nothing you're doing is lost. A phone can keep the app in the
+// background for days without opening it afresh, and a browser only looks for a
+// new version when a page is opened, so coming back is also when it's looked for
+// (at most every ten minutes).
+const UPDATE_LOOK_MS = 10 * 60000;
 function watchUpdates() {
   const had = !!navigator.serviceWorker.controller;
+  const quiet = () => S.view === 'idle' && !S.overlay;
+  const restart = () => { S.reloading = true; location.reload(); };
   navigator.serviceWorker.addEventListener('controllerchange', () => {
     if (!had || S.reloading) return;
-    if (S.view === 'idle' && !S.overlay && performance.now() < 60000) {
-      S.reloading = true;
-      location.reload();
-    }
+    S.updated = true;
+    if (quiet() && performance.now() < 60000) restart();
+  });
+  let looked = Date.now();
+  document.addEventListener('visibilitychange', () => {
+    if (document.hidden || S.reloading) return;
+    if (S.updated && quiet()) { restart(); return; }
+    if (Date.now() - looked < UPDATE_LOOK_MS) return;
+    looked = Date.now();
+    navigator.serviceWorker.getRegistration().then((r) => r?.update()).catch(() => {});
   });
 }
 
