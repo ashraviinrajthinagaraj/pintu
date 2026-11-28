@@ -9,6 +9,7 @@ import { NEARBY, NEARBY_ORDER, findNearby, nearbyQuery, parseNearby, rankNearby 
 import { tilesAround } from '../../js/parking.js';
 import { readPlaces, tileAddress } from '../../js/tiles.js';
 import { haversine } from '../../js/geo.js';
+import { readFile } from 'node:fs/promises';
 
 const UA = 'Pintu (https://github.com/ashraviinrajthinagaraj/pintu)';
 const timed = async (ms, fn) => {
@@ -54,7 +55,7 @@ for (const c of centres) {
     {
       const t0 = Date.now();
       let first = null;
-      const r = await timed(40000, (s) => findNearby(c, cat, { signal: s, tileUrl, fetchImpl: (url, init) => get(url, init?.signal || s, init), onPart: (l) => { if (first == null && l.length) first = { ms: Date.now() - t0, n: l.length }; } }));
+      const r = await timed(40000, (s) => findNearby(c, cat, { signal: s, tileUrl, fetchImpl: (url, init) => (String(url).startsWith('./data/') ? readFile(new URL(`../../${String(url).slice(2)}`, import.meta.url)).then((b) => new Response(b)) : get(url, init?.signal || s, init)), onPart: (l) => { if (first == null && l.length) first = { ms: Date.now() - t0, n: l.length }; } }));
       console.log(`  the app: ${first ? `first ${first.n} shown after ${first.ms} ms, ` : ''}${r.error || `${r.value.length} in the end`} (${r.ms} ms)${r.value?.length ? `: ${r.value.slice(0, 4).map((p) => `${p.name || '?'} ${(p.distance / 1000).toFixed(1)} km`).join('; ')}` : ''}`);
       await new Promise((res) => setTimeout(res, 1500));
     }
