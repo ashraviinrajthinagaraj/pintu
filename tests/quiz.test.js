@@ -32,7 +32,7 @@ test('ten at a time, shuffled, the answer following its option', () => {
 
 test('the tour: places with an article in the language spoken, spaced along the way', () => {
   const route = prepareTrip(buildTrip(P.a, [{ to: [101.7, 3.6], type: 1, street: 'Lebuhraya', kph: 100 }]));
-  assert.match(tourQuery(route), /place"~"\^\(city\|town\)\$"\]\["wikipedia"\]/);
+  assert.match(tourQuery([3.1, 101.5, 3.4, 101.8]), /^\[out:json\]\[timeout:20\]\[bbox:3\.1,101\.5,3\.4,101\.8\];\(nwr\["place"~"\^\(city\|town\)\$"\]\["wikipedia"\];/);
   const places = parseTour({ elements: [
     { type: 'node', id: 1, lat: 3.30, lon: 101.705, tags: { place: 'town', name: 'Rawang', wikipedia: 'ms:Rawang', 'wikipedia:en': 'Rawang, Selangor' } },
     { type: 'node', id: 2, lat: 3.32, lon: 101.702, tags: { tourism: 'attraction', name: 'Dekat Sangat', wikipedia: 'ms:Dekat' } },

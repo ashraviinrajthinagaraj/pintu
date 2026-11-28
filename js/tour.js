@@ -3,7 +3,7 @@
 // when it has an article in it), and only when nothing else needs saying.
 // Wikipedia's text is CC BY-SA: it's credited as it's said.
 
-import { routeLine, wikiOf } from './sights.js';
+import { wikiOf } from './sights.js';
 import { placeOnRoute } from './places.js';
 
 export const TOUR_FROM_M = 30000;         // a drive this long or longer
@@ -11,16 +11,17 @@ export const TOUR_EVERY_MS = 8 * 60000;   // no more often than this
 const SPACED_M = 8000;                    // places told about, this far apart at least
 const ENDS_M = 4000;                      // not right where you start or finish
 
-export function tourQuery(route) {
-  const line = routeLine(route).map(([lng, lat]) => `${lat.toFixed(4)},${lng.toFixed(4)}`).join(',');
-  const near = (m) => `(around:${m},${line})`;
-  return `[out:json][timeout:25];(`
-    + `nwr["place"~"^(city|town)$"]["wikipedia"]${near(3000)};`
-    + `nwr["tourism"~"^(attraction|museum|viewpoint|theme_park|zoo)$"]["wikipedia"]${near(1500)};`
-    + `nwr["natural"~"^(peak|cave_entrance)$"]["wikipedia"]${near(4000)};`
-    + `nwr["waterway"="waterfall"]["wikipedia"]${near(3000)};`
-    + `nwr["historic"]["wikipedia"]${near(1000)};`
-    + `);out center tags 300;`;
+// One stretch of the route at a time (see overpassAlong): what's close enough
+// to the road is sorted out after, in tourStops.
+export const TOUR_PAD_M = 4000;
+export function tourQuery([s, w, n, e]) {
+  return `[out:json][timeout:20][bbox:${s},${w},${n},${e}];(`
+    + 'nwr["place"~"^(city|town)$"]["wikipedia"];'
+    + 'nwr["tourism"~"^(attraction|museum|viewpoint|theme_park|zoo)$"]["wikipedia"];'
+    + 'nwr["natural"~"^(peak|cave_entrance)$"]["wikipedia"];'
+    + 'nwr["waterway"="waterfall"]["wikipedia"];'
+    + 'nwr["historic"]["wikipedia"];'
+    + ');out center tags 400;';
 }
 
 // [{ id, name, kind, lng, lat, wikis: { ms: 'Ipoh', en: 'Ipoh' } }]

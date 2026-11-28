@@ -1085,6 +1085,8 @@ language Pintu speaks (from their `wikipedia` tags in OpenStreetMap), at least 8
 up to one, when nothing else needs saying and no more than every 8 minutes, the first sentence of
 its article is said ("Di sebelah kanan, Rawang. Rawang ialah sebuah bandar di daerah Gombak,
 Selangor."), credited on screen to Wikipedia (CC BY-SA).
+They're asked for a stretch of 80 km at a time, as for "Berbaloi singgah", and those within 3.5 km
+of the road (towns) or 2.5 km (the rest) kept.
 
 ## The road sign quiz
 
@@ -1449,14 +1451,24 @@ move a day when announced. Update the file each year.
 ## Worth a stop
 
 `js/sights.js`. On a drive of 60 km or more (by car, motorbike or bicycle), **Cari** under
-"Berbaloi singgah" asks OpenStreetMap, once, for what's within 4 km of the road all the way: named
-waterfalls, viewpoints, caves and hot springs, and attractions, museums and historic places that
-have a Wikipedia or Wikidata entry (so ones worth knowing about). Up to six are shown, not in the
-first or last 8 km: the best known and nearest the road first, spread along the way, then in the
-order you'd reach them, each with how far from the start and what it adds there and back from
-where you'd turn off (asked of the routing server in one go). Opening one shows the first sentence
-or two of its Wikipedia article, when it has one (in the language OpenStreetMap names, asked for
-then and credited with a link), and **Singgah di sini** makes it a stop.
+"Berbaloi singgah" asks OpenStreetMap a stretch of 80 km at a time (`overpassAlong` in
+`js/places.js`), as one question about a whole long drive took longer than the servers allow and
+came back with nothing. Along each stretch, within 4 km of the road: named waterfalls, viewpoints,
+caves and hot springs, and memorials, old buildings and places of worship with a Wikipedia article.
+Further off, up to 30 km either side, only the better known, with a Wikidata entry: attractions,
+museums, zoos, theme parks, forts, ruins and other historic places, beaches, caves, hot springs and
+waterfalls. A stretch the servers can't answer is asked once more at the end; if it still can't
+be, the list says part of the way couldn't be searched.
+
+Up to 24, not in the first or last 8 km, the best known and nearest the road first and spread along
+the way, get what they add there and back from where you'd turn off, asked of the routing server a
+few at a time, close together (it won't time two places too far apart); where it can't say, a
+guess at 50 km/h on a road 1.4 times as long as the crow flies, marked "lebih kurang". Then
+**Hingga 10 min**, **30 min** or **1 j** there and back (half an hour to begin with; the choice is
+kept), each with how many there are: up to eight within it, spread along the way, in the order
+you'd reach them, also pinned on the map. Opening one shows the first sentence or two of its
+Wikipedia article, when it has one (in the language OpenStreetMap names, asked for then and
+credited with a link), and **Singgah di sini** makes it a stop.
 
 Towns known for their food aren't in: there's no open list of them to check one by one.
 

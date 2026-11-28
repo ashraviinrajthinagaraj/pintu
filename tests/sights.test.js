@@ -1,20 +1,32 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { sightsQuery, parseSights, pickSights, wikiOf, summaryUrl, articleUrl, shortSummary, detourOf, routeLine } from '../js/sights.js';
+import { sightsQuery, parseSights, pickSights, wikiOf, summaryUrl, articleUrl, shortSummary, detourOf, routeLine, withinDetour, detourGroups, guessDetour, FAR_M } from '../js/sights.js';
+import { routeBoxes, routeStretches } from '../js/places.js';
 import { parseResponse } from '../js/routing.js';
 import { buildTrip } from './helpers/fixtures.js';
 
 // North for about 150 km.
 const north = () => parseResponse({ trip: buildTrip([101.60, 3.20], [{ to: [101.60, 4.55], type: 1, street: 'PLUS', kph: 100 }]) })[0];
+// Kuala Lumpur to Perlis, about 480 km.
+const longWay = () => parseResponse({ trip: buildTrip([101.69, 3.14], [{ to: [100.37, 5.50], type: 1, street: 'PLUS', kph: 100 }, { to: [100.20, 6.43], type: 1, street: 'PLUS', kph: 100 }]) })[0];
 const el = (id, lat, lng, tags) => ({ type: 'node', id, lat, lon: lng, tags });
 
-test('asked of OpenStreetMap around the whole route: waterfalls, viewpoints, caves and hot springs by name, other sights only with a Wikipedia entry', () => {
-  const route = north();
-  const q = sightsQuery(route);
-  assert.match(q, /nwr\["waterway"="waterfall"\]\["name"\]\(around:4000,3\.2000,101\.6000,/);
-  assert.match(q, /\["tourism"~"\^\(attraction\|museum\|zoo\|theme_park\|aquarium\|gallery\)\$"\]\["name"\]\["wikidata"\]/);
-  assert.match(q, /\["natural"~"\^\(cave_entrance\|hot_spring\)\$"\]/);
-  assert.ok(routeLine(route).length <= 130);
+test('asked a stretch of road at a time: along the stretch anything named of these kinds, in its box only the better known', () => {
+  const route = longWay();
+  const boxes = routeBoxes(route, FAR_M);
+  assert.ok(boxes.length >= 6 && boxes.length <= 8, String(boxes.length));
+  // Each box covers its stretch and 30 km either side, and no box is huge.
+  for (const [s, w, n, e] of boxes) assert.ok(n - s < 1.6 && e - w < 1.6, JSON.stringify([s, w, n, e]));
+  assert.ok(boxes[0][0] < 3.14 - 0.25 && boxes.at(-1)[2] > 6.43 + 0.25);
+  const [first] = routeStretches(route, FAR_M);
+  assert.ok(first.line.length <= 31);
+  const q = sightsQuery(first.box, first.line);
+  assert.match(q, /nwr\["waterway"="waterfall"\]\["name"\]\(around:4000,3\.1400,101\.6900,/);
+  assert.match(q, /\["tourism"~"\^\(attraction\|museum\|zoo\|theme_park\|aquarium\|gallery\)\$"\]\["name"\]\["wikidata"\]\(2\.\d+,101\.\d+,\d\.\d+,10\d\.\d+\);/);
+  assert.match(q, /\["natural"~"\^\(beach\|cave_entrance\|hot_spring\)\$"\]\["name"\]\["wikidata"\]\(/);
+  // Only the short stretch is followed as a line, never the whole way.
+  assert.ok(q.split('around:')[1].split(')')[0].split(',').length <= 63);
+  assert.ok(routeLine(north()).length <= 130);
 });
 
 test('read: the kind, the Wikipedia article, once each', () => {
@@ -32,20 +44,39 @@ test('read: the kind, the Wikipedia article, once each', () => {
   assert.equal(wikiOf('nonsense'), null);
 });
 
-test('picked: near the road, not at the ends, spread along the way, in order', () => {
+test('picked: anything just off the road, only the better known further off, not at the ends, in order', () => {
   const route = north();
   const sights = parseSights({ elements: [
     el(1, 3.80, 101.62, { waterway: 'waterfall', name: 'Lata Kinjang', wikidata: 'Q1' }),
     el(2, 3.81, 101.62, { tourism: 'viewpoint', name: 'Bukit Tinjau' }),
     el(3, 4.00, 101.61, { natural: 'cave_entrance', name: 'Gua Tempurung', wikidata: 'Q2' }),
-    el(4, 4.00, 101.75, { waterway: 'waterfall', name: 'Too far off' }),
+    el(4, 4.00, 101.75, { waterway: 'waterfall', name: 'Unknown and off the road' }),
+    el(7, 4.10, 101.80, { tourism: 'museum', name: 'Muzium Jauh', wikidata: 'Q7', wikipedia: 'ms:Muzium Jauh' }),
+    el(8, 4.20, 102.10, { tourism: 'museum', name: 'Too far even for a detour', wikidata: 'Q8' }),
     el(5, 3.21, 101.60, { waterway: 'waterfall', name: 'At the start' }),
     el(6, 4.54, 101.60, { waterway: 'waterfall', name: 'At the end' }),
   ] });
   const picked = pickSights(route, sights);
-  assert.deepEqual(picked.map((p) => p.name), ['Lata Kinjang', 'Bukit Tinjau', 'Gua Tempurung']);
+  assert.deepEqual(picked.map((p) => p.name), ['Lata Kinjang', 'Bukit Tinjau', 'Gua Tempurung', 'Muzium Jauh']);
   assert.ok(picked[0].along < picked[2].along);
-  assert.deepEqual(pickSights(route, sights, 1).map((p) => p.name), ['Gua Tempurung'], 'of the best known, the nearest the road');
+  assert.ok(picked[3].off > 15000 && picked[3].off < 25000, String(picked[3].off));
+});
+
+test('shown by the detour you\'d take: 10 minutes keeps to the road, an hour goes further; the routing server\'s times, or a guess', () => {
+  const route = north();
+  const timed = [
+    { id: 'a', name: 'By the road', along: 40000, off: 200, score: 5, detour: 120 },
+    { id: 'b', name: 'A little way', along: 70000, off: 3000, score: 4, detour: 900 },
+    { id: 'c', name: 'Worth a detour', along: 90000, off: 20000, score: 6, detour: 2700 },
+    { id: 'd', name: 'Not timed', along: 110000, off: 8000, score: 4, detour: null },
+  ];
+  assert.deepEqual(withinDetour(timed, 10, route.length).map((p) => p.id), ['a']);
+  assert.deepEqual(withinDetour(timed, 30, route.length).map((p) => p.id), ['a', 'b', 'd']);
+  assert.deepEqual(withinDetour(timed, 60, route.length).map((p) => p.id), ['a', 'b', 'c', 'd']);
+  assert.equal(guessDetour(9000), 1814, '9 km off: about half an hour there and back');
+  // Timed a few at a time, close together.
+  const groups = detourGroups([...timed, { id: 'e', along: 400000 }]);
+  assert.deepEqual(groups.map((g) => g.map((p) => p.id)), [['a', 'b', 'c', 'd'], ['e']]);
 });
 
 test('what it adds is there and back; summaries cut to a sentence or two', () => {

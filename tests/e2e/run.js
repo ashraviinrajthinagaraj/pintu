@@ -268,7 +268,9 @@ async function newApp(browser, { humanVoices = true, realAudio = false, tiles, h
       (/opening_hours|;(node|way|relation)\(\d+\);out tags center;/.test(plain) ? log.hours : /kiss_ride/.test(plain) ? log.dropoff : log.overpass).push(body);
       if (log.overpassFail) return route.abort();
       const asked = decodeURIComponent((route.request().postData() || '').replace(/\+/g, ' '));
-      return route.fulfill({ json: typeof overpass === 'function' ? overpass(asked) : overpass, headers: CORS });
+      const answer = typeof overpass === 'function' ? overpass(asked) : overpass;
+      if (answer?.__status) return route.fulfill({ status: answer.__status, body: '', headers: CORS });
+      return route.fulfill({ json: answer, headers: CORS });
     }
     if (host === 'api.waktusolat.app') {
       log.solat.push(url);
@@ -5134,14 +5136,15 @@ await check('holidays by state: KL to Shah Alam on the Sultan of Selangor\'s bir
   await national.ctx.close();
 });
 
-await check('worth a stop: on a long drive, sights a few minutes off the road when asked, with Wikipedia\'s word on one, and stopping there', async () => {
+await check('worth a stop: asked a stretch at a time, sights by the road and detours further off, by how long you\'d go, on the map, with Wikipedia\'s word, and stopping there', async () => {
   // About 150 km north.
   const far = [P.a[0], P.a[1] + 1.35];
   const trip = () => buildTrip(P.a, [{ to: far, type: 1, street: 'Lebuhraya Utara–Selatan', kph: 100 }]);
   const sights = { elements: [
-    { type: 'node', id: 11, lat: P.a[1] + 0.5, lon: P.a[0] + 0.02, tags: { waterway: 'waterfall', name: 'Lata Kinjang', wikipedia: 'ms:Air Terjun Lata Kinjang', wikidata: 'Q1' } },
+    { type: 'node', id: 11, lat: P.a[1] + 0.5, lon: P.a[0] + 0.002, tags: { waterway: 'waterfall', name: 'Lata Kinjang', wikipedia: 'ms:Air Terjun Lata Kinjang', wikidata: 'Q1' } },
     { type: 'node', id: 12, lat: P.a[1] + 0.9, lon: P.a[0] + 0.01, tags: { natural: 'cave_entrance', name: 'Gua Tempurung', wikidata: 'Q2' } },
     { type: 'node', id: 13, lat: P.a[1] + 0.7, lon: P.a[0] + 0.3, tags: { waterway: 'waterfall', name: 'Jauh Sangat' } },
+    { type: 'node', id: 14, lat: P.a[1] + 1.1, lon: P.a[0] + 0.14, tags: { tourism: 'museum', name: 'Muzium Diraja', wikidata: 'Q4', wikipedia: 'ms:Muzium Diraja' } },
   ] };
   const { ctx, page, log } = await newApp(browser, {
     ...quiet,
@@ -5153,28 +5156,81 @@ await check('worth a stop: on a long drive, sights a few minutes off the road wh
   await toPreview(page);
   await page.waitForSelector('#plan-sights:not([hidden])');
   assert.equal(await text(page, '#plan-sights-title'), 'Berbaloi singgah');
-  assert.equal(await text(page, '#plan-sights-detail'), 'Air terjun, tempat peninjau, gua dan tempat menarik tak jauh dari jalan.');
+  assert.equal(await text(page, '#plan-sights-detail'), 'Air terjun, gua dan tempat peninjau di tepi jalan, dan tempat terkenal yang berbaloi dilencong.');
   assert.ok(!log.overpass.some((q) => /waterfall/.test(decodeURIComponent(q))), 'nothing asked till asked');
   await page.click('#plan-sights-go');
   await page.waitForSelector('#plan-sights-list .place');
-  const rows = await page.$$eval('#plan-sights-list .place', (els) => els.map((b) => [b.querySelector('strong').textContent, b.querySelector('span').textContent]));
-  assert.deepEqual(rows.map(([n]) => n), ['Lata Kinjang', 'Gua Tempurung'], 'not the one 30 km off the road');
-  assert.match(rows[0][1], /^Air terjun · 5\d(\.\d)? km dari mula · \+\d+ min pergi balik$/);
-  assert.match(rows[1][1], /^Gua · 1\d\d km dari mula · \+\d+ min pergi balik$/);
+  // A stretch of road at a time: its box, and its own short line, never the whole way.
+  const asked = [...new Set(log.overpass.map((q) => decodeURIComponent(q.replace(/\+/g, ' '))).filter((q) => /waterfall/.test(q)))];
+  assert.equal(asked.length, 2, 'two stretches');
+  assert.ok(asked.every((q) => /\["wikidata"\]\([\d.]+,[\d.]+,[\d.]+,[\d.]+\);/.test(q) && q.split('around:')[1].split(')')[0].split(',').length <= 63));
+  const rows = async () => page.$$eval('#plan-sights-list .place', (els) => els.map((b) => [b.querySelector('strong').textContent, b.querySelector('span').textContent]));
+  // Half an hour there and back, to begin with.
+  assert.equal(await text(page, '#plan-sights-detail'), 'Lencongan sehingga 30 min pergi balik, mengikut urutan:');
+  assert.deepEqual(await page.$$eval('.sight-budget', (els) => els.map((b) => [b.textContent, b.getAttribute('aria-pressed')])), [['Hingga 10 min (2)', 'false'], ['Hingga 30 min (2)', 'true'], ['Hingga 1 j (3)', 'false']]);
+  let got = await rows();
+  assert.deepEqual(got.map(([n]) => n), ['Lata Kinjang', 'Gua Tempurung'], 'not the unknown one 30 km off');
+  assert.match(got[0][1], /^Air terjun · 5\d(\.\d)? km dari mula · di tepi jalan$/);
+  assert.match(got[1][1], /^Gua · 1\d\d km dari mula · \+\d+ min pergi balik$/);
+  // An hour: the museum 15 km off the road too, and on the map with the rest.
+  await page.locator('.sight-budget', { hasText: '1 j' }).click();
+  got = await rows();
+  assert.deepEqual(got.map(([n]) => n), ['Lata Kinjang', 'Gua Tempurung', 'Muzium Diraja']);
+  assert.match(got[2][1], /^Muzium · 1\d\d km dari mula · \+3\d min pergi balik$/);
+  assert.equal(await page.locator('.map-pin').count(), 3);
+  assert.equal(await page.evaluate(() => JSON.parse(localStorage.getItem('pintu.settings')).sightDetour), 60, 'kept for next time');
   // What Wikipedia says, read when opened.
   await page.click('#plan-sights-list li:first-child .place');
   await page.waitForFunction(() => /Lata Kinjang ialah/.test(document.querySelector('.sight-more p')?.textContent || ''));
   assert.equal(await text(page, '.sight-more p'), 'Lata Kinjang ialah air terjun di Perak. Ia boleh dilihat dari Lebuhraya Utara–Selatan.');
   assert.equal(await page.getAttribute('.sight-more a', 'href'), 'https://ms.wikipedia.org/wiki/Air_Terjun_Lata_Kinjang');
   assert.equal(log.wiki.length, 1);
-  await page.locator('#plan-sights').scrollIntoViewIfNeeded();
+  await page.evaluate(() => document.getElementById('plan-sights').scrollIntoView({ block: 'start' }));
+  await page.waitForTimeout(200);
   await page.screenshot({ path: `${shots}/worth-a-stop.png` });
   // Stopping there: a stop on the route.
   await page.click('.sight-more .link-btn');
   await page.waitForFunction(() => document.querySelectorAll('#plan-stops .stop-row').length === 1);
   assert.match(await text(page, '#plan-stops .stop-row'), /Lata Kinjang/);
+  // Driving off: the pins go.
+  await page.click('#start');
+  if (await page.locator('#safety').isVisible()) await page.click('#safety-ok');
+  await page.waitForSelector('#nav-bar');
+  assert.equal(await page.locator('.map-pin:not(.is-stop)').count(), 0);
   assert.deepEqual(log.errors, []);
   await ctx.close();
+});
+
+await check('worth a stop: a stretch the servers can\'t answer leaves the rest, and all of them failing says so', async () => {
+  const far = [P.a[0], P.a[1] + 1.35];
+  const trip = () => buildTrip(P.a, [{ to: far, type: 1, street: 'Lebuhraya Utara–Selatan', kph: 100 }]);
+  const gua = { elements: [{ type: 'node', id: 12, lat: P.a[1] + 0.9, lon: P.a[0] + 0.01, tags: { natural: 'cave_entrance', name: 'Gua Tempurung', wikidata: 'Q2' } }] };
+  // The first stretch's box (the south) never answered; the second did.
+  let down = true;
+  const { ctx, page, log } = await newApp(browser, {
+    ...quiet,
+    routeResponse: () => ({ trip: trip() }),
+    overpass: (q) => {
+      if (!/waterfall/.test(q)) return { elements: [] };
+      const south = Number(/\["wikidata"\]\(([\d.]+),/.exec(q)[1]);
+      return down && south < P.a[1] ? { __status: 504 } : gua;
+    },
+  });
+  await toPreview(page);
+  await page.waitForSelector('#plan-sights:not([hidden])');
+  await page.click('#plan-sights-go');
+  await page.waitForSelector('#plan-sights-list .place');
+  assert.equal(await text(page, '#plan-sights-detail'), 'Lencongan sehingga 30 min pergi balik, mengikut urutan: Sebahagian jalan tak dapat dicari.');
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+  // None answering: said, and it can be tried again.
+  const none = await newApp(browser, { ...quiet, routeResponse: () => ({ trip: trip() }), overpass: (q) => (/waterfall/.test(q) ? { __status: 504 } : { elements: [] }) });
+  await toPreview(none.page);
+  await none.page.waitForSelector('#plan-sights:not([hidden])');
+  await none.page.click('#plan-sights-go');
+  await none.page.waitForFunction(() => document.getElementById('plan-sights-detail').textContent === 'Tak dapat mencari sekarang.');
+  assert.equal(await text(none.page, '#plan-sights-go'), 'Cuba lagi');
+  await none.ctx.close();
 });
 
 await check('park and ride: from Shah Alam into KLCC, two stations on the way compared with the trains, only when asked', async () => {

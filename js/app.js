@@ -9,7 +9,7 @@ import { LaneScene, NO_LANES } from './lanes.js';
 import { Gps, SimulatedDrive } from './location.js';
 import { MapView } from './map.js';
 import { Motion, pointAt } from './motion.js';
-import { findAlongRoute, placeOnRoute, thinAlong, overpass } from './places.js';
+import { findAlongRoute, placeOnRoute, thinAlong, overpass, overpassAlong } from './places.js';
 import { hoursQuery, pickHours, atArrival, othersQuery, parseOthers, openOnes, parseHours, isOpenAt } from './hours.js';
 import { noteFor, withNote } from './notes.js';
 import { pickupDue, sendMessage, smsLink } from './message.js';
@@ -19,14 +19,14 @@ import { QUIET_KINDS, QUIET_SHARE, TripCells, knownAt, knownShare, withTrip } fr
 import { GLARE_SAY_M, betterLeave, glareAlong, glareMetres, sunPosition } from './glare.js';
 import { descentAhead, descentsOn } from './hills.js';
 import { PARK_S, compareParkRide, loadParkRide, parkRideOn, toAsk, verdict } from './parkride.js';
-import { SIGHTS_FROM_KM, articleUrl, detourOf, parseSights, pickSights, shortSummary, sightsQuery, summaryUrl } from './sights.js';
+import { DETOURS, DETOUR_FIRST, FAR_M, SIGHTS_FROM_KM, articleUrl, detourFor, detourGroups, detourOf, parseSights, pickSights, shortSummary, sightsQuery, summaryUrl, withinDetour } from './sights.js';
 import { dayOf, dayOff, holidayName, holidayOnTrip, loadHolidays, noSchool, publicHoliday, schoolBreak } from './holidays.js';
 import { fetchWash, isWet, washDay } from './wash.js';
 import { fetchShade, shadeOf, shadiest, sunHigh, worthSwitching } from './shade.js';
 import { ETS_MIN_M, lastHome, lateEvening, nightEnd, trainOption } from './rail.js';
 import { PLUS_LINE, isPlusRoad, milestoneQuery, nearestMilestone, parseWorkshops, rankWorkshops, telOf, workshopQuery } from './breakdown.js';
 import { QUIZ_LENGTH, SIGN_SVG, newQuiz, said as quizSaid } from './quiz.js';
-import { TOUR_EVERY_MS, TOUR_FROM_M, oneSentence, parseTour, tourNext, tourQuery, tourStops } from './tour.js';
+import { TOUR_EVERY_MS, TOUR_FROM_M, TOUR_PAD_M, oneSentence, parseTour, tourNext, tourQuery, tourStops } from './tour.js';
 import { diaryKept, diaryLines, forgetDiary, keepEntry } from './diary.js';
 import { profileOf as roadProfile, profilePaths, worthAChart } from './profile.js';
 import { facesSunset, leaveBy as sunsetLeaveBy, nextSunset, pickSunset } from './sunset.js';
@@ -984,6 +984,7 @@ function applyTheme() {
 const IDLE_SHEETS = new Set(['explore', 'placecard', 'car', 'watch', 'hikewatch', 'guardwatch', 'sos', 'breakdown', 'quiz', 'homeway', 'fixmap', 'plates']);
 
 function show(view) {
+  if (view !== 'preview' && S.sightPinned) { mapView?.setPins([], () => {}); S.sightPinned = false; }
   S.view = view;
   render();
   syncTrafficMap();
@@ -5539,8 +5540,9 @@ function renderPlanRules(route) {
 function loadTour(route) {
   if (!S.settings.tour || !route?.coords || onFoot() || S.mode === 'transit' || route.length < TOUR_FROM_M || route.tourAsked) return;
   route.tourAsked = true;
-  overpass(tourQuery(route)).then((json) => {
-    route.tourStops = json ? tourStops(route, parseTour(json), getLang()) : [];
+  overpassAlong(route, tourQuery, { padM: TOUR_PAD_M }).then(({ elements, failed, asked }) => {
+    if (failed === asked) { route.tourAsked = false; return; }
+    route.tourStops = tourStops(route, parseTour({ elements }), getLang());
   }).catch(() => { route.tourAsked = false; });
 }
 
@@ -7881,30 +7883,59 @@ async function findOpen() {
 
 /* ---------- Worth a stop ---------- */
 
-// On a long drive, waterfalls, viewpoints, caves, hot springs and places with
-// a Wikipedia article a few minutes off the road; found when asked, as it's a
-// big question for OpenStreetMap. See sights.js.
+// On a long drive, waterfalls, viewpoints, caves and hot springs just off the
+// road, and better-known places worth a detour; found when asked, a stretch of
+// road at a time, and shown by how long a detour you'd take. See sights.js.
 const sightsShown = (route) => !!route && ['car', 'motorcycle', 'bicycle'].includes(S.mode) && route.distanceKm >= SIGHTS_FROM_KM;
 
 function renderPlanSights(route) {
   const row = $('plan-sights');
   row.hidden = !sightsShown(route);
-  if (row.hidden) return;
+  if (row.hidden) { sightPins([]); return; }
   if (S.sights?.routeId !== route.id) {
     S.sightsCtrl?.abort();
-    S.sights = { routeId: route.id, state: 'idle', found: [], open: null, about: {} };
+    S.sights = { routeId: route.id, state: 'idle', found: [], open: null, about: {}, part: null, someFailed: false };
   }
   const f = S.sights;
   const lang = getLang();
+  const budget = DETOURS.includes(S.settings.sightDetour) ? S.settings.sightDetour : DETOUR_FIRST;
+  const shown = f.state === 'done' ? withinDetour(f.found, budget, route.length) : [];
   $('plan-sights-icon').innerHTML = UI.star;
   $('plan-sights-title').textContent = t('sightsTitle');
-  $('plan-sights-detail').textContent = t({ idle: 'sightsDetail', searching: 'sightsSearching', none: 'sightsNone', failed: 'sightsFailed', done: 'sightsFound' }[f.state]);
+  const detail = {
+    idle: t('sightsDetail'),
+    searching: f.part ? `${t('sightsSearching')} ${f.part.done}/${f.part.asked}` : t('sightsSearching'),
+    none: t('sightsNone'),
+    failed: t('sightsFailed'),
+    done: shown.length ? t('sightsWithin', { time: fmtDuration(budget * 60, lang) }) : t('sightsNoneWithin', { time: fmtDuration(budget * 60, lang) }),
+  }[f.state];
+  $('plan-sights-detail').textContent = f.state === 'done' && f.someFailed ? `${detail} ${t('sightsSomeFailed')}` : detail;
   const go = $('plan-sights-go');
   go.hidden = f.state === 'searching' || f.state === 'done';
   go.textContent = t(f.state === 'failed' ? 'retry' : 'sightsGo');
-  $('plan-sights-list').replaceChildren(...(f.state === 'done' ? f.found : []).map((p) => {
+  // How far you'd go: each choice with how many there are within it.
+  const budgets = $('plan-sights-budget');
+  budgets.hidden = f.state !== 'done';
+  if (f.state === 'done') {
+    budgets.replaceChildren(...DETOURS.map((m) => {
+      const b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'sight-budget';
+      b.setAttribute('aria-pressed', String(m === budget));
+      const n = withinDetour(f.found, m, route.length).length;
+      b.textContent = `${t('sightUpTo', { time: fmtDuration(m * 60, lang) })} (${n})`;
+      b.addEventListener('click', () => {
+        setSetting('sightDetour', m);
+        f.open = null;
+        renderPlanSights(S.routes[S.selected] || route);
+      });
+      return b;
+    }));
+  }
+  $('plan-sights-list').replaceChildren(...shown.map((p) => {
     const li = document.createElement('li');
     li.className = 'sight';
+    li.dataset.id = p.id;
     const btn = document.createElement('button');
     btn.type = 'button';
     btn.className = 'place';
@@ -7913,7 +7944,8 @@ function renderPlanSights(route) {
     strong.textContent = p.name;
     const span = document.createElement('span');
     const bits = [t(`sightKind_${p.kind}`), t('sightAt', { at: fmtDistance(p.along) })];
-    if (p.detour != null) bits.push(t('sightAdds', { time: fmtDuration(Math.max(60, p.detour), lang) }));
+    const time = fmtDuration(Math.max(60, detourFor(p)), lang);
+    bits.push(p.off <= 300 ? t('sightOnRoad') : t(p.detour != null ? 'sightAdds' : 'sightAddsAbout', { time }));
     span.textContent = bits.join(' · ');
     btn.append(strong, span);
     btn.addEventListener('click', () => openSight(p));
@@ -7947,6 +7979,19 @@ function renderPlanSights(route) {
     }
     return li;
   }));
+  sightPins(shown);
+}
+
+// The ones listed, on the map too: tapped, opened in the list.
+function sightPins(list) {
+  if (!list.length && !S.sightPinned) return;
+  S.sightPinned = list.length > 0;
+  mapView?.setPins(list.map((p) => ({ ...p, label: p.name, category: 'sights' })), (p) => {
+    const f = S.sights;
+    if (!f) return;
+    if (f.open !== p.id) openSight(p);
+    document.querySelector(`#plan-sights-list li[data-id="${CSS.escape(p.id)}"]`)?.scrollIntoView({ block: 'center', behavior: 'smooth' });
+  });
 }
 
 // Open one: what Wikipedia says about it, asked for the first time it's opened.
@@ -7973,7 +8018,7 @@ async function findSights() {
   const ctrl = new AbortController();
   S.sightsCtrl = ctrl;
   const id = route.id;
-  Object.assign(S.sights, { state: 'searching', found: [], open: null });
+  Object.assign(S.sights, { state: 'searching', found: [], open: null, part: null, someFailed: false });
   renderPlanSights(route);
   const done = (patch) => {
     if (ctrl.signal.aborted || S.sights?.routeId !== id) return;
@@ -7982,14 +8027,25 @@ async function findSights() {
     if (S.view === 'preview' && now?.id === id) renderPlanSights(now);
   };
   try {
-    const json = await overpass(sightsQuery(route), { signal: ctrl.signal });
-    if (!json) throw new Error('no answer');
-    const picked = pickSights(route, parseSights(json));
-    if (!picked.length) { done({ state: 'none' }); return; }
-    // How long each is there and back, from where you'd turn off the road.
-    const joins = picked.map((p) => { const [lng, lat] = pointAt(route, p.along); return { lng, lat }; });
-    const rows = await fetchDriveTimes(joins, { targets: picked, signal: ctrl.signal, mode: S.mode, avoidTolls: S.avoidTolls }).catch(() => null);
-    done({ state: 'done', found: picked.map((p, i) => ({ ...p, detour: detourOf(rows?.[i]?.[i]) })) });
+    const { elements, asked, failed } = await overpassAlong(route, sightsQuery, {
+      padM: FAR_M,
+      signal: ctrl.signal,
+      onPart: (part) => done({ part }),
+    });
+    if (ctrl.signal.aborted) return;
+    if (failed === asked) throw new Error('no answer');
+    const picked = pickSights(route, parseSights({ elements }));
+    if (!picked.length) { done({ state: failed ? 'failed' : 'none' }); return; }
+    // How long each is there and back, from where you'd turn off the road;
+    // a few at a time, close together, as the routing server likes them.
+    const timed = [];
+    for (const group of detourGroups(picked)) {
+      const joins = group.map((p) => { const [lng, lat] = pointAt(route, p.along); return { lng, lat }; });
+      const rows = await fetchDriveTimes(joins, { targets: group, signal: ctrl.signal, mode: S.mode, avoidTolls: S.avoidTolls }).catch(() => null);
+      if (ctrl.signal.aborted) return;
+      group.forEach((p, i) => timed.push({ ...p, detour: detourOf(rows?.[i]?.[i]) }));
+    }
+    done({ state: 'done', found: timed.sort((a, b) => a.along - b.along), someFailed: failed > 0 });
   } catch {
     done({ state: 'failed' });
   }
@@ -8623,6 +8679,9 @@ function renderStopResults(route, fromS) {
 function closeStopsPanel() {
   S.stopsCtrl?.abort();
   mapView?.setPins([], pickStop);
+  S.sightPinned = false;
+  const route = S.routes[S.selected];
+  if (S.view === 'preview' && route && S.sights?.state === 'done') renderPlanSights(route);
 }
 
 function pickStop(place) {

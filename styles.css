@@ -2441,3 +2441,8 @@ body.simple #btn-3d, body.simple #btn-dashcam, body.simple #btn-report, body.sim
 .plate-spot[aria-pressed="true"] { border-color: var(--yellow); background: #2A2306; }
 .plate-spot[aria-pressed="true"] span { color: var(--yellow); }
 .plates-src { display: block; margin-top: 6px; }
+
+/* Worth a stop: how long a detour you'd take */
+.sight-budgets { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0 2px; }
+.sight-budget { min-height: 36px; padding: 6px 12px; border-radius: 18px; background: var(--panel-2); font-weight: 600; font-size: 14px; }
+.sight-budget[aria-pressed="true"] { background: var(--sky); color: #0B1B2B; }

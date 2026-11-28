@@ -1,16 +1,24 @@
-// Worth a stop: on a long drive, waterfalls, viewpoints, caves, hot springs
-// and places with a Wikipedia article a few minutes off the road, from
-// OpenStreetMap, with what Wikipedia says about each when it has an article.
+// Worth a stop: on a long drive, waterfalls, viewpoints, caves and hot springs
+// just off the road, and the better-known places further off that are worth a
+// detour (those with a Wikipedia entry: museums, forts, temples, beaches, theme
+// parks), from OpenStreetMap, with what Wikipedia says about each when it has
+// an article. Asked a stretch of road at a time (see overpassAlong), as one
+// question about a whole long drive is too much for the servers. Shown by how
+// long a detour you'd take: 10 minutes, half an hour or an hour, there and back.
 
 import { placeOnRoute } from './places.js';
 
 export const SIGHTS_FROM_KM = 60;     // a drive this long or longer
-export const SIGHT_RADIUS = 4000;     // this far off the road, as the crow flies
-const POINTS = 120;                   // the route, thinned to this many points for the question
+export const NEAR_M = 4000;           // just off the road, as the crow flies
+export const FAR_M = 30000;           // as far as a detour of an hour goes
+export const DETOURS = [10, 30, 60];  // minutes there and back to choose from
+export const DETOUR_FIRST = 30;
+const POINTS = 120;                   // the route, thinned to this many points
 const ENDS_M = 8000;                  // not right at the start, nor at the end (you're there anyway)
-export const SHOWN = 6;
+const TIMED = 24;                     // this many have their detours worked out
+export const SHOWN = 8;
 
-// Every few kilometres of the route, for Overpass's "around" a line.
+// Every few kilometres of the route.
 export function routeLine(route) {
   const step = Math.max(500, route.length / POINTS);
   const out = [];
@@ -24,16 +32,23 @@ export function routeLine(route) {
   return out;
 }
 
-export function sightsQuery(route) {
-  const line = routeLine(route).map(([lng, lat]) => `${lat.toFixed(4)},${lng.toFixed(4)}`).join(',');
-  const near = `(around:${SIGHT_RADIUS},${line})`;
-  return `[out:json][timeout:25];(`
+// One stretch: along the road itself (within NEAR_M), anything named of the
+// kinds worth stopping for; in its box (out to FAR_M), only the better known,
+// with a Wikidata entry, worth going further for.
+export function sightsQuery([s, w, n, e], line) {
+  const box = `(${s},${w},${n},${e})`;
+  const near = `(around:${NEAR_M},${line.map(([lng, lat]) => `${lat.toFixed(4)},${lng.toFixed(4)}`).join(',')})`;
+  return '[out:json][timeout:20];('
+    + `nwr["tourism"~"^(attraction|museum|zoo|theme_park|aquarium|gallery)$"]["name"]["wikidata"]${box};`
+    + `nwr["historic"~"^(castle|fort|monument|ruins|archaeological_site)$"]["name"]["wikidata"]${box};`
+    + `nwr["natural"~"^(beach|cave_entrance|hot_spring)$"]["name"]["wikidata"]${box};`
+    + `nwr["waterway"="waterfall"]["name"]["wikidata"]${box};`
     + `nwr["waterway"="waterfall"]["name"]${near};`
     + `nwr["tourism"="viewpoint"]["name"]${near};`
     + `nwr["natural"~"^(cave_entrance|hot_spring)$"]["name"]${near};`
-    + `nwr["tourism"~"^(attraction|museum|zoo|theme_park|aquarium|gallery)$"]["name"]["wikidata"]${near};`
-    + `nwr["historic"~"^(castle|fort|monument|ruins|archaeological_site|memorial|building)$"]["name"]["wikidata"]${near};`
-    + `);out center tags 300;`;
+    + `nwr["historic"~"^(memorial|building)$"]["name"]["wikidata"]${near};`
+    + `nwr["amenity"="place_of_worship"]["name"]["wikipedia"]${near};`
+    + ');out center tags 800;';
 }
 
 // What sort of sight, from its tags.
@@ -41,13 +56,15 @@ function kindOf(tags) {
   if (tags.waterway === 'waterfall') return 'waterfall';
   if (tags.natural === 'cave_entrance') return 'cave';
   if (tags.natural === 'hot_spring') return 'hotspring';
+  if (tags.natural === 'beach') return 'beach';
   if (tags.tourism === 'viewpoint') return 'viewpoint';
   if (tags.tourism === 'museum' || tags.tourism === 'gallery') return 'museum';
   if (tags.historic) return 'historic';
+  if (tags.amenity === 'place_of_worship' && !tags.tourism) return 'worship';
   return 'attraction';
 }
 
-const WEIGHT = { waterfall: 3, cave: 3, hotspring: 3, viewpoint: 2, museum: 2, historic: 2, attraction: 2 };
+const WEIGHT = { waterfall: 3, cave: 3, hotspring: 3, beach: 2, viewpoint: 2, museum: 2, historic: 2, attraction: 2, worship: 1 };
 
 // A Wikipedia article named by the `wikipedia` tag ("ms:Air Terjun Lata Kinjang").
 export function wikiOf(tag) {
@@ -75,31 +92,59 @@ export function parseSights(json) {
   return out;
 }
 
-// The ones to show: off the road no more than SIGHT_RADIUS, not at either end,
-// the better known and the more worth it first, spread along the way (one
-// every 30 km or so first), in the order you'd reach them.
-export function pickSights(route, sights, max = SHOWN) {
-  const placed = sights
-    .map((p) => ({ ...p, where: placeOnRoute(route, p, 0) }))
-    .filter((p) => p.where && p.where.off <= SIGHT_RADIUS * 1.2 && p.where.along >= ENDS_M && p.where.along <= route.length - ENDS_M)
-    .map((p) => ({ ...p, along: p.where.along, off: p.where.off, score: WEIGHT[p.kind] + (p.known ? 2 : 0) - p.where.off / 4000 }))
-    .sort((a, b) => b.score - a.score);
+// The best of a list (sorted best first), spread along the way: the best in
+// each stretch of road first, then the rest; in the order you'd reach them.
+function spread(best, length, most) {
   const out = [];
-  const stretch = Math.max(30000, route.length / (max * 1.5));
-  // First the best in each stretch, then the rest by how worth it they are.
+  const stretch = Math.max(20000, length / Math.max(1, most));
   const taken = new Set();
-  for (const p of placed) {
-    if (out.length >= max) break;
+  for (const p of best) {
+    if (out.length >= most) break;
     const key = Math.floor(p.along / stretch);
     if (taken.has(key)) continue;
     taken.add(key);
     out.push(p);
   }
-  for (const p of placed) {
-    if (out.length >= max) break;
+  for (const p of best) {
+    if (out.length >= most) break;
     if (!out.includes(p)) out.push(p);
   }
   return out.sort((a, b) => a.along - b.along);
+}
+
+// The ones worth working out a detour for: just off the road, any of these
+// kinds; further off, only the better known. Not at either end.
+export function pickSights(route, sights, most = TIMED) {
+  const placed = sights
+    .map((p) => ({ ...p, where: placeOnRoute(route, p, 0) }))
+    .filter((p) => p.where && p.where.along >= ENDS_M && p.where.along <= route.length - ENDS_M)
+    .filter((p) => p.where.off <= NEAR_M * 1.2 || (p.known && p.where.off <= FAR_M))
+    .map(({ where, ...p }) => ({ ...p, along: where.along, off: where.off, score: WEIGHT[p.kind] + (p.known ? 2 : 0) + (p.wiki ? 1 : 0) - where.off / 8000 }))
+    .sort((a, b) => b.score - a.score);
+  return spread(placed, route.length, most);
+}
+
+// A detour's time when the routing server couldn't say: there and back at
+// about 50 km/h, the road 1.4 times as long as the crow flies.
+export const guessDetour = (off) => Math.round((2 * off * 1.4) / (50 / 3.6));
+export const detourFor = (p) => p.detour ?? guessDetour(p.off);
+
+// Those within a detour of so many minutes, the best of them spread along the way.
+export function withinDetour(timed, minutes, length, most = SHOWN) {
+  const ok = timed.filter((p) => detourFor(p) <= minutes * 60).sort((a, b) => b.score - a.score);
+  return spread(ok, length, most);
+}
+
+// The places asked about together for their drive times: close together along
+// the route, as the routing server won't time pairs too far apart.
+export function detourGroups(picked, span = 150000, most = 10) {
+  const groups = [];
+  for (const p of [...picked].sort((a, b) => a.along - b.along)) {
+    const g = groups.at(-1);
+    if (g && g.length < most && p.along - g[0].along <= span) g.push(p);
+    else groups.push([p]);
+  }
+  return groups;
 }
 
 // What a sight adds: there from the road and back, in seconds, from the drive

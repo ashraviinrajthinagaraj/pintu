@@ -309,6 +309,75 @@ async function overpassNow(query, {
   return null;
 }
 
+// A long route asked about a stretch at a time, each a box around its stretch
+// (wider by `padM`), and the stretch itself as a line of no more than 30
+// points: a box, or "around" a short line, is quick for Overpass to search,
+// where "around" a whole long drive can take longer than a server allows.
+// [{ box: [south, west, north, east], line: [[lng, lat]...] }]
+export function routeStretches(route, padM, chunkM = 80000) {
+  const { coords, cum } = route;
+  const out = [];
+  for (let from = 0; from < route.length || !out.length; from += chunkM) {
+    let s = 90, w = 180, n = -90, e = -180;
+    const part = [];
+    for (let i = 0; i < coords.length; i++) {
+      if (cum[i] < from - 1000 || cum[i] > from + chunkM + 1000) continue;
+      const [lng, lat] = coords[i];
+      part.push(coords[i]);
+      s = Math.min(s, lat); n = Math.max(n, lat); w = Math.min(w, lng); e = Math.max(e, lng);
+    }
+    if (part.length) {
+      const dLat = padM / 111320;
+      const dLng = padM / (111320 * Math.cos((((s + n) / 2) * Math.PI) / 180));
+      const step = Math.max(1, Math.ceil(part.length / 29));
+      const line = part.filter((_, i) => i % step === 0);
+      if (line.at(-1) !== part.at(-1)) line.push(part.at(-1));
+      out.push({ box: [s - dLat, w - dLng, n + dLat, e + dLng].map((x) => Number(x.toFixed(4))), line });
+    }
+    if (from + chunkM >= route.length) break;
+  }
+  return out;
+}
+export const routeBoxes = (route, padM, chunkM) => routeStretches(route, padM, chunkM).map((x) => x.box);
+
+// Every stretch's answer, put together (each place once), as they come:
+// { elements, asked, failed }. A stretch that fails is asked once more at the
+// end; one that fails again is counted.
+export async function overpassAlong(route, queryFor, { padM, chunkM, signal, onPart, waits = { ...WAITS, server: 20000 }, fetchImpl, servers } = {}) {
+  const boxes = routeStretches(route, padM, chunkM);
+  const seen = new Set();
+  const elements = [];
+  let done = 0;
+  const missed = [];
+  const ask = async (box) => {
+    try { return await overpass(queryFor(box.box, box.line), { signal, waits, fetchImpl, servers }); } catch { return null; }
+  };
+  const take = (json) => {
+    for (const el of json?.elements || []) {
+      const key = `${el.type}/${el.id}`;
+      if (seen.has(key)) continue;
+      seen.add(key);
+      elements.push(el);
+    }
+  };
+  await Promise.all(boxes.map(async (box) => {
+    const json = await ask(box);
+    if (signal?.aborted) return;
+    done++;
+    if (json) take(json);
+    else missed.push(box);
+    onPart?.({ elements, asked: boxes.length, done, failed: missed.length });
+  }));
+  let failed = 0;
+  for (const box of missed) {
+    if (signal?.aborted) break;
+    const json = await ask(box);
+    if (json) take(json);
+    else failed++;
+  }
+  return { elements, asked: boxes.length, failed };
+}
+
 async function fromOverpass(route, category, fromS, { signal, fetchImpl, servers, waits }) {
   const json = await overpass(buildQuery(category, routeSample(route, fromS)), { signal, fetchImpl, servers, waits });
   return json ? parseElements(json, category) : null;
