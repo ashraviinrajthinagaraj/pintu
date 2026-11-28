@@ -7,7 +7,7 @@
 // only looking at the map (see watchUpdates in js/app.js). The data files,
 // rebuilt each week without a new version, come from here at once and are
 // checked with the site behind. Searches, routes and stops are never stored here.
-const VERSION = 'pintu-0.10.69';
+const VERSION = 'pintu-0.10.70';
 const SHELL = `${VERSION}-shell`;
 const LIBS = `${VERSION}-libs`;
 const TILES = 'pintu-tiles-1';

@@ -85,7 +85,7 @@ import { DriveReport, MIN_KM as REPORT_MIN_KM, monthDriving } from './drive-repo
 import { BUDI_GRADE, budiAfter, budiUsed, cleanBudi } from './budi.js';
 import { careToShow, cleanCare, markSeen, odometerNow } from './car-care.js';
 import { cleanRate, workCsv, workTotals, workTrips } from './worklog.js';
-import { frameDue, saverOn, watchBattery } from './battery.js';
+import { FramePace, frameDue, saverOn, watchBattery } from './battery.js';
 import { REPORT_KINDS, REPORTS_EVERY_MS, fetchReports, justPassed, reportAhead, reportBox, reportsOnRoute, sendReport as sendRoadReport, voteReport } from './road-reports.js';
 import { Convoy, TripShare, convoyOrder, watchTrip } from './together.js';
 import { COMMUTE_DEFAULTS, DAY_ORDER, CommuteError, canNotify, commuteOff, commuteOn, commuteTest, pushSubscription } from './commute.js';
@@ -992,6 +992,7 @@ function show(view) {
   if (view !== 'preview' && S.sightPinned) { mapView?.setPins([], () => {}); S.sightPinned = false; }
   S.view = view;
   render();
+  mapView?.setDriving(view === 'nav' && S.settings.view3d && !onFoot());
   syncTrafficMap();
   syncTransit();
   renderShareBtn();
@@ -2378,7 +2379,10 @@ async function startGpsIfAllowed() {
 function frame(now) {
   requestAnimationFrame(frame);
   // Battery saver draws thirty frames a second instead of sixty.
-  if (!frameDue(now, S.lastFrameAt, S.saving)) return;
+  // Driving, a phone that can't keep up is given thirty steady frames a second.
+  if (S.view === 'nav' && S.pace && !S.saving) S.pace.note(now - (S.lastRafAt || now));
+  S.lastRafAt = now;
+  if (!frameDue(now, S.lastFrameAt, S.saving || !!(S.view === 'nav' && S.pace?.slow))) return;
   const dt = Math.min(0.25, (now - S.lastFrameAt) / 1000);
   S.lastFrameAt = now;
   const pose = motion.frame(now);
@@ -2432,7 +2436,9 @@ function navFrame(pose, now, dt, moved, inLanes) {
   const speedNow = S.sim ? S.sim.roadSpeed : S.fix?.speed;
   const walking = onFoot();
   const targetZoom = walking ? 18.4 : inLanes ? laneZoom(speedNow) : zoomForSpeed(speedNow) - speedUp;
-  const targetPitch = !S.settings.view3d ? 0 : walking ? 45 : inLanes ? 68 : 60;
+  // The lane view a little steeper than the ordinary 3D view, not so steep that
+  // the road runs off towards the horizon: all of that has to be drawn too.
+  const targetPitch = !S.settings.view3d ? 0 : walking ? 45 : inLanes ? 63 : 60;
   const ease = 1 - Math.exp(-dt * (inLanes ? 1.4 : 1.1));
   const before = { ...S.cam };
   S.cam.zoom += (targetZoom - S.cam.zoom) * ease;
@@ -2574,6 +2580,7 @@ function toggle3D() {
   setSetting('view3d', on);
   render3DButtons();
   mapView?.setView3D(on);
+  mapView?.setDriving(S.view === 'nav' && on && !onFoot());
   mapView?.setCarOn(on);
   mapView?.setJunctionRoads(S.view === 'nav' && !onFoot() && (on || !!S.settings.satellite));
   S.carDirty = true;
@@ -8866,6 +8873,7 @@ function startGuidance({ simulate }) {
   S.carDirty = true;
   motion.setRoute(S.route);
   startScene(S.route);
+  S.pace = new FramePace();
   S.lastState = null;
   S.lastTrimS = null;
   S.following = true;

@@ -1805,6 +1805,14 @@ painted arrows, a stop line, and a blue carpet leading into the lane you want.
   km at a time, well ahead. A first stretch that doesn't come is tried again after 8 seconds.
 - A phone's GPS isn't accurate enough to tell lanes apart. **The car on the map shows the
   lane to be in, not the lane you're in**, and the app says so the first time it appears.
+- Kept light enough to stay smooth: while driving in 3D the map is drawn at 1.5 pixels to the
+  screen's point rather than 2 (about half the pixels; the phone draws every frame then, at a
+  steep angle with much more in view), the lane view looks down at 63° rather than 68° (less
+  road running off to the horizon to draw), and a phone that manages fewer than about 45 frames
+  a second on most frames for a couple of seconds is given a steady thirty for the rest of the
+  drive (`FramePace` in `js/battery.js`) rather than stuttering between. Measured with the real
+  map library (`BENCH=1 LANES=1 node tests/e2e/real-map.js`, its smoothness in the lane view),
+  that drew about 60% more frames in the same drive.
 - The map can be dragged or pinched while driving, in the lane view too; recentre (or 15
   seconds) brings it back to the car. While a finger is on the map, the camera isn't moved for
   following: each such move stops the map's own gesture handling, so a drag never got going.

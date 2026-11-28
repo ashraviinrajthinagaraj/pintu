@@ -990,6 +990,59 @@ if (process.env.BENCH) await check('real library: how long it takes to open', as
   console.log(`     opened again: ${again.join('; ')}`);
 });
 
+// The lane view's frames, on a CPU slowed four times: BENCH=1, and LANES=1 for
+// lanes on the road (else the plain 3D view, to compare). PROFILE=1 lists where
+// the time went.
+if (process.env.BENCH) await check('real library: smoothness in the lane view', async () => {
+  const lanes = process.env.LANES ? 3 : 1;
+  const trip = cityTrip();
+  const { ctx, page } = await open(browser, { styleFor: async () => demoCity('day'), laneCount: lanes, tiles: true, routeResponse: () => ({ trip: cityTrip() }) });
+  await toPreview(page);
+  await page.click('#start');
+  await page.waitForSelector('#nav-bar');
+  await drive(page, trip, { to: 200, kph: 40, liveMs: 30 });
+  await settle(page, 2500);
+  const cdp = await ctx.newCDPSession(page);
+  await cdp.send('Emulation.setCPUThrottlingRate', { rate: Number(process.env.CPU || 4) });
+  // Trying what each layer costs: NOBUILD, NOJR (the roads around), PR (sharpness).
+  await page.evaluate((o) => {
+    const m = window.__map;
+    const ids = m.getStyle().layers.map((l) => l.id);
+    if (o.nobuild) m.setLayoutProperty('pintu-3d', 'visibility', 'none');
+    if (o.nojr) for (const id of ids.filter((i) => i.startsWith('pintu-jr'))) m.setLayoutProperty(id, 'visibility', 'none');
+    if (o.pr) m.setPixelRatio(o.pr);
+    window.__layers = ids.filter((i) => m.getLayoutProperty(i, 'visibility') !== 'none').length;
+  }, { nobuild: !!process.env.NOBUILD, nojr: !!process.env.NOJR, pr: Number(process.env.PR || 0) });
+  if (process.env.PROFILE) { await cdp.send('Profiler.enable'); await cdp.send('Profiler.setSamplingInterval', { interval: 200 }); await cdp.send('Profiler.start'); }
+  await page.evaluate(() => {
+    window.__bench = { frames: [], long: [] };
+    new PerformanceObserver((l) => { for (const e of l.getEntries()) window.__bench.long.push(Math.round(e.duration)); }).observe({ type: 'longtask' });
+    let last = performance.now();
+    const loop = (t) => { window.__bench.frames.push(t - last); last = t; if (!window.__bench.stop) requestAnimationFrame(loop); };
+    requestAnimationFrame(loop);
+  });
+  await drive(page, trip, { from: 200, to: 200 + 11 * 12, kph: 40, liveMs: 1000 });
+  const b = await page.evaluate(() => { window.__bench.stop = true; return window.__bench; });
+  const inLanes = await page.evaluate(() => (window.__map.getSource('pintu-lanes')?._data?.features || window.__map.getSource('pintu-lanes')?.serialize?.().data?.features || []).length);
+  const f = [...b.frames].sort((x, y) => x - y);
+  const q = (p) => Math.round(f[Math.floor(p * (f.length - 1))]);
+  console.log(JSON.stringify({ lanes, nobuild: !!process.env.NOBUILD, nojr: !!process.env.NOJR, pr: process.env.PR || 2, layers: await page.evaluate(() => window.__layers), laneFeatures: inLanes, frames: f.length, median: q(0.5), p90: q(0.9), p99: q(0.99), longTasks: b.long.length, longMs: b.long.reduce((a, x) => a + x, 0) }));
+  if (process.env.PROFILE) {
+    const { profile } = await cdp.send('Profiler.stop');
+    const self = new Map();
+    const byId = new Map(profile.nodes.map((n) => [n.id, n]));
+    const dt = profile.timeDeltas;
+    profile.samples.forEach((id, i) => {
+      const n = byId.get(id);
+      const key = `${n.callFrame.functionName || '(anon)'} ${n.callFrame.url.split('/').pop()}:${n.callFrame.lineNumber}`;
+      self.set(key, (self.get(key) || 0) + (dt[i] || 0));
+    });
+    const total = [...self.values()].reduce((a, x) => a + x, 0);
+    console.log([...self.entries()].sort((a, b) => b[1] - a[1]).slice(0, 25).map(([k, v]) => `${(v / 1000).toFixed(0).padStart(6)} ms ${(100 * v / total).toFixed(1).padStart(5)}%  ${k}`).join('\n'));
+  }
+  await ctx.close();
+});
+
 if (process.env.BENCH) await check('real library: smoothness on a long trip', async () => {
   const { buildTrip } = await import('../helpers/fixtures.js');
   const longTrip = () => buildTrip(P.a, [

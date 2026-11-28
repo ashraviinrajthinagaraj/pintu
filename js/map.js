@@ -262,7 +262,11 @@ const reducedMotion = () => matchMedia('(prefers-reduced-motion: reduce)').match
 export const MAX_PIXEL_RATIO = 2;
 // Battery saver draws a little less sharply still.
 export const SAVER_PIXEL_RATIO = 1.5;
-export const mapPixelRatio = (saving = false) => Math.min(window.devicePixelRatio || 1, saving ? SAVER_PIXEL_RATIO : MAX_PIXEL_RATIO);
+// Driving in 3D, a little less sharp: the phone draws the map every frame then,
+// at a steep angle with much more of it in view, and the drawing is mostly
+// pixels. A quarter fewer each way is about half the work.
+export const DRIVE_PIXEL_RATIO = 1.5;
+export const mapPixelRatio = (saving = false, driving = false) => Math.min(window.devicePixelRatio || 1, saving ? SAVER_PIXEL_RATIO : driving ? DRIVE_PIXEL_RATIO : MAX_PIXEL_RATIO);
 
 // As you drive, the line behind you is taken away several times a second. Only
 // the next few kilometres are sent again each time; the rest of the trip, which
@@ -1276,7 +1280,18 @@ export class MapView {
     if (this.saving === on) return;
     this.saving = on;
     this._syncBuildings();
-    try { this.map?.setPixelRatio?.(mapPixelRatio(on)); } catch { /* an older map library: sharpness stays */ }
+    this._syncSharpness();
+  }
+
+  // Driving in 3D (see DRIVE_PIXEL_RATIO).
+  setDriving(on) {
+    if (this.driving === on) return;
+    this.driving = on;
+    this._syncSharpness();
+  }
+
+  _syncSharpness() {
+    try { this.map?.setPixelRatio?.(mapPixelRatio(this.saving, this.driving)); } catch { /* an older map library: sharpness stays */ }
   }
 
   // A finger (or the mouse) on the map: while it's there, the camera isn't moved
