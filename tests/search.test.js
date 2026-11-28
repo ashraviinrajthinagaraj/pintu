@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { parseCoordinates, parseResults, reversePlace, searchPlaces, toPlace } from '../js/search.js';
+import { mergeSearch, parseCoordinates, parseResults, reversePlace, searchPlaces, toPlace } from '../js/search.js';
 
 const feature = (properties, coordinates = [101.7116, 3.1579]) => ({ type: 'Feature', geometry: { type: 'Point', coordinates }, properties });
 
@@ -38,14 +38,38 @@ test('understands pasted coordinates', () => {
   assert.equal(parseCoordinates('95.0, 101.0'), null);
 });
 
-test('asks for places anywhere in the world, those near you first', async () => {
-  let url;
-  const fetchImpl = async (u) => { url = new URL(u); return new Response(JSON.stringify({ features: [] })); };
+test('asks for places anywhere in the world: near you, and the same worldwide in English', async () => {
+  const urls = [];
+  const fetchImpl = async (u) => { urls.push(new URL(u)); return new Response(JSON.stringify({ features: [] })); };
   await searchPlaces('KLCC', { near: { lat: 2.7258, lng: 101.9378 }, fetchImpl });
-  assert.equal(url.searchParams.get('q'), 'KLCC');
-  assert.equal(url.searchParams.get('bbox'), null, 'not only Malaysia');
-  assert.equal(url.searchParams.get('lat'), '2.7258');
-  assert.equal(url.searchParams.get('lon'), '101.9378');
+  assert.equal(urls.length, 2);
+  const [near, wide] = urls;
+  assert.deepEqual([near.searchParams.get('q'), wide.searchParams.get('q')], ['KLCC', 'KLCC']);
+  assert.equal(near.searchParams.get('bbox'), null, 'not only Malaysia');
+  assert.equal(wide.searchParams.get('bbox'), null);
+  assert.equal(near.searchParams.get('lat'), '2.7258');
+  assert.equal(near.searchParams.get('lon'), '101.9378');
+  assert.equal(near.searchParams.get('lang'), null, 'names here as they are written here');
+  assert.equal(wide.searchParams.get('lat'), null);
+  assert.equal(wide.searchParams.get('lang'), 'en');
+  // The worldwide one failing is no failure.
+  const r = await searchPlaces('KLCC', { fetchImpl: async (u) => (new URL(u).searchParams.get('lang') ? new Response('', { status: 503 }) : new Response(JSON.stringify({ features: [feature({ name: 'Suria KLCC', countrycode: 'MY' })] }))) });
+  assert.deepEqual(r.map((p) => p.name), ['Suria KLCC']);
+});
+
+test('a city far away comes first; abroad, names in English; here, as written here', () => {
+  const at = (name, country, osm, kind = []) => ({ name, detail: '', lng: 100, lat: 7, country, osm, kind });
+  // "Bangkok" from Kuala Lumpur: a restaurant down the road, and the city.
+  const near = [at('Bangkok House', 'MY', 'N1'), at('กรุงเทพมหานคร', 'TH', 'R2', ['city'])];
+  const wide = [at('Bangkok', 'TH', 'R2', ['city']), at('Bangkok House', 'MY', 'N1')];
+  assert.deepEqual(mergeSearch(near, wide, 'Bangkok').map((p) => p.name), ['Bangkok', 'Bangkok House']);
+  // Hat Yai: the same place, its English name.
+  assert.deepEqual(mergeSearch([at('หาดใหญ่', 'TH', 'R3', ['city'])], [at('Hat Yai', 'TH', 'R3', ['city'])], 'hat yai').map((p) => p.name), ['Hat Yai']);
+  // "Masjid Negara" stays Masjid Negara, not "National Mosque".
+  assert.deepEqual(mergeSearch([at('Masjid Negara', 'MY', 'W4')], [at('National Mosque', 'MY', 'W4')], 'Masjid Negara').map((p) => p.name), ['Masjid Negara']);
+  // "Tesco": the ones nearby first; a shop abroad isn't put above them.
+  const tesco = mergeSearch([at('Tesco', 'MY', 'N5'), at('Tesco', 'MY', 'N6')], [at('Tesco', 'TH', 'N7', ['supermarket'])], 'Tesco');
+  assert.deepEqual(tesco.map((p) => p.osm), ['N5', 'N6']);
 });
 
 test('pasted coordinates need no network', async () => {

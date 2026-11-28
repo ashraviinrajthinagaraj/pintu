@@ -15,7 +15,7 @@ folder as it is.
 | --- | --- | --- |
 | Map display | [MapLibre GL JS](https://maplibre.org/), loaded from a CDN | Version set in `js/config.js` |
 | Map tiles | [OpenFreeMap](https://openfreemap.org/) | No key. No guarantee of uptime |
-| Place search | [Photon](https://photon.komoot.io/) public server | Fair use. Heavy use is throttled |
+| Place search | [Photon](https://photon.komoot.io/) public server, anywhere in the world | Fair use. Heavy use is throttled |
 | Routing, lane arrows and lane counts | [Stadia Maps](https://stadiamaps.com/), then the [FOSSGIS Valhalla](https://valhalla.openstreetmap.de/) public server | See below |
 | Rain, heat, fog and car wash forecast | [Open-Meteo](https://open-meteo.com/) | Free for non-commercial use, with credit |
 | Waves on a ferry crossing, tides at a beach | [Open-Meteo's marine forecast](https://open-meteo.com/en/docs/marine-weather-api) (wave and tide models from Météo-France, ECMWF, DWD and others) | Free for non-commercial use, with credit; not for navigation, and less sure near the coast |
@@ -24,14 +24,14 @@ folder as it is.
 | Pump prices | [data.gov.my fuel prices](https://data.gov.my/data-catalogue/fuelprice), through the small server | Set weekly. 4 requests a minute, so the server keeps the answer 6 hours |
 | Stops along the route | The map's own tiles first, then the [Overpass API](https://wiki.openstreetmap.org/wiki/Overpass_API) and Photon | See below. Results are cached for 15 minutes |
 | Toll plazas, cameras and R&Rs | `data/along.json`, kept with the app and refreshed from OpenStreetMap every Monday by a GitHub workflow (`scripts/along-data.mjs`) | © OpenStreetMap contributors, ODbL. If the file can't be loaded, the [Overpass API](https://wiki.openstreetmap.org/wiki/Overpass_API) is asked instead. Toll fares are a short list in the app, see Tolls |
-| Satellite photos (if chosen) | Maxar's, through [TomTom's Map Display API](https://docs.tomtom.com/map-display-api/documentation/raster/satellite-tile), via Pintu's server | TomTom's key. 200,000 tiles a month free, no card. See Satellite map |
+| Satellite photos (if chosen) | Maxar's, through [TomTom's Map Display API](https://docs.tomtom.com/map-display-api/documentation/raster/satellite-tile), via Pintu's server, anywhere | TomTom's key. 200,000 tiles a month free, no card. See Satellite map |
 | Traffic lights, bumps and railway crossings | The [Overpass API](https://wiki.openstreetmap.org/wiki/Overpass_API), asked after the tolls, in small boxes along the routes | Too many to keep with the app. No more than two requests at a time |
 | Singapore crossing photos | [data.gov.sg](https://data.gov.sg/datasets/354/view) traffic images (LTA) | Singapore Open Data Licence; credited under the photos |
 | Heights of the ground, for hiking | [Terrain Tiles on AWS](https://registry.opendata.aws/terrain-tiles/) (Mapzen's "terrarium" tiles), straight from the phone | Open data from public-domain sources (SRTM and GMTED2010 from the USGS, ETOPO1 from NOAA); credited on the map and in settings |
 | Street photos of a place | [Mapillary](https://www.mapillary.com/developer), photos people take along the road, asked through Pintu's server | Free key, kept on the server. Photos are CC BY-SA 4.0; each is credited with who took it, the licence and a link to it |
 | Trips by bus and train | [Transitous](https://transitous.org/sources/), a free community journey planner fed with the operators' timetables (Prasarana, KTMB, BAS.MY, Rapid Penang, Singapore's LTA and more) and OpenStreetMap, asked through Pintu's server | For open-source, non-commercial apps; each request names Pintu and links here; no more than 600 searches a day from the server. Credited under the trips |
 | Buses and trains (if shown) | Lines, stations and route names in `data/transit.json`, from the [GTFS timetables](https://developer.data.gov.my/realtime-api/gtfs-static) on data.gov.my, refreshed every Monday (`scripts/transit-data.mjs`); live positions from the [GTFS Realtime feeds](https://developer.data.gov.my/realtime-api/gtfs-realtime), asked for by the phone | Prasarana, KTMB and BAS.MY, CC BY 4.0, credited on the map. 4 requests a minute, so no more than one every 16 s |
-| Solat times | [Waktu Solat API](https://api.waktusolat.app/), from JAKIM e-Solat | Not run by JAKIM. If it's down, Pintu shows no times |
+| Solat times | [Waktu Solat API](https://api.waktusolat.app/), from JAKIM e-Solat; outside Malaysia (or if that's down), [AlAdhan](https://aladhan.com/prayer-times-api) | Neither run by JAKIM. AlAdhan works the times out by the method of the authority where you are. If neither answers, Pintu shows no times |
 | Exchange rates | Bank Negara's middle rate at noon, from [data.gov.my](https://data.gov.my/data-catalogue/exchangerates_daily_1200) | CC BY 4.0. Kept for 12 hours |
 | Haze (the API) | The Department of Environment's APIMS readings, as the [Malaysia IPU](https://github.com/ashraviinrajthinagaraj/malaysia-ipu) dashboard publishes them each hour (`data/readings.json` there) | The latest reading at each of 68 stations; nothing is said from readings over three hours old |
 | Ways across the sea | `data/sea/`: land from Natural Earth, ferries from OpenStreetMap and checked by hand in Southeast Asia, airports from OurAirports, rebuilt monthly (`scripts/sea-data.mjs`) | See Ferries |
@@ -72,7 +72,7 @@ arrive. If the map shows, this works.
   found nothing or couldn't be read. Several kinds go to Photon in one `include`, commas between,
   meaning any of them (given separately, a place would have to be all of them, and none is).
 - Drive-thrus come from a copy kept with the app (`data/drivethru.json`, see Drive-thrus), with
-  no server asked.
+  no server asked; beyond Malaysia, Singapore and Brunei, from the servers like the rest.
 - A whole search ends within about 22 seconds whatever the network does, with what it found,
   or an offer to try again.
 - **What each adds to the drive**: "Menambah 6 min pada perjalanan", or "Hampir tiada tambahan
@@ -168,7 +168,7 @@ the server so the key stays there (`server/tomtom.js`). The app side is `js/traf
   how traffic usually is at that hour.
 - **Speed limits.** Once per trip (at most three times, with new routes), TomTom's speed limits
   along the route fill in wherever OpenStreetMap has none.
-- **Addresses.** Search also asks TomTom, which knows more Malaysian street addresses. When the
+- **Addresses.** Search also asks TomTom, which knows more street addresses, anywhere. When the
   search looks like an address (a number, "Jalan", "Taman" and so on), its answers come first.
 - **Charging an electric car.** On a trip an electric car can't make in one go, "Rancang hentian
   cas" asks TomTom where to charge, for how long, and to what level, arriving everywhere with at
@@ -458,6 +458,30 @@ the hours, 6 am to midnight. Fares weren't set when this was written, so none is
 Until then, it offers KTM's Shuttle Tebrau from JB Sentral to Woodlands (about five minutes; tickets
 sell out, so book early with KTMB), and the button drives to JB Sentral instead. The Shuttle Tebrau
 is to end six months after the RTS Link opens (Bernama, April 2026).
+
+## Beyond Malaysia
+
+Pintu was made for Malaysia, but finding a place and going there work anywhere in the world:
+
+- **Search** asks Photon twice at once (`js/search.js`): near you, as written there ("Tesco" is the
+  one down the road), and worldwide in English, so "Bangkok" is the city and not a Bangkok Bank in
+  KL, and "Hat Yai" isn't หาดใหญ่. A town, country, island or airport from the worldwide answer
+  goes first; a shop far away isn't put among the ones near you. Places in Malaysia, Singapore and
+  Brunei keep their own names (Masjid Negara, not "National Mosque").
+- **Routes, stops on the way, Nearby, lanes and speed limits** come from OpenStreetMap, which
+  covers everywhere.
+- **Berbaloi singgah** and the **tour guide** ask Photon and Wikipedia for the road outside
+  Malaysia, Singapore and Brunei (see Worth a stop and Tour guide).
+- **Solat times** come from AlAdhan outside Malaysia, worked out by the method used there
+  (Singapore's MUIS, Indonesia's Kemenag, JAKIM's own in southern Thailand), with no method named
+  so AlAdhan picks it. It's asked when JAKIM's has no times (outside Malaysia it says there's no
+  zone) or can't be reached.
+- **Satellite photos** and TomTom's **address search** work anywhere.
+
+What stays Malaysian, because the data is: pump prices, tolls, speed cameras, MET Malaysia's
+warnings, haze, public holidays, the buses and trains kept with the app, and drive-thrus kept with
+the app (outside Malaysia, Singapore and Brunei, those come from the map servers like any other
+kind of place).
 
 ## Over a land border
 
@@ -908,7 +932,7 @@ On a drive of 150 km or more, by car or motorbike, the plan has **Balik kampung?
 - **A rest about every two hours**, at an R&R where there's one near the mark (a lay-by if not;
   "find somewhere safe to stop" if neither is mapped), none in the last half hour. Twenty minutes
   each.
-- **Solat:** JAKIM's times for the month you leave, where you start and where you're going (the
+- **Solat:** JAKIM's times (AlAdhan's outside Malaysia) for the month you leave, where you start and where you're going (the
   first half of the drive by one, the second by the other). Each prayer is made at the first stop
   after it comes in, if one is within an hour and a half; if not, at an R&R reached in that time;
   if neither, it's listed where it comes in, to stop at a surau or mosque. A solat stop is 30
@@ -1099,6 +1123,10 @@ They come from the same copy kept with the app as "Berbaloi singgah" (`data/sigh
 also keeps the towns and peaks with an article, and each place's title in every language there is
 one), and those within 3.5 km of the road (towns) or 2.5 km (the rest) are told about. Only if the
 copy can't be had are the map servers asked, 80 km of road at a time.
+Beyond Malaysia, Singapore and Brunei, Wikipedia is asked itself, for its own articles within
+10 km of points every 15 km along the road there (at most forty), in the language Pintu speaks
+(`tourAbroad` in `js/abroad.js`). Malay Wikipedia has few articles abroad, so in Malay there's
+less to tell there than in English.
 
 ## The road sign quiz
 
@@ -1463,7 +1491,7 @@ everything said at 85% of the usual speed. The warnings stay.
 Two more kinds of stop the map's tiles don't say: **Pandu lalu** (`drive_through=yes`; near you
 too, in Explore), from a copy kept with the app, `data/drivethru.json`, rebuilt each Monday from
 OpenStreetMap by `scripts/drivethru-data.mjs` (`.github/workflows/drivethru-data.yml`), so it's
-found at once (OpenStreetMap is asked only if the copy can't be had); and **Buka 24 jam** (petrol stations and places to
+found at once (OpenStreetMap is asked only if the copy can't be had, or beyond Malaysia, Singapore and Brunei, which it doesn't cover); and **Buka 24 jam** (petrol stations and places to
 eat open 24/7: lit and busy late at night). Every stop or place found with opening hours now says
 whether it's open when you'd get there: "Buka 24 jam", "Buka hingga 11:00 mlm", or "Tutup · buka
 7:00 pg" (see Open when you get there).
@@ -1517,6 +1545,15 @@ Wikipedia article, when it has one (in the language OpenStreetMap names, asked f
 credited with a link), and **Singgah di sini** makes it a stop.
 
 Towns known for their food aren't in: there's no open list of them to check one by one.
+
+Beyond Malaysia, Singapore and Brunei (on to Hat Yai, say, or a drive in Thailand or Indonesia),
+the kept copy has nothing, so the road there is asked of Photon, the search server, 80 km at a
+time, for the same kinds of place within the same box, with their English names (`js/abroad.js`).
+Photon ranks places by how much is written about them, so the first dozen of each stretch count as
+the better known. Which of the road that is comes from Malaysia's states (`data/states.json`)
+and boxes for Singapore and Brunei, with 6 km to spare for coast roads, bridges and the edge of the
+border (`js/kept-area.js`). Checked from GitHub (**Check abroad**), Photon found temples,
+waterfalls and viewpoints around Hat Yai, Ayutthaya and Bali.
 
 ## Park and ride
 
@@ -1857,7 +1894,7 @@ take carries its own painted arrows instead.
 
 The button above Settings on the main screen, or Settings → Map look, puts photos from above
 under the map's roads and names. They're Maxar's, through TomTom's Map Display API, passed
-through Pintu's server (`/tiles/sat/z/x/y.jpg`, Malaysia and around only) with the same TomTom
+through Pintu's server (`/tiles/sat/z/x/y.jpg`, anywhere) with the same TomTom
 key as the traffic, and kept by the server for a week so the same roads aren't fetched twice.
 The map's own buildings and fields are hidden over the photo, which has its own; at night it's
 darkened. While driving on it, the roads around are drawn with their lanes even in 2D.
@@ -2085,7 +2122,10 @@ came back, then what the plan would show. It's run by hand on GitHub, as **Check
 (`.github/workflows/check-sights.yml`). `tests/live/nearby.mjs` does the same for Nearby: for each
 kind of place, how long the map's tiles, Photon and each Overpass server took and what each found,
 around Seremban and Kuala Lumpur unless given other places (**Check nearby**,
-`.github/workflows/check-nearby.yml`).
+`.github/workflows/check-nearby.yml`). `tests/live/abroad.mjs` and `tests/live/abroad-search.mjs`
+check Pintu beyond Malaysia (**Check abroad**, `.github/workflows/check-abroad.yml`): place search
+from Kuala Lumpur for cities and shops near and far, Photon's sights and Wikipedia's articles
+around Hat Yai, Ayutthaya and Bali, and prayer times from JAKIM and AlAdhan in six cities.
 
 Fonts are [Barlow](https://github.com/jpt/barlow), under the licence in `fonts/OFL.txt`.
 

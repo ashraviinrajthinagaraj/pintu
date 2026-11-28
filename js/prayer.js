@@ -1,5 +1,9 @@
-// Prayer times from JAKIM's published schedule for the zone you're in. Pintu
-// never works them out itself: if the schedule can't be fetched, it shows nothing.
+// Prayer times from JAKIM's published schedule for the zone you're in. Outside
+// Malaysia (where JAKIM has no zone), or if that schedule can't be fetched,
+// AlAdhan's, worked out for where you are by the method of the authority there
+// (MUIS in Singapore, Kemenag in Indonesia; JAKIM's own method in Malaysia and
+// nearby). Pintu never works them out itself: if neither can be fetched, it
+// shows nothing.
 import { CONFIG } from './config.js';
 import { haversine } from './geo.js';
 import { load, save } from './store.js';
@@ -19,6 +23,40 @@ export function parseMonth(json) {
     if (p.day) days[p.day] = Object.fromEntries(ORDER.map((n) => [n, Number(p[n]) * 1000]));
   }
   return { zone: json.zone, year: json.year, month: json.month_number, days };
+}
+
+const ALADHAN = { fajr: 'Fajr', dhuhr: 'Dhuhr', asr: 'Asr', maghrib: 'Maghrib', isha: 'Isha' };
+
+// AlAdhan's month (asked with iso8601=true, so each time carries its offset), in
+// the same shape as JAKIM's. `zone` names the method it was worked out by.
+export function parseCalendar(json, year, month) {
+  const list = json?.data;
+  if (!Array.isArray(list) || !list.length) return null;
+  const days = {};
+  for (const d of list) {
+    const day = Number(d?.date?.gregorian?.day);
+    const times = Object.fromEntries(ORDER.map((n) => [n, Date.parse(String(d?.timings?.[ALADHAN[n]] || '').split(' ')[0])]));
+    if (day && ORDER.every((n) => Number.isFinite(times[n]))) days[day] = times;
+  }
+  if (!Object.keys(days).length) return null;
+  const method = list[0]?.meta?.method || {};
+  return { zone: `aladhan:${method.id ?? ''}`, method: String(method.name || ''), year, month, days };
+}
+
+// A month's times where this is (this month unless `year` and `month` are given):
+// JAKIM's, or else AlAdhan's; null if neither can be had.
+export async function fetchMonth(lat, lng, { year, month, now = Date.now(), fetchImpl = (...a) => fetch(...a) } = {}) {
+  const d = new Date(now);
+  const y = year ?? d.getFullYear(), m = month ?? d.getMonth() + 1;
+  // Two decimal places is about a kilometre: plenty to find the zone. Outside
+  // Malaysia, JAKIM's says there's no zone.
+  const jakim = await fetchImpl(`${CONFIG.solatUrl}/${lat.toFixed(2)}/${lng.toFixed(2)}${year ? `?year=${y}&month=${m}` : ''}`)
+    .then(async (res) => (res.ok ? parseMonth(await res.json()) : null)).catch(() => null);
+  if (jakim) return jakim;
+  // No method named: AlAdhan picks the one used where you are.
+  const params = new URLSearchParams({ latitude: lat.toFixed(2), longitude: lng.toFixed(2), iso8601: 'true' });
+  return fetchImpl(`${CONFIG.solatAbroadUrl}/${y}/${m}?${params}`)
+    .then(async (res) => (res.ok ? parseCalendar(await res.json(), y, m) : null)).catch(() => null);
 }
 
 function timesAround(data, now) {
@@ -72,19 +110,15 @@ export class PrayerTimes {
     this.busy = true;
     this.lastTry = now;
     try {
-      // Two decimal places is about a kilometre: plenty to find the zone.
-      const url = `${CONFIG.solatUrl}/${lat.toFixed(2)}/${lng.toFixed(2)}`;
-      const res = await this.fetchImpl(url);
-      if (!res.ok) throw new Error(`solat ${res.status}`);
-      const data = parseMonth(await res.json());
+      const data = await fetchMonth(lat, lng, { now, fetchImpl: this.fetchImpl });
       if (!data) throw new Error('solat: nothing usable');
       this.cached = { data, lat, lng };
       this.data = data;
       save('solat', this.cached);
       this.onChange?.();
     } catch {
-      // Outside Malaysia, or the service is down. Old times from another month
-      // or area must not linger as if they were right.
+      // Neither could be fetched. Old times from another month or area must not
+      // linger as if they were right.
       if (!sameMonth) {
         this.data = null;
         this.onChange?.();

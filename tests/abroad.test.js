@@ -23,6 +23,7 @@ test('what the kept copies cover: Malaysia by its states, Singapore and Brunei; 
   assert.equal(covered(103.85, 1.29), true, 'Singapore');
   assert.equal(covered(114.94, 4.89), true, 'Bandar Seri Begawan');
   assert.equal(covered(116.07, 5.98), true, 'Kota Kinabalu');
+  assert.equal(covered(100.345, 5.355), true, 'on the Penang Bridge, off the shore');
   assert.equal(covered(100.47, 7.01), false, 'Hat Yai');
   assert.equal(covered(101.82, 6.43), false, 'Narathiwat, just over the border');
   assert.equal(covered(106.85, -6.2), false, 'Jakarta');

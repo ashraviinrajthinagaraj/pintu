@@ -52,7 +52,7 @@ export async function searchAddresses(q, near, { signal, fetchImpl, server } = {
     params.set('lon', near.lng.toFixed(4));
   }
   const json = await askServer(`/geocode?${params}`, { signal, fetchImpl, server });
-  return (json?.places || []).map((p) => ({ name: p.name, detail: p.detail || '', lng: p.lng, lat: p.lat, country: p.country || 'MY', address: true }));
+  return (json?.places || []).map((p) => ({ name: p.name, detail: p.detail || '', lng: p.lng, lat: p.lat, country: p.country || '', address: true }));
 }
 
 // Pintu's usual search finds places by name; TomTom is better at street

@@ -1323,7 +1323,7 @@ test('tiles: traffic colours and incidents come through, kept a minute, key neve
   delete globalThis.caches;
 });
 
-test('tiles: satellite photos over Malaysia come through and are kept a week; elsewhere, nothing', async () => {
+test('tiles: satellite photos come through, anywhere, and are kept a week', async () => {
   const store = new Map();
   globalThis.caches = { default: {
     match: async (req) => store.get(req.url)?.clone(),
@@ -1339,10 +1339,10 @@ test('tiles: satellite photos over Malaysia come through and are kept a week; el
   assert.match(calls[0].url, /^https:\/\/api\.tomtom\.com\/map\/1\/tile\/sat\/main\/17\/102511\/64390\.jpg\?key=/);
   await askPintu('/tiles/sat/17/102511/64390.jpg');
   assert.equal(calls.length, 1, 'the second look came from the cache');
-  // Over London: not asked for.
-  res = await askPintu('/tiles/sat/15/16372/10895.jpg');
-  assert.equal(res.status, 204);
-  assert.equal(calls.length, 1);
+  // Over Bangkok too.
+  res = await askPintu('/tiles/sat/15/25295/15074.jpg');
+  assert.equal(res.status, 200);
+  assert.equal(calls.length, 2);
   assert.equal((await askPintu('/tiles/sat/20/1/1.jpg')).status, 404, 'no closer than zoom 19');
   assert.equal((await askPintu('/tiles/sat/17/102511/64390.png')).status, 404);
   assert.equal((await askPintu('/tiles/sat/17/102511/64390.jpg', { origin: 'https://evil.example' })).status, 403);
@@ -1384,7 +1384,7 @@ test('addresses: from TomTom, named the way people say them', async () => {
   ]);
   const q = new URL(calls[0].url);
   assert.match(q.pathname, /^\/search\/2\/geocode\/12%20jalan%20ss2%2F24\.json$/);
-  assert.equal(q.searchParams.get('countrySet'), 'MY,SG,BN');
+  assert.equal(q.searchParams.get('countrySet'), null, 'anywhere in the world');
   assert.equal(q.searchParams.get('lat'), '3.1000');
   assert.equal((await askPintu('/geocode?q=ab')).status, 400);
 });

@@ -37,7 +37,7 @@ import { facilityWords, fetchFacilities } from './rnr.js';
 import { DARK_PLAN_M, DARK_SAY_M, NARROW_PLAN_M, fetchRoadways, inTheDark, isNarrow, isUnlit, jumaatWindow, marketsOnWay, mayMeetJumaat, mayMeetMarket, metresOf, mosquesAtPrayers, mosquesOn, stretchesOn, summarise } from './roadways.js';
 import { fetchCorners } from './corners.js';
 import { avoidPointsOf, cleanAvoid, pointsAlong, roadsOf, stillOn, withRoad, withoutRoad } from './avoid.js';
-import { NAMES, PrayerTimes, closePrayer, parseMonth, prayerDuringTrip } from './prayer.js';
+import { NAMES, PrayerTimes, closePrayer, fetchMonth, prayerDuringTrip } from './prayer.js';
 import { RouteError, distanceAfter, fetchDriveTimes, fetchRoadDetails, fetchRoutes, limitAt, roadOver, routeProviders, timeBetween } from './routing.js';
 import { MAX_STOPS, suggestOrder } from './errands.js';
 import { loadWildlife, zoneAhead, zonesOnRoute } from './wildlife.js';
@@ -13503,8 +13503,7 @@ function kampungSolat(departAt) {
   if (S.kampungSolat[key]) return S.kampungSolat[key];
   const entry = { state: 'loading' };
   S.kampungSolat[key] = entry;
-  const one = (p) => fetch(`${CONFIG.solatUrl}/${p.lat.toFixed(2)}/${p.lng.toFixed(2)}?year=${y}&month=${m}`)
-    .then((res) => (res.ok ? res.json() : null)).then((json) => (json ? parseMonth(json) : null)).catch(() => null);
+  const one = (p) => fetchMonth(p.lat, p.lng, { year: y, month: m });
   Promise.all([one(from), one(to)]).then(([a, b]) => {
     Object.assign(entry, { state: a || b ? 'ready' : 'none', origin: a || b, dest: b || a });
     renderKampung();

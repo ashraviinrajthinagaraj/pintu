@@ -49,7 +49,7 @@ test('charging and addresses are asked of Pintu\'s server', async () => {
   assert.deepEqual(JSON.parse(seen[0].init.body).points, [[101.7, 3.1], [102.2, 2.2], [103.7, 1.5]]);
   const found = await searchAddresses('12 jalan ss2', { lat: 3.1, lng: 101.6 }, { fetchImpl, server: 'https://pintu.test' });
   assert.equal(new URL(seen[1].url).searchParams.get('lat'), '3.1000');
-  assert.deepEqual(found, [{ name: 'X', detail: '', lng: 1, lat: 2, country: 'MY', address: true }]);
+  assert.deepEqual(found, [{ name: 'X', detail: '', lng: 1, lat: 2, country: '', address: true }]);
 });
 
 test('a quicker way is offered only when it saves enough', () => {

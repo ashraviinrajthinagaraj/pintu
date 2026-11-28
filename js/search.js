@@ -32,11 +32,18 @@ const BIG = new Set(['city', 'town', 'state', 'province', 'country', 'island', '
 export function mergeSearch(near, wide, q) {
   const english = new Map(wide.filter((p) => p.osm).map((p) => [p.osm, p]));
   const out = near.map((p) => (p.osm && english.has(p.osm) && !HOME.includes(p.country) ? { ...p, name: english.get(p.osm).name, detail: english.get(p.osm).detail } : p));
-  const has = (p) => out.some((x) => (p.osm && x.osm === p.osm) || (x.name === p.name && x.detail === p.detail));
+  const same = (p) => (x) => (p.osm && x.osm === p.osm) || (x.name === p.name && x.detail === p.detail);
   const words = q.trim().toLowerCase();
-  const top = wide[0];
-  if (top && !has(top) && (top.kind || []).some((k) => BIG.has(k)) && top.name.toLowerCase().startsWith(words)) out.unshift(top);
-  for (const p of wide.slice(1, 4)) if (!has(p) && p.name.toLowerCase().startsWith(words)) out.push(p);
+  // Only towns, countries and the like from far away; a shop abroad isn't put
+  // among the ones nearby.
+  const big = (p) => (p.kind || []).some((k) => BIG.has(k)) && p.name.toLowerCase().startsWith(words);
+  const [top, ...rest] = wide;
+  if (top && big(top)) {
+    const at = out.findIndex(same(top));
+    if (at >= 0) out.splice(at, 1);
+    out.unshift(top);
+  }
+  for (const p of rest) if (big(p) && !out.some(same(p))) out.push(p);
   return out.slice(0, 10);
 }
 

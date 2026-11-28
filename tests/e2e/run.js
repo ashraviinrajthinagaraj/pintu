@@ -95,9 +95,9 @@ async function pickPlace(page, n = 0) {
   if (await page.locator('#placecard').isVisible()) await page.click('#placecard-go');
 }
 
-async function newApp(browser, { humanVoices = true, realAudio = false, tiles, hangAll = false, forecast, warnings, appServer, photonFeatures, url: startUrl, viewport = { width: 390, height: 844 }, stadia = 401, voices = [{ lang: 'ms-MY', name: 'Malay' }, { lang: 'en-GB', name: 'British' }], routeResponse, storage, mapFail, sw = 'block', scale = 1, locale = 'ms-MY', overpass = OVERPASS, alongData, solat, traffic, tomtom, fuel, init, hub, transit, terrain, radar, radarClock = () => Date.now(), haze, wiki, roads, roadways, corners, marine, sightsData, photonNear, driveThrus } = {}) {
+async function newApp(browser, { humanVoices = true, realAudio = false, tiles, hangAll = false, forecast, warnings, appServer, photonFeatures, url: startUrl, viewport = { width: 390, height: 844 }, stadia = 401, voices = [{ lang: 'ms-MY', name: 'Malay' }, { lang: 'en-GB', name: 'British' }], routeResponse, storage, mapFail, sw = 'block', scale = 1, locale = 'ms-MY', overpass = OVERPASS, alongData, solat, traffic, tomtom, fuel, init, hub, transit, terrain, radar, radarClock = () => Date.now(), haze, wiki, roads, roadways, corners, marine, sightsData, photonNear, photonWide, aladhan, driveThrus } = {}) {
   const ctx = await browser.newContext({ viewport, deviceScaleFactor: scale, hasTouch: true, serviceWorkers: sw, locale, timezoneId: 'Asia/Kuala_Lumpur' });
-  const log = { detours: [], roadways: [], corners: [], hours: [], dropoff: [], marine: [], sightsData: 0, wiki: [], haze: 0, sea: [], stadia: 0, alongData: 0, sgCameras: 0, transit: [], fossgis: [], matrix: [], compare: [], photon: [], overpass: [], solat: [], trace: [], tiles: [], forecast: [], warnings: 0, server: [], traffic: [], tomtom: [], fuel: [], hub: [], terrain: [], radar: [], errors: [], external: new Set() };
+  const log = { detours: [], roadways: [], corners: [], hours: [], dropoff: [], marine: [], sightsData: 0, wiki: [], haze: 0, sea: [], stadia: 0, alongData: 0, sgCameras: 0, transit: [], fossgis: [], matrix: [], compare: [], photon: [], photonWide: [], overpass: [], solat: [], aladhan: [], trace: [], tiles: [], forecast: [], warnings: 0, server: [], traffic: [], tomtom: [], fuel: [], hub: [], terrain: [], radar: [], errors: [], external: new Set() };
   // Never the real server: a stand-in if the test wants one, and otherwise as if there were none.
   await ctx.route('**/js/config.js', async (route) => {
     const original = await readFile(path.join(root, 'js/config.js'), 'utf8');
@@ -287,6 +287,10 @@ async function newApp(browser, { humanVoices = true, realAudio = false, tiles, h
       if (answer?.__status) return route.fulfill({ status: answer.__status, body: '', headers: CORS });
       return route.fulfill({ json: answer, headers: CORS });
     }
+    if (host === 'api.aladhan.com') {
+      log.aladhan.push(url);
+      return aladhan ? route.fulfill({ json: aladhan(new URL(url)), headers: CORS }) : route.abort();
+    }
     if (host === 'api.waktusolat.app') {
       log.solat.push(url);
       if (!solat) return route.fulfill({ status: 404, json: { message: 'none' }, headers: CORS });
@@ -334,6 +338,14 @@ async function newApp(browser, { humanVoices = true, realAudio = false, tiles, h
       return route.fulfill({ json: answer, headers: CORS });
     }
     if (host === 'photon.komoot.io') {
+      // The same search worldwide, in English, alongside the one near you: kept
+      // apart from what the other tests count.
+      const asked = new URL(url);
+      if (!url.includes('/reverse') && !asked.searchParams.has('include') && asked.searchParams.get('lang') === 'en' && !asked.searchParams.has('lat')) {
+        log.photonWide.push(url);
+        if (log.searchFail) return route.abort();
+        return route.fulfill({ json: { features: photonWide ? photonWide(asked) : [] }, headers: CORS });
+      }
       log.photon.push(url);
       if (log.searchFail) return route.abort();
       const q = new URL(url).searchParams.get('q');
@@ -512,7 +524,7 @@ await check('opens to the idle sign with no errors, and asks for nothing yet', a
   await ctx.close();
 });
 
-await check('search: results, safe text, Malaysia region, near you', async () => {
+await check('search: results, safe text, anywhere in the world, near you', async () => {
   const { ctx, page, log } = await newApp(browser, { scale: 2 });
   await page.evaluate(([lng, lat]) => { window.__gps.last = null; }, P.a);
   await page.click('#where');
@@ -524,8 +536,10 @@ await check('search: results, safe text, Malaysia region, near you', async () =>
   await page.fill('#search-input', 'klcc');
   await page.waitForSelector('#search-results .place');
   const url = new URL(log.photon.at(-1));
-  assert.equal(url.searchParams.get('bbox'), '99.6,0.85,119.3,7.4');
+  assert.equal(url.searchParams.get('bbox'), null, 'not only Malaysia');
   assert.equal(url.searchParams.get('lat'), '3.1500');
+  // And the same worldwide, in English: a city far away by its name.
+  assert.equal(new URL(log.photonWide.at(-1)).searchParams.get('q'), 'klcc');
   assert.equal(await page.locator('#search-results b').count(), 0, 'place names are never treated as HTML');
   assert.match(await page.locator('#search-results .place').nth(1).innerText(), /<b>x<\/b>/);
   await noOverflow(page, 'search');
@@ -2811,6 +2825,53 @@ await check('solat: switched off sends nothing, and an outage shows nothing', as
   assert.equal(await vis(down.page, '#hud-prayer'), false);
   assert.deepEqual(down.log.errors, []);
   await down.ctx.close();
+});
+
+await check('solat abroad: in Hat Yai, AlAdhan\'s times, worked out by the method used there', async () => {
+  const soon = new Date(Date.now() + 12 * 60000);
+  const far = new Date(Date.now() + 40 * 86400000).toISOString();
+  const day = new Date();
+  const { ctx, page, log } = await newApp(browser, {
+    ...quiet,
+    aladhan: () => ({ code: 200, data: [{
+      timings: { Fajr: far, Dhuhr: far, Asr: soon.toISOString(), Maghrib: far, Isha: far },
+      date: { gregorian: { day: String(day.getDate()).padStart(2, '0') } },
+      meta: { timezone: 'Asia/Bangkok', method: { id: 17, name: 'Jabatan Kemajuan Islam Malaysia (JAKIM)' } },
+    }] }),
+  });
+  await page.evaluate(() => window.__gps.push(100.4747, 7.0086));
+  await page.click('#where');
+  await page.waitForFunction(() => JSON.parse(localStorage.getItem('pintu.solat') || 'null')?.data);
+  // JAKIM has no zone there, so AlAdhan, with no method named: it picks the one used there.
+  assert.match(log.solat[0], /\/v2\/solat\/gps\/7\.01\/100\.47$/);
+  const asked = new URL(log.aladhan[0]);
+  assert.equal(asked.pathname, `/v1/calendar/${day.getFullYear()}/${day.getMonth() + 1}`);
+  assert.deepEqual([asked.searchParams.get('latitude'), asked.searchParams.get('longitude'), asked.searchParams.get('iso8601'), asked.searchParams.get('method')], ['7.01', '100.47', 'true', null]);
+  await page.goBack();
+  await page.waitForFunction(() => !document.getElementById('hud-prayer').hidden);
+  assert.match(await text(page, '#hud-prayer'), /^Asar dalam 1[12] min, /);
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
+await check('search anywhere: "Hat Yai" from Kuala Lumpur is the city, by its English name', async () => {
+  const thai = (name, id, value, [lng, lat], extra = {}) => ({ type: 'Feature', geometry: { type: 'Point', coordinates: [lng, lat] }, properties: { name, osm_type: 'R', osm_id: id, osm_key: 'place', osm_value: value, countrycode: 'TH', state: 'Songkhla Province', ...extra } });
+  const { ctx, page, log } = await newApp(browser, {
+    ...quiet,
+    // Near you: a road named after it first, and the city in Thai.
+    photonFeatures: [thai('Hat Yai Bypass Highway', 1, 'trunk', [100.45, 6.98], { osm_key: 'highway' }), thai('หาดใหญ่', 2, 'city', [100.47, 7.01])],
+    // Worldwide, in English: the city.
+    photonWide: () => [thai('Hat Yai', 2, 'city', [100.47, 7.01])],
+  });
+  await page.evaluate(([lng, lat]) => window.__gps.push(lng, lat), P.a);
+  await page.click('#where');
+  await page.fill('#search-input', 'hat yai');
+  await page.waitForFunction(() => document.querySelectorAll('#search-results .place').length >= 2);
+  assert.match(await page.locator('#search-results .place').first().innerText(), /^Hat Yai\b(?! Bypass)/);
+  assert.ok(!(await page.locator('#search-results').innerText()).includes('หาดใหญ่'), 'its English name, not one in Thai');
+  assert.equal(log.photonWide.length, 1);
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
 });
 
 await check('installable, and opens with no signal once visited', async () => {
@@ -5275,6 +5336,47 @@ await check('worth a stop: the places kept with the app, found at once on a driv
     names.push(...await page.$$eval('#plan-sights-list .place strong', (els) => els.map((e) => e.textContent)));
   }
   assert.deepEqual(names.sort(), ['Kota Ngah Ibrahim', 'Lata Kinjang']);
+  assert.equal(log.sightsData, 1);
+  assert.ok(!log.overpass.some((q) => /waterfall/.test(decodeURIComponent(q))), 'no map server asked');
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
+await check('worth a stop over the border: the kept ones in Malaysia, the search server\'s in Thailand, by its English names', async () => {
+  // Kuala Lumpur to Hat Yai, over the border at Bukit Kayu Hitam.
+  const trip = () => buildTrip([101.69, 3.14], [{ to: [100.37, 5.50], type: 1, street: 'Lebuhraya Utara–Selatan', kph: 100 }, { to: [100.40, 6.50], type: 1, street: 'Lebuhraya Utara–Selatan', kph: 100 }, { to: [100.47, 7.01], type: 1, street: '4', kph: 90 }]);
+  const sightsData = { elements: [
+    { type: 'node', id: 21, lat: 4.13, lon: 101.27, tags: { waterway: 'waterfall', name: 'Lata Kinjang', wikidata: 'Q1' } },
+  ] };
+  const asked = [];
+  const { ctx, page, log } = await newApp(browser, {
+    ...quiet, routeResponse: () => ({ trip: trip() }), sightsData,
+    photonFeatures: [{ type: 'Feature', geometry: { type: 'Point', coordinates: [100.47, 7.01] }, properties: { name: 'Hat Yai', state: 'Songkhla Province', countrycode: 'TH', osm_key: 'place', osm_value: 'city' } }],
+    photonNear: (url) => {
+      // Asked for sights (other things on the way are asked for too).
+      if (!/osm\.historic\.castle/.test(url.searchParams.get('include'))) return [];
+      asked.push(url);
+      return [{ type: 'Feature', geometry: { type: 'Point', coordinates: [100.455, 6.86] }, properties: { name: 'Khao Kho Hong', osm_type: 'N', osm_id: 77, osm_key: 'tourism', osm_value: 'viewpoint' } }];
+    },
+  });
+  await toPreview(page);
+  await page.waitForSelector('#plan-sights:not([hidden])');
+  await page.click('#plan-sights-go');
+  await page.waitForSelector('#plan-sights-list .place');
+  const names = [];
+  for (let i = 0; i < await page.locator('.sight-budget').count(); i++) {
+    await page.locator('.sight-budget').nth(i).click();
+    names.push(...await page.$$eval('#plan-sights-list .place strong', (els) => els.map((e) => e.textContent)));
+  }
+  assert.deepEqual([...new Set(names)].sort(), ['Khao Kho Hong', 'Lata Kinjang']);
+  // Only for the road over the border, in English, by kind.
+  assert.ok(asked.length >= 1 && asked.length <= 2, String(asked.length));
+  for (const u of asked) {
+    const [w, s, e, n] = u.searchParams.get('bbox').split(',').map(Number);
+    assert.ok(n > 6.3 && s > 5.5, u.searchParams.get('bbox'));
+    assert.equal(u.searchParams.get('lang'), 'en');
+    assert.match(u.searchParams.get('include'), /osm\.tourism\.viewpoint/);
+  }
   assert.equal(log.sightsData, 1);
   assert.ok(!log.overpass.some((q) => /waterfall/.test(decodeURIComponent(q))), 'no map server asked');
   assert.deepEqual(log.errors, []);

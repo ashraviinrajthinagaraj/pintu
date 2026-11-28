@@ -8,9 +8,15 @@ const inBox = ([w, s, e, n], lng, lat) => lng >= w && lng <= e && lat >= s && la
 // Without the states to hand: roughly, Peninsular Malaysia and Malaysian Borneo.
 const ROUGH = [[99.6, 1.2, 104.5, 6.5], [109.5, 0.85, 119.3, 7.4]];
 
+// Within about 6 km counts: a road along the coast, over a bridge (the states
+// end at the shore), or just over the border.
+const NEAR = 0.06;
+const AROUND = [[NEAR, 0], [-NEAR, 0], [0, NEAR], [0, -NEAR]];
+
 // A test for whether a point is somewhere the kept copies cover: (lng, lat) => boolean.
 export async function keptCover({ fetchImpl } = {}) {
   const states = await loadStates(fetchImpl ? { fetchImpl } : {}).catch(() => null);
-  return (lng, lat) => BOXES.some((b) => inBox(b, lng, lat))
+  const inside = (lng, lat) => BOXES.some((b) => inBox(b, lng, lat))
     || (states ? !!stateAt(states, lng, lat) : ROUGH.some((b) => inBox(b, lng, lat)));
+  return (lng, lat) => inside(lng, lat) || AROUND.some(([dx, dy]) => inside(lng + dx, lat + dy));
 }

@@ -13,10 +13,21 @@ import { cumulative } from './geo.js';
 
 export { keptCover } from './kept-area.js';
 
+// Points along a line about this far apart, and its end.
+function every(line, stepM) {
+  const cum = cumulative(line);
+  const out = [];
+  let next = 0;
+  line.forEach((p, i) => { if (cum[i] >= next) { out.push(p); next = cum[i] + stepM; } });
+  if (out.at(-1) !== line.at(-1)) out.push(line.at(-1));
+  return out;
+}
+const LOOK_EVERY_M = 2000;
+
 // The stretches of a route (see routeStretches) with any of the road outside
 // what the kept copies cover (`covered`, from keptCover).
 export function outsideStretches(route, covered, padM, chunkM) {
-  return routeStretches(route, padM, chunkM).filter((st) => st.line.some(([lng, lat]) => !covered(lng, lat)));
+  return routeStretches(route, padM, chunkM).filter((st) => every(st.line, LOOK_EVERY_M).some(([lng, lat]) => !covered(lng, lat)));
 }
 
 /* ---------- Worth a stop, from the search server ---------- */

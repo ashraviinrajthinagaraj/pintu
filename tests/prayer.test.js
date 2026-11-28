@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { closePrayer, parseMonth, prayerDuringTrip, PrayerTimes } from '../js/prayer.js';
+import { closePrayer, parseCalendar, parseMonth, prayerDuringTrip, PrayerTimes } from '../js/prayer.js';
 
 // 5 Nov 2026 in Malaysia.
 const at = (h, m = 0, day = 5) => new Date(2026, 10, day, h, m).getTime();
@@ -96,13 +96,56 @@ test('remembers the schedule between visits', async () => {
   assert.equal(b.data.zone, 'WLY01');
 });
 
-test('failure outside Malaysia hides times and waits before asking again', async () => {
+test('neither to be had hides times and waits before asking again', async () => {
   localStorage.removeItem('pintu.solat');
   let calls = 0;
   const fetchImpl = async () => { calls++; return new Response('{"message":"nope"}', { status: 404 }); };
   const p = new PrayerTimes({ fetchImpl });
   await p.update(1.3, 103.8, at(12));
   assert.equal(p.data, null);
+  assert.equal(calls, 2, 'JAKIM, then AlAdhan');
   await p.update(1.3, 103.8, at(12, 1));
-  assert.equal(calls, 1);
+  assert.equal(calls, 2);
+});
+
+// AlAdhan's month for Hat Yai, as it answers with iso8601=true (from a real answer, cut down).
+const iso = (day, hm) => `2026-11-${String(day).padStart(2, '0')}T${hm}:00+07:00`;
+const aladhanDay = (day) => ({
+  timings: { Fajr: iso(day, '04:46'), Sunrise: iso(day, '06:00'), Dhuhr: iso(day, '12:02'), Asr: iso(day, '15:24'), Sunset: iso(day, '17:56'), Maghrib: iso(day, '17:58'), Isha: iso(day, '19:09'), Imsak: iso(day, '04:36') },
+  date: { gregorian: { day: String(day).padStart(2, '0'), month: { number: 11 }, year: '2026' } },
+  meta: { timezone: 'Asia/Bangkok', method: { id: 17, name: 'Jabatan Kemajuan Islam Malaysia (JAKIM)' } },
+});
+const calendar = { code: 200, status: 'OK', data: [aladhanDay(4), aladhanDay(5), aladhanDay(6)] };
+
+test('outside Malaysia: AlAdhan\'s times, worked out by the method used there', async () => {
+  const read = parseCalendar(calendar, 2026, 11);
+  assert.equal(read.zone, 'aladhan:17');
+  assert.equal(read.method, 'Jabatan Kemajuan Islam Malaysia (JAKIM)');
+  assert.deepEqual([read.year, read.month], [2026, 11]);
+  assert.equal(read.days[5].asr, Date.parse('2026-11-05T15:24:00+07:00'));
+  assert.equal(read.days[5].maghrib, Date.parse('2026-11-05T17:58:00+07:00'));
+  assert.deepEqual(Object.keys(read.days[5]), ['fajr', 'dhuhr', 'asr', 'maghrib', 'isha']);
+  // Times with the zone written after them, as without iso8601.
+  assert.equal(parseCalendar({ data: [{ ...aladhanDay(5), timings: { ...aladhanDay(5).timings, Fajr: `${iso(5, '04:46')} (+07)` } }] }, 2026, 11).days[5].fajr, Date.parse(iso(5, '04:46')));
+  assert.equal(parseCalendar({}, 2026, 11), null);
+  assert.equal(parseCalendar({ data: [{ timings: {}, date: { gregorian: { day: '05' } } }] }, 2026, 11), null);
+
+  localStorage.removeItem('pintu.solat');
+  const urls = [];
+  const fetchImpl = async (u) => {
+    urls.push(new URL(u));
+    return u.includes('waktusolat') ? new Response('{"message":"No zone found for the given coordinates."}', { status: 422 }) : new Response(JSON.stringify(calendar));
+  };
+  const p = new PrayerTimes({ fetchImpl });
+  await p.update(7.00861, 100.47468, at(12));
+  assert.equal(urls.length, 2);
+  assert.equal(urls[1].host, 'api.aladhan.com');
+  assert.equal(urls[1].pathname, '/v1/calendar/2026/11');
+  assert.deepEqual([...urls[1].searchParams], [['latitude', '7.01'], ['longitude', '100.47'], ['iso8601', 'true']], 'a rough position, and no method: AlAdhan picks the one used there');
+  assert.equal(p.data.zone, 'aladhan:17');
+  assert.equal(closePrayer(p.data, Date.parse('2026-11-05T15:10:00+07:00')).name, 'asr');
+  // Kept like JAKIM's: not asked again nearby that month.
+  p.lastTry = 0;
+  await p.update(7.05, 100.5, at(13));
+  assert.equal(urls.length, 2);
 });

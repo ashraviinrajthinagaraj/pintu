@@ -1,6 +1,6 @@
 // Everything Pintu depends on outside its own files lives here.
 export const CONFIG = {
-  version: '0.10.71',
+  version: '0.10.72',
 
   maplibre: {
     version: '5.24.0',
@@ -54,6 +54,9 @@ export const CONFIG = {
 
   // JAKIM's prayer times, by zone worked out from where you are.
   solatUrl: 'https://api.waktusolat.app/v2/solat/gps',
+  // Anywhere else (and if that's down): worked out for where you are, by the
+  // method of the authority there.
+  solatAbroadUrl: 'https://api.aladhan.com/v1/calendar',
 
   home: { center: [109.2, 4.0], zoom: 4.6 },
 
