@@ -1,6 +1,13 @@
 // Pintu beyond Malaysia, against the real servers: place search anywhere, worth
 // a stop and the tour guide's sources, and prayer times. Run by the "Check
 // abroad" workflow: it needs the internet, so it's not one of the usual tests.
+import { readFile } from 'node:fs/promises';
+import { CONFIG } from '../../js/config.js';
+import { fetchRoutes } from '../../js/routing.js';
+import { FAR_M, pickSights } from '../../js/sights.js';
+import { keptCover, outsideStretches, samplePoints, sightsAbroad, tourAbroad } from '../../js/abroad.js';
+import { fetchMonth } from '../../js/prayer.js';
+
 const UA = 'Pintu (https://github.com/ashraviinrajthinagaraj/pintu)';
 const get = async (url) => {
   const t0 = Date.now();
@@ -48,5 +55,31 @@ for (const [name, lat, lng] of [['Kuala Lumpur', 3.139, 101.6869], ['Bangkok', 1
   const al = await get(`https://api.aladhan.com/v1/calendar/${now.getFullYear()}/${now.getMonth() + 1}?${new URLSearchParams({ latitude: String(lat), longitude: String(lng), iso8601: 'true' })}`);
   const day = al.json?.data?.[0];
   console.log(`  ${name}, Aladhan (no method given): ${al.status} ${al.ms} ms, method ${JSON.stringify(day?.meta?.method?.id)} ${day?.meta?.method?.name || ''}, zone ${day?.meta?.timezone || ''}; day ${day?.date?.gregorian?.day}: ${day ? ['Fajr', 'Dhuhr', 'Asr', 'Maghrib', 'Isha'].map((k) => `${k} ${day.timings[k]}`).join(', ') : al.text}`);
+  await pause();
+}
+
+console.log('\n== Pintu itself, on real drives');
+const withUa = (url, init = {}) => (String(url).startsWith('./data/')
+  ? readFile(new URL(`../../${String(url).slice(2)}`, import.meta.url)).then((b) => new Response(b))
+  : fetch(url, { ...init, headers: { ...(init.headers || {}), 'User-Agent': UA } }));
+const covered = await keptCover({ fetchImpl: withUa });
+for (const [name, from, to] of [['Kuala Lumpur to Hat Yai', [101.6869, 3.139], [100.4747, 7.0086]], ['Bangkok to Ayutthaya', [100.5018, 13.7563], [100.5689, 14.3532]]]) {
+  const t0 = Date.now();
+  const [route] = await fetchRoutes({ from: { lng: from[0], lat: from[1], name: '' }, to: { lng: to[0], lat: to[1], name: '' }, stops: [], mode: 'car', alternates: 0 }, { fetchImpl: withUa, providers: CONFIG.routing.filter((p) => p.name === 'fossgis') }).catch((e) => { console.log(`  ${name}: no route, ${e.message}`); return []; });
+  if (!route) continue;
+  const away = outsideStretches(route, covered, FAR_M);
+  console.log(`  ${name}: ${(route.length / 1000).toFixed(0)} km (${Date.now() - t0} ms); ${away.length} stretches outside the kept copies`);
+  const t1 = Date.now();
+  const { found, asked, failed } = await sightsAbroad(away, { fetchImpl: withUa });
+  const picked = pickSights(route, found);
+  console.log(`    worth a stop: ${found.length} found in ${asked} asks (${failed} failed, ${Date.now() - t1} ms); picked ${picked.length}: ${picked.slice(0, 10).map((p) => `${p.name} [${p.kind}${p.known ? ', known' : ''}]`).join('; ')}`);
+  const t2 = Date.now();
+  const tour = await tourAbroad(samplePoints(outsideStretches(route, covered, 3500)), 'en', { fetchImpl: withUa });
+  console.log(`    tour guide (en): ${tour.length} articles (${Date.now() - t2} ms): ${tour.slice(0, 8).map((p) => p.name).join('; ')}`);
+}
+for (const [name, lat, lng] of [['Hat Yai', 7.0086, 100.4747], ['Singapore', 1.2903, 103.852], ['Kuala Lumpur', 3.139, 101.6869]]) {
+  const data = await fetchMonth(lat, lng, { fetchImpl: withUa });
+  const today = data?.days[new Date().getDate()];
+  console.log(`  prayer times, ${name}: ${data ? `${data.zone}${data.method ? ` (${data.method})` : ''}; today Maghrib ${today ? new Date(today.maghrib).toISOString() : '?'}` : 'none'}`);
   await pause();
 }

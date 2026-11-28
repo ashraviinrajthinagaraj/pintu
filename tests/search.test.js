@@ -67,6 +67,8 @@ test('a city far away comes first; abroad, names in English; here, as written he
   assert.deepEqual(mergeSearch([at('หาดใหญ่', 'TH', 'R3', ['city'])], [at('Hat Yai', 'TH', 'R3', ['city'])], 'hat yai').map((p) => p.name), ['Hat Yai']);
   // "Masjid Negara" stays Masjid Negara, not "National Mosque".
   assert.deepEqual(mergeSearch([at('Masjid Negara', 'MY', 'W4')], [at('National Mosque', 'MY', 'W4')], 'Masjid Negara').map((p) => p.name), ['Masjid Negara']);
+  // "Penang": the island first, by its name here.
+  assert.deepEqual(mergeSearch([at('Penang Chendol', 'MY', 'N8'), at('Pulau Pinang', 'MY', 'R9', ['island'])], [at('Penang Island', 'MY', 'R9', ['island'])], 'Penang').map((p) => p.name), ['Pulau Pinang', 'Penang Chendol']);
   // "Tesco": the ones nearby first; a shop abroad isn't put above them.
   const tesco = mergeSearch([at('Tesco', 'MY', 'N5'), at('Tesco', 'MY', 'N6')], [at('Tesco', 'TH', 'N7', ['supermarket'])], 'Tesco');
   assert.deepEqual(tesco.map((p) => p.osm), ['N5', 'N6']);

@@ -40,8 +40,10 @@ export function mergeSearch(near, wide, q) {
   const [top, ...rest] = wide;
   if (top && big(top)) {
     const at = out.findIndex(same(top));
+    // Here, by the name it has here (Pulau Pinang, not "Penang Island").
+    const mine = at >= 0 && HOME.includes(out[at].country) ? out[at] : null;
     if (at >= 0) out.splice(at, 1);
-    out.unshift(top);
+    out.unshift(mine || top);
   }
   for (const p of rest) if (big(p) && !out.some(same(p))) out.push(p);
   return out.slice(0, 10);
