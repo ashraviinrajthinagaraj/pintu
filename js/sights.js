@@ -152,8 +152,9 @@ export function inBand(timed, upper, length, most = SHOWN) {
 // The places asked about together for their drive times: close together along
 // the route, as the routing server won't time pairs too far apart.
 // Each one's way off and back on spans DETOUR_SIDE_M either side, so less than
-// the 150 km the server allows.
-export function detourGroups(picked, span = 150000 - 2 * DETOUR_SIDE_M, most = 10) {
+// the 150 km the server allows; and each is asked from two points to two, and
+// the server times at most 100 pairs at once (10 by 10), so five at a time.
+export function detourGroups(picked, span = 150000 - 2 * DETOUR_SIDE_M, most = 5) {
   const groups = [];
   for (const p of [...picked].sort((a, b) => a.along - b.along)) {
     const g = groups.at(-1);

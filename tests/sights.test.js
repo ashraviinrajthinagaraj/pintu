@@ -75,8 +75,8 @@ test('shown by the detour you\'d take: by the road, 10 to 30 minutes, or 30 to 6
   assert.deepEqual(inBand(timed, 60, route.length).map((p) => p.id), ['c']);
   assert.equal(guessDetour(9000), 1814, '9 km off: about half an hour there and back');
   // Timed a few at a time, close together.
-  const groups = detourGroups([...timed, { id: 'e', along: 400000 }]);
-  assert.deepEqual(groups.map((g) => g.map((p) => p.id)), [['a', 'b', 'c', 'd'], ['e']]);
+  const groups = detourGroups([...timed, { id: 'e', along: 400000 }, { id: 'f', along: 115000 }, { id: 'g', along: 118000 }]);
+  assert.deepEqual(groups.map((g) => g.map((p) => p.id)), [['a', 'b', 'c', 'd', 'f'], ['g'], ['e']], 'five at a time: the routing server times 100 pairs at most');
 });
 
 test('what it adds: off the road before it and back on after, less the drive between, each point facing the way you go', () => {
