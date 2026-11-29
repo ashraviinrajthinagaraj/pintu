@@ -60,6 +60,30 @@ export const MPH = new Set(['GB', 'US', 'LR', 'BS', 'BZ', 'KY', 'VG', 'VI', 'AG'
 export const usesMph = (cc) => MPH.has(String(cc || '').toUpperCase());
 export const KMH_PER_MPH = 1.609344;
 
+// A country's usual car speed limits where no sign says otherwise, as
+// Wikipedia's "Speed limits by country" sets them out (November 2026): in
+// towns, outside them, and on motorways or expressways. Shown, not used as the
+// limit where none is mapped: a guessed limit on the screen would be worse than
+// none. Where Wikipedia doesn't list a country (Laos, Cambodia, Myanmar), none.
+export const LIMITS = {
+  TH: ['80', '90', '120'],
+  SG: ['50', '60', '90'],
+  BN: ['50', '80', '100'],
+  VN: ['50–60', '60–90', '120'],
+  ID: ['40–60', '80', '80–100'],
+  PH: ['20–60', '40–80', '100'],
+  JP: ['60', '60', '80–120'],
+  KR: ['50', '80', '80–120'],
+  CN: ['30–60', '80', '100–120'],
+  IN: ['50', '60', '120'],
+  AU: ['50', '100', '110'],
+  NZ: ['50', '100', '100–110'],
+  GB: ['30', '60', '70'],
+  FR: ['50', '80', '130'],
+  DE: ['50', '100', '130'],
+};
+export const limitsFor = (cc) => LIMITS[String(cc || '').toUpperCase()] || null;
+
 /* ---------- The time there ---------- */
 
 // Minutes ahead of UTC in a time zone at a moment, or null.

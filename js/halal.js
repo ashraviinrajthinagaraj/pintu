@@ -15,6 +15,9 @@ const MUSLIM_NAME = /\b(nasi kandar|mamak|nasi arab|mandi|kebab|shawarma|syawarm
 const NOT_HALAL_NAME = /\b(pork|babi|bak ?kut ?teh|bah ?kut ?teh|char ?siu|char ?siew|siu ?yuk|siew ?yoke|chu ?yuk|lechon|bacon|beer|brew(ery|house|pub)|wine bar|pub|tavern)\b|豬|猪|肉骨茶|叉烧|烧肉/i;
 const NOT_HALAL_COOKING = /(^|;)\s*(pork|bak_kut_teh|char_siu|roast_pork|barbecue_pork)\s*(;|$)/i;
 
+// Whether a place is one of those chains (whose outlets abroad may not be).
+export const isChain = ({ name = '', brand = '' } = {}) => CHAINS.test(`${name} ${brand}`);
+
 export function halalOf({ name = '', brand = '', tags = {} } = {}) {
   const said = String(tags['diet:halal'] || tags.halal || '').toLowerCase();
   if (said === 'yes' || said === 'only') return 'yes';

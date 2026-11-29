@@ -100,7 +100,9 @@ export function parseAlong(json) {
     if (!Number.isFinite(lat) || !Number.isFinite(lng)) continue;
     const id = `${el.type}/${el.id}`;
     if (tags.barrier === 'toll_booth' || tags.highway === 'toll_gantry') {
-      tolls.push({ id, lat, lng, name: tags.name ? readableName(tags.name, tags['name:en']) : null, gantry: tags.highway === 'toll_gantry' });
+      // How it's paid, where the map says (payment:cash=yes and the like).
+      const pay = Object.keys(tags).filter((k) => k.startsWith('payment:') && /^(yes|only)$/.test(tags[k])).map((k) => k.slice(8));
+      tolls.push({ id, lat, lng, name: tags.name ? readableName(tags.name, tags['name:en']) : null, gantry: tags.highway === 'toll_gantry', ...(pay.length ? { pay } : {}) });
     } else if (tags.highway === 'speed_camera') {
       const limit = kmhOf(tags.maxspeed);
       cameras.push({ id, lat, lng, limit: limit >= 5 && limit <= 130 ? limit : null });

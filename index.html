@@ -345,6 +345,24 @@
       <div class="plan-main"><strong id="plan-jumaat-title"></strong><span id="plan-jumaat-detail"></span></div>
     </div>
     <!-- Over the border: the road rules that differ there -->
+    <!-- Going abroad: what's different there (the clocks, money, who to call, the usual limits, a few words) -->
+    <div id="plan-country" class="plan-row plan-other plan-country" hidden>
+      <span id="plan-country-icon" class="plan-icon"></span>
+      <div class="plan-main">
+        <strong id="plan-country-title"></strong><span id="plan-country-detail"></span>
+        <span id="plan-country-fx" class="plan-credit" hidden></span>
+        <span class="plan-actions"><button id="plan-country-phrases-btn" class="link-btn" type="button" aria-expanded="false" aria-controls="plan-country-phrases" hidden></button></span>
+        <div id="plan-country-phrases" class="phrases" hidden>
+          <p id="plan-country-phrases-note" class="plan-credit"></p>
+          <ol id="plan-country-phrase-list" class="phrase-list"></ol>
+        </div>
+      </div>
+    </div>
+    <!-- Tolls abroad, and how they're paid -->
+    <div id="plan-tollsabroad" class="plan-row plan-other" hidden>
+      <span id="plan-tollsabroad-icon" class="plan-icon"></span>
+      <div class="plan-main"><strong id="plan-tollsabroad-title"></strong><span id="plan-tollsabroad-detail"></span></div>
+    </div>
     <!-- Over a border into a country where traffic keeps to the right -->
     <!-- The map along a long route, saved now (on Wi-Fi, say) for where there's no signal -->
     <div id="plan-savemap" class="plan-row plan-other plan-savemap" hidden>
@@ -804,6 +822,13 @@
     <div class="resume-actions">
       <button id="shelter-no" class="link-btn" type="button"></button>
       <button id="shelter-yes" class="plate plate-btn plate-small" type="button"></button>
+    </div>
+  </div>
+  <!-- Over a border: what's different in this country -->
+  <div id="welcome" class="refill faster" role="status" hidden>
+    <p><strong id="welcome-title"></strong><span id="welcome-detail"></span></p>
+    <div class="resume-actions">
+      <button id="welcome-ok" class="link-btn" type="button"></button>
     </div>
   </div>
   <div id="faster" class="refill faster" role="alert" hidden>

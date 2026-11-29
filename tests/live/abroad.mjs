@@ -10,6 +10,9 @@ import { fetchMonth } from '../../js/prayer.js';
 import { findSides } from '../../js/sides.js';
 import { holidayAbroad, loadHolidaysAbroad } from '../../js/holidays-abroad.js';
 import { romanThai } from '../../js/thai.js';
+import { airAbroad } from '../../js/air-abroad.js';
+import { countryAt, emergencyFor, zoneFor } from '../../js/countries.js';
+import { CURRENCY, loadRates } from '../../js/fx.js';
 
 const UA = 'Pintu (https://github.com/ashraviinrajthinagaraj/pintu)';
 const get = async (url) => {
@@ -108,3 +111,24 @@ else for (const cc of ['TH', 'SG', 'ID', 'BN', 'LA', 'KH', 'VN', 'JP']) {
 console.log('\n== Thai names in English letters, from the search server');
 const thai = await get(`https://photon.komoot.io/api?${new URLSearchParams({ q: 'วัด', lat: '7.0086', lon: '100.4747', limit: '15' })}`);
 for (const f of thai.json?.features || []) if (/[฀-๿]/.test(f.properties.name || '')) console.log(`  ${f.properties.name} -> ${romanThai(f.properties.name)}`);
+
+console.log('\n== The air abroad (Open-Meteo, Copernicus CAMS): Chiang Mai, Chiang Rai, Hat Yai, Vientiane');
+const airAt = [{ lng: 98.98, lat: 18.79 }, { lng: 99.83, lat: 19.91 }, { lng: 100.47, lat: 7.01 }, { lng: 102.63, lat: 17.97 }];
+try {
+  const air = await airAbroad(airAt, { fetchImpl: withUa, name: (p) => `${p.lat},${p.lng}` });
+  for (const a of air) console.log(`  ${a.name}: US AQI ${a.api}, at ${new Date(a.at).toISOString()}`);
+  if (air.length !== airAt.length) console.log(`  only ${air.length} of ${airAt.length} answered`);
+} catch (e) { console.log(`  failed: ${e.message}`); }
+
+console.log('\n== Which country, from the search server, with who to call and the clocks there');
+for (const [lng, lat] of [[100.47, 7.01], [102.63, 17.97], [104.92, 11.56], [105.85, 21.03], [96.16, 16.84], [106.83, -6.2], [103.82, 1.35], [114.94, 4.89], [139.69, 35.69], [-0.13, 51.51]]) {
+  const cc = await countryAt(lng, lat, { fetchImpl: withUa }).catch((e) => `failed: ${e.message}`);
+  const e = emergencyFor(cc);
+  console.log(`  ${lat},${lng}: ${cc}; call ${e.call}${e.known ? '' : ' (112, not listed)'}; ${zoneFor(cc, lng) || 'no zone'}`);
+  await pause();
+}
+
+console.log("\n== Bank Negara's rates for the money abroad");
+const rates = await loadRates({ fetchImpl: withUa }).catch((e) => ({ error: e.message }));
+if (rates.error) console.log(`  failed: ${rates.error}`);
+else console.log(`  ${rates.date}: ${Object.entries(CURRENCY).map(([cc, code]) => `${cc} ${code} ${rates[code] ? `RM${rates[code].toFixed(4)}` : 'none'}`).join('; ')}`);

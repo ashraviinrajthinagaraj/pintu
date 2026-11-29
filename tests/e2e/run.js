@@ -95,9 +95,9 @@ async function pickPlace(page, n = 0) {
   if (await page.locator('#placecard').isVisible()) await page.click('#placecard-go');
 }
 
-async function newApp(browser, { humanVoices = true, realAudio = false, tiles, hangAll = false, forecast, warnings, appServer, photonFeatures, url: startUrl, viewport = { width: 390, height: 844 }, stadia = 401, voices = [{ lang: 'ms-MY', name: 'Malay' }, { lang: 'en-GB', name: 'British' }], routeResponse, storage, mapFail, sw = 'block', scale = 1, locale = 'ms-MY', overpass = OVERPASS, alongData, solat, traffic, tomtom, fuel, init, hub, transit, terrain, radar, radarClock = () => Date.now(), haze, wiki, roads, roadways, corners, marine, sightsData, photonNear, photonWide, photonReverse, aladhan, driveThrus } = {}) {
+async function newApp(browser, { humanVoices = true, realAudio = false, tiles, hangAll = false, forecast, warnings, appServer, photonFeatures, url: startUrl, viewport = { width: 390, height: 844 }, stadia = 401, voices = [{ lang: 'ms-MY', name: 'Malay' }, { lang: 'en-GB', name: 'British' }], routeResponse, storage, mapFail, sw = 'block', scale = 1, locale = 'ms-MY', overpass = OVERPASS, alongData, solat, traffic, tomtom, fuel, init, hub, transit, terrain, radar, radarClock = () => Date.now(), haze, wiki, roads, roadways, corners, marine, sightsData, photonNear, photonWide, photonReverse, aladhan, driveThrus, air } = {}) {
   const ctx = await browser.newContext({ viewport, deviceScaleFactor: scale, hasTouch: true, serviceWorkers: sw, locale, timezoneId: 'Asia/Kuala_Lumpur' });
-  const log = { detours: [], roadways: [], corners: [], hours: [], dropoff: [], marine: [], sightsData: 0, wiki: [], haze: 0, sea: [], stadia: 0, alongData: 0, sgCameras: 0, transit: [], fossgis: [], matrix: [], compare: [], photon: [], photonWide: [], overpass: [], solat: [], aladhan: [], trace: [], tiles: [], forecast: [], warnings: 0, server: [], traffic: [], tomtom: [], fuel: [], hub: [], terrain: [], radar: [], errors: [], external: new Set() };
+  const log = { detours: [], roadways: [], corners: [], hours: [], dropoff: [], marine: [], sightsData: 0, wiki: [], haze: 0, sea: [], stadia: 0, alongData: 0, sgCameras: 0, transit: [], fossgis: [], matrix: [], compare: [], photon: [], photonWide: [], overpass: [], solat: [], aladhan: [], air: [], trace: [], tiles: [], forecast: [], warnings: 0, server: [], traffic: [], tomtom: [], fuel: [], hub: [], terrain: [], radar: [], errors: [], external: new Set() };
   // Never the real server: a stand-in if the test wants one, and otherwise as if there were none.
   await ctx.route('**/js/config.js', async (route) => {
     const original = await readFile(path.join(root, 'js/config.js'), 'utf8');
@@ -227,6 +227,11 @@ async function newApp(browser, { humanVoices = true, realAudio = false, tiles, h
     if (host === 'marine-api.open-meteo.com') {
       log.marine.push(url);
       return marine ? route.fulfill({ json: marine(new URL(url)), headers: CORS }) : route.abort();
+    }
+    if (host === 'air-quality-api.open-meteo.com') {
+      // The air abroad, worked out by Copernicus.
+      log.air.push(url);
+      return air ? route.fulfill({ json: air(new URL(url)), headers: CORS }) : route.abort();
     }
     if (host === 'api.open-meteo.com') {
       log.forecast.push(url);
@@ -487,7 +492,7 @@ const puckAt = (page) => page.evaluate(() => window.__map.markers.find((m) => m.
 
 const results = [];
 async function check(name, fn) {
-  if (process.env.ONLY && !name.includes(process.env.ONLY)) return;
+  if (process.env.ONLY && !process.env.ONLY.split("|").some((o) => name.includes(o))) return;
   try { await fn(); results.push(['ok', name]); console.log(`ok   ${name}`); }
   catch (e) { results.push(['FAIL', name, e.message]); console.log(`FAIL ${name}\n     ${String(e.message).split('\n').slice(0, 6).join('\n     ')}`); if (process.env.STACK) console.log(e.stack); }
 
@@ -3144,6 +3149,107 @@ await check('saving data abroad: the satellite photos put away; the route\'s map
   await ctx.close();
 });
 
+// Hat Yai to Songkhla, all in Thailand.
+const inThailand = (extra) => buildTrip([100.47, 7.01], [{ to: [100.59, 7.19], type: 1, street: '407', kph: 80 }], extra);
+const toSongkhla = [{ type: 'Feature', geometry: { type: 'Point', coordinates: [100.59, 7.19] }, properties: { name: 'Songkhla', osm_key: 'place', osm_value: 'town', countrycode: 'TH' } }];
+async function planInThailand(page) {
+  await page.evaluate(() => window.__gps.push(100.47, 7.01, { accuracy: 10 }));
+  await page.click('#where');
+  await page.fill('#search-input', 'songkhla');
+  await page.waitForSelector('#search-results .place');
+  await pickPlace(page);
+  await page.waitForSelector('.route-opt');
+}
+
+await check('going to another country: on the plan, the clock there, who to call, the usual limits, the money and a few words', async () => {
+  const { ctx, page, log } = await newApp(browser, { ...quiet, routeResponse: () => ({ trip: inThailand() }), photonReverse: inCountry('TH'), photonFeatures: toSongkhla });
+  await planInThailand(page);
+  await page.waitForSelector('#plan-country:not([hidden])');
+  assert.equal(await text(page, '#plan-country-title'), 'Di Thailand');
+  assert.match(await text(page, '#plan-country-detail'), /^Jam di sana .+ lebih lewat daripada Malaysia\. Kecemasan: ambulans 1669, polis 191, bomba 199\. Had laju biasa, melainkan papan tanda kata lain: bandar 80, luar bandar 90, lebuh raya 120 km\/j\.$/);
+  await page.waitForSelector('#plan-country-fx:not([hidden])');
+  assert.match(await text(page, '#plan-country-fx'), /฿.*= RM\d+\.\d\d \(Bank Negara, 2026-11-24\)$/);
+  await page.click('#plan-country-phrases-btn');
+  await page.waitForSelector('#plan-country-phrases:not([hidden])');
+  assert.ok((await page.locator('#plan-country-phrase-list li').count()) >= 5);
+  await noOverflow(page, 'country');
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
+await check('tolls abroad: how many, how they\'re paid there, and that Touch \'n Go isn\'t', async () => {
+  const { ctx, page, log } = await newApp(browser, {
+    ...quiet, routeResponse: () => ({ trip: inThailand({ has_toll: true }) }), photonFeatures: toSongkhla, alongData: () => ({ elements: [] }),
+    overpass: (q) => (/toll_booth/.test(q) ? { elements: [{ type: 'node', id: 81, lat: 7.10, lon: 100.53, tags: { barrier: 'toll_booth', name: 'Hat Yai Toll', 'payment:cash': 'yes', 'payment:contactless': 'yes' } }] } : { elements: [] }),
+  });
+  await planInThailand(page);
+  await page.waitForSelector('#plan-tollsabroad:not([hidden])', { timeout: 15000 }).catch(async (e) => {
+    throw new Error(`${e.message}; along data ${log.alongData}; overpass ${log.overpass.map((q) => decodeURIComponent(q).slice(0, 300)).join(' || ')}; tags ${await page.locator('.route-opt .route-tags').first().innerText().catch(() => '?')}`);
+  });
+  assert.equal(await text(page, '#plan-tollsabroad-title'), '1 plaza tol di luar negara');
+  assert.equal(await text(page, '#plan-tollsabroad-detail'), 'Menurut peta, bayaran: tunai, tanpa sentuh. Touch ’n Go Malaysia tidak digunakan di sana; bawa wang tempatan.');
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
+await check('over any border while driving: welcomed to Laos, with its side of the road and who to call, said once', async () => {
+  const { ctx, page, log } = await newApp(browser, {
+    ...quiet,
+    routeResponse: () => ({ trip: toLaos() }),
+    photonReverse: (u) => [{ type: 'Feature', geometry: { type: 'Point', coordinates: [0, 0] }, properties: { name: 'Somewhere', countrycode: Number(u.searchParams.get('lat')) > 17.87 ? 'LA' : 'TH' } }],
+    photonFeatures: [{ type: 'Feature', geometry: { type: 'Point', coordinates: [102.62, 17.97] }, properties: { name: 'Vientiane', osm_key: 'place', osm_value: 'city', countrycode: 'LA' } }],
+  });
+  await routeSidesData(page, { n: 0 });
+  await page.evaluate(() => window.__gps.push(102.79, 17.41, { accuracy: 10 }));
+  await page.click('#where');
+  await page.fill('#search-input', 'vientiane');
+  await page.waitForSelector('#search-results .place');
+  await pickPlace(page);
+  await page.waitForSelector('.route-opt');
+  await page.waitForSelector('#plan-side:not([hidden])');
+  await page.click('#start');
+  await page.waitForSelector('#nav-bar');
+  const { cum } = prepareTrip(toLaos());
+  await driveTo(page, toLaos(), { from: 0, to: 20000, kph: 90 });
+  assert.equal(await vis(page, '#welcome'), false, 'not for the country you started in');
+  const reverse = () => log.photon.filter((u) => u.includes('/reverse')).length;
+  const asked = reverse();
+  await driveTo(page, toLaos(), { from: 20000, to: cum.at(-1) - 600, kph: 90 });
+  // Fixes come a second apart: the next after it last asked which country.
+  for (let i = 0; i < 60 && reverse() === asked; i++) await page.waitForTimeout(50);
+  await page.waitForTimeout(300);
+  await driveTo(page, toLaos(), { from: cum.at(-1) - 550, to: cum.at(-1) - 500, kph: 90 });
+  await page.waitForSelector('#welcome:not([hidden])', { timeout: 10000 }).catch(async (e) => {
+    throw new Error(`${e.message}; reverse asked ${log.photon.filter((u) => u.includes('/reverse')).map((u) => new URL(u).searchParams.get('lat')).join(',')}; errors ${log.errors.join(' / ')}; said ${(await page.evaluate(() => window.__said.map((x) => x.text))).slice(-4).join(' | ')}`);
+  });
+  assert.equal(await text(page, '#welcome-title'), 'Selamat datang ke Laos.');
+  assert.match(await text(page, '#welcome-detail'), /^Pandu di sebelah kanan jalan\. .*Kecemasan: ambulans 1195, polis 1191, bomba 1190\./);
+  await page.waitForFunction(() => window.__said.some((x) => x.text === 'Selamat datang ke Laos. Kecemasan: 1195.'), null, { timeout: 8000 });
+  await page.click('#welcome-ok');
+  assert.equal(await vis(page, '#welcome'), false);
+  assert.equal(await page.evaluate(() => window.__said.filter((x) => /^Selamat datang ke Laos/.test(x.text)).length), 1);
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
+await check('halal abroad: a chain isn\'t taken as halal outside Malaysia, and the list says so', async () => {
+  const food = (id, name, tags = {}, d = 0) => ({ type: 'node', id, lat: 7.0086 + d, lon: 100.4747 + d, tags: { amenity: 'restaurant', name, ...tags } });
+  const overpass = { elements: [food(13, "McDonald's Hat Yai", { amenity: 'fast_food', brand: "McDonald's" }, 0.0015), food(15, 'Restoran Pak Din', { 'diet:halal': 'yes' }, 0.0025)] };
+  const { ctx, page, log } = await newApp(browser, { ...quiet, overpass, photonReverse: inCountry('TH') });
+  await page.click('#btn-locate');
+  await page.evaluate(() => window.__gps.push(100.4747, 7.0086, { accuracy: 10 }));
+  await page.click('.explore-chip[data-cat="food"]');
+  await page.waitForSelector('#explore-list .place');
+  await page.click('#explore-halal-btn');
+  await page.waitForFunction(() => document.querySelector('#explore-list .halal-mark'));
+  const names = await page.$$eval('#explore-list .place', (els) => els.map((b) => [b.querySelector('strong').textContent, b.querySelector('.halal-mark')?.textContent || '']));
+  assert.deepEqual(names, [['Restoran Pak Din', 'Halal']]);
+  assert.equal(await text(page, '.halal-more'), 'Tunjuk 1 lagi yang belum pasti');
+  await page.waitForFunction(() => /Di luar Malaysia, restoran rangkaian tidak dikira halal/.test(document.querySelector('#explore-halal .halal-note').textContent));
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
 await check('installable, and opens with no signal once visited', async () => {
   const { ctx, page } = await newApp(browser, { sw: 'allow' });
   const manifest = await (await page.request.get(`${ORIGIN}manifest.webmanifest`)).json();
@@ -5053,6 +5159,22 @@ await check('haze: a clear day, or readings too old, and nothing is said', async
   await old.page.waitForTimeout(300);
   assert.equal(await vis(old.page, '#plan-haze'), false, 'five hours old: not gone by');
   await old.ctx.close();
+});
+
+await check('haze abroad: Copernicus\'s estimate along the road in Thailand, credited', async () => {
+  const at = `${new Date(Date.now() - 30 * 60e3).toISOString().slice(0, 13)}:00`;
+  const { ctx, page, log } = await newApp(browser, {
+    ...quiet, forecast: dryForecast, warnings: () => [], routeResponse: () => ({ trip: inThailand() }), photonFeatures: toSongkhla,
+    haze: () => hazeFile([]),
+    air: (u) => u.searchParams.get('latitude').split(',').map((_, i, all) => ({ current: { time: at, us_aqi: i === all.length - 1 ? 165 : 70, pm2_5: 80 } })),
+  });
+  await planInThailand(page);
+  await page.waitForSelector('#plan-haze:not([hidden])');
+  assert.equal(await text(page, '#plan-haze-title'), 'Jerebu: AQI 165 (Tidak sihat) di Songkhla');
+  assert.match(await text(page, '#plan-haze-credit'), /^Anggaran untuk .+: Open-Meteo \(Copernicus CAMS\), CC BY 4\.0\.$/);
+  assert.equal(log.air.length, 1, 'one ask for every point');
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
 });
 
 await check('rain shelter: on a motorbike with heavy rain ahead, a petrol station on your side before it is offered and said, taken as a stop, and the rain\'s end said while you wait', async () => {
@@ -9880,6 +10002,33 @@ const IN_APP = () => {
     },
   };
 };
+
+await check('in the Android app: its own home-screen shortcuts open the same as the web app\'s', async () => {
+  const init = () => {
+    window.__links = [];
+    window.Capacitor = {
+      isNativePlatform: () => true,
+      isPluginAvailable: (n) => n === 'App',
+      Plugins: { App: {
+        getLaunchUrl: async () => ({ url: 'pintu://go/fuel' }),
+        addListener: (name, fn) => { window.__links.push([name, fn]); return { remove() {} }; },
+      } },
+    };
+  };
+  const { ctx, page, log } = await newApp(browser, { ...quiet, init });
+  // Opened from "Stesen minyak terdekat".
+  await page.waitForSelector('#explore:not([hidden])');
+  assert.equal(await page.locator('#explore-cats [aria-checked="true"]').innerText(), 'Minyak');
+  // And, while it's open, from "Cari tempat".
+  await page.evaluate(() => window.__links.find(([n]) => n === 'appUrlOpen')[1]({ url: 'pintu://go/search' }));
+  await page.waitForSelector('#search:not([hidden])');
+  // Anything else is left alone.
+  await page.evaluate(() => window.__links.find(([n]) => n === 'appUrlOpen')[1]({ url: 'https://example.com/?go=car' }));
+  await page.waitForTimeout(200);
+  assert.equal(await vis(page, '#car'), false);
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
 
 await check('in the Android app: location from the app all drive, Android\'s voice, screen kept on', async () => {
   const { ctx, page, log } = await newApp(browser, { ...quiet, init: IN_APP });

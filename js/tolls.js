@@ -56,6 +56,7 @@ export function tollsOnRoute(route, tolls) {
     const same = out.find((t) => Math.abs(t.along - where.along) < SAME_PLAZA_M);
     if (same) {
       same.name ??= toll.name;
+      same.pay ??= toll.pay;
       continue;
     }
     out.push({ ...toll, along: where.along });

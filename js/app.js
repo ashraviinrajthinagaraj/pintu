@@ -22,9 +22,11 @@ import { PARK_S, compareParkRide, loadParkRide, parkRideOn, toAsk, verdict } fro
 import { loadSightsData, sightsNear, stopsOnly, tourPlaces } from './sights-data.js';
 import { timeDetours } from './detour.js';
 import { keptCover, outsideStretches, samplePoints, sightsAbroad, tourAbroad } from './abroad.js';
-import { farSide, findSides, sideAhead } from './sides.js';
+import { farSide, findSides, sideAhead, sideAt } from './sides.js';
 import { holidayAbroad, loadHolidaysAbroad } from './holidays-abroad.js';
-import { KMH_PER_MPH, clockThere, countryAt, emergencyFor, usesMph } from './countries.js';
+import { KMH_PER_MPH, clockThere, countryAt, emergencyFor, limitsFor, offsetAt, usesMph, zoneFor } from './countries.js';
+import { airAbroad, airPoints } from './air-abroad.js';
+import { isChain } from './halal.js';
 import { DETOURS, DETOUR_FIRST, FAR_M, SIGHTS_FROM_KM, articleUrl, detourAsk, detourFor, detourGroups, detourTimes, parseSights, pickSights, shortSummary, sightsQuery, summaryUrl, inBand } from './sights.js';
 import { dayOf, dayOff, holidayName, holidayOnTrip, loadHolidays, noSchool, publicHoliday, schoolBreak } from './holidays.js';
 import { fetchWash, isWet, washDay } from './wash.js';
@@ -123,7 +125,7 @@ import { LONG_KM, festivalNear, isRamadan, planDrive, prayersBetween, restOfStop
 import { DAY_S, planDays } from './roadtrip.js';
 import { BUKIT_CHAGAR, FROM_2027, RTS_FROM, nearJb, sgCharges, sgTotal } from './sgcost.js';
 import { WHY as FILL_WHY, fillAhead, lastStation } from './fillup.js';
-import { CURRENCY, SYMBOL, fmtRM, loadRates, toRinggit } from './fx.js';
+import { CURRENCY, SYMBOL, fmtMoney, fmtRM, loadRates, roundUnit, toRinggit } from './fx.js';
 import { ANSWER_S, CrashWatch, endGuard, followGuard, guardAlert, guardLink, guardOk, guardStatus, myGuard, startGuard, watchGuard } from './crash.js';
 import { farAs, keepYears, mapOf, yearSummary, yearsToTell } from './wrapped.js';
 import { HikeLog, climbLeft, darkness, downSeconds, heightAt, isDark, profileOf, profileShape, profileStats, sunTimes } from './hike.js';
@@ -1629,20 +1631,20 @@ function renderPlanTrain(c) {
 
 // A few words for over there: Thai, or the Indonesian that isn't Malay. Heard
 // in the phone's voice for that language, or shown to someone. See phrases.js.
-function renderPhrases(country) {
+function renderPhrases(country, at = 'plan-border') {
   const set = phrasesFor(country, getLang());
-  const btn = $('plan-border-phrases-btn');
-  const box = $('plan-border-phrases');
+  const btn = $(`${at}-phrases-btn`);
+  const box = $(`${at}-phrases`);
   btn.hidden = !set;
-  const open = !!set && S.phrasesOpen === country;
+  const open = !!set && S.phrasesOpen === `${at}:${country}`;
   box.hidden = !open;
   if (!set) return;
   btn.textContent = t(open ? 'phrasesHide' : `phrases_${country}`);
   btn.setAttribute('aria-expanded', String(open));
   if (!open) return;
   const heard = voice.canSpeakIn(set.tag);
-  $('plan-border-phrases-note').textContent = [t(`phrasesNote_${country}`), t(heard ? 'phrasesTap' : 'phrasesShow')].join(' ');
-  $('plan-border-phrase-list').replaceChildren(...set.list.map((p) => {
+  $(`${at}-phrases-note`).textContent = [t(`phrasesNote_${country}`), t(heard ? 'phrasesTap' : 'phrasesShow')].join(' ');
+  $(`${at}-phrase-list`).replaceChildren(...set.list.map((p) => {
     const li = document.createElement('li');
     const b = document.createElement('button');
     b.type = 'button';
@@ -1804,20 +1806,25 @@ function sayFill(st) {
 // and Brunei does that mean asking the search server (see countries.js).
 function noteCountry(fix) {
   if (S.countryAsking || !Number.isFinite(fix?.lng)) return;
+  coverNow();
   const last = S.countryLook;
   if (last && haversine([last.lng, last.lat], [fix.lng, fix.lat]) < 3000 && Date.now() - last.t < 10 * 60000) return;
   S.countryAsking = true;
   S.countryLook = { lng: fix.lng, lat: fix.lat, t: Date.now() };
-  countryAt(fix.lng, fix.lat).then((cc) => {
+  // Not knowing is fine (asked again later); what's done with the answer isn't hidden.
+  countryAt(fix.lng, fix.lat).catch(() => null).then((cc) => {
+    S.countryAsking = false;
     if (!cc || cc === S.country) return;
     const was = S.country;
     S.country = cc;
     onCountry(was, cc);
-  }).catch(() => {}).finally(() => { S.countryAsking = false; });
+  });
 }
 
 function onCountry(was, cc) {
+  welcome(was, cc);
   renderCallButtons();
+  if (!$('explore-halal').hidden) renderHalalBar('explore', S.exploreCat);
   if (S.overlay === 'sos') renderSos();
   onRoaming();
 }
@@ -1863,6 +1870,145 @@ function onRoaming() {
     S.satBeforeRoaming = false;
     setSatellite(true);
   }
+}
+
+/* ---------- The Android app's own shortcuts ---------- */
+
+// Holding Pintu's icon in the Android app: its shortcuts open pintu://go/home
+// and the like (android-app/prepare.mjs), read here as the web app's ?go=home.
+function watchAppLinks() {
+  const App = inApp() ? nativePlugin('App') : null;
+  if (!App) return;
+  const open = (url) => {
+    const m = /^pintu:\/\/go\/([a-z]+)$/.exec(String(url || ''));
+    if (m) openIncoming(`?go=${m[1]}`);
+  };
+  App.getLaunchUrl?.().then((r) => open(r?.url)).catch(() => {});
+  App.addListener?.('appUrlOpen', (e) => open(e?.url));
+}
+
+/* ---------- Over any border: welcome ---------- */
+
+// Crossing into another country while driving (or coming home): what's
+// different there, on a card for a while, and a word said where Malaysia's own
+// border hasn't said it already (see sayBorder).
+const WELCOME_MS = 25000;
+const WELCOME_AGAIN_MS = 30 * 60000;   // along a border, back and forth: welcomed once
+function welcome(was, cc) {
+  if (S.view !== 'nav' || !was || S.sim?.factor >= SIM_FAST) return;
+  S.welcomed ??= new Map();
+  if (Date.now() - (S.welcomed.get(cc) || 0) < WELCOME_AGAIN_MS) return;
+  S.welcomed.set(cc, Date.now());
+  const home = cc === 'MY';
+  const side = sideAt(S.route, S.lastState?.s ?? 0);
+  const lines = home ? [sosLine('MY')] : [
+    t(side === 'right' ? 'welcomeRight' : 'welcomeLeft'),
+    clockLine(cc, S.fix?.lng),
+    sosLine(cc),
+    limitsLine(cc),
+    moneyLine(cc),
+  ];
+  $('welcome-title').textContent = t(home ? 'welcomeHome' : 'welcomeTitle', { country: countryName(cc) });
+  $('welcome-detail').textContent = lines.filter(Boolean).join(' ');
+  $('welcome-ok').textContent = t('safetyOk');
+  $('welcome').hidden = false;
+  clearTimeout(S.welcomeTimer);
+  S.welcomeTimer = setTimeout(() => { $('welcome').hidden = true; }, WELCOME_MS);
+  // Malaysia's own checkpoints say their welcome as you reach them.
+  const saidAtBorder = S.navBorders?.routeId === S.route?.id && [...(S.navBorders.said || [])].some((k) => k.endsWith(':now'));
+  if (S.settings.voiceLevel === 'off' || saidAtBorder) return;
+  const e = emergencyFor(cc);
+  speakText(t(home ? 'welcomeHomeSay' : 'welcomeSay', { country: countryName(cc), n: e.call }), { wait: voice.WAIT_TURN_MS });
+}
+
+/* ---------- Going abroad: what's different there ---------- */
+
+// Malaysia, Singapore and Brunei (keptCover's test), once it's loaded: for
+// telling at once whether a place is abroad.
+function coverNow() {
+  if (!S.cover && !S.coverAsked) {
+    S.coverAsked = true;
+    keptCover().then((c) => { S.cover = c; }).catch(() => { S.coverAsked = false; });
+  }
+  return S.cover || null;
+}
+const abroadAt = (lng, lat) => { const c = coverNow(); return !!c && !c.inside(lng, lat); };
+
+// The clocks there against Malaysia's: "an hour behind Malaysia", or null.
+function clockLine(cc, lng) {
+  const zone = zoneFor(cc, lng);
+  const there = zone && offsetAt(zone);
+  const home = offsetAt('Asia/Kuala_Lumpur');
+  if (there == null || home == null || there === home) return null;
+  const diff = fmtDuration(Math.abs(there - home) * 60, getLang());
+  return t(there < home ? 'countryBehind' : 'countryAhead', { diff });
+}
+
+// Money there, from Bank Negara's rate: "฿100 = RM13.05 (Bank Negara, ...)".
+function moneyLine(cc) {
+  const code = CURRENCY[cc];
+  if (!code) return null;
+  if (!S.fx) {
+    S.fx = { state: 'loading' };
+    loadRates().then((rates) => { S.fx = { state: 'ready', rates }; rerenderPlan(); }).catch(() => { S.fx = { state: 'error' }; });
+    return null;
+  }
+  const rate = S.fx.rates?.[code];
+  if (!rate) return null;
+  const unit = roundUnit(rate);
+  return t('fxLine', { amount: fmtMoney(unit, code, locale()), rm: `RM${(rate * unit).toFixed(2)}`, date: S.fx.rates.date });
+}
+
+// Who to call there.
+function sosLine(cc) {
+  const e = emergencyFor(cc);
+  if (!e.known) return t('countrySos112');
+  if (e.one) return t('countrySosOne', { n: e.one });
+  return t('countrySos', { ambulance: e.ambulance, police: e.police, fire: e.fire });
+}
+
+// The usual limits there, where a source lists them.
+function limitsLine(cc) {
+  const l = limitsFor(cc);
+  if (!l) return null;
+  return t('countryLimits', { town: l[0], out: l[1], fast: l[2], unit: usesMph(cc) ? 'mph' : t('kmhShort') });
+}
+
+// On the plan for a drive that ends abroad (not over one of Malaysia's own
+// borders, whose row says it all already): the time, the money, who to call,
+// the usual limits, and a few words.
+function renderPlanCountry(route) {
+  const row = $('plan-country');
+  const cc = S.dest?.country && /^[A-Z]{2}$/.test(S.dest.country) && S.dest.country !== 'MY' ? S.dest.country : null;
+  const viaOwnBorder = cc && S.borders?.routeId === route?.id && (S.borders.list || []).some((x) => x.into === cc);
+  if (!route || onFoot() || !cc || viaOwnBorder) { row.hidden = true; return; }
+  row.hidden = false;
+  S.planCountry = cc;
+  $('plan-country-icon').innerHTML = UI.flag;
+  $('plan-country-title').textContent = t('countryTitle', { country: countryName(cc) });
+  $('plan-country-detail').textContent = [clockLine(cc, S.dest.lng), sosLine(cc), limitsLine(cc)].filter(Boolean).join(' ');
+  const fx = moneyLine(cc);
+  $('plan-country-fx').hidden = !fx;
+  $('plan-country-fx').textContent = fx || '';
+  renderPhrases(cc, 'plan-country');
+}
+
+// Tolls on the road abroad: how many, and how they're paid where the map
+// says. Touch 'n Go is Malaysia's.
+function renderPlanTollsAbroad(route) {
+  const row = $('plan-tollsabroad');
+  const on = route && S.along?.state === 'ready' ? S.along.byRoute.get(route.id) : null;
+  const plazas = (on?.plazas || []).filter((p) => abroadAt(p.lng, p.lat));
+  row.hidden = !plazas.length || onFoot();
+  if (row.hidden) return;
+  $('plan-tollsabroad-icon').innerHTML = UI.toll;
+  $('plan-tollsabroad-title').textContent = t(plazas.length === 1 ? 'tollsAbroadOne' : 'tollsAbroadTitle', { n: plazas.length });
+  const ways = [...new Set(plazas.flatMap((p) => p.pay || []))].map((w) => t(`pay_${w}`)).filter((w) => !/^pay_/.test(w));
+  const parts = [];
+  if (ways.length) parts.push(t('tollsAbroadPay', { ways: ways.join(', ') }));
+  if (plazas.some((p) => p.gantry)) parts.push(t('tollsAbroadGantry'));
+  parts.push(t('tollsAbroadTng'));
+  $('plan-tollsabroad-detail').textContent = parts.join(' ');
 }
 
 /* ---------- The route's map, saved now ---------- */
@@ -2017,7 +2163,7 @@ function renderPlanHaze(route) {
   if (S.haze?.routeId !== route.id) {
     S.haze = { routeId: route.id, state: 'loading' };
     row.hidden = true;
-    loadHaze().then((stations) => {
+    airOn(route).then((stations) => {
       if (S.haze?.routeId !== route.id) return;
       S.haze = { routeId: route.id, state: 'ready', on: hazeOn(route, stations) };
       if (S.view === 'preview' && S.routes[S.selected]?.id === route.id) renderPlanHaze(route);
@@ -2032,13 +2178,24 @@ function renderPlanHaze(route) {
   const level = hazeBand(worst.api);
   row.classList.toggle('is-very', level === 'veryUnhealthy' || level === 'hazardous');
   $('plan-haze-icon').innerHTML = UI.haze;
-  $('plan-haze-title').textContent = t('hazeTitle', { api: worst.api, band: t(`haze_${level}`), where: worst.name });
+  $('plan-haze-title').textContent = t(worst.abroad ? 'hazeTitleAbroad' : 'hazeTitle', { api: worst.api, band: t(`haze_${level}`), where: worst.name });
   const parts = [];
   if (on.inS != null && on.inS > 60) parts.push(t('hazeIn', { time: fmtDuration(on.inS, lang) }));
   if (on.end && on.end !== worst) parts.push(t('hazeEnd', { api: on.end.api, band: t(`haze_${hazeBand(on.end.api)}`) }));
   parts.push(hazeAdvice());
   $('plan-haze-detail').textContent = parts.join(' ');
-  $('plan-haze-credit').textContent = t('hazeCredit', { clock: fmtClock(new Date(worst.at), lang) });
+  $('plan-haze-credit').textContent = t(worst.abroad ? 'hazeCreditAbroad' : 'hazeCredit', { clock: fmtClock(new Date(worst.at), lang) });
+}
+
+// The air along a route: Malaysia's stations, and beyond Malaysia, Singapore
+// and Brunei, Open-Meteo's worked-out air at points along the road (air-abroad.js).
+async function airOn(route) {
+  const [home, away] = await Promise.allSettled([
+    loadHaze(),
+    keptCover().then((c) => airAbroad(airPoints(route, c), { name: (p) => (p.end ? S.dest?.name || t('hazeOnTheWay') : t('hazeOnTheWay')) })),
+  ]);
+  if (home.status === 'rejected' && away.status === 'rejected') throw home.reason;
+  return [...(home.value || []), ...(away.value || [])];
 }
 
 // The air along the route you're on: what the preview found, or asked for now.
@@ -2047,7 +2204,7 @@ function watchHaze() {
   if (!route) return;
   S.navHaze = { routeId: route.id, on: S.haze?.routeId === route.id && S.haze.state === 'ready' ? S.haze.on : null, said: new Set() };
   if (S.navHaze.on) return;
-  loadHaze().then((stations) => { if (S.navHaze?.routeId === route.id) S.navHaze.on = hazeOn(route, stations); }).catch(() => {});
+  airOn(route).then((stations) => { if (S.navHaze?.routeId === route.id) S.navHaze.on = hazeOn(route, stations); }).catch(() => {});
 }
 
 // While driving: unhealthy air coming up, said once for each place.
@@ -2058,7 +2215,7 @@ function sayHaze(st) {
   if (!near || S.navHaze.said.has(near.station.id) || st.distanceToNext < 400) return;
   S.navHaze.said.add(near.station.id);
   const lang = getLang();
-  speakText(t('hazeSay', { band: t(`haze_${hazeBand(near.station.api)}`).toLocaleLowerCase(lang), api: near.station.api, advice: hazeAdvice() }), { wait: voice.WAIT_TURN_MS });
+  speakText(t(near.station.abroad ? 'hazeSayAbroad' : 'hazeSay', { band: t(`haze_${hazeBand(near.station.api)}`).toLocaleLowerCase(lang), api: near.station.api, advice: hazeAdvice() }), { wait: voice.WAIT_TURN_MS });
 }
 
 // Thunderstorms: when the next is due where the hike goes highest, and so
@@ -3033,8 +3190,8 @@ async function pasteLink() {
 }
 
 // Arriving with a link: shared to Pintu from another app, or opened from a message.
-function openIncoming() {
-  const q = new URLSearchParams(location.search);
+function openIncoming(search = location.search) {
+  const q = new URLSearchParams(search);
   // A shortcut on the home screen: hold Pintu's icon.
   // Someone's live trip, or an invitation to drive together.
   const watch = q.get('watch');
@@ -4512,6 +4669,8 @@ function renderPlan() {
   renderPlanSun(route);
   renderPlanBorder(route);
   renderPlanSide(route);
+  renderPlanCountry(route);
+  renderPlanTollsAbroad(route);
   renderPlanSaveMap(route);
   renderPlanSg(route);
   renderPlanFly(route);
@@ -8626,7 +8785,11 @@ async function findMeet() {
 function halalFilter(places, category) {
   const on = category === 'food' && S.settings.halal;
   if (!on) return { on, shown: places, unknown: 0 };
-  const { shown, unknown } = halalFirst(places);
+  // Abroad, a chain isn't taken as halal: its Malaysian outlets are certified,
+  // not necessarily those there. Look for the halal mark there.
+  const away = (p) => (coverNow() ? abroadAt(p.lng, p.lat) : !!S.country && S.country !== 'MY');
+  const judged = places.map((p) => (p.halal === 'likely' && isChain(p) && away(p) ? { ...p, halal: null } : p));
+  const { shown, unknown } = halalFirst(judged);
   return { on, shown: S.halalMore ? [...shown, ...unknown] : shown, unknown: S.halalMore ? 0 : unknown.length };
 }
 
@@ -8660,7 +8823,8 @@ function renderHalalBar(where, category) {
   const btn = $(`${where}-halal-btn`);
   btn.textContent = t('halalOnly');
   btn.setAttribute('aria-pressed', String(!!S.settings.halal));
-  bar.querySelector('.halal-note').textContent = S.settings.halal ? t('halalNote') : '';
+  // Abroad: chains aren't taken as halal there (see halalFilter).
+  bar.querySelector('.halal-note').textContent = S.settings.halal ? [t('halalNote'), ...(S.country && S.country !== 'MY' ? [t('halalAbroad')] : [])].join(' ') : '';
 }
 
 function toggleHalal(reload) {
@@ -12187,6 +12351,7 @@ function wire() {
   $('offline-on').addEventListener('change', (e) => setSetting('offlineMap', e.target.checked));
   $('roam-on').addEventListener('change', (e) => { setSetting('dataSaverAbroad', e.target.checked); onRoaming(); });
   $('plan-savemap-go').addEventListener('click', saveMapNow);
+  $('welcome-ok').addEventListener('click', () => { $('welcome').hidden = true; clearTimeout(S.welcomeTimer); });
   $('keep-drive').addEventListener('change', (e) => {
     setSetting('keepDrive', e.target.checked);
     if (!e.target.checked) {
@@ -12497,8 +12662,14 @@ function wire() {
   $('plan-pnr-go').addEventListener('click', findPnr);
   $('plan-sights-go').addEventListener('click', findSights);
   $('plan-border-phrases-btn').addEventListener('click', () => {
-    S.phrasesOpen = S.phrasesOpen === S.borderInto ? null : S.borderInto;
+    const key = `plan-border:${S.borderInto}`;
+    S.phrasesOpen = S.phrasesOpen === key ? null : key;
     renderPhrases(S.borderInto);
+  });
+  $('plan-country-phrases-btn').addEventListener('click', () => {
+    const key = `plan-country:${S.planCountry}`;
+    S.phrasesOpen = S.phrasesOpen === key ? null : key;
+    renderPhrases(S.planCountry, 'plan-country');
   });
   $('try-sim').addEventListener('click', () => {
     if (awayFromStart()) driveViaStart();
@@ -14898,6 +15069,7 @@ async function main() {
   setTimeout(openSplash, SPLASH_MAX_MS);
   await startMap();
   openIncoming();
+  watchAppLinks();
 
   if ('serviceWorker' in navigator) {
     watchUpdates();

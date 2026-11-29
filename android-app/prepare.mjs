@@ -1,7 +1,7 @@
 // Run after `npx cap add android`: what the plain Capacitor project needs
 // for Pintu. Permissions for location with the screen off, the notification
 // that goes with it, the camera for the dashcam, Android Auto (car/), the
-// version, and signing with Pintu's own key.
+// home-screen shortcuts, the version, and signing with Pintu's own key.
 import { copyFileSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 
 const manifestPath = 'android/app/src/main/AndroidManifest.xml';
@@ -32,6 +32,30 @@ if (!manifest.includes('PintuCarAppService')) {
         <meta-data android:name="com.google.android.gms.car.application" android:resource="@xml/automotive_app_desc" />
         <meta-data android:name="androidx.car.app.minCarApiLevel" android:value="1" />
     </application>`);
+}
+// Home-screen shortcuts (hold Pintu's icon): as the web app's, opening
+// pintu://go/home and the like, which the page reads through the App plugin.
+const SHORTCUTS = [['home', 'Pergi rumah', 'Rumah'], ['work', 'Pergi kerja', 'Kerja'], ['fuel', 'Stesen minyak terdekat', 'Minyak'], ['search', 'Cari tempat', 'Cari']];
+const shortcutsXml = `<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+${SHORTCUTS.map(([id]) => `    <shortcut android:shortcutId="${id}" android:enabled="true" android:icon="@mipmap/ic_launcher" android:shortcutShortLabel="@string/shortcut_${id}_short" android:shortcutLongLabel="@string/shortcut_${id}">
+        <intent android:action="android.intent.action.VIEW" android:targetPackage="io.github.ashraviinrajthinagaraj.pintu" android:targetClass="io.github.ashraviinrajthinagaraj.pintu.MainActivity" android:data="pintu://go/${id}" />
+    </shortcut>`).join('\n')}
+</shortcuts>
+`;
+mkdirSync('android/app/src/main/res/xml', { recursive: true });
+writeFileSync('android/app/src/main/res/xml/shortcuts.xml', shortcutsXml);
+mkdirSync('android/app/src/main/res/values', { recursive: true });
+writeFileSync('android/app/src/main/res/values/pintu_shortcuts.xml', `<?xml version="1.0" encoding="utf-8"?>
+<resources>
+${SHORTCUTS.map(([id, long, short]) => `    <string name="shortcut_${id}">${long}</string>\n    <string name="shortcut_${id}_short">${short}</string>`).join('\n')}
+</resources>
+`);
+if (!manifest.includes('android.app.shortcuts')) {
+  const at = manifest.indexOf('.MainActivity');
+  const close = at >= 0 ? manifest.indexOf('</activity>', at) : -1;
+  if (close < 0) throw new Error('MainActivity not found for its shortcuts');
+  manifest = `${manifest.slice(0, close)}    <meta-data android:name="android.app.shortcuts" android:resource="@xml/shortcuts" />\n        ${manifest.slice(close)}`;
 }
 writeFileSync(manifestPath, manifest);
 

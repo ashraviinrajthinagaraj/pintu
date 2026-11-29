@@ -34,6 +34,7 @@ folder as it is.
 | Solat times | [Waktu Solat API](https://api.waktusolat.app/), from JAKIM e-Solat; outside Malaysia (or if that's down), [AlAdhan](https://aladhan.com/prayer-times-api) | Neither run by JAKIM. AlAdhan works the times out by the method of the authority where you are. If neither answers, Pintu shows no times |
 | Driving side | `data/sides/`: where traffic keeps left, in 10° squares, simplified from [Natural Earth](https://www.naturalearthdata.com/)'s 1:10m countries | Public domain. Rebuilt each quarter |
 | Public holidays abroad | `data/holidays-abroad.json`, from the [holidays](https://github.com/vacanza/holidays) library | MIT licence. Rebuilt each month |
+| Air quality abroad | [Open-Meteo Air Quality API](https://open-meteo.com/en/docs/air-quality-api) (Copernicus CAMS) | CC BY 4.0, credited on the haze row. Free, no key |
 | Exchange rates | Bank Negara's middle rate at noon, from [data.gov.my](https://data.gov.my/data-catalogue/exchangerates_daily_1200) | CC BY 4.0. Kept for 12 hours |
 | Haze (the API) | The Department of Environment's APIMS readings, as the [Malaysia IPU](https://github.com/ashraviinrajthinagaraj/malaysia-ipu) dashboard publishes them each hour (`data/readings.json` there) | The latest reading at each of 68 stations; nothing is said from readings over three hours old |
 | Ways across the sea | `data/sea/`: land from Natural Earth, ferries from OpenStreetMap and checked by hand in Southeast Asia, airports from OurAirports, rebuilt monthly (`scripts/sea-data.mjs`) | See Ferries |
@@ -531,11 +532,36 @@ Pintu was made for Malaysia, but finding a place and going there work anywhere i
   and the route's map isn't saved by itself. A route of 50 km or more has **"Simpan peta laluan
   sekarang"** on its plan, to save the map along it before you go, on Wi-Fi say, with how far it's
   got.
+- **Where you're going, on the plan.** A drive that ends in another country (and doesn't cross one
+  of Malaysia's own checkpoints, which have their own row) has a row for it: "Di Thailand", the
+  clocks there against Malaysia's, who to call, the usual speed limits where no sign says otherwise
+  (Wikipedia's "Speed limits by country", November 2026; shown, never used as the limit on the
+  screen, where a guess would be worse than none), what the money there is worth in ringgit (Bank
+  Negara's noon rates, for the currencies they give), and a few words in the language there, for
+  Thailand, Laos, Cambodia, Vietnam and Indonesia, written as said (`js/phrases.js`).
+- **Tolls abroad.** The plazas on the road beyond Malaysia, as OpenStreetMap has them: how many,
+  how they're paid where the map says (cash, cards, contactless), and that Touch 'n Go isn't used
+  there.
+- **Haze abroad.** Beyond Malaysia, where DOE's stations don't reach, the air along the road (every
+  60 km or so, and where it ends) is Open-Meteo's estimate from Copernicus (CAMS), as the US AQI on
+  the same bands as Malaysia's IPU, credited "Open-Meteo (Copernicus CAMS), CC BY 4.0"
+  (`js/air-abroad.js`). Northern Thailand's burning season, in March and April, is the one to know.
+- **Halal abroad.** With "Halal sahaja" on, a chain (McDonald's, KFC and the like) isn't taken as
+  likely halal outside Malaysia: JAKIM certifies its Malaysian outlets, not those there. The list
+  says to look for the halal mark there.
+- **Welcome, at any border.** Driving into another country (or back home), a card says so for a
+  while, with the side of the road, the clocks, who to call, the usual limits and the money, and a
+  short welcome is said with the number to call, where Malaysia's own checkpoints haven't just said
+  theirs. Once for each country in half an hour, so a road along a border isn't welcomed back and
+  forth.
+- **Shortcuts in the Android app.** Holding Pintu's icon gives "Pergi rumah", "Pergi kerja",
+  "Stesen minyak terdekat" and "Cari tempat", as the web app's own shortcuts do
+  (`android-app/prepare.mjs`, read through Capacitor's App plugin).
 
-What stays Malaysian, because the data is: pump prices, toll fares, MET Malaysia's warnings, haze,
-public holidays by state and the schools' breaks, the buses and trains kept with the app, and
-drive-thrus kept with the app (outside Malaysia, Singapore and Brunei, those come from the map
-servers like any other kind of place).
+What stays Malaysian, because the data is: pump prices, toll fares, MET Malaysia's warnings, public
+holidays by state and the schools' breaks, the buses and trains kept with the app, and drive-thrus
+kept with the app (outside Malaysia, Singapore and Brunei, those come from the map servers like any
+other kind of place).
 
 ## Over a land border
 
