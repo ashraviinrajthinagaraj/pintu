@@ -9,7 +9,7 @@ import { BUMPS, featuresOnRoute, parseFeature } from './road-features.js';
 import { dataNear, loadAlongData, nearRoute } from './along-data.js';
 import { readableName } from './thai.js';
 import { keptCover } from './kept-area.js';
-import { cumulative } from './geo.js';
+import { cumulative, kmhOf } from './geo.js';
 import { farSide } from './sides.js';
 
 const MAX_POINTS = 220;       // per route, to keep one request a sensible size
@@ -102,7 +102,7 @@ export function parseAlong(json) {
     if (tags.barrier === 'toll_booth' || tags.highway === 'toll_gantry') {
       tolls.push({ id, lat, lng, name: tags.name ? readableName(tags.name, tags['name:en']) : null, gantry: tags.highway === 'toll_gantry' });
     } else if (tags.highway === 'speed_camera') {
-      const limit = parseInt(tags.maxspeed, 10);
+      const limit = kmhOf(tags.maxspeed);
       cameras.push({ id, lat, lng, limit: limit >= 5 && limit <= 130 ? limit : null });
     } else if (tags.highway === 'services' || tags.highway === 'rest_area') {
       rests.push({

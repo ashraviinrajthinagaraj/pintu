@@ -135,3 +135,10 @@ export function boundsOf(coords) {
   }
   return [[w, s], [e, n]];
 }
+
+// A speed limit as OpenStreetMap writes it, in km/h ("30 mph" in Britain).
+export function kmhOf(maxspeed) {
+  const n = parseInt(maxspeed, 10);
+  if (!Number.isFinite(n)) return NaN;
+  return /mph/i.test(String(maxspeed)) ? Math.round(n * 1.609344) : n;
+}

@@ -52,6 +52,7 @@ export function sayDuration(seconds, lang) {
 export const LOCALES = { ms: 'ms-MY', en: 'en-MY', zh: 'zh-MY', ta: 'ta-MY' };
 export const localeOf = (lang) => LOCALES[lang] || LOCALES.en;
 
-export function fmtClock(date, lang) {
-  return date.toLocaleTimeString(localeOf(lang), { hour: 'numeric', minute: '2-digit' });
+// The time on the clock, here or (with `timeZone`) somewhere else.
+export function fmtClock(date, lang, timeZone) {
+  return date.toLocaleTimeString(localeOf(lang), { hour: 'numeric', minute: '2-digit', ...(timeZone ? { timeZone } : {}) });
 }

@@ -24,6 +24,7 @@ import { timeDetours } from './detour.js';
 import { keptCover, outsideStretches, samplePoints, sightsAbroad, tourAbroad } from './abroad.js';
 import { farSide, findSides, sideAhead } from './sides.js';
 import { holidayAbroad, loadHolidaysAbroad } from './holidays-abroad.js';
+import { KMH_PER_MPH, clockThere, countryAt, emergencyFor, usesMph } from './countries.js';
 import { DETOURS, DETOUR_FIRST, FAR_M, SIGHTS_FROM_KM, articleUrl, detourAsk, detourFor, detourGroups, detourTimes, parseSights, pickSights, shortSummary, sightsQuery, summaryUrl, inBand } from './sights.js';
 import { dayOf, dayOff, holidayName, holidayOnTrip, loadHolidays, noSchool, publicHoliday, schoolBreak } from './holidays.js';
 import { fetchWash, isWet, washDay } from './wash.js';
@@ -201,7 +202,7 @@ const S = {
   routeError: null,
   mode: load('mode', 'car'),
   avoidTolls: load('avoidTolls', false),
-  settings: { lang: 'ms', theme: 'auto', muted: false, view3d: true, solat: true, simSpeed: 4, voiceLevel: 'full', voiceCharacter: 'standard', speedLimit: true, newDriver: false, crashDetect: true, dashcam: false, weather: true, radarMap: false, halal: false, hudMirror: true, hudInk: 'white', speedCameras: true, camerasMap: true, satellite: false, transit: false, hiking: false, backSeat: true, quietKnown: true, corners: true, tour: false, photos: true, aiSearch: true, litAtNight: true, wheelchair: false, roadWarnings: true, sayLights: false, traffic: true, trafficMap: true, offlineMap: true, keepDrive: true, keepTrips: true, saver: 'auto', name: '', commute: { ...COMMUTE_DEFAULTS }, ...load('settings', {}) },
+  settings: { lang: 'ms', theme: 'auto', muted: false, view3d: true, solat: true, simSpeed: 4, voiceLevel: 'full', voiceCharacter: 'standard', speedLimit: true, newDriver: false, crashDetect: true, dashcam: false, weather: true, radarMap: false, halal: false, hudMirror: true, hudInk: 'white', speedCameras: true, camerasMap: true, satellite: false, transit: false, hiking: false, backSeat: true, quietKnown: true, corners: true, tour: false, photos: true, aiSearch: true, litAtNight: true, wheelchair: false, roadWarnings: true, sayLights: false, traffic: true, trafficMap: true, offlineMap: true, dataSaverAbroad: true, keepDrive: true, keepTrips: true, saver: 'auto', name: '', commute: { ...COMMUTE_DEFAULTS }, ...load('settings', {}) },
   vehicles: load('vehicles', {}),
   looks: { ...DEFAULT_LOOKS, ...load('looks', {}) },
   scene: null,
@@ -519,7 +520,7 @@ function applyStaticText() {
   $('tng-text').textContent = t('tngText');
   $('tng-save').textContent = t('tngSave');
   $('sos-title').textContent = t('sosTitle');
-  $('sos-call').textContent = t('sosCall');
+  renderCallButtons();
   $('sos-where-label').textContent = t('sosWhere');
   $('sos-share').textContent = t('sosShare');
   $('sos-breakdown').textContent = t('sosBreakdown');
@@ -540,6 +541,9 @@ function applyStaticText() {
   $('set-offline-title').textContent = t('setOffline');
   $('offline-text').textContent = t('offlineText');
   $('offline-on-label').textContent = t('offlineOn');
+  $('set-roam-title').textContent = t('roamTitle');
+  $('roam-text').textContent = t('roamText');
+  $('roam-on-label').textContent = t('roamOn');
   $('areas-title').textContent = t('areasTitle');
   $('areas-text').textContent = t('areasText');
   $('area-new').textContent = t('areaNew');
@@ -595,7 +599,7 @@ function applyStaticText() {
   $('crash-help').textContent = t('crashHelp');
   label($('gw-back'), t('back'), UI.close);
   $('gw-notify').textContent = t('gwNotify');
-  $('gw-call').textContent = t('hwCall');
+  renderCallButtons();
   $('gw-go').textContent = t('hwGo');
   $('sos-ok').textContent = t('sosOk');
   $('set-newdriver-title').textContent = t('setNewDriver');
@@ -741,7 +745,7 @@ function applyStaticText() {
   $('hike-shared-change').textContent = t('hikeShareChange');
   label($('hw-back'), t('back'), UI.close);
   $('hw-notify').textContent = t('hwNotify');
-  $('hw-call').textContent = t('hwCall');
+  renderCallButtons();
   $('hw-go').textContent = t('hwGo');
   $('journey-ride').textContent = t('rideStart');
   $('journey-ride-note').textContent = t('rideNote');
@@ -899,6 +903,7 @@ function renderSegments() {
   const used = usage();
   $('tomtom-use').textContent = t('tomtomUse', { today: used.today, month: used.month, cap: DAILY_CAP });
   $('offline-on').checked = S.settings.offlineMap;
+  $('roam-on').checked = S.settings.dataSaverAbroad;
   const kept = load('mapSaved', null);
   $('offline-last').hidden = !kept;
   if (kept) $('offline-last').textContent = t('offlineLast', { n: kept.tiles, mb: Math.max(1, Math.round(kept.bytes / 1e6)) });
@@ -1793,6 +1798,120 @@ function sayFill(st) {
   speakText(t(`fillSay_${near.into}`, { name: near.station.name || t('shelterFuel'), distance: sayDistance(near.ahead, lang) }), { wait: voice.WAIT_TURN_MS });
 }
 
+/* ---------- Which country you're in ---------- */
+
+// Asked at most every 3 km or 10 minutes, and only outside Malaysia, Singapore
+// and Brunei does that mean asking the search server (see countries.js).
+function noteCountry(fix) {
+  if (S.countryAsking || !Number.isFinite(fix?.lng)) return;
+  const last = S.countryLook;
+  if (last && haversine([last.lng, last.lat], [fix.lng, fix.lat]) < 3000 && Date.now() - last.t < 10 * 60000) return;
+  S.countryAsking = true;
+  S.countryLook = { lng: fix.lng, lat: fix.lat, t: Date.now() };
+  countryAt(fix.lng, fix.lat).then((cc) => {
+    if (!cc || cc === S.country) return;
+    const was = S.country;
+    S.country = cc;
+    onCountry(was, cc);
+  }).catch(() => {}).finally(() => { S.countryAsking = false; });
+}
+
+function onCountry(was, cc) {
+  renderCallButtons();
+  if (S.overlay === 'sos') renderSos();
+  onRoaming();
+}
+
+// Who to call where you are: Malaysia's 999, or the number there (countries.js).
+const emergencyNow = () => emergencyFor(S.country || 'MY');
+function renderCallButtons() {
+  const { call } = emergencyNow();
+  for (const id of ['sos-call', 'hw-call', 'gw-call']) {
+    const a = $(id);
+    if (!a) continue;
+    a.textContent = t('sosCallN', { n: call });
+    a.href = `tel:${call}`;
+  }
+}
+function emergencyLine() {
+  const e = emergencyNow();
+  if (!e.known) return t('sos112');
+  const parts = [];
+  if (e.police && e.police !== e.call) parts.push(t('sosPolice', { n: e.police }));
+  if (e.ambulance && e.ambulance !== e.call) parts.push(t('sosAmbulance', { n: e.ambulance }));
+  if (e.fire && e.fire !== e.call) parts.push(t('sosFire', { n: e.fire }));
+  if (!parts.length) return '';
+  return `${S.country && S.country !== 'MY' ? `${countryName(S.country)}: ` : ''}${parts.join(' · ')}`;
+}
+
+// A speed limit as the signs there give it: km/h, or mph in Britain and the US.
+const shownLimit = (kmh) => (usesMph(S.country) ? Math.round(kmh / KMH_PER_MPH) : kmh);
+
+// Abroad on the phone's data (roaming costs): Pintu asks for less. Traffic and
+// rain are looked at a third as often, the satellite photos are put away, and
+// the map isn't saved along the route by itself.
+function roaming() {
+  if (!S.settings.dataSaverAbroad || !S.country || S.country === 'MY') return false;
+  return navigator.connection?.type !== 'wifi';
+}
+function onRoaming() {
+  if (roaming() && S.settings.satellite) {
+    S.satBeforeRoaming = true;
+    setSatellite(false);
+    toast(t('roamSatOff'), 6000);
+  } else if (!roaming() && S.satBeforeRoaming && S.country === 'MY') {
+    S.satBeforeRoaming = false;
+    setSatellite(true);
+  }
+}
+
+/* ---------- The route's map, saved now ---------- */
+
+// A long route's map, saved before you go (on Wi-Fi, say): for abroad, where
+// it isn't saved by itself on the phone's data.
+const SAVE_NOW_FROM_M = 50000;
+function renderPlanSaveMap(route) {
+  const row = $('plan-savemap');
+  const show = route && !onFoot() && S.mode !== 'transit' && route.length >= SAVE_NOW_FROM_M && !!(mapView?.tileUrl() || CONFIG.poiTiles);
+  row.hidden = !show;
+  if (!show) return;
+  $('plan-savemap-icon').innerHTML = UI.download;
+  $('plan-savemap-title').textContent = t('saveNowTitle');
+  const job = S.saveNow?.routeId === route.id ? S.saveNow : null;
+  const go = $('plan-savemap-go');
+  if (!job) {
+    $('plan-savemap-detail').textContent = t('saveNowDetail');
+    go.hidden = false;
+    go.textContent = t('saveNowGo');
+  } else if (job.done) {
+    $('plan-savemap-detail').textContent = t(job.failed ? 'saveNowPart' : 'saveNowDone', { n: job.saved, mb: Math.max(1, Math.round(job.bytes / 1048576)) });
+    go.hidden = !job.failed;
+    go.textContent = t('saveNowGo');
+  } else {
+    $('plan-savemap-detail').textContent = t('saveNowBusy', { n: job.saved, of: job.of });
+    go.hidden = true;
+  }
+}
+function saveMapNow() {
+  const route = S.routes[S.selected];
+  const template = mapView?.tileUrl() || CONFIG.poiTiles;
+  if (!route || !template) return;
+  S.saveNowCtrl?.abort();
+  const ctrl = new AbortController();
+  S.saveNowCtrl = ctrl;
+  const job = { routeId: route.id, saved: 0, of: 0, bytes: 0 };
+  S.saveNow = job;
+  renderPlanSaveMap(route);
+  saveRouteMap(route, template, {
+    signal: ctrl.signal,
+    onTile: (r) => { Object.assign(job, r); if (S.view === 'preview') renderPlanSaveMap(S.routes[S.selected]); },
+  }).then((r) => {
+    Object.assign(job, { saved: r.saved, bytes: r.bytes, done: true, failed: r.stopped || r.saved < r.tiles });
+    if (r.saved) save('mapSaved', { at: Date.now(), tiles: r.saved, bytes: r.bytes });
+    if (S.view === 'preview') renderPlanSaveMap(S.routes[S.selected]);
+  }).catch(() => {});
+}
+
 // Over a border where traffic keeps to the other side of the road (Laos,
 // Cambodia, Myanmar; see sides.js): on the plan, worked out once per route.
 function renderPlanSide(route) {
@@ -2383,6 +2502,7 @@ function onGpsError(err) {
 function receiveFix(fix) {
   S.gpsDenied = false;
   S.fix = fix;
+  noteCountry(fix);
   if (!S.rainNear && S.view === 'idle') renderRainNear();
   // When the fix was taken, which is a little before it got here.
   const takenAt = performance.now() - (fix.lag || 0);
@@ -4136,10 +4256,14 @@ function selectRoute(i) {
 }
 
 // The clock time you'd arrive, leaving now.
-function arriveClock(seconds) {
+// When you'd get there, on the clocks there: "3:30 pm Thailand time" where
+// they're not the same as this phone's.
+function arriveClock(seconds, place = S.dest) {
   const at = new Date(Date.now() + seconds * 1000);
-  const later = at.toDateString() !== new Date().toDateString();
-  return `${fmtClock(at, getLang())}${later ? ` ${t('tomorrow')}` : ''}`;
+  const there = clockThere(place, at.getTime());
+  const day = (d) => d.toLocaleDateString('en-CA', there ? { timeZone: there.zone } : {});
+  const later = day(at) !== day(new Date());
+  return `${fmtClock(at, getLang(), there?.zone)}${later ? ` ${t('tomorrow')}` : ''}${there ? ` ${t('timeThere', { country: countryName(place.country) })}` : ''}`;
 }
 
 const TRAFFIC_BAR = { clear: '#2E9E5B', slow: '#F5A524', jam: '#D93025' };
@@ -4388,6 +4512,7 @@ function renderPlan() {
   renderPlanSun(route);
   renderPlanBorder(route);
   renderPlanSide(route);
+  renderPlanSaveMap(route);
   renderPlanSg(route);
   renderPlanFly(route);
   renderPlanFerry(route);
@@ -6614,7 +6739,7 @@ function railItems(on) {
 }
 
 const railName = (item) => {
-  if (item.type === 'camera') return item.limit ? t('alongCameraLimit', { limit: item.limit }) : t('alongCamera');
+  if (item.type === 'camera') return item.limit ? t('alongCameraLimit', { limit: shownLimit(item.limit) }) : t('alongCamera');
   return item.name || t(item.type === 'rnr' ? 'nameRest' : 'nameLayby');
 };
 const railIcon = (item) => (item.type === 'camera' ? UI.camera : item.type === 'rnr' ? UI.coffee : UI.rest);
@@ -9210,7 +9335,7 @@ function onNavFix(fix, takenAt) {
   noteStop(st, fix);
   renderRoadReport(st, fix);
   if (Date.now() - (S.roadAt || 0) > REPORTS_EVERY_MS) loadRoadReports();
-  if (Date.now() - (S.trafficAt || 0) > TRAFFIC_EVERY_MS && !S.sim) loadTraffic();
+  if (Date.now() - (S.trafficAt || 0) > TRAFFIC_EVERY_MS * (roaming() ? 3 : 1) && !S.sim) loadTraffic();
   renderJam(st);
   flushSpeech();
   if (!st.prompts.length) sayWeather(st);
@@ -9471,10 +9596,13 @@ function timeLeft(st) {
 function renderEta(st) {
   const lang = getLang();
   const left = timeLeft(st);
-  const clock = fmtClock(new Date(Date.now() + left * 1000), lang);
+  const at = Date.now() + left * 1000;
+  // On the clocks where you're going, if they're not this phone's.
+  const there = clockThere(S.dest, at);
+  const clock = fmtClock(new Date(at), lang, there?.zone);
   $('eta-clock').textContent = clock;
-  $('eta-clock').setAttribute('aria-label', t('arriveOnly', { clock }));
-  $('eta-rest').textContent = `${fmtDuration(left, lang)} · ${fmtDistance(st.remainingDistance)}`;
+  $('eta-clock').setAttribute('aria-label', t('arriveOnly', { clock: there ? `${clock} ${t('timeThere', { country: countryName(S.dest.country) })}` : clock }));
+  $('eta-rest').textContent = `${there ? `${t('timeThere', { country: countryName(S.dest.country) })} · ` : ''}${fmtDuration(left, lang)} · ${fmtDistance(st.remainingDistance)}`;
 }
 
 // The name of the road you're on, at the foot of the map.
@@ -9549,14 +9677,17 @@ function renderDriveReport(report) {
 function renderSpeed(fix, st) {
   const known = fix.speed != null && !onFoot();
   $('speed').hidden = !known;
-  if (known) $('speed-value').textContent = String(Math.round(fix.speed * 3.6));
+  // In miles an hour where the signs are (Britain, the US): see countries.js.
+  const mph = usesMph(S.country);
+  if (known) $('speed-value').textContent = String(Math.round(mph ? (fix.speed * 3.6) / KMH_PER_MPH : fix.speed * 3.6));
+  $('speed-unit').textContent = mph ? 'mph' : t('speedUnit');
 
   const limit = currentLimit(st);
   const sign = $('speed-limit');
   sign.hidden = !limit;
   if (limit) {
-    sign.textContent = String(limit);
-    sign.setAttribute('aria-label', t('limitAria', { limit }));
+    sign.textContent = String(shownLimit(limit));
+    sign.setAttribute('aria-label', t('limitAria', { limit: shownLimit(limit) }));
   }
   const over = known && limit && fix.speed * 3.6 > limit + OVER_BY_KMH;
   $('speed').classList.toggle('is-over', !!over);
@@ -9745,13 +9876,13 @@ function renderCamera(st, fix) {
   $('camera-distance').textContent = distance;
   box.setAttribute('aria-label', t('cameraAria', { distance }));
   $('camera-limit').hidden = !limit;
-  $('camera-limit').textContent = limit ? String(limit) : '';
+  $('camera-limit').textContent = limit ? String(shownLimit(limit)) : '';
   if (S.camerasSaid.has(near.camera.id)) return;
   // Not over a direction that's being said, unless it's nearly too late.
   if (!st.prompts.length && voice.busy() && near.ahead > 150) return;
   S.camerasSaid.add(near.camera.id);
   if (S.settings.voiceLevel !== 'full' || (S.sim && S.sim.factor >= SIM_FAST)) return;
-  const words = { distance: sayDistance(near.ahead, lang), limit };
+  const words = { distance: sayDistance(near.ahead, lang), limit: limit ? `${shownLimit(limit)}${usesMph(S.country) ? ' mph' : ''}` : '' };
   speakText(t(limit ? 'cameraSayLimit' : 'cameraSay', words), { wait: voice.WAIT_TURN_MS });
 }
 
@@ -10186,6 +10317,11 @@ function openSos() {
 
 function renderSos() {
   const fix = S.fix;
+  // The number there, and the others (police, fire) where they're separate.
+  renderCallButtons();
+  const line = emergencyLine();
+  $('sos-others').hidden = !line;
+  $('sos-others').textContent = line;
   $('sos-coords').textContent = fix ? `${fix.lat.toFixed(5)}, ${fix.lng.toFixed(5)}` : t('sosNoFix');
   $('sos-coords').classList.toggle('tip', !fix);
   $('sos-share').disabled = !fix;
@@ -10529,7 +10665,8 @@ const MAP_SAVE_WAIT_MS = 4000;
 
 function saveMapAhead(route, from = 0) {
   S.mapSaveCtrl?.abort();
-  if (!S.settings.offlineMap || S.sim || !canSaveMap()) return;
+  // Abroad on the phone's data, not by itself: "Save the map now" on the plan does it on Wi-Fi.
+  if (!S.settings.offlineMap || S.sim || !canSaveMap() || roaming()) return;
   const template = mapView?.tileUrl() || CONFIG.poiTiles;
   if (!template) return;
   const ctrl = new AbortController();
@@ -10914,7 +11051,7 @@ function keepWeatherFresh(st) {
   const stale = S.weather?.routeId !== S.route.id || Date.now() - S.weather.at > WEATHER_REFRESH_MS;
   if (stale) loadWeather(S.route, st.s);
   // Radar has a new picture every 10 minutes, and the road ahead moves on.
-  if (S.radar?.routeId !== S.route.id || Date.now() - S.radar.at > RADAR_EVERY_MS) loadRadar(S.route, st.s);
+  if (S.radar?.routeId !== S.route.id || Date.now() - S.radar.at > RADAR_EVERY_MS * (roaming() ? 3 : 1)) loadRadar(S.route, st.s);
 }
 
 // The next rain still ahead of where you are now: falling now, by radar, if
@@ -12048,6 +12185,8 @@ function wire() {
   });
   $('lights-say').addEventListener('change', (e) => setSetting('sayLights', e.target.checked));
   $('offline-on').addEventListener('change', (e) => setSetting('offlineMap', e.target.checked));
+  $('roam-on').addEventListener('change', (e) => { setSetting('dataSaverAbroad', e.target.checked); onRoaming(); });
+  $('plan-savemap-go').addEventListener('click', saveMapNow);
   $('keep-drive').addEventListener('change', (e) => {
     setSetting('keepDrive', e.target.checked);
     if (!e.target.checked) {
@@ -13865,7 +14004,7 @@ async function answerCrash(ok) {
   // No answer, or help asked for: the 999 button, and whoever looks out is told.
   S.driveLog?.event('crash check: help');
   openSos();
-  speakText(`[plain]${t('crashHelpSay')}`);
+  speakText(`[plain]${t('crashHelpSayN', { n: emergencyNow().call })}`);
   const g = myGuard();
   const fix = S.fix || c.fix;
   if (!g) { S.crashTold = { at: Date.now(), none: true }; renderSosTold(); return; }

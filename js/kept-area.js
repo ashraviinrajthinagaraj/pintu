@@ -24,3 +24,15 @@ export async function keptCover({ fetchImpl } = {}) {
   covered.inside = inside;
   return covered;
 }
+
+// Which of the three a point is in: 'SG', 'BN' or 'MY' (by its states), or
+// null: somewhere else, or Malaysia's states can't be had to tell.
+// Malaysia's states first: Johor Bahru and Limbang are inside the other two's boxes.
+export async function homeCountryAt(lng, lat, { fetchImpl } = {}) {
+  const states = await loadStates(fetchImpl ? { fetchImpl } : {}).catch(() => null);
+  if (!states) return null;
+  if (stateAt(states, lng, lat)) return 'MY';
+  if (inBox(BOXES[0], lng, lat)) return 'SG';
+  if (inBox(BOXES[1], lng, lat)) return 'BN';
+  return null;
+}

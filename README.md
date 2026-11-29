@@ -513,6 +513,25 @@ Pintu was made for Malaysia, but finding a place and going there work anywhere i
   or two from how it's said. Road names in directions, search results, Nearby, stops on the way
   and worth a stop all get it.
 
+- **Who to call.** Outside Malaysia the SOS screen, the crash check and the walk-home watch call
+  the number there (Thailand's ambulance 1669, with police 191 and fire 199 beside it; Laos 1195;
+  Singapore 995), and 112, which reaches the emergency services from most mobile phones, where the
+  country isn't listed (`js/countries.js`, from Microsoft's "Emergency numbers for countries" and
+  SEAsia.co's list for Southeast Asia, September 2026). Which country you're in is known at once
+  in Malaysia, Singapore and Brunei, and elsewhere asked of Photon's reverse lookup, at most every
+  3 km or 10 minutes.
+- **Arriving on their clocks.** Where you're going keeps a different time (Thailand, Laos and
+  Cambodia are an hour behind), the arrival time is on the clocks there: "Sampai 3:30 PTG waktu
+  Thailand". The time zone is the phone's own for that country, by longitude where a country has
+  several (Bali keeps Makassar's time, Jakarta its own).
+- **mph where the signs are.** In Britain, the US and a few others, the speed, the limit and the
+  cameras' limits are in miles an hour; a limit OpenStreetMap writes as "30 mph" is read as such.
+- **Saving data abroad** (on unless switched off): away from Malaysia on the phone's data, traffic
+  and rain are looked at a third as often, the satellite photos are put away (and come back home),
+  and the route's map isn't saved by itself. A route of 50 km or more has **"Simpan peta laluan
+  sekarang"** on its plan, to save the map along it before you go, on Wi-Fi say, with how far it's
+  got.
+
 What stays Malaysian, because the data is: pump prices, toll fares, MET Malaysia's warnings, haze,
 public holidays by state and the schools' breaks, the buses and trains kept with the app, and
 drive-thrus kept with the app (outside Malaysia, Singapore and Brunei, those come from the map

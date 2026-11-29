@@ -32,9 +32,12 @@ export function canSaveMap(nav = globalThis.navigator) {
 
 // Fetches each tile once; the service worker keeps them. Stops if asked to,
 // or after a run of failures, which means no signal anyway.
-export async function saveRouteMap(route, template, { from = 0, signal, fetchImpl = (...a) => fetch(...a), onDone } = {}) {
+export async function saveRouteMap(route, template, { from = 0, signal, fetchImpl = (...a) => fetch(...a), onDone, onTile } = {}) {
   const tiles = routeTiles(route, { from });
   let i = 0, saved = 0, bytes = 0, failedInRow = 0;
+  // How it's going, now and then: { saved, of, bytes }.
+  let told = 0;
+  const tell = () => { if (onTile && (saved - told >= 20 || saved === tiles.length)) { told = saved; onTile({ saved, of: tiles.length, bytes }); } };
   const next = async () => {
     while (i < tiles.length && !signal?.aborted && failedInRow < 8) {
       const url = tileAddress(template, tiles[i++]);
@@ -44,6 +47,7 @@ export async function saveRouteMap(route, template, { from = 0, signal, fetchImp
         bytes += (await res.arrayBuffer()).byteLength;
         saved++;
         failedInRow = 0;
+        tell();
       } catch {
         if (signal?.aborted) return;
         failedInRow++;

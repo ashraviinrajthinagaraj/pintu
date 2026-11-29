@@ -1,7 +1,7 @@
 // Speed cameras along the route, from OpenStreetMap. Only cameras someone has
 // mapped are known, so silence never means there's no camera.
 import { CONFIG } from './config.js';
-import { clamp } from './geo.js';
+import { clamp, kmhOf } from './geo.js';
 import { overpass, placeOnRoute } from './places.js';
 
 // A camera mapped this close to the route watches it. Further away, it's more
@@ -41,7 +41,7 @@ export function parseCameras(json) {
     // Something else that came back: a light, a bump, a crossing.
     const tags = el.tags || {};
     if ((tags.highway && tags.highway !== 'speed_camera') || tags.barrier || tags.traffic_calming || tags.railway) continue;
-    const limit = parseInt(tags.maxspeed, 10);
+    const limit = kmhOf(tags.maxspeed);
     out.push({ id: `node/${el.id}`, lat: el.lat, lng: el.lon, limit: limit >= 5 && limit <= 130 ? limit : null });
   }
   return out;

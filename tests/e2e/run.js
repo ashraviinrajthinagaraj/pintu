@@ -95,7 +95,7 @@ async function pickPlace(page, n = 0) {
   if (await page.locator('#placecard').isVisible()) await page.click('#placecard-go');
 }
 
-async function newApp(browser, { humanVoices = true, realAudio = false, tiles, hangAll = false, forecast, warnings, appServer, photonFeatures, url: startUrl, viewport = { width: 390, height: 844 }, stadia = 401, voices = [{ lang: 'ms-MY', name: 'Malay' }, { lang: 'en-GB', name: 'British' }], routeResponse, storage, mapFail, sw = 'block', scale = 1, locale = 'ms-MY', overpass = OVERPASS, alongData, solat, traffic, tomtom, fuel, init, hub, transit, terrain, radar, radarClock = () => Date.now(), haze, wiki, roads, roadways, corners, marine, sightsData, photonNear, photonWide, aladhan, driveThrus } = {}) {
+async function newApp(browser, { humanVoices = true, realAudio = false, tiles, hangAll = false, forecast, warnings, appServer, photonFeatures, url: startUrl, viewport = { width: 390, height: 844 }, stadia = 401, voices = [{ lang: 'ms-MY', name: 'Malay' }, { lang: 'en-GB', name: 'British' }], routeResponse, storage, mapFail, sw = 'block', scale = 1, locale = 'ms-MY', overpass = OVERPASS, alongData, solat, traffic, tomtom, fuel, init, hub, transit, terrain, radar, radarClock = () => Date.now(), haze, wiki, roads, roadways, corners, marine, sightsData, photonNear, photonWide, photonReverse, aladhan, driveThrus } = {}) {
   const ctx = await browser.newContext({ viewport, deviceScaleFactor: scale, hasTouch: true, serviceWorkers: sw, locale, timezoneId: 'Asia/Kuala_Lumpur' });
   const log = { detours: [], roadways: [], corners: [], hours: [], dropoff: [], marine: [], sightsData: 0, wiki: [], haze: 0, sea: [], stadia: 0, alongData: 0, sgCameras: 0, transit: [], fossgis: [], matrix: [], compare: [], photon: [], photonWide: [], overpass: [], solat: [], aladhan: [], trace: [], tiles: [], forecast: [], warnings: 0, server: [], traffic: [], tomtom: [], fuel: [], hub: [], terrain: [], radar: [], errors: [], external: new Set() };
   // Never the real server: a stand-in if the test wants one, and otherwise as if there were none.
@@ -349,7 +349,7 @@ async function newApp(browser, { humanVoices = true, realAudio = false, tiles, h
       log.photon.push(url);
       if (log.searchFail) return route.abort();
       const q = new URL(url).searchParams.get('q');
-      if (url.includes('/reverse')) return route.fulfill({ json: { features: [PHOTON.features[0]] }, headers: CORS });
+      if (url.includes('/reverse')) return route.fulfill({ json: { features: photonReverse ? photonReverse(new URL(url)) : [PHOTON.features[0]] }, headers: CORS });
       if (url.includes('include=') && photonNear) return route.fulfill({ json: { features: photonNear(new URL(url)) }, headers: CORS });
       if (url.includes('include=')) {
         log.photonStops = (log.photonStops || 0) + 1;
@@ -3034,6 +3034,112 @@ await check('speed cameras over the border: asked of a map server for the road i
   assert.ok(asked.length >= 1);
   const souths = asked.flatMap((q) => [...q.matchAll(/speed_camera"\]\((\d+\.\d+),/g)].map((m) => Number(m[1])));
   assert.ok(souths.length && souths.every((lat) => lat > 6.4), String(souths.slice(0, 4)));
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
+// Somewhere abroad, as the reverse lookup says.
+const inCountry = (cc) => () => [{ type: 'Feature', geometry: { type: 'Point', coordinates: [0, 0] }, properties: { name: 'Somewhere', countrycode: cc } }];
+
+await check('emergency abroad: in Hat Yai, Thailand\'s numbers on the SOS screen', async () => {
+  const { ctx, page, log } = await newApp(browser, { ...quiet, photonReverse: inCountry('TH') });
+  await page.click('#btn-sos');
+  await page.waitForSelector('#sos:not([hidden])');
+  assert.equal(await text(page, '#sos-call'), 'Telefon 999', 'before it knows where you are');
+  await page.evaluate(() => window.__gps.push(100.4747, 7.0086, { accuracy: 10 }));
+  await page.waitForFunction(() => document.getElementById('sos-call').getAttribute('href') === 'tel:1669');
+  assert.equal(await text(page, '#sos-call'), 'Telefon 1669');
+  assert.equal(await text(page, '#sos-others'), 'Thailand: Polis 191 · Bomba 199');
+  assert.ok(log.photon.some((u) => u.includes('/reverse')), 'asked which country');
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
+await check('at home, 999 without asking which country', async () => {
+  const { ctx, page, log } = await newApp(browser, { ...quiet, photonReverse: inCountry('TH') });
+  await page.evaluate(([lng, lat]) => window.__gps.push(lng, lat, { accuracy: 10 }), P.a);
+  await page.click('#btn-sos');
+  await page.waitForSelector('#sos:not([hidden])');
+  await page.waitForTimeout(500);
+  assert.equal(await page.getAttribute('#sos-call', 'href'), 'tel:999');
+  assert.equal(await vis(page, '#sos-others'), false);
+  assert.ok(!log.photon.some((u) => u.includes('/reverse') && /lat=3\.1/.test(u)), 'no need to ask in Malaysia');
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
+await check('arriving abroad: the time on the clocks there', async () => {
+  const trip = () => buildTrip([100.40, 6.50], [{ to: [100.47, 7.01], type: 1, street: '4', kph: 90 }]);
+  const { ctx, page, log } = await newApp(browser, {
+    ...quiet,
+    routeResponse: () => ({ trip: trip() }),
+    photonFeatures: [{ type: 'Feature', geometry: { type: 'Point', coordinates: [100.47, 7.01] }, properties: { name: 'Hat Yai', osm_key: 'place', osm_value: 'city', countrycode: 'TH' } }],
+  });
+  await page.evaluate(() => window.__gps.push(100.40, 6.50, { accuracy: 10 }));
+  await page.click('#where');
+  await page.fill('#search-input', 'hat yai');
+  await page.waitForSelector('#search-results .place');
+  await pickPlace(page);
+  await page.waitForSelector('.route-opt');
+  const via = await page.locator('.route-opt .route-via').first().innerText();
+  assert.match(via, /^Sampai .+ waktu Thailand/);
+  // An hour behind the phone (in Malaysia): the clock shown is the phone's arrival less an hour.
+  const minutes = (h, m, pm) => ((h % 12) + (pm ? 12 : 0)) * 60 + m;
+  const [, h, m, ampm] = /Sampai (\d{1,2})[:.](\d\d)\s*(PG|PTG|AM|PM)?/i.exec(via) || [];
+  assert.ok(h, via);
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
+await check('mph where the signs are: in Britain, the speed and the limit in miles an hour', async () => {
+  const london = buildTrip([-0.1276, 51.5072], [{ to: [-0.1, 51.52], type: 1, street: 'Pentonville Road', kph: 48 }]);
+  const { ctx, page, log } = await newApp(browser, {
+    ...quiet, routeResponse: () => ({ trip: london }), photonReverse: inCountry('GB'), storage: { 'pintu.safetySeen': 'true' },
+    photonFeatures: [{ type: 'Feature', geometry: { type: 'Point', coordinates: [-0.1, 51.52] }, properties: { name: "King's Cross", osm_key: 'railway', osm_value: 'station', countrycode: 'GB' } }],
+  });
+  await page.evaluate(() => window.__gps.push(-0.1276, 51.5072, { accuracy: 10 }));
+  await page.click('#where');
+  await page.fill('#search-input', 'kings cross');
+  await page.waitForSelector('#search-results .place');
+  await pickPlace(page);
+  await page.waitForSelector('.route-opt');
+  await page.click('#start');
+  if (await page.locator('#safety').isVisible()) await page.click('#safety-ok');
+  await page.waitForSelector('#nav-bar');
+  // 13.4 m/s is 30 mph.
+  await driveTo(page, london, { from: 50, to: 400, kph: 48 });
+  await page.waitForFunction(() => document.getElementById('speed-unit')?.textContent === 'mph');
+  assert.equal(await text(page, '#speed-value'), '30');
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
+await check('saving data abroad: the satellite photos put away; the route\'s map saved from the plan when asked', async () => {
+  const trip = () => buildTrip([100.40, 6.60], [{ to: [100.47, 7.21], type: 1, street: '4', kph: 90 }]);
+  const tilesAsked = [];
+  const { ctx, page, log } = await newApp(browser, {
+    ...quiet,
+    appServer: () => null,
+    tiles: [],
+    routeResponse: () => ({ trip: trip() }),
+    photonReverse: inCountry('TH'),
+    storage: { 'pintu.settings': JSON.stringify({ satellite: true }) },
+    photonFeatures: [{ type: 'Feature', geometry: { type: 'Point', coordinates: [100.47, 7.21] }, properties: { name: 'Hat Yai North', osm_key: 'place', osm_value: 'town', countrycode: 'TH' } }],
+  });
+  await page.evaluate(() => window.__gps.push(100.40, 6.60, { accuracy: 10 }));
+  await page.click('#where');
+  await page.fill('#search-input', 'hat yai');
+  await page.waitForSelector('#search-results .place');
+  await pickPlace(page);
+  await page.waitForFunction(() => JSON.parse(localStorage.getItem('pintu.settings') || '{}').satellite === false, null, { timeout: 8000 });
+  await page.waitForSelector('#plan-savemap:not([hidden])');
+  assert.equal(await text(page, '#plan-savemap-title'), 'Simpan peta laluan sekarang');
+  const before = log.tiles.length;
+  await page.click('#plan-savemap-go');
+  await page.waitForFunction(() => /^Disimpan: \d+ bahagian peta/.test(document.getElementById('plan-savemap-detail').textContent), null, { timeout: 20000 }).catch(async (e) => {
+    throw new Error(`${e.message}: ${await text(page, '#plan-savemap-detail')}; tiles ${log.tiles.length - before}; ${log.tiles.slice(-2)}`);
+  });
+  assert.ok(log.tiles.length > before + 20, `${log.tiles.length - before} tiles`);
   assert.deepEqual(log.errors, []);
   await ctx.close();
 });

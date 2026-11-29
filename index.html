@@ -346,6 +346,12 @@
     </div>
     <!-- Over the border: the road rules that differ there -->
     <!-- Over a border into a country where traffic keeps to the right -->
+    <!-- The map along a long route, saved now (on Wi-Fi, say) for where there's no signal -->
+    <div id="plan-savemap" class="plan-row plan-other plan-savemap" hidden>
+      <span id="plan-savemap-icon" class="plan-icon"></span>
+      <div class="plan-main"><strong id="plan-savemap-title"></strong><span id="plan-savemap-detail"></span></div>
+      <button id="plan-savemap-go" class="link-btn" type="button"></button>
+    </div>
     <div id="plan-side" class="plan-row plan-other plan-side" hidden>
       <span id="plan-side-icon" class="plan-icon"></span>
       <div class="plan-main"><strong id="plan-side-title"></strong><span id="plan-side-detail"></span></div>
@@ -937,6 +943,7 @@
     <div class="dest-title"><h2 id="sos-title"></h2></div>
   </div>
   <a id="sos-call" class="sos-call" href="tel:999"></a>
+  <p id="sos-others" class="tip sos-others" hidden></p>
   <div class="sos-where">
     <p id="sos-where-label" class="field-label"></p>
     <p id="sos-coords" class="sos-coords"></p>
@@ -1542,6 +1549,15 @@
         <span id="offline-on-label"></span>
       </label>
       <p id="offline-last" class="tip" hidden></p>
+    </div>
+    <div class="setting">
+      <h3 id="set-roam-title"></h3>
+      <p id="roam-text" class="tip"></p>
+      <label class="switch switch-block">
+        <input id="roam-on" type="checkbox">
+        <span class="switch-track" aria-hidden="true"></span>
+        <span id="roam-on-label"></span>
+      </label>
       <!-- Whole areas saved for no signal: a kampung, an island, a park -->
       <h4 id="areas-title" class="sub-title"></h4>
       <p id="areas-text" class="tip"></p>
