@@ -82,6 +82,7 @@ import { parseLocationText, readResolved, resolveShortLink } from './links.js';
 import { fetchShops, mallFor, searchShops } from './malls.js';
 import { parseCoordinates, reversePlace, searchPlaces } from './search.js';
 import { load, remove, save } from './store.js';
+import { FLAG_BAR, WHATS_NEW, festivalOn, greetingAt, justUpdated, motifSvg, waitingFor } from './splash.js';
 import { DEFAULT_LOOKS, levelAfter, rangeLeft, rangeWarning, reserveKm, tripPlan } from './vehicle.js';
 import { initVehicleUI } from './vehicle-ui.js';
 import { GRADES, fetchFuelPrices, isStale, keptFuelPrices, priced } from './fuel-price.js';
@@ -162,6 +163,8 @@ const LANDSCAPE = '(orientation: landscape) and (max-height: 520px)';
 const LANE_RANGE_HIGHWAY = 2000;
 const LANE_RANGE_ROAD = 600;
 const SPLASH_MAX_MS = 5000;      // the opening screen gives way by then, map drawn or not
+const SPLASH_WAIT_MS = 2200;     // still opening by then: it says what it's waiting for
+const SPLASH_NEWS_MS = 3000;     // just updated: up at least this long, to read what's new
 const LANE_CHUNK_M = 30000;
 const LANE_FIRST_M = 6000;       // the first stretch small, so the lanes show soon after you set off
 const LANE_RETRY_MS = 60000;
@@ -14955,7 +14958,7 @@ async function startMap() {
       satellite: S.settings.satellite,
     });
     await mapView.init();
-    mapView.whenDrawn().then(openSplash);
+    mapView.whenDrawn().then(() => { S.mapDrawn = true; openSplash(); });
     mapView.setSaver(S.saving);
     mapView.setCarOn(S.settings.view3d);
     syncTrafficMap();
@@ -14971,11 +14974,58 @@ async function startMap() {
 
 // The opening screen gives way: when the map is drawn, or after a few seconds
 // whatever it's doing (the app works before the map does). See index.html.
+// Just after an update it stays a moment longer, to read what's new.
 function openSplash() {
   const el = document.getElementById('splash');
   if (!el || el.classList.contains('is-open')) return;
+  const hold = (S.splashHold || 0) - performance.now();
+  if (hold > 0) { setTimeout(openSplash, hold); return; }
+  // Through the doorway: it moves a little below the middle as it grows, so it soon fills the screen.
+  const sign = el.querySelector('.splash-sign')?.getBoundingClientRect();
+  if (sign?.height) el.style.setProperty('--splash-dy', `${Math.round(innerHeight * 0.58 - (sign.top + sign.height * 0.625))}px`);
   el.classList.add('is-open');
-  setTimeout(() => el.remove(), 600);
+  setTimeout(() => el.remove(), 950);
+}
+
+// What the opening screen says (js/splash.js): good morning, or a festival's
+// greeting on the day; that Pintu has just been updated, and what's new; and,
+// if it's taking a while, what it's waiting for.
+function fillSplash() {
+  if (!document.getElementById('splash')) return;
+  $('splash-greet').textContent = t(greetingAt());
+  loadHolidays().then((data) => {
+    S.holidays ??= data;
+    const fest = festivalOn(data, dayOf(Date.now()));
+    if (!fest || !document.getElementById('splash')) return;
+    $('splash-greet').innerHTML = `${motifSvg(fest.motif)}<span></span>`;
+    $('splash-greet').lastChild.textContent = t(fest.key);
+    $('splash-greet').classList.add('is-festive');
+    $('splash').style.setProperty('--splash-accent', fest.accent === 'flag' ? FLAG_BAR : fest.accent);
+  }).catch(() => {});
+  // Just updated: which version, and what's new in it.
+  const seen = load('seenVersion', null);
+  let usedBefore = false;
+  try { usedBefore = Object.keys(localStorage).some((k) => k.startsWith('pintu.')); } catch { /* not kept */ }
+  save('seenVersion', CONFIG.version);
+  if (justUpdated({ seen, current: CONFIG.version, usedBefore })) {
+    const news = WHATS_NEW[CONFIG.version]?.[S.settings.lang] || WHATS_NEW[CONFIG.version]?.en;
+    const note = $('splash-note');
+    note.replaceChildren(Object.assign(document.createElement('strong'), { textContent: t('splashUpdated', { v: CONFIG.version }) }));
+    if (news) note.append(news);
+    S.splashHold = SPLASH_NEWS_MS;
+    // Read already: a tap lets you in.
+    $('splash').addEventListener('pointerdown', () => { S.splashHold = 0; if (S.mapDrawn) openSplash(); }, { once: true });
+  }
+  // Still opening after a moment: why.
+  const waiting = () => {
+    if (S.mapDrawn || !document.getElementById('splash') || S.splashHold) return;
+    $('splash-note').textContent = t(waitingFor({ online: navigator.onLine, connection: navigator.connection }));
+  };
+  setTimeout(() => {
+    waiting();
+    addEventListener('online', waiting);
+    addEventListener('offline', waiting);
+  }, SPLASH_WAIT_MS);
 }
 
 // A new version of Pintu, kept by the service worker while this one opened:
@@ -15021,6 +15071,7 @@ function onUserMove() {
 
 async function main() {
   setLang(S.settings.lang);
+  fillSplash();
   voice.setVoiceLang(S.settings.lang);
   voice.setMuted(S.settings.muted);
   voice.setVoiceStyle(characterVoice(S.settings.voiceCharacter));

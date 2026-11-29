@@ -369,7 +369,7 @@ async function newApp(browser, { humanVoices = true, realAudio = false, tiles, h
   });
   async function currentRoutes() { return { trip: cityTrip(), alternates: [{ trip: altTrip() }] }; }
 
-  await ctx.addInitScript(({ voices, storage, realAudio }) => {
+  await ctx.addInitScript(({ voices, storage, realAudio, seenVersion }) => {
     // A GPS the test can steer, with exact timestamps.
     const gps = { cb: null, err: null, watches: 0, starts: 0 };
     window.__gps = gps;
@@ -424,8 +424,10 @@ async function newApp(browser, { humanVoices = true, realAudio = false, tiles, h
     Object.defineProperty(navigator, 'wakeLock', { configurable: true, value: {
       request: async () => { window.__wake.requests++; return { release() { window.__wake.released++; }, addEventListener() {} }; },
     } });
+    // Opened as this version before, so the opening screen doesn't hold on to say it's new.
+    localStorage.setItem('pintu.seenVersion', JSON.stringify(seenVersion));
     if (storage) for (const [k, v] of Object.entries(storage)) localStorage.setItem(k, typeof v === 'string' ? v : JSON.stringify(v));
-  }, { voices, storage: storage || null, realAudio });
+  }, { voices, storage: storage || null, realAudio, seenVersion: APP_VERSION });
   if (init) await ctx.addInitScript(init);
 
   const page = await ctx.newPage();
@@ -448,6 +450,8 @@ async function noOverflow(page, name) {
     const W = innerWidth;
     for (const el of document.querySelectorAll('body *')) {
       if (el.closest('#map')) continue;
+      // The opening screen going through its doorway, clipped to the screen, for a moment.
+      if (el.closest('#splash')) continue;
       // Chips in a row that scrolls sideways are meant to run off the edge.
       if (el.parentElement?.closest('.explore-row, .photo-row, .photoview-track')) continue;
       const cs = getComputedStyle(el);
@@ -516,6 +520,7 @@ async function toNav(page, { simulate = false } = {}) {
 
 const browser = await chromium.launch();
 const quiet = { storage: { 'pintu.safetySeen': 'true' } };
+const APP_VERSION = /version: '([^']+)'/.exec(await readFile(path.join(root, 'js/config.js'), 'utf8'))[1];
 
 await check('opens to the idle sign with no errors, and asks for nothing yet', async () => {
   const { ctx, page, log } = await newApp(browser, { scale: 2 });
@@ -3248,6 +3253,45 @@ await check('halal abroad: a chain isn\'t taken as halal outside Malaysia, and t
   await page.waitForFunction(() => /Di luar Malaysia, restoran rangkaian tidak dikira halal/.test(document.querySelector('#explore-halal .halal-note').textContent));
   assert.deepEqual(log.errors, []);
   await ctx.close();
+});
+
+await check('the opening screen: a greeting for the day, and what\'s new just after an update', async () => {
+  // Today is Deepavali, as far as this test's holidays go.
+  const init = () => {
+    const real = window.fetch;
+    const today = new Date(Date.now() + 8 * 3600e3).toISOString().slice(0, 10);
+    window.fetch = (u, o) => (String(u?.url || u).includes('data/holidays.json')
+      ? Promise.resolve(new Response(JSON.stringify({ public: [{ date: today, en: 'Deepavali', ms: 'Hari Deepavali', in: 'all' }], school: {}, groupA: [] })))
+      : real(u, o));
+  };
+  const { ctx, page, log } = await newApp(browser, { storage: { ...quiet.storage, 'pintu.seenVersion': '"0.10.78"' }, init });
+  // The map's drawn at once here, but it stays up to read what's new.
+  await page.waitForFunction(() => /Deepavali/.test(document.getElementById('splash-greet')?.textContent || ''));
+  assert.equal(await text(page, '#splash-greet'), 'Selamat Hari Deepavali');
+  assert.equal(await page.locator('#splash-greet svg').count(), 1, 'with a lamp');
+  assert.equal(await page.evaluate(() => document.getElementById('splash').style.getPropertyValue('--splash-accent')), '#FFB547');
+  assert.equal(await page.locator('#splash-note strong').innerText(), `Dikemas kini ke ${APP_VERSION}`);
+  assert.match(await text(page, '#splash-note'), /Skrin pembuka baharu/);
+  assert.equal(await page.evaluate(() => document.getElementById('splash').classList.contains('is-open')), false);
+  await page.waitForFunction(() => !document.getElementById('splash'), null, { timeout: 5000 });
+  const elapsed = await page.evaluate(() => performance.now());
+  assert.ok(elapsed >= 3000, `up ${Math.round(elapsed)} ms`);
+  // A tap lets you in sooner.
+  const tapped = await newApp(browser, { storage: { ...quiet.storage, 'pintu.seenVersion': '"0.10.78"' } });
+  await tapped.page.waitForFunction(() => document.querySelector('#splash-note strong'));
+  await tapped.page.mouse.click(195, 700);
+  await tapped.page.waitForFunction(() => document.getElementById('splash')?.classList.contains('is-open') ?? true);
+  assert.ok(await tapped.page.evaluate(() => performance.now()) < 2900, 'in before three seconds');
+  await tapped.ctx.close();
+  assert.equal(await page.evaluate(() => localStorage.getItem('pintu.seenVersion')), JSON.stringify(APP_VERSION));
+  // Opened again: nothing new to say, and the time of day's greeting (no festival today).
+  await ctx.close();
+  const again = await newApp(browser, { ...quiet });
+  const greet = await again.page.evaluate(() => document.getElementById('splash-greet')?.textContent ?? 'gone');
+  assert.match(greet, /^(Selamat (pagi|tengah hari|petang|malam)|gone)$/);
+  assert.equal(await again.page.evaluate(() => document.getElementById('splash-note')?.textContent || ''), '');
+  assert.deepEqual([...log.errors, ...again.log.errors], []);
+  await again.ctx.close();
 });
 
 await check('installable, and opens with no signal once visited', async () => {

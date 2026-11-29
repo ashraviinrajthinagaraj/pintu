@@ -2033,9 +2033,17 @@ times (`BENCH=1 BENCH_RTT=150 node tests/e2e/real-map.js`): opening again went f
 seconds to the words on screen and 6.6 to the map, to about 0.8 and 1.9.
 
 An opening screen covers the start: the green sign with its door, and a bar while it loads (in
-`index.html`, so it's there from the first paint). When the map has drawn itself, or after 5
-seconds whatever it's doing, the door swings open and it gives way (just fading with reduced
-motion).
+`index.html`, so it's there from the first paint). Under the name, a greeting for the time of day
+("Selamat petang"), or on a festival its own, with a small drawing and the bar in its colour: a
+ketupat for Hari Raya, a clay lamp for Deepavali, a lantern for Chinese New Year, a star for
+Christmas, the flag's colours on Merdeka and Malaysia Day, and others (`js/splash.js`, from the
+public holidays' list, for everyone whichever state it's a holiday in). The first time Pintu
+opens after updating itself, it says so, "Dikemas kini ke 0.10.79", with a line on what's new,
+and stays up three seconds to read it. If it's still opening after a couple of seconds, it says
+what it's waiting for: the map, a weak signal, or no connection (when it opens with the saved
+map). When the map has drawn itself, or after 5 seconds whatever it's doing, the door swings
+open, the map shows through the doorway, and you go through it onto the map (just a fade with
+reduced motion). Taps go through to the app at once.
 
 ## No signal
 

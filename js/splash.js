@@ -1,0 +1,104 @@
+// What the opening screen says while Pintu opens: a greeting for the time of
+// day, or for the day itself on a festival; that Pintu has just been updated,
+// and what's new; and, if it's taking a while, what it's waiting for. The
+// screen itself is in index.html, and app.js fills it and opens its door.
+
+// The greeting for the hour: pagi until noon, tengah hari until two, petang
+// until seven, then malam.
+export function greetingAt(date = new Date()) {
+  const h = date.getHours();
+  if (h >= 5 && h < 12) return 'greetMorning';
+  if (h >= 12 && h < 14) return 'greetMidday';
+  if (h >= 14 && h < 19) return 'greetAfternoon';
+  return 'greetEvening';
+}
+
+// Festivals by the public holidays' English names (data/holidays.json), each
+// with its greeting, a small drawing and a colour for the loading bar. Wished
+// to everyone on the day, whichever state it's a holiday in; the second and
+// third days too.
+const FESTIVALS = [
+  [/^Hari Raya Puasa/, 'festRaya', 'ketupat', '#E9C46A'],
+  [/^Hari Raya Qurban/, 'festHaji', 'ketupat', '#E9C46A'],
+  [/^Chinese New Year/, 'festCny', 'lantern', '#E5484D'],
+  [/^Deepavali/, 'festDeepavali', 'lamp', '#FFB547'],
+  [/^Christmas/, 'festChristmas', 'star', '#F4C542'],
+  [/^Wesak/, 'festWesak', 'lotus', '#F2A7C3'],
+  [/^Thaipusam/, 'festThaipusam', null, '#FFB547'],
+  [/^Gawai Dayak/, 'festGawai', 'padi', '#E8C35A'],
+  [/^Kaamatan/, 'festKaamatan', 'padi', '#E8C35A'],
+  [/^Awal Muharram/, 'festHijrah', 'crescent', '#F2D27A'],
+  [/^Maulidur Rasul/, 'festMaulid', 'crescent', '#F2D27A'],
+  [/^Awal Ramadan/, 'festRamadan', 'crescent', '#F2D27A'],
+  [/^National Day/, 'festMerdeka', null, 'flag'],
+  [/^Malaysia Day/, 'festMalaysia', null, 'flag'],
+  [/^New Year's Day/, 'festNewYear', 'sparkle', '#F4D35E'],
+];
+
+// The festival on `day` ("2026-12-25"), from the holidays' list: { key, motif, accent }, or null.
+export function festivalOn(holidays, day) {
+  for (const h of holidays?.public || []) {
+    if (h.date !== day) continue;
+    const hit = FESTIVALS.find(([re]) => re.test(h.en || ''));
+    if (hit) return { key: hit[1], motif: hit[2], accent: hit[3] };
+  }
+  return null;
+}
+
+// The Jalur Gemilang's colours, for the loading bar on Merdeka and Malaysia Day.
+export const FLAG_BAR = 'linear-gradient(90deg, #CC0001 0 25%, #FFFFFF 25% 50%, #010066 50% 75%, #FFCC00 75%)';
+
+// The small drawings, Pintu's own: a ketupat for Raya, a clay lamp for
+// Deepavali, a lantern for the New Year, and so on.
+export const MOTIFS = {
+  ketupat: '<defs><clipPath id="splash-ketupat"><path d="M12 5l7 7-7 7-7-7z"/></clipPath></defs><path d="M12 5l7 7-7 7-7-7z" fill="#E9C46A"/><g clip-path="url(#splash-ketupat)" stroke="#6E8B3D" stroke-width="1.2"><path d="M5 8.5l10.5 10.5M8.5 5L19 15.5M5 15.5L15.5 5M8.5 19L19 8.5"/></g><path d="M12 5l7 7-7 7-7-7z" fill="none" stroke="#6E8B3D" stroke-width="1"/><path d="M12 5c-.4-1.5-1.5-2.5-2.8-2.9M12 5c.5-1.4 1.6-2.3 3-2.6" fill="none" stroke="#9BBF4A" stroke-width="1.3" stroke-linecap="round"/>',
+  lamp: '<path d="M12 3.5c2.2 2.6 2.6 4.7 1.7 6.2-.6 1-1.4 1.4-1.7 1.4s-1.1-.4-1.7-1.4c-.9-1.5-.5-3.6 1.7-6.2z" fill="#FFB547"/><path d="M12 6.8c1 1.2 1.1 2.3.6 3-.2.3-.4.4-.6.4s-.4-.1-.6-.4c-.5-.7-.4-1.8.6-3z" fill="#FFE29A"/><path d="M3.5 13.5h17c-.6 3.6-4.2 6-8.5 6s-7.9-2.4-8.5-6z" fill="#D9772B"/><path d="M3.5 13.5h17" stroke="#F0A24B" stroke-width="1.4" stroke-linecap="round"/>',
+  lantern: '<path d="M12 1.5v2M12 19.4v3.1" stroke="#F2C14E" stroke-width="1.2" stroke-linecap="round"/><rect x="8.5" y="3.5" width="7" height="2" rx=".6" fill="#F2C14E"/><ellipse cx="12" cy="11.5" rx="7" ry="6.2" fill="#D93A3A"/><path d="M12 5.3c-2 1.7-2.8 3.8-2.8 6.2s.8 4.5 2.8 6.2M12 5.3c2 1.7 2.8 3.8 2.8 6.2s-.8 4.5-2.8 6.2" fill="none" stroke="#A82828" stroke-width="1"/><rect x="8.5" y="17.4" width="7" height="2" rx=".6" fill="#F2C14E"/>',
+  star: '<path d="M12 2.8l2.7 5.6 6.1.8-4.5 4.2 1.1 6.1L12 16.6l-5.4 2.9 1.1-6.1-4.5-4.2 6.1-.8z" fill="#F4C542"/>',
+  lotus: '<path d="M12 5c2.2 2.4 3 5 3 7.5S13.6 17 12 18c-1.6-1-3-3-3-5.5S9.8 7.4 12 5z" fill="#F2A7C3"/><path d="M3.5 11c3 0 5.6 1.4 7 3.6.8 1.3 1.2 2.6 1.5 3.4-2.6.4-5.6-.1-7.2-2.2-1-1.2-1.3-3-1.3-4.8zM20.5 11c-3 0-5.6 1.4-7 3.6-.8 1.3-1.2 2.6-1.5 3.4 2.6.4 5.6-.1 7.2-2.2 1-1.2 1.3-3 1.3-4.8z" fill="#E98AB0"/>',
+  padi: '<path d="M11 22c0-6 1-11 5-17" fill="none" stroke="#C9A43B" stroke-width="1.3" stroke-linecap="round"/><g fill="#E8C35A"><ellipse cx="15.6" cy="6.6" rx="1" ry="2" transform="rotate(35 15.6 6.6)"/><ellipse cx="12.6" cy="8.6" rx="1" ry="2" transform="rotate(-40 12.6 8.6)"/><ellipse cx="15" cy="10.6" rx="1" ry="2" transform="rotate(45 15 10.6)"/><ellipse cx="11.6" cy="12.6" rx="1" ry="2" transform="rotate(-45 11.6 12.6)"/><ellipse cx="14" cy="14.6" rx="1" ry="2" transform="rotate(50 14 14.6)"/></g>',
+  crescent: '<path d="M14.5 3.3a8.7 8.7 0 1 0 6.2 14.4A7.3 7.3 0 0 1 14.5 3.3z" fill="#F2D27A"/><path d="M18.6 6.2l.6 1.4 1.5.2-1.1 1 .3 1.5-1.3-.8-1.3.8.3-1.5-1.1-1 1.5-.2z" fill="#F2D27A"/>',
+  sparkle: '<path d="M10 3c.6 4 2.5 5.9 6.5 6.5-4 .6-5.9 2.5-6.5 6.5-.6-4-2.5-5.9-6.5-6.5 4-.6 5.9-2.5 6.5-6.5z" fill="#F4D35E"/><path d="M18 14c.3 2 1.2 2.9 3.2 3.2-2 .3-2.9 1.2-3.2 3.2-.3-2-1.2-2.9-3.2-3.2 2-.3 2.9-1.2 3.2-3.2z" fill="#F4D35E"/>',
+};
+export const motifSvg = (name) => (MOTIFS[name] ? `<svg viewBox="0 0 24 24" aria-hidden="true">${MOTIFS[name]}</svg>` : '');
+
+/* ---------- Just updated ---------- */
+
+// What's new, said once when Pintu opens after updating itself to that version.
+export const WHATS_NEW = {
+  '0.10.79': {
+    ms: 'Skrin pembuka baharu: memberi salam, memberitahu apa yang dimuatkan, dan membuka pintunya ke peta.',
+    en: 'A new opening screen: it greets you, says what it’s loading, and opens its door onto the map.',
+    zh: '全新开屏：向你问好，告诉你正在加载什么，再打开门进入地图。',
+    ta: 'புதிய தொடக்கத் திரை: வணக்கம் சொல்லி, எதை ஏற்றுகிறது என்று கூறி, வரைபடத்துக்குக் கதவைத் திறக்கிறது.',
+  },
+};
+
+const parts = (v) => String(v || '').split('.').map((n) => Number.parseInt(n, 10) || 0);
+export function newer(a, b) {
+  const x = parts(a), y = parts(b);
+  for (let i = 0; i < Math.max(x.length, y.length); i++) {
+    if ((x[i] || 0) !== (y[i] || 0)) return (x[i] || 0) > (y[i] || 0);
+  }
+  return false;
+}
+
+// Whether to say Pintu's just been updated: the version it last opened as is
+// older than this one. Before Pintu kept that (up to 0.10.78), anything else it
+// had kept on the phone means it had been used, so it's an update too; nothing
+// at all, and it's being opened for the first time.
+export function justUpdated({ seen, current, usedBefore }) {
+  if (seen) return newer(current, seen);
+  return !!usedBefore;
+}
+
+/* ---------- Taking a while ---------- */
+
+// What it's waiting for, if it's still opening after a moment: no connection
+// (it opens with the saved map), a weak one, or the map.
+export function waitingFor({ online = true, connection } = {}) {
+  if (online === false) return 'splashOffline';
+  const type = connection?.effectiveType;
+  if (type === 'slow-2g' || type === '2g' || (Number.isFinite(connection?.rtt) && connection.rtt >= 1200)) return 'splashSlow';
+  return 'splashMap';
+}

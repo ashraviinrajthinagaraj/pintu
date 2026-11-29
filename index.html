@@ -19,38 +19,58 @@
 <link rel="preload" as="font" type="font/woff" crossorigin href="fonts/BarlowSemiCondensed-ExtraBold.woff">
 <style>
 /* The opening screen: there from the first paint, until the map is drawn. */
-.splash { position: fixed; inset: 0; z-index: 1000; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 22px; background: #0E1416; color: #fff; transition: opacity .22s ease .26s, visibility 0s linear .48s; }
-.splash-sign { width: 116px; height: 116px; perspective: 400px; }
-.splash-sign svg { display: block; width: 100%; height: 100%; overflow: visible; }
+.splash { position: fixed; inset: 0; z-index: 1000; overflow: hidden; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 22px; padding: 0 24px; background-color: #0E1416; color: #fff; transition: opacity .2s ease .62s, visibility 0s linear .84s, background-color 0s linear .22s; }
+.splash-sign { position: relative; width: 116px; height: 116px; perspective: 400px; transform-origin: 50% 62.5%; transition: transform .58s cubic-bezier(.45, 0, .75, .4) .2s; }
+.splash-sign svg { position: relative; display: block; width: 100%; height: 100%; overflow: visible; }
+/* The doorway, cut out of everything else: the map shows through it once the door is open. */
+.splash-hole { position: absolute; left: 31.64%; top: 26.56%; width: 36.72%; height: 53.52%; border-radius: 50% 50% 0 0 / 34.31% 34.31% 0 0; box-shadow: 0 0 0 120vmax #0E1416; }
+.splash-inside { transition: opacity 0s linear .22s; }
 .splash-door { transform-box: fill-box; transform-origin: left center; transition: transform .28s cubic-bezier(.4, 0, .6, 1); }
+.splash-name, .splash-greet, .splash-bar, .splash-note { position: relative; z-index: 1; transition: opacity .14s ease; }
 .splash-name { font: 800 40px/1 "Barlow Semi Condensed", "Arial Narrow", Arial, sans-serif; letter-spacing: .01em; }
-.splash-bar { position: relative; width: 112px; height: 3px; border-radius: 2px; background: rgba(255, 255, 255, .16); overflow: hidden; }
-.splash-bar::after { content: ""; position: absolute; inset: 0 auto 0 0; width: 40%; border-radius: 2px; background: #fff; animation: splash-go 1.1s ease-in-out infinite; }
+.splash-greet { display: flex; align-items: center; gap: 8px; min-height: 24px; margin-top: -10px; font: 600 18px/1.2 Barlow, "Helvetica Neue", Arial, sans-serif; color: rgba(255, 255, 255, .78); text-align: center; }
+.splash-greet svg { flex: none; width: 26px; height: 26px; }
+.splash-greet.is-festive { color: #fff; }
+.splash-bar { width: 112px; height: 3px; border-radius: 2px; background: rgba(255, 255, 255, .16); overflow: hidden; }
+.splash-bar::after { content: ""; position: absolute; inset: 0 auto 0 0; width: 40%; border-radius: 2px; background: var(--splash-accent, #fff); animation: splash-go 1.1s ease-in-out infinite; }
 @keyframes splash-go { from { transform: translateX(-100%); } to { transform: translateX(280%); } }
-/* Ready: the door swings open, then the screen gives way to the map. */
-.splash.is-open { opacity: 0; visibility: hidden; pointer-events: none; }
+/* What’s new, or what it’s waiting for: room kept for three lines, so nothing above it moves. */
+.splash-note { max-width: 300px; min-height: 60px; margin-top: -6px; font: 500 14px/1.4 Barlow, "Helvetica Neue", Arial, sans-serif; color: rgba(255, 255, 255, .64); text-align: center; text-wrap: balance; }
+.splash-note strong { display: block; font-weight: 600; color: rgba(255, 255, 255, .92); }
+/* Ready: the door swings open, the map shows through the doorway, and you go through it. */
+.splash.is-open { background-color: transparent; opacity: 0; visibility: hidden; pointer-events: none; }
 .splash.is-open .splash-door { transform: rotateY(-75deg) scaleX(.35); }
+.splash.is-open .splash-inside { opacity: 0; }
+/* The doorway moves a little below the middle as it grows (--splash-dy, from app.js), so the step under it is soon gone. */
+.splash.is-open .splash-sign { transform: translateY(var(--splash-dy, 0px)) scale(48); }
+.splash.is-open .splash-name, .splash.is-open .splash-greet, .splash.is-open .splash-bar, .splash.is-open .splash-note { opacity: 0; }
 @media (prefers-reduced-motion: reduce) {
   .splash { transition: opacity .2s ease, visibility 0s linear .2s; }
   .splash-bar::after { animation: none; width: 100%; opacity: .5; }
-  .splash.is-open .splash-door { transform: none; }
+  .splash.is-open { background-color: #0E1416; }
+  .splash.is-open .splash-door, .splash.is-open .splash-sign { transform: none; }
+  .splash.is-open .splash-inside { opacity: 1; }
 }
 </style>
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<div id="splash" class="splash" role="img" aria-label="Pintu">
-  <div class="splash-sign">
+<div id="splash" class="splash">
+  <div class="splash-sign" role="img" aria-label="Pintu">
+    <span class="splash-hole"></span>
     <svg viewBox="0 0 512 512" aria-hidden="true">
-      <rect width="512" height="512" rx="96" fill="#006A3F"/>
+      <!-- The sign and its door frame, with the doorway left open: green fills it until the door opens. -->
+      <path fill="#006A3F" fill-rule="evenodd" d="M96 0h320a96 96 0 0 1 96 96v320a96 96 0 0 1-96 96H96a96 96 0 0 1-96-96V96A96 96 0 0 1 96 0zM162 410V230a94 94 0 0 1 188 0v180z"/>
       <rect x="24" y="24" width="464" height="464" rx="76" fill="none" stroke="#fff" stroke-width="14"/>
-      <path fill="#fff" d="M138 432V230a118 118 0 0 1 236 0v202z"/>
-      <path fill="#006A3F" d="M162 410V230a94 94 0 0 1 188 0v180z"/>
+      <path fill="#fff" fill-rule="evenodd" d="M138 432V230a118 118 0 0 1 236 0v202zM162 410V230a94 94 0 0 1 188 0v180z"/>
+      <path class="splash-inside" fill="#006A3F" stroke="#006A3F" stroke-width="2" d="M162 410V230a94 94 0 0 1 188 0v180z"/>
       <g class="splash-door"><path fill="#fff" d="M190 410V232a66 66 0 0 1 132 0v178z"/><circle cx="289" cy="298" r="11" fill="#006A3F"/></g>
     </svg>
   </div>
-  <span class="splash-name">Pintu</span>
+  <span class="splash-name" aria-hidden="true">Pintu</span>
+  <span id="splash-greet" class="splash-greet"></span>
   <span class="splash-bar"></span>
+  <span id="splash-note" class="splash-note" aria-live="polite"></span>
 </div>
 <!-- Never left up: gone after a while even if something goes wrong while opening. -->
 <script>setTimeout(function () { var s = document.getElementById('splash'); if (s) s.classList.add('is-open'); }, 12000);</script>

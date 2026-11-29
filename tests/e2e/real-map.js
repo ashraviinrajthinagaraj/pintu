@@ -24,6 +24,7 @@ const { chromium } = require('playwright');
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const dir = process.env.MAPLIBRE_DIR;
 const shots = process.env.SHOTS || path.join(root, 'tests/e2e/shots');
+const APP_VERSION = /version: '([^']+)'/.exec(await readFile(path.join(root, 'js/config.js'), 'utf8'))[1];
 await mkdir(shots, { recursive: true });
 
 const realJs = await readFile(path.join(dir, 'maplibre-gl.js'), 'utf8');
@@ -298,7 +299,7 @@ async function open(browser, { styleFor, viewport = { width: 390, height: 844 },
     }
     return route.abort();
   });
-  await ctx.addInitScript(({ storage, theme }) => {
+  await ctx.addInitScript(({ storage, theme, seenVersion }) => {
     const gps = { cb: null };
     window.__gps = gps;
     Object.defineProperty(navigator, 'geolocation', { configurable: true, value: {
@@ -316,8 +317,10 @@ async function open(browser, { styleFor, viewport = { width: 390, height: 844 },
     localStorage.setItem('pintu.safetySeen', 'true');
     localStorage.setItem('pintu.laneNoteSeen', 'true');
     localStorage.setItem('pintu.settings', JSON.stringify({ theme }));
+    // Opened as this version before, so the opening screen doesn't hold on to say it's new.
+    localStorage.setItem('pintu.seenVersion', JSON.stringify(seenVersion));
     if (storage) for (const [k, v] of Object.entries(storage)) localStorage.setItem(k, JSON.stringify(v));
-  }, { storage: storage || null, theme });
+  }, { storage: storage || null, theme, seenVersion: APP_VERSION });
   const page = await ctx.newPage();
   page.on('pageerror', (e) => errors.push(`pageerror: ${e.message}`));
   page.on('console', (m) => {
@@ -939,12 +942,25 @@ await check('the opening screen: there from the first paint, gone once the map i
   await page.goto(ORIGIN, { waitUntil: 'domcontentloaded' });
   await page.waitForFunction(() => document.getElementById('where')?.textContent.trim().length > 0);
   assert.equal(await page.locator('#splash').isVisible(), true);
+  assert.match(await page.locator('#splash-greet').innerText(), /^Selamat (pagi|tengah hari|petang|malam)$/);
   await page.waitForTimeout(300);
   await page.screenshot({ path: `${shots}/opening.png` });
+  // Still waiting for the map after a moment: it says so, and why.
+  await page.waitForFunction(() => document.getElementById('splash-note')?.textContent === 'Memuatkan peta…', null, { timeout: 4000 });
+  await ctx.setOffline(true);
+  await page.waitForFunction(() => /^Tiada talian/.test(document.getElementById('splash-note')?.textContent || ''));
+  await page.screenshot({ path: `${shots}/opening-offline.png` });
+  await ctx.setOffline(false);
   release();
   await page.waitForFunction(() => window.__map?.loaded());
+  // The door opens, the map shows through it, and you go through.
+  await page.waitForFunction(() => document.getElementById('splash')?.classList.contains('is-open'));
   await page.waitForTimeout(150);
   await page.screenshot({ path: `${shots}/opening-door.png` });
+  await page.waitForTimeout(220);
+  await page.screenshot({ path: `${shots}/opening-through.png` });
+  await page.waitForTimeout(200);
+  await page.screenshot({ path: `${shots}/opening-through-2.png` });
   await page.waitForFunction(() => !document.getElementById('splash'), null, { timeout: 3000 });
   await ctx.close();
 });
