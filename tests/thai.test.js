@@ -25,6 +25,9 @@ test('Thai names in English letters, as the road signs write them', () => {
     ['สถานีรถไฟหัวลำโพง', 'Sathani Rot Fai Hua Lamphong'],
     ['วัดพระธาตุดอยสุเทพราชวรวิหาร', 'Wat Phra That Doi Suthep Ratchaworawihan'],
     ['มัสยิดกลาง จ.สงขลา', 'Masjid Klang Changwat Songkhla'],
+    // Names Photon found around Hat Yai.
+    ['วัดโคกสมานคุณ', 'Wat Khok Saman Khun'], ['วัดถาวรวราราม', 'Wat Thawon Wararam'], ['วัดปลักกริมใน', 'Wat Plak Krim Nai'],
+    ['วัดเกาะเสือ', 'Wat Ko Suea'], ['วัดมงคลเทพาราม', 'Wat Mongkhon Thepha Ram'],
     // The rules alone: no vowel written, a silent letter, a final, a vowel before.
     ['ถนน', 'Thanon'], ['คน', 'Khon'], ['จันทร์', 'Chan'], ['แก้ว', 'Kaeo'], ['เลย', 'Loei'], ['ไทย', 'Thai'],
     ['เขื่อน', 'Khuean'], ['เมืองเก่า', 'Mueang Kao'], ['เพชร', 'Phet'], ['เกษม', 'Kasem'],

@@ -38,9 +38,9 @@ the airports with scheduled flights, from [OurAirports](https://ourairports.com/
 domain). The ferries, terminals and bridges are © OpenStreetMap contributors, under the same
 licence as above.
 
-`sides.json`: the countries where traffic keeps to the left, as outlines simplified to about a
-kilometre (flat lists of longitude, latitude) from [Natural Earth](https://www.naturalearthdata.com/)'s
-1:50m countries (public domain), by `scripts/sides-data.mjs` through `.github/workflows/sides-data.yml`.
+`sides.json`: the countries where traffic keeps to the left, and those keeping right near them, as
+outlines simplified to about 400 m (flat lists of longitude, latitude) from
+[Natural Earth](https://www.naturalearthdata.com/)'s 1:10m countries (public domain), by `scripts/sides-data.mjs` through `.github/workflows/sides-data.yml`.
 Which countries keep left is listed in that script, checked against Wikipedia's "Left- and right-hand
 traffic".
 

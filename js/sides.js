@@ -23,8 +23,9 @@ export function loadSides({ fetchImpl = (...a) => fetch(...a) } = {}) {
       return res.json();
     })
     .then((json) => {
-      const shapes = (json?.shapes || []).map(({ cc, rings }) => ({
+      const shapes = (json?.outlines || json?.shapes || []).map(({ cc, side, rings }) => ({
         cc,
+        side: side === 'right' ? 'right' : 'left',
         rings: (rings || []).filter((r) => r.length >= 8).map((r) => {
           let w = 180, s = 90, e = -180, n = -90;
           for (let i = 0; i < r.length; i += 2) { w = Math.min(w, r[i]); e = Math.max(e, r[i]); s = Math.min(s, r[i + 1]); n = Math.max(n, r[i + 1]); }
@@ -51,10 +52,13 @@ function inRings(rings, lng, lat) {
   return inside;
 }
 
-// The country keeping left that this point is in (or within about 3 km of), or null.
+// The country keeping left that this point is in (or within about 3 km of,
+// for a coast road or a bridge), or null. Within a country keeping right, null.
 export function leftCountryAt(shapes, lng, lat) {
-  for (const p of [[0, 0], [NEAR, 0], [-NEAR, 0], [0, NEAR], [0, -NEAR]]) {
-    const hit = shapes.find((sh) => inRings(sh.rings, lng + p[0], lat + p[1]));
+  const inside = shapes.find((sh) => inRings(sh.rings, lng, lat));
+  if (inside) return inside.side === 'left' ? inside.cc : null;
+  for (const p of [[NEAR, 0], [-NEAR, 0], [0, NEAR], [0, -NEAR]]) {
+    const hit = shapes.find((sh) => sh.side === 'left' && inRings(sh.rings, lng + p[0], lat + p[1]));
     if (hit) return hit.cc;
   }
   return null;

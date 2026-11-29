@@ -61,10 +61,19 @@ test('a drive in Malaysia needs no outlines: left all the way, at once', async (
   forgetStates();
 });
 
+test('a town on the border is on its own side: Vientiane, across the Mekong from Thailand', () => {
+  const ring = (w, s, e, n) => ({ r: box(w, s, e, n), box: [w, s, e, n] });
+  const shapes = [{ cc: 'TH', side: 'left', rings: [ring(100, 15, 103, 17.9)] }, { cc: 'LA', side: 'right', rings: [ring(100, 17.9, 103, 20)] }];
+  assert.equal(leftCountryAt(shapes, 102.6, 17.92), null, 'a kilometre or two over the river: Laos');
+  assert.equal(leftCountryAt(shapes, 102.6, 17.88), 'TH');
+  assert.equal(leftCountryAt(shapes, 103.02, 16), 'TH', 'just off the outline, by the coast: the side of the nearby country');
+  assert.equal(leftCountryAt(shapes, 104, 16), null);
+});
+
 test('a rough outline\'s wobble isn\'t a border', () => {
   const route = prepareTrip(buildTrip([100.0, 10.0], [{ to: [100.0, 11.0], type: 1, street: 'x', kph: 90 }]));
   // A 2 km sliver outside the outline halfway.
-  const shapes = [{ cc: 'TH', rings: [{ r: box(99, 9, 101, 10.495), box: [99, 9, 101, 10.495] }, { r: box(99, 10.515, 101, 12), box: [99, 10.515, 101, 12] }] }];
+  const shapes = [{ cc: 'TH', side: 'left', rings: [{ r: box(99, 9, 101, 10.495), box: [99, 9, 101, 10.495] }, { r: box(99, 10.515, 101, 12), box: [99, 10.515, 101, 12] }] }];
   assert.deepEqual(routeSides(route, shapes, null).map((x) => x.side), ['left']);
   assert.equal(leftCountryAt(shapes, 100, 10.5), 'TH', 'within about 3 km counts');
   assert.equal(leftCountryAt(shapes, 102, 10.5), null);
@@ -106,8 +115,11 @@ test('the outlines are built from Natural Earth, keeping only the countries that
     { properties: { ISO_A2_EH: 'LA' }, geometry: { type: 'Polygon', coordinates: [square] } },
     { properties: { ISO_A2: '-99', ISO_A2_EH: 'GB' }, geometry: { type: 'MultiPolygon', coordinates: [[square], [[[0, 0], [0.001, 0], [0.001, 0.001], [0, 0]]]] } },
   ] });
-  assert.deepEqual(shapes.map((x) => [x.cc, x.rings.length]), [['GB', 1], ['TH', 1]], 'Laos keeps right; a speck of an island is left out');
-  assert.deepEqual(shapes[1].rings[0].slice(0, 4), [100, 10, 101, 10]);
+  assert.deepEqual(shapes.map((x) => [x.cc, x.side, x.rings.length]), [['GB', 'left', 1], ['LA', 'right', 1], ['TH', 'left', 1]], 'Laos, next to Thailand, keeping right; a speck of an island left out');
+  assert.deepEqual(shapes[2].rings[0].slice(0, 4), [100, 10, 101, 10]);
+  // A country keeping right far from any keeping left: not needed.
+  const far = shapesFrom({ features: [{ properties: { ISO_A2_EH: 'TH' }, geometry: { type: 'Polygon', coordinates: [square] } }, { properties: { ISO_A2_EH: 'BR' }, geometry: { type: 'Polygon', coordinates: [square.map(([x, y]) => [x - 150, y - 20])] } }] });
+  assert.deepEqual(far.map((x) => x.cc), ['TH']);
 });
 
 test('without the outlines, it stays as before', async () => {

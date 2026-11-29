@@ -61,6 +61,7 @@ const WORDS = Object.entries({
   อีเลฟเว่น: 'Eleven', ปตท: 'PTT', พนัญเชิง: 'Phanan Choeng', เมรุ: 'Men', ดารา: 'Dara', วัฒนา: 'Watthana',
   ไชย: 'Chai', ไชยวัฒนาราม: 'Chaiwatthanaram', ชล: 'Chon', ธาร: 'Than', นาง: 'Nang', หอม: 'Hom', ชี้: 'Chi',
   ฟ้า: 'Fa', หมอก: 'Mok', รัก: 'Rak', ประเทศ: 'Prathet', โพธิ์: 'Pho', ไทร: 'Sai', เทพ: 'Thep', ทิพย์: 'Thip',
+  ถาวร: 'Thawon', ญาติ: 'Yat', การาม: 'Karam', เทพ: 'Thep', เทพา: 'Thepha', ราม: 'Ram',
   ราชา: 'Racha', บุรี: 'Buri', ธานี: 'Thani', สถาน: 'Sathan', ประชา: 'Pracha', อนุรักษ์: 'Anurak',
   // Short forms: จ. for จังหวัด (province), อ. district, ต. subdistrict, ถ. road.
   'จ.': 'Changwat', 'อ.': 'Amphoe', 'ต.': 'Tambon', 'ถ.': 'Thanon',
@@ -150,7 +151,7 @@ function finalAt(s, k, v) {
   else out = v + FINAL[c];
   let next = skipSilent(s, k + 1);
   // A ร after the final isn't said: เพชร phet, สมุทร samut.
-  if (s[next] === 'ร' && !startsSyllable(s, next) && c !== 'ร') next = skipSilent(s, next + 1);
+  if (s[next] === 'ร' && !startsSyllable(s, next) && c !== 'ร' && c !== 'ว') next = skipSilent(s, next + 1);
   return [out, next, true];
 }
 // (finalAt's answer with the initial put in front; `short` for a short vowel,
@@ -168,8 +169,12 @@ function syllable(s, k) {
     const n = s[j], n2 = s[skipTones(s, j + 1)];
     // เกษม ka-sem, เสด็จ sa-det: the first consonant on its own with "a", the
     // vowel written before it going with the next.
-    if (j0 === k + 2 && isCons(n) && n !== 'อ' && n !== 'ย' && n !== 'ว'
-      && (vowelAt(s, j + 1) || (isCons(n2) && !'รอวย'.includes(n2) && endsHere(s, skipTones(s, j + 1))))) {
+    // Only with เ and แ, and not before า (เทพา is the-pha), nor when the third
+    // consonant starts a syllable of its own (โคกสมาน is khok sa-man).
+    const p3 = skipTones(s, j + 1);
+    if ((c === 'เ' || c === 'แ') && j0 === k + 2 && isCons(n) && n !== 'อ' && n !== 'ย' && n !== 'ว'
+      && ((vowelAt(s, j + 1) && s[p3] !== 'า')
+        || (isCons(n2) && !'รอวย'.includes(n2) && endsHere(s, p3) && !startsSyllable(s, p3 + 1)))) {
       const [rest, used] = syllable(c + s.slice(j), 0);
       return [`${init}a${rest}`, j + used - 1, false];
     }

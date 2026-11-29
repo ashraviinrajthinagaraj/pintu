@@ -2931,7 +2931,7 @@ await check('Thai names readable: a temple with only a Thai name, in English let
 
 // Udon Thani to Vientiane, over the Friendship Bridge (the Mekong, at about 17.88°N).
 const toLaos = () => buildTrip([102.79, 17.41], [{ to: [102.72, 17.87], type: 1, street: '2', kph: 90 }, { to: [102.62, 17.97], type: 10, street: 'Thanon Tha Deua', kph: 60 }]);
-const thaiOutline = { shapes: [{ cc: 'TH', rings: [[97.5, 5.6, 105.6, 5.6, 105.6, 17.85, 97.5, 17.85, 97.5, 5.6]] }] };
+const thaiOutline = { outlines: [{ cc: 'TH', side: 'left', rings: [[97.5, 5.6, 105.6, 5.6, 105.6, 17.85, 97.5, 17.85, 97.5, 5.6]] }, { cc: 'LA', side: 'right', rings: [[100, 17.85, 107, 17.85, 107, 22, 100, 22, 100, 17.85]] }] };
 
 await check('driving on the right: over the Friendship Bridge into Laos, on the plan, and said before and at the border', async () => {
   const { ctx, page, log } = await newApp(browser, {
@@ -2949,7 +2949,7 @@ await check('driving on the right: over the Friendship Bridge into Laos, on the 
   await page.waitForSelector('.route-opt');
   await page.waitForSelector('#plan-side:not([hidden])');
   assert.equal(await text(page, '#plan-side-title'), 'Pandu di sebelah kanan jalan selepas sempadan');
-  assert.match(await text(page, '#plan-side-detail'), /^Kira-kira 5\d km lagi, kenderaan bergerak di sebelah kanan/);
+  assert.match(await text(page, '#plan-side-detail'), /^Kira-kira (4[5-9]|5\d) km lagi, kenderaan bergerak di sebelah kanan/);
   assert.equal(sidesAsked, 1);
   await page.click('#start');
   if (await page.locator('#safety').isVisible()) await page.click('#safety-ok');
