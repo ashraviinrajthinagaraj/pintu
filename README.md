@@ -2045,6 +2045,12 @@ map). When the map has drawn itself, or after 5 seconds whatever it's doing, the
 open, the map shows through the doorway, and you go through it onto the map (just a fade with
 reduced motion). Taps go through to the app at once.
 
+A new version is fetched in the background (the service worker, `sw.js`), and Pintu starts again
+in it: at once if it arrives in the first minute after opening, when you come back to the app, or
+once it's been left alone on the main screen with nothing open for ten seconds and isn't moving
+(never during a trip or with a plan open). "Semak kemas kini", under the version in the settings,
+looks for one there and then, and starts in it as soon as it's in.
+
 ## No signal
 
 When a trip starts, Pintu quietly fetches the map along the route, three pieces at a time, and

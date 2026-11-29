@@ -66,6 +66,12 @@ export const motifSvg = (name) => (MOTIFS[name] ? `<svg viewBox="0 0 24 24" aria
 
 // What's new, said once when Pintu opens after updating itself to that version.
 export const WHATS_NEW = {
+  '0.10.80': {
+    ms: 'Semak kemas kini dalam Tetapan, dan Pintu kini bertukar ke versi baharu sendiri bila ia dibiarkan di skrin utama.',
+    en: 'Check for updates in Settings, and Pintu now moves to a new version by itself when it’s left on the main screen.',
+    zh: '可在设置中检查更新；Pintu 停在主画面时也会自动换到新版本。',
+    ta: 'அமைப்புகளில் புதுப்பிப்பைச் சரிபார்க்கலாம்; முதன்மைத் திரையில் விடப்பட்டால் Pintu தானாகவே புதிய பதிப்புக்கு மாறும்.',
+  },
   '0.10.79': {
     ms: 'Skrin pembuka baharu: memberi salam, memberitahu apa yang dimuatkan, dan membuka pintunya ke peta.',
     en: 'A new opening screen: it greets you, says what it’s loading, and opens its door onto the map.',

@@ -2923,6 +2923,58 @@ await check('a new version: looked for on coming back to the app, and started th
   await ctx.close();
 });
 
+// A version in charge already, and one that can be asked to look for a newer one: `window.__next` says what it finds.
+const updatable = () => {
+  window.__looked = 0;
+  window.__next = null;
+  Object.defineProperty(ServiceWorkerContainer.prototype, 'controller', { configurable: true, get: () => ({}) });
+  ServiceWorkerContainer.prototype.register = async () => ({});
+  const reg = { installing: null, waiting: null, update: async () => { window.__looked++; reg.installing = window.__next; } };
+  ServiceWorkerContainer.prototype.getRegistration = async () => reg;
+};
+
+await check('a new version: "Semak kemas kini" in the settings, up to date or started again in the new one', async () => {
+  const { ctx, page, log } = await newApp(browser, { ...quiet, init: updatable });
+  await page.evaluate(() => { window.__same = true; });
+  await page.click('#btn-settings');
+  await page.locator('#update-check').scrollIntoViewIfNeeded();
+  assert.equal(await text(page, '#update-check'), 'Semak kemas kini');
+  // Nothing newer.
+  await page.click('#update-check');
+  await page.waitForFunction(() => document.getElementById('update-state').textContent.startsWith('Pintu sudah'));
+  assert.equal(await text(page, '#update-state'), `Pintu sudah terkini (${APP_VERSION}).`);
+  await noOverflow(page, 'update row');
+  await page.locator('#update-check').screenshot({ path: path.join(root, 'tests/e2e/shots/update-check.png') }).catch(() => {});
+  // A newer one: fetched, then started in it, settings open or not.
+  await page.evaluate(() => { window.__next = { state: 'installing', addEventListener() {} }; });
+  await page.click('#update-check');
+  await page.waitForFunction(() => /^Versi baharu dijumpai/.test(document.getElementById('update-state').textContent));
+  assert.equal(await page.evaluate(() => window.__looked), 2);
+  const reloaded = page.waitForEvent('load');
+  await page.evaluate(() => navigator.serviceWorker.dispatchEvent(new Event('controllerchange')));
+  await reloaded;
+  assert.equal(await page.evaluate(() => window.__same), undefined, 'started afresh');
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
+await check('a new version that comes in while Pintu\'s open: started once it\'s left alone on the main screen', async () => {
+  const { ctx, page, log } = await newApp(browser, { ...quiet, init: updatable });
+  // Open a while already (in its first minute, it'd start again at once), and just touched.
+  await page.evaluate(() => { window.__same = true; window.__ahead = 70000; const real = performance.now.bind(performance); performance.now = () => real() + window.__ahead; });
+  await page.mouse.click(200, 400);
+  await page.evaluate(() => navigator.serviceWorker.dispatchEvent(new Event('controllerchange')));
+  await page.waitForTimeout(5500);
+  assert.equal(await page.evaluate(() => window.__same), true, 'not while being used');
+  // Untouched a while (the clock moved on): started.
+  const reloaded = page.waitForEvent('load');
+  await page.evaluate(() => { window.__ahead += 30000; });
+  await reloaded;
+  assert.equal(await page.evaluate(() => window.__same), undefined, 'started afresh');
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
 await check('Thai names readable: a temple with only a Thai name, in English letters, with the Thai beside it', async () => {
   const { ctx, page, log } = await newApp(browser, {
     ...quiet,
@@ -3271,7 +3323,7 @@ await check('the opening screen: a greeting for the day, and what\'s new just af
   assert.equal(await page.locator('#splash-greet svg').count(), 1, 'with a lamp');
   assert.equal(await page.evaluate(() => document.getElementById('splash').style.getPropertyValue('--splash-accent')), '#FFB547');
   assert.equal(await page.locator('#splash-note strong').innerText(), `Dikemas kini ke ${APP_VERSION}`);
-  assert.match(await text(page, '#splash-note'), /Skrin pembuka baharu/);
+  assert.ok((await text(page, '#splash-note')).split('\n')[1]?.length > 20, 'with a line on what\'s new');
   assert.equal(await page.evaluate(() => document.getElementById('splash').classList.contains('is-open')), false);
   await page.waitForFunction(() => !document.getElementById('splash'), null, { timeout: 5000 });
   const elapsed = await page.evaluate(() => performance.now());

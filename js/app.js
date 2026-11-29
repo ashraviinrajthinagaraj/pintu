@@ -10777,10 +10777,41 @@ function useRoute(route) {
   if (S.fix) onNavFix({ ...S.fix, time: Date.now() }, performance.now());
 }
 
+// "Semak kemas kini" in the settings: looked for now, and if there's a new
+// version, Pintu starts again in it as soon as it's in.
+async function checkUpdateNow() {
+  const state = $('update-state');
+  if (S.updated) { restartForUpdate(); return; }
+  if (navigator.onLine === false) { state.textContent = t('updateOffline'); return; }
+  state.textContent = t('updateLooking');
+  S.updateAsked = true;
+  const failed = () => { S.updateAsked = false; if (!S.reloading) state.textContent = t('updateFailed'); };
+  try {
+    const reg = await navigator.serviceWorker.getRegistration();
+    if (!reg) throw new Error('no service worker');
+    await reg.update();
+    if (S.updated) { restartForUpdate(); return; }
+    const coming = reg.installing || reg.waiting;
+    if (!coming) {
+      S.updateAsked = false;
+      state.textContent = t('updateNone', { v: CONFIG.version });
+      return;
+    }
+    // Being fetched: Pintu starts again when it takes over (see watchUpdates).
+    state.textContent = t('updateFound');
+    coming.addEventListener?.('statechange', () => { if (coming.state === 'redundant') failed(); });
+    setTimeout(() => { if (S.updateAsked && !S.reloading) failed(); }, UPDATE_WAIT_MS);
+  } catch {
+    failed();
+  }
+}
+
 // Which route server answered last, so it's easy to see the backups at work.
 function renderVersion() {
   const from = { stadia: 'Stadia Maps', fossgis: 'FOSSGIS', tomtom: 'TomTom' }[load('lastProvider', '')];
   $('version').textContent = from ? t('versionFrom', { v: CONFIG.version, from }) : t('version', { v: CONFIG.version });
+  $('update-check').textContent = t('updateCheck');
+  $('update-check').hidden = !('serviceWorker' in navigator);
 }
 
 /* ---------- Problem reports ---------- */
@@ -12354,6 +12385,7 @@ function wire() {
   $('offline-on').addEventListener('change', (e) => setSetting('offlineMap', e.target.checked));
   $('roam-on').addEventListener('change', (e) => { setSetting('dataSaverAbroad', e.target.checked); onRoaming(); });
   $('plan-savemap-go').addEventListener('click', saveMapNow);
+  $('update-check').addEventListener('click', checkUpdateNow);
   $('welcome-ok').addEventListener('click', () => { $('welcome').hidden = true; clearTimeout(S.welcomeTimer); });
   $('keep-drive').addEventListener('change', (e) => {
     setSetting('keepDrive', e.target.checked);
@@ -15038,19 +15070,34 @@ function fillSplash() {
 // new version when a page is opened, so coming back is also when it's looked for
 // (at most every ten minutes).
 const UPDATE_LOOK_MS = 10 * 60000;
+const UPDATE_IDLE_MS = 10000;    // a new version in: started once Pintu's been left alone this long on the main screen
+const UPDATE_WAIT_MS = 90000;    // looked for from the settings: given up on after this
+const restartForUpdate = () => { S.reloading = true; location.reload(); };
 function watchUpdates() {
   const had = !!navigator.serviceWorker.controller;
   const quiet = () => S.view === 'idle' && !S.overlay;
-  const restart = () => { S.reloading = true; location.reload(); };
   navigator.serviceWorker.addEventListener('controllerchange', () => {
     if (!had || S.reloading) return;
     S.updated = true;
-    if (quiet() && performance.now() < 60000) restart();
+    if (S.updateAsked || (quiet() && performance.now() < 60000)) restartForUpdate();
   });
+  // One came in while Pintu's open: started once it's on the main screen with
+  // nothing open, untouched for a while and not on the move (the opening screen
+  // then says what's new), rather than waiting to be left and come back to.
+  S.lastTouch = performance.now();
+  const touched = () => { S.lastTouch = performance.now(); };
+  addEventListener('pointerdown', touched, { capture: true, passive: true });
+  addEventListener('keydown', touched, { capture: true });
+  setInterval(() => {
+    if (!S.updated || S.reloading || document.hidden || !quiet()) return;
+    if (performance.now() - S.lastTouch < UPDATE_IDLE_MS || (S.fix?.speed ?? 0) > 3) return;
+    restartForUpdate();
+  }, 5000);
   let looked = Date.now();
   document.addEventListener('visibilitychange', () => {
     if (document.hidden || S.reloading) return;
-    if (S.updated && quiet()) { restart(); return; }
+    touched();
+    if (S.updated && quiet()) { restartForUpdate(); return; }
     if (Date.now() - looked < UPDATE_LOOK_MS) return;
     looked = Date.now();
     navigator.serviceWorker.getRegistration().then((r) => r?.update()).catch(() => {});
