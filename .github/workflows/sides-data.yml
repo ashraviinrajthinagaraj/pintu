@@ -1,4 +1,4 @@
-# Builds data/sides.json: the countries where traffic keeps to the left, from
+# Builds data/sides/: where traffic keeps to the left, in 10° squares, from
 # Natural Earth, so Pintu knows where a route goes over to the right. Borders
 # hardly change, so it runs when its script does, by hand, and once a quarter.
 name: Driving side data
@@ -33,13 +33,14 @@ jobs:
         run: node scripts/sides-data.mjs
       - name: Save if changed
         run: |
-          if git diff --quiet -- data/sides.json && git ls-files --error-unmatch data/sides.json >/dev/null 2>&1; then
+          git add -A data/sides
+          git rm -q --cached --ignore-unmatch data/sides.json
+          if git diff --cached --quiet; then
             echo "No change."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/sides.json
           git commit -m "Update driving sides from Natural Earth"
           git pull --rebase origin main
           git push origin HEAD:main

@@ -2931,7 +2931,15 @@ await check('Thai names readable: a temple with only a Thai name, in English let
 
 // Udon Thani to Vientiane, over the Friendship Bridge (the Mekong, at about 17.88°N).
 const toLaos = () => buildTrip([102.79, 17.41], [{ to: [102.72, 17.87], type: 1, street: '2', kph: 90 }, { to: [102.62, 17.97], type: 10, street: 'Thanon Tha Deua', kph: 60 }]);
-const thaiOutline = { outlines: [{ cc: 'TH', side: 'left', rings: [[97.5, 5.6, 105.6, 5.6, 105.6, 17.85, 97.5, 17.85, 97.5, 5.6]] }, { cc: 'LA', side: 'right', rings: [[100, 17.85, 107, 17.85, 107, 22, 100, 22, 100, 17.85]] }] };
+// The 10° square they share, as scripts/sides-data.mjs writes it.
+const thaiOutline = { outlines: [{ cc: 'TH', side: 'left', rings: [[100, 10, 105.6, 10, 105.6, 17.85, 100, 17.85, 100, 10]] }, { cc: 'LA', side: 'right', rings: [[100, 17.85, 107, 17.85, 107, 20, 100, 20, 100, 17.85]] }] };
+const routeSidesData = (page, counted) => page.route('**/data/sides/*.json', (r) => {
+  counted.n++;
+  const name = new URL(r.request().url()).pathname.split('/').pop();
+  if (name === 'index.json') return r.fulfill({ contentType: 'application/json', body: JSON.stringify({ tiles: ['28_10'] }) });
+  if (name === '28_10.json') return r.fulfill({ contentType: 'application/json', body: JSON.stringify(thaiOutline) });
+  return r.fulfill({ status: 404, body: '' });
+});
 
 await check('driving on the right: over the Friendship Bridge into Laos, on the plan, and said before and at the border', async () => {
   const { ctx, page, log } = await newApp(browser, {
@@ -2939,8 +2947,8 @@ await check('driving on the right: over the Friendship Bridge into Laos, on the 
     routeResponse: () => ({ trip: toLaos() }),
     photonFeatures: [{ type: 'Feature', geometry: { type: 'Point', coordinates: [102.62, 17.97] }, properties: { name: 'Vientiane', osm_key: 'place', osm_value: 'city', countrycode: 'LA' } }],
   });
-  let sidesAsked = 0;
-  await page.route('**/data/sides.json', (r) => { sidesAsked++; return r.fulfill({ contentType: 'application/json', body: JSON.stringify(thaiOutline) }); });
+  const sidesAsked = { n: 0 };
+  await routeSidesData(page, sidesAsked);
   await page.evaluate(() => window.__gps.push(102.79, 17.41, { accuracy: 10 }));
   await page.click('#where');
   await page.fill('#search-input', 'vientiane');
@@ -2950,7 +2958,7 @@ await check('driving on the right: over the Friendship Bridge into Laos, on the 
   await page.waitForSelector('#plan-side:not([hidden])');
   assert.equal(await text(page, '#plan-side-title'), 'Pandu di sebelah kanan jalan selepas sempadan');
   assert.match(await text(page, '#plan-side-detail'), /^Kira-kira (4[5-9]|5\d) km lagi, kenderaan bergerak di sebelah kanan/);
-  assert.equal(sidesAsked, 1);
+  assert.equal(sidesAsked.n, 2, 'the list of squares, and the one square');
   await page.click('#start');
   if (await page.locator('#safety').isVisible()) await page.click('#safety-ok');
   await page.waitForSelector('#nav-bar');
@@ -2966,11 +2974,11 @@ await check('driving on the right: over the Friendship Bridge into Laos, on the 
 
 await check('a drive in Malaysia doesn\'t ask which side the traffic keeps to', async () => {
   const { ctx, page, log } = await newApp(browser, { ...quiet });
-  let sidesAsked = 0;
-  await page.route('**/data/sides.json', (r) => { sidesAsked++; return r.fulfill({ contentType: 'application/json', body: JSON.stringify(thaiOutline) }); });
+  const sidesAsked = { n: 0 };
+  await routeSidesData(page, sidesAsked);
   await toPreview(page);
   await page.waitForTimeout(500);
-  assert.equal(sidesAsked, 0);
+  assert.equal(sidesAsked.n, 0);
   assert.equal(await vis(page, '#plan-side'), false);
   assert.deepEqual(log.errors, []);
   await ctx.close();

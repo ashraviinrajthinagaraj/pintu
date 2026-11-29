@@ -5,40 +5,57 @@
 // the far side the R&Rs you can turn into, the turns that cross the traffic and
 // a new driver's reminders are the other way round.
 //
-// The countries that keep left come from data/sides.json (see
-// scripts/sides-data.mjs), asked for only when a route leaves Malaysia,
-// Singapore and Brunei, which all keep left.
+// Which side comes from data/sides/ (see scripts/sides-data.mjs): the world in
+// 10° squares, each with land keeping left having every country's outline in it,
+// marked by side; anywhere else keeps right. Asked for only when a route leaves
+// Malaysia, Singapore and Brunei (which all keep left), and only the squares the
+// route goes through.
 import { keptCover } from './kept-area.js';
 
-const URL_ = './data/sides.json';
+const DIR = './data/sides/';
+const TILE = 10;
 const LOOK_EVERY_M = 2000;
 const NOISE_M = 5000;      // a stretch shorter than this, on an outline drawn to a kilometre, is the other side's
 const NEAR = 0.03;          // about 3 km: a coast road, a bridge, a border drawn roughly
 
-let loading = null;
-export function loadSides({ fetchImpl = (...a) => fetch(...a) } = {}) {
-  loading ||= fetchImpl(URL_)
-    .then((res) => {
-      if (!res.ok) throw new Error(`sides ${res.status}`);
-      return res.json();
-    })
-    .then((json) => {
-      const shapes = (json?.outlines || json?.shapes || []).map(({ cc, side, rings }) => ({
-        cc,
-        side: side === 'right' ? 'right' : 'left',
-        rings: (rings || []).filter((r) => r.length >= 8).map((r) => {
-          let w = 180, s = 90, e = -180, n = -90;
-          for (let i = 0; i < r.length; i += 2) { w = Math.min(w, r[i]); e = Math.max(e, r[i]); s = Math.min(s, r[i + 1]); n = Math.max(n, r[i + 1]); }
-          return { r, box: [w, s, e, n] };
-        }),
-      }));
-      if (!shapes.length) throw new Error('no outlines');
-      return shapes;
-    })
-    .catch((err) => { loading = null; throw err; });
-  return loading;
+const parse = (json) => (json?.outlines || []).map(({ cc, side, rings }) => ({
+  cc,
+  side: side === 'right' ? 'right' : 'left',
+  rings: (rings || []).filter((r) => r.length >= 8).map((r) => {
+    let w = 180, s = 90, e = -180, n = -90;
+    for (let i = 0; i < r.length; i += 2) { w = Math.min(w, r[i]); e = Math.max(e, r[i]); s = Math.min(s, r[i + 1]); n = Math.max(n, r[i + 1]); }
+    return { r, box: [w, s, e, n] };
+  }),
+}));
+
+export const tileKey = (lng, lat) => `${Math.floor((lng + 180) / TILE)}_${Math.floor((lat + 90) / TILE)}`;
+
+let index = null;
+const tiles = new Map();
+function getJson(url, fetchImpl) {
+  return fetchImpl(url).then((res) => {
+    if (!res.ok) throw new Error(`sides ${res.status}`);
+    return res.json();
+  });
 }
-export const forgetSides = () => { loading = null; };
+// The squares with land keeping left (a Set of keys).
+export function loadSides({ fetchImpl = (...a) => fetch(...a) } = {}) {
+  index ||= getJson(`${DIR}index.json`, fetchImpl)
+    .then((json) => {
+      if (!Array.isArray(json?.tiles) || !json.tiles.length) throw new Error('no squares');
+      return new Set(json.tiles);
+    })
+    .catch((err) => { index = null; throw err; });
+  return index;
+}
+// One square's outlines, once.
+function loadTile(key, fetchImpl) {
+  if (!tiles.has(key)) {
+    tiles.set(key, getJson(`${DIR}${key}.json`, fetchImpl).then(parse).catch((err) => { tiles.delete(key); throw err; }));
+  }
+  return tiles.get(key);
+}
+export const forgetSides = () => { index = null; tiles.clear(); };
 
 function inRings(rings, lng, lat) {
   let inside = false;
@@ -64,19 +81,29 @@ export function leftCountryAt(shapes, lng, lat) {
   return null;
 }
 
-// Each stretch of the route by the side traffic keeps to: [{ from, to, side }]
-// in metres along it. `covered` is keptCover's test (Malaysia, Singapore and
-// Brunei, all keeping left, without the outlines).
-export function routeSides(route, shapes, covered) {
+// Points along the route about every 2 km, and its end: [{ s, lng, lat }].
+function looksAlong(route) {
   const { coords, cum } = route;
-  const looks = [];
+  const out = [];
   let next = 0;
   for (let i = 0; i < coords.length; i++) {
     if (cum[i] < next && i !== coords.length - 1) continue;
     next = cum[i] + LOOK_EVERY_M;
-    const [lng, lat] = coords[i];
-    looks.push({ s: cum[i], side: covered?.(lng, lat) || leftCountryAt(shapes, lng, lat) ? 'left' : 'right' });
+    out.push({ s: cum[i], lng: coords[i][0], lat: coords[i][1] });
   }
+  return out;
+}
+
+// Each stretch of the route by the side traffic keeps to: [{ from, to, side }]
+// in metres along it. `shapesAt(lng, lat)` gives the outlines for where a point
+// is (null where there's no land keeping left); `covered` is keptCover's test
+// (Malaysia, Singapore and Brunei, all keeping left, without the outlines).
+export function routeSides(route, shapesAt, covered) {
+  const looks = looksAlong(route).map(({ s, lng, lat }) => {
+    if (covered?.(lng, lat)) return { s, side: 'left' };
+    const shapes = shapesAt(lng, lat);
+    return { s, side: shapes && leftCountryAt(shapes, lng, lat) ? 'left' : 'right' };
+  });
   const spans = [];
   for (const { s, side } of looks) {
     const last = spans.at(-1);
@@ -118,9 +145,17 @@ export async function findSides(route, { fetchImpl } = {}) {
   const step = Math.max(1, Math.floor(coords.length / 400));
   const home = covered && coords.every(([lng, lat], i) => i % step !== 0 || covered(lng, lat));
   if (home) return (route.sides = [{ from: 0, to: route.length, side: 'left' }]);
-  const shapes = await loadSides(fetchImpl ? { fetchImpl } : {}).catch(() => null);
-  if (!shapes) return null;
-  return (route.sides = routeSides(route, shapes, covered));
+  const listed = await loadSides(fetchImpl ? { fetchImpl } : {}).catch(() => null);
+  if (!listed) return null;
+  // The squares the route goes through that have land keeping left.
+  const keys = [...new Set(looksAlong(route).filter((p) => !covered?.(p.lng, p.lat)).map((p) => tileKey(p.lng, p.lat)))].filter((k) => listed.has(k));
+  const loaded = new Map();
+  try {
+    await Promise.all(keys.map(async (k) => loaded.set(k, await loadTile(k, fetchImpl || ((...a) => fetch(...a))))));
+  } catch {
+    return null;
+  }
+  return (route.sides = routeSides(route, (lng, lat) => loaded.get(tileKey(lng, lat)) || null, covered));
 }
 
 // Said before the place where the side changes, and at it: { change, kind: 'before' | 'now', ahead }.

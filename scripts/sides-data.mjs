@@ -1,13 +1,15 @@
-// Builds data/sides.json: the countries where traffic keeps to the left, and
-// their neighbours that keep right, as simplified outlines, so Pintu knows where
-// a route goes over to driving on the right (Laos, Cambodia, Myanmar, and most of
-// the world) and back. The neighbours are there so a town right on the border
-// (Vientiane is across the Mekong from Thailand) isn't taken for the other side.
+// Builds data/sides/: where traffic keeps to the left, so Pintu knows where a
+// route goes over to driving on the right (Laos, Cambodia, Myanmar, and most of
+// the world) and back. The world in 10° squares: each square with any land
+// keeping left has a file with every country's outline in it, cut to the square
+// and marked by side (so Vientiane, a kilometre across the Mekong from Thailand,
+// is on its own side); index.json lists those squares, and anywhere else keeps
+// right. A phone fetches only the squares its route goes through.
 //   node scripts/sides-data.mjs
 // Outlines from Natural Earth's 1:10m countries (public domain). Which countries
 // keep left: Wikipedia's "Left- and right-hand traffic" (CC BY-SA), checked by
 // hand; the list is below.
-import { writeFile } from 'node:fs/promises';
+import { mkdir, rm, writeFile } from 'node:fs/promises';
 
 const NE = 'https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_10m_admin_0_countries.geojson';
 const UA = 'Pintu sides-data (https://github.com/ashraviinrajthinagaraj/pintu)';
@@ -26,8 +28,8 @@ export const LEFT = [
   'GY', 'SR', 'JM', 'BS', 'BB', 'TT', 'AG', 'DM', 'GD', 'KN', 'LC', 'VC', 'AI', 'BM', 'VG', 'KY', 'MS', 'TC', 'VI', 'FK',
 ];
 
-const TOLERANCE = 0.004;     // degrees, about 400 m
-const NEIGHBOUR = 0.5;       // degrees: an outline of a country keeping right this close to one keeping left is kept too
+const TOLERANCE = 0.003;     // degrees, about 300 m
+export const TILE = 10;      // degrees
 const MIN_AREA = 0.0004;     // square degrees: islands smaller than about 5 km² are left out
 
 // Douglas–Peucker, keeping a ring closed: a closed ring is done in two halves,
@@ -69,12 +71,39 @@ const area = (ring) => Math.abs(ring.reduce((sum, [x, y], i) => {
 }, 0) / 2);
 
 const boxOf = (ring) => ring.reduce(([w, s, e, n], [x, y]) => [Math.min(w, x), Math.min(s, y), Math.max(e, x), Math.max(n, y)], [180, 90, -180, -90]);
-const near = (a, b, d) => a[0] - d <= b[2] && b[0] - d <= a[2] && a[1] - d <= b[3] && b[1] - d <= a[3];
+const overlaps = (a, b) => a[0] < b[2] && b[0] < a[2] && a[1] < b[3] && b[1] < a[3];
+export const tileKey = (lng, lat) => `${Math.floor((lng + 180) / TILE)}_${Math.floor((lat + 90) / TILE)}`;
 
-// The countries kept, from Natural Earth's GeoJSON: those keeping left, and the
-// outlines of those keeping right that come near them:
-// [{ cc, side, rings: [[lng, lat, lng, lat, ...]] }].
-export function shapesFrom(geojson, left = LEFT) {
+// A ring cut to a box (Sutherland–Hodgman): what's inside, still a closed ring,
+// or null if nothing is.
+export function clip(ring, [w, s, e, n]) {
+  let pts = ring;
+  const edges = [
+    [(p) => p[0] >= w, (a, b) => [w, a[1] + ((b[1] - a[1]) * (w - a[0])) / (b[0] - a[0])]],
+    [(p) => p[0] <= e, (a, b) => [e, a[1] + ((b[1] - a[1]) * (e - a[0])) / (b[0] - a[0])]],
+    [(p) => p[1] >= s, (a, b) => [a[0] + ((b[0] - a[0]) * (s - a[1])) / (b[1] - a[1]), s]],
+    [(p) => p[1] <= n, (a, b) => [a[0] + ((b[0] - a[0]) * (n - a[1])) / (b[1] - a[1]), n]],
+  ];
+  for (const [inside, cross] of edges) {
+    const out = [];
+    for (let i = 0; i < pts.length; i++) {
+      const a = pts[(i + pts.length - 1) % pts.length], b = pts[i];
+      if (inside(b)) {
+        if (!inside(a)) out.push(cross(a, b));
+        out.push(b);
+      } else if (inside(a)) out.push(cross(a, b));
+    }
+    pts = out;
+    if (!pts.length) return null;
+  }
+  if (pts.length < 3 || area(pts) < 1e-6) return null;
+  const [x0, y0] = pts[0], [xn, yn] = pts.at(-1);
+  return x0 === xn && y0 === yn ? pts : [...pts, pts[0]];
+}
+
+// Every country's outlines from Natural Earth's GeoJSON, simplified, with the side
+// it keeps to: [{ cc, side, ring, box }].
+export function outlinesFrom(geojson, left = LEFT) {
   const want = new Set(left);
   const all = [];
   for (const f of geojson.features || []) {
@@ -85,42 +114,71 @@ export function shapesFrom(geojson, left = LEFT) {
     for (const poly of polys) {
       for (const ring of poly) {
         if (area(ring) < MIN_AREA) continue;
-        all.push({ cc, side: want.has(cc) ? 'left' : 'right', ring, box: boxOf(ring) });
+        const simple = simplify(ring);
+        if (simple.length >= 4) all.push({ cc, side: want.has(cc) ? 'left' : 'right', ring: simple, box: boxOf(simple) });
       }
     }
   }
-  const leftBoxes = all.filter((x) => x.side === 'left').map((x) => x.box);
-  const out = [];
-  for (const { cc, side, ring, box } of all) {
-    if (side === 'right' && !leftBoxes.some((b) => near(box, b, NEIGHBOUR))) continue;
-    const s = simplify(ring);
-    if (s.length < 4) continue;
-    const flat = s.flatMap(([x, y]) => [+x.toFixed(3), +y.toFixed(3)]);
-    const had = out.find((x) => x.cc === cc);
-    if (had) had.rings.push(flat);
-    else out.push({ cc, side, rings: [flat] });
+  return all;
+}
+
+// The squares with land keeping left, each with every country's outlines cut to
+// it: Map key -> [{ cc, side, rings: [[lng, lat, ...]] }].
+export function tilesFrom(all) {
+  const keys = new Set();
+  for (const o of all) {
+    if (o.side !== 'left') continue;
+    const [w, s, e, n] = o.box;
+    for (let x = Math.floor(w / TILE) * TILE; x < e; x += TILE) for (let y = Math.floor(s / TILE) * TILE; y < n; y += TILE) keys.add(`${x},${y}`);
   }
-  return out.sort((a, b) => a.cc.localeCompare(b.cc));
+  const tiles = new Map();
+  for (const xy of keys) {
+    const [x, y] = xy.split(',').map(Number);
+    const box = [x, y, x + TILE, y + TILE];
+    const shapes = new Map();
+    for (const o of all) {
+      if (!overlaps(o.box, box)) continue;
+      const cut = clip(o.ring, box);
+      if (!cut) continue;
+      const flat = cut.flatMap(([a, b]) => [+a.toFixed(3), +b.toFixed(3)]);
+      const key = `${o.cc}:${o.side}`;
+      if (!shapes.has(key)) shapes.set(key, { cc: o.cc, side: o.side, rings: [] });
+      shapes.get(key).rings.push(flat);
+    }
+    const list = [...shapes.values()];
+    if (list.some((sh) => sh.side === 'left')) tiles.set(tileKey(x + 0.5, y + 0.5), list.sort((a, b) => a.cc.localeCompare(b.cc)));
+  }
+  return tiles;
 }
 
 async function main() {
   const res = await fetch(NE, { headers: { 'User-Agent': UA } });
   if (!res.ok) throw new Error(`Natural Earth ${res.status}`);
-  const shapes = shapesFrom(await res.json());
-  const found = new Set(shapes.map((s) => s.cc));
+  const all = outlinesFrom(await res.json());
+  const found = new Set(all.map((o) => o.cc));
   // Malaysia and its neighbours must be there, or something's wrong with the source.
   for (const cc of ['MY', 'SG', 'TH', 'ID', 'IN', 'JP', 'AU', 'GB', 'LA', 'KH', 'MM']) if (!found.has(cc)) throw new Error(`${cc} missing`);
-  const missing = LEFT.filter((cc) => !found.has(cc));
-  const json = {
-    about: "Countries where traffic keeps to the left (side 'left'), and the outlines of those keeping right near them (side 'right'), simplified to about 400 m from Natural Earth's 1:10m countries (public domain). Everywhere else keeps to the right. Built by scripts/sides-data.mjs.",
+  const tiles = tilesFrom(all);
+  const dir = new URL('../data/sides/', import.meta.url);
+  await rm(dir, { recursive: true, force: true });
+  await mkdir(dir, { recursive: true });
+  let bytes = 0, biggest = ['', 0];
+  for (const [key, outlines] of tiles) {
+    const text = `${JSON.stringify({ outlines })}\n`;
+    bytes += text.length;
+    if (text.length > biggest[1]) biggest = [key, text.length];
+    await writeFile(new URL(`${key}.json`, dir), text);
+  }
+  await writeFile(new URL('index.json', dir), `${JSON.stringify({
+    about: "Where traffic keeps to the left, in 10° squares: each square listed has a file with every country's outline in it, cut to the square and marked by side; anywhere else keeps to the right. Simplified to about 300 m from Natural Earth's 1:10m countries (public domain). Built by scripts/sides-data.mjs.",
     left: LEFT,
-    // "outlines", not "shapes" as before: an older Pintu, which took every
-    // outline for a country keeping left, then finds none and keeps left as it did.
-    outlines: shapes,
-  };
-  await writeFile(new URL('../data/sides.json', import.meta.url), `${JSON.stringify(json)}\n`);
-  const text = `${JSON.stringify(json)}\n`;
-  console.log(`${shapes.filter((s) => s.side === 'left').length} countries keeping left, ${shapes.filter((s) => s.side === 'right').length} near them keeping right, ${shapes.reduce((n, s) => n + s.rings.length, 0)} outlines, ${(text.length / 1024).toFixed(0)} KB; not found: ${missing.join(' ') || 'none'}`);
+    tile: TILE,
+    tiles: [...tiles.keys()].sort(),
+  })}\n`);
+  // The single file of before, no longer used.
+  await rm(new URL('../data/sides.json', import.meta.url), { force: true });
+  const missing = LEFT.filter((cc) => !all.some((o) => o.cc === cc));
+  console.log(`${tiles.size} squares, ${(bytes / 1024).toFixed(0)} KB in all, the biggest ${biggest[0]} at ${(biggest[1] / 1024).toFixed(0)} KB; not found: ${missing.join(' ') || 'none'}`);
 }
 
 if (import.meta.url === `file://${process.argv[1]}`) main().catch((e) => { console.error(e); process.exit(1); });
