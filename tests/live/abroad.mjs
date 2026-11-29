@@ -89,7 +89,7 @@ for (const [name, lat, lng] of [['Hat Yai', 7.0086, 100.4747], ['Singapore', 1.2
 }
 
 console.log('\n== Which side traffic keeps to (data/sides.json), on real drives');
-for (const [name, from, to] of [['Udon Thani to Vientiane', [102.79, 17.41], [102.6, 17.96]], ['Aranyaprathet to Siem Reap', [102.5, 13.69], [103.86, 13.36]], ['Kuala Lumpur to Hat Yai', [101.6869, 3.139], [100.4747, 7.0086]]]) {
+for (const [name, from, to] of [['Udon Thani to Vang Vieng, over the Friendship Bridge', [102.79, 17.41], [102.4497, 18.9235]], ['Aranyaprathet to Siem Reap', [102.5, 13.69], [103.86, 13.36]], ['Kuala Lumpur to Hat Yai', [101.6869, 3.139], [100.4747, 7.0086]]]) {
   const [route] = await fetchRoutes({ from: { lng: from[0], lat: from[1], name: '' }, to: { lng: to[0], lat: to[1], name: '' }, stops: [], mode: 'car', alternates: 0 }, { fetchImpl: withUa, providers: CONFIG.routing.filter((p) => p.name === 'fossgis') }).catch((e) => { console.log(`  ${name}: no route, ${e.message}`); return []; });
   if (!route) continue;
   const spans = await findSides(route, { fetchImpl: withUa });
