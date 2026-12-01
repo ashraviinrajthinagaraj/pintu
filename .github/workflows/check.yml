@@ -26,3 +26,12 @@ jobs:
           curl -sS -H "$O" "$S/share?id=$ID" | cut -c1-120; echo
           curl -sS -H "$O" -H "$T" -d "{\"id\":\"$ID\",\"key\":\"$KEY\"}" "$S/share/end"; echo
           echo "== Hub: reports near KLCC"; curl -sS -H "$O" "$S/reports?bbox=101.6,3.1,101.8,3.2" | cut -c1-120; echo
+          echo "== Food: a room of two places in the sea, a vote, and the count"
+          R=$(curl -sS -H "$O" -H "$T" -d '{"device":"checkcheckcheckc","places":[{"key":"0.0001,0.0001","name":"Check A","lng":0.0001,"lat":0.0001},{"key":"0.0002,0.0002","name":"Check B","lng":0.0002,"lat":0.0002}]}' "$S/food/room/start")
+          echo "$R" | cut -c1-160; echo
+          RID=$(echo "$R" | sed -n 's/.*"id":"\([a-z2-9]*\)".*/\1/p')
+          curl -sS -H "$O" -H "$T" -d "{\"id\":\"$RID\",\"member\":\"checkcheck\",\"votes\":{\"0.0002,0.0002\":1}}" "$S/food/room/vote" | cut -c1-200; echo
+          echo "== Food: Dah buka? in the sea, and what's been said there"
+          curl -sS -H "$O" -H "$T" -d '{"device":"checkcheckcheckc","place":"0.0001,0.0001","lng":0.0001,"lat":0.0001,"open":true}' "$S/food/said/add"; echo
+          curl -sS -H "$O" "$S/food/said?bbox=-0.1,-0.1,0.1,0.1" | cut -c1-160; echo
+          echo "== Food: this week's Lawan (looked at, not voted in)"; curl -sS -H "$O" "$S/food/lawan" | cut -c1-200; echo
