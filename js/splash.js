@@ -66,6 +66,12 @@ export const motifSvg = (name) => (MOTIFS[name] ? `<svg viewBox="0 0 24 24" aria
 
 // What's new, said once when Pintu opens after updating itself to that version.
 export const WHATS_NEW = {
+  '0.10.82': {
+    ms: 'Banyak yang baharu dalam Makan: titik "buka", Supper, pasar malam ikut hari, Makan apa?, bilik Makan mana?, Dah buka?, pasport makan, Lawan mingguan dan Tahun makan.',
+    en: 'Lots new in Food: the "open" dot, Supper, pasar malam by night, What to eat?, Where we makan? rooms, Open now?, a food passport, the weekly Lawan and your makan year.',
+    zh: '美食有很多新功能：营业圆点、宵夜、按星期看夜市、吃什么？、一起选去哪里吃、开了吗？、美食护照、每周对决和美食年。',
+    ta: 'உணவில் பல புதியவை: திறப்புப் புள்ளி, இரவு உணவு, நாள்வாரி இரவுச் சந்தை, என்ன சாப்பிட?, எங்கே சாப்பிடலாம் அறைகள், திறந்திருக்கிறதா?, உணவுக் கடவுச்சீட்டு, வாரப் போட்டி, உணவு ஆண்டு.',
+  },
   '0.10.81': {
     ms: 'Makan: titik berwarna tunjuk sejauh mana pasti sesebuah tempat buka, mod Supper untuk lewat malam, pasar malam ikut hari, dan "tiada babi, tiada lard".',
     en: 'Food: a coloured dot shows how sure it is a place is open, Supper for late at night, pasar malam by night, and "no pork, no lard".',

@@ -114,6 +114,8 @@ export function parseNearby(json) {
         halal: halalOf({ name: tags.name || '', brand: tags.brand || '', tags }),
         ...(tags.cuisine ? { cuisine: tags.cuisine } : {}),
         ...(tags.brand ? { brand: tags.brand } : {}),
+        // How much the map says about it, beyond where it is (hidden gems want some).
+        detail: ['cuisine', 'opening_hours', 'website', 'phone', 'contact:phone', 'description', 'diet:halal', 'outdoor_seating', 'takeaway', 'delivery'].filter((k) => tags[k]).length,
       } : {}),
       // What a toilet has, and which way a viewpoint looks.
       ...(tags.amenity === 'toilets' ? { toilet: { fee: tags.fee || '', wheelchair: tags.wheelchair || '', changing: tags.changing_table || '' } } : {}),

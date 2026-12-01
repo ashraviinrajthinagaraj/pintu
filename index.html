@@ -929,6 +929,11 @@
   <!-- Food: supper, and the rest of the food tools -->
   <div id="explore-food" class="food-tools" hidden>
     <button id="food-supper" class="halal-btn food-tool" type="button" aria-pressed="false"></button>
+    <button id="food-spin" class="halal-btn food-tool" type="button"></button>
+    <button id="food-room" class="halal-btn food-tool" type="button"></button>
+    <button id="food-try" class="halal-btn food-tool" type="button" aria-pressed="false"></button>
+    <button id="food-gems" class="halal-btn food-tool" type="button" aria-pressed="false"></button>
+    <button id="food-pass" class="halal-btn food-tool" type="button"></button>
   </div>
   <!-- Pasar malam: which night -->
   <div id="explore-days" class="day-chips" role="group" hidden></div>
@@ -952,10 +957,102 @@
     <ol id="placecard-deps-list" class="deps-list"></ol>
     <p id="placecard-deps-note" class="deps-note"></p>
   </div>
+  <!-- A place to eat: how sure it's open, "Dah buka?", Nak cuba, Top makan, its stamps -->
+  <div id="placecard-food" class="food-card" hidden>
+    <p id="placecard-open" class="food-open"></p>
+    <div class="food-said" role="group" aria-labelledby="placecard-said-q">
+      <span id="placecard-said-q" class="food-said-q"></span>
+      <button id="placecard-said-open" class="halal-btn said-btn is-open" type="button"></button>
+      <button id="placecard-said-shut" class="halal-btn said-btn is-shut" type="button"></button>
+    </div>
+    <div class="food-actions">
+      <button id="placecard-try" class="halal-btn food-tool" type="button" aria-pressed="false"></button>
+      <button id="placecard-top" class="halal-btn food-tool" type="button" aria-pressed="false" hidden></button>
+    </div>
+    <p id="placecard-pass" class="food-pass"></p>
+  </div>
   <button id="placecard-go" class="plate plate-btn sheet-action" type="button"></button>
   <div class="car-links">
     <button id="placecard-share" class="link-btn" type="button"></button>
     <button id="placecard-fix" class="link-btn" type="button"></button>
+  </div>
+</section>
+
+<!-- Makan apa? A place picked for you -->
+<section id="foodspin" class="sheet sheet-auto" hidden>
+  <div class="sheet-grip" aria-hidden="true"></div>
+  <div class="sheet-head">
+    <button id="foodspin-back" class="icon-btn" type="button"></button>
+    <div class="dest-title"><h2 id="foodspin-title"></h2><p id="foodspin-hint"></p></div>
+  </div>
+  <div id="foodspin-window" class="spin-window" aria-live="polite"><strong id="foodspin-name"></strong><span id="foodspin-line"></span></div>
+  <button id="foodspin-go" class="plate plate-btn sheet-action" type="button"></button>
+  <div class="car-links">
+    <button id="foodspin-again" class="link-btn" type="button"></button>
+    <button id="foodspin-see" class="link-btn" type="button"></button>
+  </div>
+</section>
+
+<!-- Where we makan? Friends choose together -->
+<section id="foodroom" class="sheet sheet-auto" hidden>
+  <div class="sheet-grip" aria-hidden="true"></div>
+  <div class="sheet-head">
+    <button id="foodroom-back" class="icon-btn" type="button"></button>
+    <div class="dest-title"><h2 id="foodroom-title"></h2><p id="foodroom-sub"></p></div>
+  </div>
+  <div id="foodroom-share" class="room-share" hidden>
+    <span id="foodroom-code-label" class="room-code-label"></span><strong id="foodroom-code" class="room-code"></strong>
+    <button id="foodroom-send" class="halal-btn" type="button"></button>
+  </div>
+  <div id="foodroom-start" class="room-start" hidden>
+    <p id="foodroom-start-text"></p>
+    <button id="foodroom-make" class="plate plate-btn" type="button"></button>
+    <div class="room-join">
+      <input id="foodroom-code-in" class="text-input" type="text" maxlength="6" autocomplete="off" autocapitalize="characters" enterkeyhint="go">
+      <button id="foodroom-join" class="halal-btn" type="button"></button>
+    </div>
+  </div>
+  <div id="foodroom-card" class="vote-card" hidden>
+    <span id="foodroom-count" class="vote-count"></span>
+    <strong id="foodroom-place"></strong>
+    <span id="foodroom-about"></span>
+    <div class="vote-btns">
+      <button id="foodroom-no" class="vote-btn vote-no" type="button"></button>
+      <button id="foodroom-yes" class="vote-btn vote-yes" type="button"></button>
+    </div>
+  </div>
+  <ol id="foodroom-tally" class="room-tally" hidden></ol>
+  <button id="foodroom-go" class="plate plate-btn sheet-action" type="button" hidden></button>
+  <div class="car-links"><button id="foodroom-again" class="link-btn" type="button" hidden></button></div>
+  <p id="foodroom-status" class="route-status" role="status"></p>
+</section>
+
+<!-- Your food passport: stamps, badges, Top makan, Lawan, your makan year -->
+<section id="foodpass" class="sheet sheet-tall" hidden>
+  <div class="sheet-grip" aria-hidden="true"></div>
+  <div class="sheet-head">
+    <button id="foodpass-back" class="icon-btn" type="button"></button>
+    <div class="dest-title"><h2 id="foodpass-title"></h2><p><span id="foodpass-flame" class="pass-flame" hidden></span><span id="foodpass-sub"></span></p></div>
+  </div>
+  <div class="pass-body">
+    <dl id="foodpass-stats" class="pass-stats"></dl>
+    <button id="foodpass-year" class="plate plate-btn" type="button" hidden></button>
+    <div id="foodpass-lawan" class="lawan" hidden>
+      <h3 id="foodpass-lawan-title"></h3>
+      <div class="lawan-pair">
+        <button id="lawan-0" class="lawan-btn" type="button" aria-pressed="false"></button>
+        <button id="lawan-1" class="lawan-btn" type="button" aria-pressed="false"></button>
+      </div>
+      <p id="foodpass-lawan-note" class="pass-note"></p>
+    </div>
+    <h3 id="foodpass-top-title"></h3>
+    <p id="foodpass-top-none" class="pass-note"></p>
+    <ol id="foodpass-top" class="pass-top"></ol>
+    <h3 id="foodpass-badges-title"></h3>
+    <ul id="foodpass-badges" class="pass-badges"></ul>
+    <h3 id="foodpass-places-title"></h3>
+    <p id="foodpass-none" class="pass-note"></p>
+    <ul id="foodpass-places" class="pass-places"></ul>
   </div>
 </section>
 

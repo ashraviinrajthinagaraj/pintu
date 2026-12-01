@@ -1745,6 +1745,39 @@ Explore's "Makan" (`js/food.js`) is for finding somewhere to eat, choosing, and 
   bets first: open by their hours for half an hour more at least, or all night; then those people
   there said were open lately; then the kinds often open late in Malaysia (mamak, nasi kandar, any
   with "24 jam" in the name), said as such, never as open. Known shut is left out.
+- **A place's card**: tapping a food place shows its card first (other kinds still go straight to
+  the route): how sure it's open, "Dah buka?" (Buka / Tutup), "Nak cuba", "Top makan" once
+  stamped, its stamps, and "Pergi ke sini". Places to eat tapped on the map have it too.
+- **Dah buka?**: answered by someone within 300 m of the place, it's on the list at once and goes
+  to Pintu's server with the place (its OpenStreetMap id, or where it is), open or shut, and a
+  random code for the phone, no name or account (`/food/said/add`, kept a day; what's handed out
+  is the last three hours, without the codes). One answer a phone a place in half an hour.
+- **Makan apa?**: names roll past and stop on one, from the list as it stands (halal, supper and
+  all): those not known shut, or only the open ones if there are three or more. Shake the phone for
+  a spin, or another. "Pergi ke sini", "Pusing lagi", "Lihat tempat". No rolling with reduced motion.
+- **Makan mana? (Bersama)**: a room with the eight nearest places on the list not known shut, on
+  Pintu's server (`/food/room/*`), with a six-letter code and a link (`?makan=code`) to send. Each
+  friend goes through the places, Nak or Tak nak (buttons, or swipe right or left), and everyone
+  sees how many want each, the most wanted first; who chose what isn't handed out, only names
+  people gave Pintu. A room goes a day after its last vote; twenty friends at most.
+- **Nak cuba**: places kept to try, on the phone, nearest first in their own list; one you say is
+  open at, while there, comes off it.
+- **Permata (hidden gems)**: Pintu has no ratings, so these are independent places, not chains or
+  fast food, with their cooking (or a few other things) on the map, that you haven't stamped,
+  nearest first. Said as such, never as "the best".
+- **Pasport makan**: a stamp (cop) for each place, once a day: for "Dah buka? Buka" while there,
+  or for arriving there with Pintu. 20 points for a first stamp somewhere, 5 for going back, 10 for a
+  "Dah buka?" (once a place in six hours); a streak of days in a row with either; twelve badges
+  (lencana): first stamp, 10 and 50 places, 5 mamak, 5 kopitiam, 5 times after 11 pm, 3 pasar malam,
+  3 states, one abroad, 8 kinds of cooking, 20 "Dah buka?"s, a week in a row. On the phone only.
+- **Top makan**: your favourites from the places stamped, in your own order (up, down, out), ten
+  at most.
+- **Lawan**: each week, two Malaysian dishes or drinks (nasi lemak or roti canai, teh tarik or
+  kopi O...), one vote a phone, changed if voted again, with everyone's count once you've voted
+  and last week's winner (`/food/lawan`, by ISO week, Malaysia time; kept a year).
+- **Tahun makan**: your year in food, as cards like the driving year's: places stamped, new
+  ones, the most visited, the cooking had most, the latest supper, the longest run, the states,
+  the badges, your Top makan, and a line to share.
 
 ## Photos of a place
 

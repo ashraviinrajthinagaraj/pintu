@@ -7,6 +7,8 @@
 //   a parking reminder: when the time paid ends (gone an hour after it ends)
 //   toll fares drivers say they paid, at a plaza and after which plaza (a year)
 //   map fixes: a light, bump or camera missing from the map, or one that's gone (two years)
+//   food: a room friends choose where to eat in (a day), "Dah buka?" (a day),
+//         and each week's Lawan vote (a year)
 //
 // One Durable Object holds it all in its own small SQLite database. Nothing here
 // says who anyone is: names are whatever people type, and a phone is a random code.
@@ -63,6 +65,20 @@ export const MARK_SAME_M = 30;
 const MARK_REF = /^(node|way|mark)\/\d{1,12}$/;
 const MARKS_BOX_DEG = 8;
 const PUSH_SUB = 'https://ashraviinrajthinagaraj.github.io/pintu/';
+// Food. "Where we makan?": a room with a few places in it, where friends each say
+// which they'd go to. "Dah buka?": someone at a place says it's open, or shut.
+// Lawan: each week, two things to eat, and which everyone would have.
+export const ROOM_MS = 24 * 3600e3;            // a room lasts a day from its last vote
+export const ROOM_PLACES_MAX = 12;
+export const ROOM_MEMBERS_MAX = 20;
+export const ROOMS_PER_DAY = 20;               // one phone, in a day
+export const SAID_KEEP_MS = 24 * 3600e3;
+export const SAID_SHOWN_MS = 3 * 3600e3;       // what's handed out: the last three hours
+export const SAID_PER_DAY = 60;
+export const SAID_AGAIN_MS = 30 * 60e3;        // the same phone at the same place: one answer in this long
+const SAID_BOX_DEG = 0.5;
+export const LAWAN_KEEP_MS = 400 * 86400e3;
+const FOOD_PLACE = /^((node|way|relation)\/\d{1,12}|-?\d{1,3}\.\d{4},-?\d{1,3}\.\d{4})$/;
 
 // Push services the server will send to, and nothing else.
 const PUSH_HOSTS = /^(fcm\.googleapis\.com|android\.googleapis\.com|updates\.push\.services\.mozilla\.com|web\.push\.apple\.com|[a-z0-9-]+\.push\.apple\.com|[a-z0-9-]+\.notify\.windows\.com)$/;
@@ -86,6 +102,11 @@ CREATE TABLE IF NOT EXISTS moves (id TEXT PRIMARY KEY, data TEXT, made INTEGER);
 CREATE TABLE IF NOT EXISTS hike_watchers (hike TEXT, endpoint TEXT, lang TEXT, message TEXT, message_at INTEGER, PRIMARY KEY (hike, endpoint));
 CREATE TABLE IF NOT EXISTS guards (id TEXT PRIMARY KEY, key TEXT, name TEXT, made INTEGER, alert TEXT, alert_at INTEGER, ok_at INTEGER, test INTEGER);
 CREATE TABLE IF NOT EXISTS guard_watchers (guard TEXT, endpoint TEXT, lang TEXT, message TEXT, message_at INTEGER, PRIMARY KEY (guard, endpoint));
+CREATE TABLE IF NOT EXISTS food_rooms (id TEXT PRIMARY KEY, places TEXT, made INTEGER, touched INTEGER, device TEXT);
+CREATE TABLE IF NOT EXISTS food_votes (room TEXT, member TEXT, name TEXT, votes TEXT, at INTEGER, PRIMARY KEY (room, member));
+CREATE TABLE IF NOT EXISTS food_said (id INTEGER PRIMARY KEY AUTOINCREMENT, place TEXT, lng REAL, lat REAL, open INTEGER, at INTEGER, device TEXT);
+CREATE INDEX IF NOT EXISTS food_said_at ON food_said (lat, lng);
+CREATE TABLE IF NOT EXISTS lawan_votes (week TEXT, device TEXT, pick INTEGER, at INTEGER, PRIMARY KEY (week, device));
 `;
 
 /* ---------- Checking what phones send ---------- */
@@ -99,6 +120,26 @@ const isId = (s, n) => typeof s === 'string' && s.length === n && [...s].every((
 
 const text = (s, max) => (typeof s === 'string' ? s.replace(/<[^>]*>/g, '').replace(/[\u0000-\u001f\u007f<>]/g, ' ').replace(/\s+/g, ' ').trim().slice(0, max) : '');
 const finite = (v, lo, hi) => (typeof v === 'number' && Number.isFinite(v) && v >= lo && v <= hi ? v : null);
+
+// A place in a food room, as the phone sends it: its key (its OpenStreetMap id,
+// or where it is), its name, where it is, and a word or two about it.
+export function cleanFoodPlace(p) {
+  const at = cleanPoint(p);
+  const key = typeof p?.key === 'string' && FOOD_PLACE.test(p.key) ? p.key : null;
+  const name = text(p?.name, 80);
+  if (!at || !key || !name) return null;
+  return { key, name, lng: at.lng, lat: at.lat, about: text(p.about, 60), halal: ['yes', 'likely', 'porkfree'].includes(p.halal) ? p.halal : null };
+}
+
+// The week a moment is in, Malaysia time, as ISO 8601 numbers it: "2026-W49".
+export function weekOf(now) {
+  const d = new Date(now + LOCAL_OFFSET_MS);
+  const day = (d.getUTCDay() + 6) % 7;                 // Monday 0
+  const thursday = new Date(Date.UTC(d.getUTCFullYear(), d.getUTCMonth(), d.getUTCDate() - day + 3));
+  const year = thursday.getUTCFullYear();
+  const week = 1 + Math.floor((thursday - Date.UTC(year, 0, 1)) / (7 * 86400e3));
+  return `${year}-W${String(week).padStart(2, '0')}`;
+}
 
 export function cleanPoint(p) {
   const lng = finite(p?.lng, -180, 180), lat = finite(p?.lat, -90, 90);
@@ -466,6 +507,13 @@ export class Hub {
       case '/guard': return this.guardGet(q.get('id'), q.get('key'));
       case '/move/put': return this.movePut(body);
       case '/move': return this.moveGet(q.get('id'));
+      case '/food/room/start': return this.roomStart(body);
+      case '/food/room/vote': return this.roomVote(body);
+      case '/food/room': return this.roomGet(q.get('id'));
+      case '/food/said/add': return this.saidAdd(body);
+      case '/food/said': return this.saidList(q.get('bbox'));
+      case '/food/lawan/vote': return this.lawanVote(body);
+      case '/food/lawan': return this.lawanGet(q.get('device'));
       case '/cron': return json(await this.cron());
       case '/follow': return this.follow(q.get('u'));
       default: return nope('not found', 404);
@@ -990,6 +1038,104 @@ export class Hub {
     return json({ marks: rows });
   }
 
+  /* ----- Food ----- */
+
+  // "Where we makan?": a room with the places to choose from, opened by one phone.
+  roomStart(b) {
+    const device = isId(b?.device, 16) ? b.device : null;
+    const places = Array.isArray(b?.places) ? b.places.slice(0, ROOM_PLACES_MAX).map(cleanFoodPlace) : null;
+    if (!device || !places || places.length < 2 || places.some((p) => !p)) return nope('not a room');
+    const now = this.now();
+    if (this.row('SELECT COUNT(*) AS n FROM food_rooms WHERE device = ? AND made > ?', device, now - 86400e3).n >= ROOMS_PER_DAY) return nope('too many', 429);
+    let id = randomId(6);
+    while (this.row('SELECT id FROM food_rooms WHERE id = ?', id)) id = randomId(6);
+    this.run('INSERT INTO food_rooms (id, places, made, touched, device) VALUES (?, ?, ?, ?, ?)', id, JSON.stringify(places), now, now, device);
+    return json({ id, ...this.roomState(id) });
+  }
+
+  // Which places each friend would go to: { key: 1 (yes) or 0 (no) }, sent again as they change.
+  roomVote(b) {
+    const id = isId(b?.id, 6) ? b.id : null;
+    const member = isId(b?.member, 10) ? b.member : null;
+    const room = id ? this.row('SELECT * FROM food_rooms WHERE id = ?', id) : null;
+    if (!room || !member) return nope('no such room', 404);
+    const keys = new Set(JSON.parse(room.places).map((p) => p.key));
+    const votes = {};
+    for (const [k, v] of Object.entries(b?.votes && typeof b.votes === 'object' ? b.votes : {})) if (keys.has(k) && (v === 0 || v === 1)) votes[k] = v;
+    const known = this.row('SELECT member FROM food_votes WHERE room = ? AND member = ?', id, member);
+    if (!known && this.row('SELECT COUNT(*) AS n FROM food_votes WHERE room = ?', id).n >= ROOM_MEMBERS_MAX) return nope('room full', 429);
+    const now = this.now();
+    this.run('INSERT OR REPLACE INTO food_votes (room, member, name, votes, at) VALUES (?, ?, ?, ?, ?)', id, member, text(b.name, 24), JSON.stringify(votes), now);
+    this.run('UPDATE food_rooms SET touched = ? WHERE id = ?', now, id);
+    return json(this.roomState(id));
+  }
+
+  roomGet(id) {
+    if (!isId(id, 6) || !this.row('SELECT id FROM food_rooms WHERE id = ?', id)) return nope('no such room', 404);
+    return json(this.roomState(id));
+  }
+
+  // The places, and for each how many would go; who has voted, by name if they gave one. Not who chose what.
+  roomState(id) {
+    const room = this.row('SELECT * FROM food_rooms WHERE id = ?', id);
+    const places = JSON.parse(room.places);
+    const votes = this.rows('SELECT name, votes FROM food_votes WHERE room = ? ORDER BY at', id);
+    const tally = Object.fromEntries(places.map((p) => [p.key, 0]));
+    for (const v of votes) for (const [k, yes] of Object.entries(JSON.parse(v.votes || '{}'))) if (yes === 1 && k in tally) tally[k]++;
+    return { places, tally, voters: votes.length, names: votes.map((v) => v.name).filter(Boolean), made: room.made };
+  }
+
+  // "Dah buka?": someone at a place says whether it's open. One answer per phone per place in half an hour.
+  saidAdd(b) {
+    const device = isId(b?.device, 16) ? b.device : null;
+    const place = typeof b?.place === 'string' && FOOD_PLACE.test(b.place) ? b.place : null;
+    const at = cleanPoint(b);
+    if (!device || !place || !at || typeof b.open !== 'boolean') return nope('not a check-in');
+    const now = this.now();
+    if (this.row('SELECT COUNT(*) AS n FROM food_said WHERE device = ? AND at > ?', device, now - 86400e3).n >= SAID_PER_DAY) return nope('too many', 429);
+    const again = this.row('SELECT id FROM food_said WHERE device = ? AND place = ? AND at > ?', device, place, now - SAID_AGAIN_MS);
+    if (again) this.run('UPDATE food_said SET open = ?, at = ? WHERE id = ?', b.open ? 1 : 0, now, again.id);
+    else this.run('INSERT INTO food_said (place, lng, lat, open, at, device) VALUES (?, ?, ?, ?, ?, ?)', place, at.lng, at.lat, b.open ? 1 : 0, now, device);
+    return json({ ok: true });
+  }
+
+  // What people said in an area in the last three hours: [{ place, open, at }], newest first.
+  saidList(bbox) {
+    const box = String(bbox || '').split(',').map(Number);
+    if (box.length !== 4 || box.some((v) => !Number.isFinite(v))) return nope('which area?');
+    const [w, s, e, n] = box;
+    if (e <= w || n <= s || e - w > SAID_BOX_DEG || n - s > SAID_BOX_DEG) return nope('too big an area');
+    const rows = this.rows('SELECT place, open, at FROM food_said WHERE lat BETWEEN ? AND ? AND lng BETWEEN ? AND ? AND at > ? ORDER BY at DESC LIMIT 2000', s, n, w, e, this.now() - SAID_SHOWN_MS);
+    return json({ said: rows.map((r) => ({ place: r.place, open: r.open === 1, at: r.at })) });
+  }
+
+  // Lawan: this week's vote, one per phone (changed if sent again).
+  lawanVote(b) {
+    const device = isId(b?.device, 16) ? b.device : null;
+    const week = weekOf(this.now());
+    if (!device || b?.week !== week || (b.pick !== 0 && b.pick !== 1)) return nope('not a vote');
+    this.run('INSERT OR REPLACE INTO lawan_votes (week, device, pick, at) VALUES (?, ?, ?, ?)', week, device, b.pick, this.now());
+    return json(this.lawanState(device));
+  }
+
+  lawanGet(device) {
+    return json(this.lawanState(isId(device, 16) ? device : null));
+  }
+
+  // This week's count, and last week's; and what this phone picked this week.
+  lawanState(device) {
+    const now = this.now();
+    const week = weekOf(now);
+    const last = weekOf(now - 7 * 86400e3);
+    const count = (w) => {
+      const t = [0, 0];
+      for (const r of this.rows('SELECT pick, COUNT(*) AS n FROM lawan_votes WHERE week = ? GROUP BY pick', w)) t[r.pick] = r.n;
+      return t;
+    };
+    const mine = device ? this.row('SELECT pick FROM lawan_votes WHERE week = ? AND device = ?', week, device) : null;
+    return { week, tally: count(week), last: { week: last, tally: count(last) }, mine: mine ? mine.pick : null };
+  }
+
   /* ----- Parking reminders ----- */
 
   remindSet(b) {
@@ -1107,6 +1253,10 @@ export class Hub {
     this.run('DELETE FROM hikes WHERE started < ? OR (ended > 0 AND ended < ?)', now - HIKE_MAX_MS - HIKE_KEEP_MS, now - HIKE_KEEP_MS);
     this.run('DELETE FROM hike_watchers WHERE hike NOT IN (SELECT id FROM hikes)');
     this.run('DELETE FROM moves WHERE made < ?', now - MOVE_KEEP_MS);
+    this.run('DELETE FROM food_votes WHERE room IN (SELECT id FROM food_rooms WHERE touched < ?)', now - ROOM_MS);
+    this.run('DELETE FROM food_rooms WHERE touched < ?', now - ROOM_MS);
+    this.run('DELETE FROM food_said WHERE at < ?', now - SAID_KEEP_MS);
+    this.run('DELETE FROM lawan_votes WHERE at < ?', now - LAWAN_KEEP_MS);
     // An invitation nobody took up is let go; one with someone looking out stays.
     this.run('DELETE FROM guards WHERE made < ? AND id NOT IN (SELECT guard FROM guard_watchers)', now - GUARD_IDLE_MS);
     const due = this.rows('SELECT * FROM commuters').filter((c) => commuteDue(c, now)).slice(0, COMMUTE_PER_RUN);

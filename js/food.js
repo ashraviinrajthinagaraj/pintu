@@ -85,3 +85,246 @@ export function eveningOf(weekday, now = Date.now()) {
   return Date.UTC(local.getUTCFullYear(), local.getUTCMonth(), local.getUTCDate() + ahead, 19) - MYT;
 }
 export const weekdayNow = (now = Date.now()) => new Date(now + MYT).getUTCDay();
+
+/* ---------- Makan apa? ---------- */
+
+// What a spin picks from: places not known to be shut; and if a few are open
+// by their hours, or said open, only those.
+export function spinPool(places, sureOf) {
+  const live = places.filter((p) => { const l = sureOf(p).level; return l !== 'shut' && l !== 'doubt'; });
+  const open = live.filter((p) => { const l = sureOf(p).level; return l === 'open' || l === 'maybe'; });
+  return open.length >= 3 ? open : live;
+}
+// One of them, not the same as last time if there's a choice.
+export function spinPick(pool, { rand = Math.random, not = null, keyOf = (p) => p.id } = {}) {
+  const from = pool.length > 1 && not != null ? pool.filter((p) => keyOf(p) !== not) : pool;
+  return from.length ? from[Math.floor(rand() * from.length)] : null;
+}
+
+// A shake: the phone swung hard twice within a moment (then a rest before the
+// next). Fed devicemotion's acceleration, with or without gravity, and the time.
+export function shakeWatcher({ force = 14, within = 700, rest = 1500 } = {}) {
+  let first = -Infinity, last = -Infinity;
+  return ({ x = 0, y = 0, z = 0 } = {}, t, { gravity = false } = {}) => {
+    const m = Math.hypot(x || 0, y || 0, z || 0);
+    if ((gravity ? Math.abs(m - 9.81) : m) < force || t - last < rest) return false;
+    if (t - first <= within && t - first > 80) { first = -Infinity; last = t; return true; }
+    first = t;
+    return false;
+  };
+}
+
+/* ---------- Hidden gems ---------- */
+
+// Places of their own, not chains or fast food, with their cooking (or more
+// than a name) on the map, that you haven't been to: nearest first. Pintu has
+// no ratings, so these aren't "the best": just the ones it'd be easy to miss.
+export function gems(places, { tried = new Set(), keyOf, chain }) {
+  return places.filter((p) => p.name && !chain(p) && p.kind !== 'fast_food' && !tried.has(keyOf(p)) && (p.cuisine || (p.detail || 0) >= 2))
+    .sort((a, b) => (a.distance ?? 0) - (b.distance ?? 0));
+}
+
+/* ---------- Where we makan? ---------- */
+
+export const ROOM_PICK = 8;
+// The places a room offers: not known to be shut, nearest first, at most eight.
+export function roomPlaces(places, sureOf) {
+  return places.filter((p) => { const l = sureOf(p).level; return l !== 'shut' && l !== 'doubt'; }).slice(0, ROOM_PICK);
+}
+// How a room's vote stands: each place with how many would go, most first (in
+// the order they were offered when it's even); the winner once anyone's voted.
+export function roomResult(state) {
+  const order = (state?.places || []).map((p, i) => ({ place: p, yes: state.tally?.[p.key] || 0, i }));
+  const ranked = order.sort((a, b) => b.yes - a.yes || a.i - b.i).map(({ place, yes }) => ({ place, yes }));
+  return { ranked, winner: ranked[0]?.yes ? ranked[0] : null, voters: state?.voters || 0 };
+}
+
+/* ---------- Your food passport ---------- */
+
+const DAY = 86400e3;
+export const localDay = (ms) => new Date(ms + MYT).toISOString().slice(0, 10);
+export const STAMP_NEAR_M = 150;           // a stamp for being there: this close
+export const SAID_POINTS_EVERY_MS = 6 * 3600e3;
+export const POINTS = { said: 10, first: 20, again: 5 };
+export const LOG_MAX = 1500;
+
+export const emptyPass = () => ({ places: {}, log: [], said: [], points: 0, badges: {}, top: [] });
+
+// A stamp for being at a place: the first there earns more than a visit back.
+// Once a day a place. { pass, fresh, earned } (fresh: the first ever there).
+export function stamp(pass, place, { key, at = Date.now(), state = null, abroad = false } = {}) {
+  const p = structuredClone(pass || emptyPass());
+  const had = p.places[key];
+  const day = localDay(at);
+  if (had && localDay(had.last) === day) return { pass: p, fresh: false, earned: 0, again: true };
+  const fresh = !had;
+  p.places[key] = {
+    name: place.name || had?.name || '',
+    lng: place.lng, lat: place.lat,
+    cuisine: place.cuisine || had?.cuisine || '',
+    kind: place.kind || had?.kind || '',
+    ...(state || had?.state ? { state: state || had.state } : {}),
+    ...(abroad || had?.abroad ? { abroad: true } : {}),
+    first: had?.first || at,
+    last: at,
+    visits: (had?.visits || 0) + 1,
+  };
+  const earned = fresh ? POINTS.first : POINTS.again;
+  p.points += earned;
+  p.log = [...p.log, { k: key, at }].slice(-LOG_MAX);
+  return { pass: p, fresh, earned, again: false };
+}
+
+// "Dah buka?" answered: points, at most once a place in six hours.
+export function saidPoints(pass, key, open, at = Date.now()) {
+  const p = structuredClone(pass || emptyPass());
+  const lately = p.said.some((s) => s.k === key && at - s.at < SAID_POINTS_EVERY_MS);
+  p.said = [...p.said, { k: key, open: !!open, at }].slice(-LOG_MAX);
+  const earned = lately ? 0 : POINTS.said;
+  p.points += earned;
+  return { pass: p, earned };
+}
+
+// The days you did something (a stamp or a "Dah buka?"), and the run of them
+// up to today (or yesterday: today isn't over).
+export function streakOf(pass, now = Date.now()) {
+  const days = new Set([...(pass?.log || []), ...(pass?.said || [])].map((x) => localDay(x.at)));
+  let d = localDay(now);
+  if (!days.has(d)) d = localDay(now - DAY);
+  let n = 0;
+  for (let t = Date.parse(`${d}T12:00:00Z`); days.has(new Date(t).toISOString().slice(0, 10)); t -= DAY) n++;
+  return n;
+}
+// The longest run there's been (in one year, if given).
+export function longestStreak(pass, year = null) {
+  const days = [...new Set([...(pass?.log || []), ...(pass?.said || [])].map((x) => localDay(x.at)))].filter((d) => !year || d.startsWith(String(year))).sort();
+  let best = 0, run = 0, prev = null;
+  for (const d of days) {
+    run = prev && Date.parse(d) - Date.parse(prev) === DAY ? run + 1 : 1;
+    best = Math.max(best, run);
+    prev = d;
+  }
+  return best;
+}
+
+const MAMAK = /(^|;)\s*(mamak|indian_muslim|nasi_kandar)\s*(;|$)/i;
+const KOPITIAM = /(^|;)\s*(coffee_shop|kopitiam)\s*(;|$)/i;
+const localHour = (ms) => new Date(ms + MYT).getUTCHours();
+
+// The badges (lencana), each with what earns it.
+export const BADGES = [
+  { id: 'first', test: (s) => s.places >= 1 },
+  { id: 'ten', test: (s) => s.places >= 10 },
+  { id: 'fifty', test: (s) => s.places >= 50 },
+  { id: 'mamak', test: (s) => s.mamak >= 5 },
+  { id: 'kopitiam', test: (s) => s.kopitiam >= 5 },
+  { id: 'owl', test: (s) => s.late >= 5 },
+  { id: 'pasar', test: (s) => s.markets >= 3 },
+  { id: 'states', test: (s) => s.states >= 3 },
+  { id: 'abroad', test: (s) => s.abroad >= 1 },
+  { id: 'variety', test: (s) => s.cuisines >= 8 },
+  { id: 'helper', test: (s) => s.said >= 20 },
+  { id: 'week', test: (s) => s.bestStreak >= 7 },
+];
+
+// What the passport adds up to.
+export function passStats(pass) {
+  const places = Object.values(pass?.places || {});
+  const cuisines = new Set(places.flatMap((p) => String(p.cuisine || '').split(/[;,]/).map((c) => c.trim().toLowerCase()).filter(Boolean)));
+  return {
+    places: places.length,
+    visits: places.reduce((n, p) => n + (p.visits || 0), 0),
+    mamak: places.filter((p) => MAMAK.test(p.cuisine || '')).length,
+    kopitiam: places.filter((p) => KOPITIAM.test(p.cuisine || '')).length,
+    markets: places.filter((p) => p.kind === 'marketplace').length,
+    states: new Set(places.map((p) => p.state).filter(Boolean)).size,
+    abroad: places.filter((p) => p.abroad).length,
+    cuisines: cuisines.size,
+    late: [...(pass?.log || []), ...(pass?.said || [])].filter((x) => { const h = localHour(x.at); return h >= 23 || h < 4; }).length,
+    said: (pass?.said || []).length,
+    bestStreak: longestStreak(pass),
+  };
+}
+
+// Badges just earned: given the passport, those not had before. Kept in it, with when.
+export function newBadges(pass, at = Date.now()) {
+  const s = passStats(pass);
+  const got = BADGES.filter((b) => !pass.badges?.[b.id] && b.test(s)).map((b) => b.id);
+  if (!got.length) return { pass, got };
+  return { pass: { ...pass, badges: { ...pass.badges, ...Object.fromEntries(got.map((id) => [id, at])) } }, got };
+}
+
+/* ---------- Top makan ---------- */
+
+export const TOP_MAX = 10;
+// Your favourites, best first: put one in (at the bottom), take it out, move it up or down.
+export function topSet(pass, key, on) {
+  const top = (pass.top || []).filter((k) => k !== key);
+  if (on) top.push(key);
+  return { ...pass, top: top.slice(0, TOP_MAX) };
+}
+export function topMove(pass, key, by) {
+  const top = [...(pass.top || [])];
+  const i = top.indexOf(key);
+  const j = i + by;
+  if (i < 0 || j < 0 || j >= top.length) return pass;
+  [top[i], top[j]] = [top[j], top[i]];
+  return { ...pass, top };
+}
+
+/* ---------- Lawan: each week, two to choose between ---------- */
+
+// What everyone's asked to choose between, a pair a week, in turn. Their
+// Malaysian names, which everyone here uses whatever language they speak.
+export const LAWAN = [
+  ['Nasi lemak', 'Roti canai'], ['Teh tarik', 'Kopi O'], ['Cendol', 'Ais kacang'], ['Char kuey teow', 'Mee goreng mamak'],
+  ['Satay', 'Ayam percik'], ['Nasi kandar', 'Nasi campur'], ['Laksa Penang', 'Kari laksa'], ['Roti john', 'Murtabak'],
+  ['Thosai', 'Idli'], ['Nasi ayam', 'Nasi kerabu'], ['Rendang', 'Kari ayam'], ['Milo ais', 'Teh O ais limau'],
+  ['Pisang goreng', 'Keropok lekor'], ['Yong tau foo', 'Lok-lok'], ['Nasi goreng kampung', 'Nasi goreng pattaya'], ['Apam balik', 'Kuih lapis'],
+  ['Mee rebus', 'Mee bandung'], ['Capati', 'Naan'], ['Nasi dagang', 'Nasi tomato'], ['Durian', 'Manggis'],
+  ['Asam pedas', 'Masak lemak'], ['Wantan mee', 'Pan mee'], ['Kuih seri muka', 'Onde-onde'], ['Sup tulang', 'Sup kambing'],
+  ['Bubur ayam', 'Lontong'], ['Ais krim potong', 'Aiskrim Malaysia'],
+];
+// This week's pair, from the week the hub counts in ("2026-W49").
+export function lawanOf(week) {
+  const m = /^(\d{4})-W(\d{2})$/.exec(week || '');
+  if (!m) return null;
+  return LAWAN[(Number(m[1]) * 53 + Number(m[2])) % LAWAN.length];
+}
+
+/* ---------- Your makan year ---------- */
+
+// A year of eating out, from the passport: places new that year, visits, the
+// most visited, the cooking had most, the latest supper, the longest run, the
+// states, the "Dah buka?"s, the badges earned. Null with nothing that year.
+export function makanYear(pass, year) {
+  const inYear = (ms) => localDay(ms).startsWith(String(year));
+  const log = (pass?.log || []).filter((x) => inYear(x.at));
+  const said = (pass?.said || []).filter((x) => inYear(x.at));
+  if (!log.length && !said.length) return null;
+  const counts = new Map();
+  for (const x of log) counts.set(x.k, (counts.get(x.k) || 0) + 1);
+  const most = [...counts].sort((a, b) => b[1] - a[1])[0];
+  const places = pass.places || {};
+  const cook = new Map();
+  for (const x of log) {
+    const c = String(places[x.k]?.cuisine || '').split(/[;,]/)[0].trim().toLowerCase();
+    if (c) cook.set(c, (cook.get(c) || 0) + 1);
+  }
+  const latest = log.map((x) => ({ x, mins: ((new Date(x.at + MYT).getUTCHours() + 19) % 24) * 60 + new Date(x.at + MYT).getUTCMinutes() }))
+    .sort((a, b) => b.mins - a.mins)[0];
+  return {
+    year,
+    visits: log.length,
+    places: counts.size,
+    fresh: Object.entries(places).filter(([, p]) => inYear(p.first)).length,
+    most: most ? { key: most[0], name: places[most[0]]?.name || '', times: most[1] } : null,
+    cooking: [...cook].sort((a, b) => b[1] - a[1])[0]?.[0] || null,
+    // "Latest" counting from five in the morning: half past one is later than eleven.
+    latest: latest && (localHour(latest.x.at) >= 22 || localHour(latest.x.at) < 5) ? { at: latest.x.at, name: places[latest.x.k]?.name || '' } : null,
+    streak: longestStreak(pass, year),
+    states: new Set(log.map((x) => places[x.k]?.state).filter(Boolean)).size,
+    said: said.length,
+    badges: Object.entries(pass.badges || {}).filter(([, at]) => inYear(at)).map(([id]) => id),
+  };
+}

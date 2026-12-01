@@ -83,7 +83,10 @@ import { fetchShops, mallFor, searchShops } from './malls.js';
 import { parseCoordinates, reversePlace, searchPlaces } from './search.js';
 import { load, remove, save } from './store.js';
 import { FLAG_BAR, WHATS_NEW, festivalOn, greetingAt, justUpdated, motifSvg, waitingFor } from './splash.js';
-import { eveningOf, openSureness, supperPicks, supperTime, weekdayNow } from './food.js';
+import {
+  BADGES, STAMP_NEAR_M, emptyPass, eveningOf, gems, lawanOf, longestStreak, makanYear, newBadges, openSureness, passStats, roomPlaces, roomResult,
+  saidPoints, shakeWatcher, spinPick, spinPool, stamp, streakOf, supperPicks, supperTime, topMove, topSet, weekdayNow,
+} from './food.js';
 import { DEFAULT_LOOKS, levelAfter, rangeLeft, rangeWarning, reserveKm, tripPlan } from './vehicle.js';
 import { initVehicleUI } from './vehicle-ui.js';
 import { GRADES, fetchFuelPrices, isStale, keptFuelPrices, priced } from './fuel-price.js';
@@ -98,7 +101,7 @@ import { FramePace, frameDue, saverOn, watchBattery } from './battery.js';
 import { REPORT_KINDS, REPORTS_EVERY_MS, fetchReports, justPassed, reportAhead, reportBox, reportsOnRoute, sendReport as sendRoadReport, voteReport } from './road-reports.js';
 import { Convoy, TripShare, convoyOrder, watchTrip } from './together.js';
 import { COMMUTE_DEFAULTS, DAY_ORDER, CommuteError, canNotify, commuteOff, commuteOn, commuteTest, pushSubscription } from './commute.js';
-import { deviceCode, get, isCode, posOf, post } from './hub.js';
+import { deviceCode, get, isCode, posOf, post, randomCode } from './hub.js';
 import { inApp, nativePlugin } from './native.js';
 import * as voice from './voice.js';
 import { LABEL_BOX, clearOf, clearOfBoxes, labelSize, labelSpots, trafficBar, trafficGradient } from './route-labels.js';
@@ -1005,7 +1008,7 @@ function applyTheme() {
 /* ---------- Views ---------- */
 
 // Sheets that open over the main screen, in place of its buttons.
-const IDLE_SHEETS = new Set(['explore', 'placecard', 'car', 'watch', 'hikewatch', 'guardwatch', 'sos', 'breakdown', 'quiz', 'homeway', 'fixmap', 'plates']);
+const IDLE_SHEETS = new Set(['foodspin', 'foodroom', 'foodpass', 'explore', 'placecard', 'car', 'watch', 'hikewatch', 'guardwatch', 'sos', 'breakdown', 'quiz', 'homeway', 'fixmap', 'plates']);
 
 function show(view) {
   if (view !== 'preview' && S.sightPinned) { mapView?.setPins([], () => {}); S.sightPinned = false; }
@@ -2472,6 +2475,9 @@ function render() {
   $('idle').hidden = view !== 'idle' || IDLE_SHEETS.has(overlay) || overlay === 'area-pick' || overlay === 'photoview' || overlay === 'pointback';
   $('explore').hidden = overlay !== 'explore';
   $('placecard').hidden = overlay !== 'placecard';
+  $('foodspin').hidden = overlay !== 'foodspin';
+  $('foodroom').hidden = overlay !== 'foodroom';
+  $('foodpass').hidden = overlay !== 'foodpass';
   $('car').hidden = overlay !== 'car';
   mapView?.setCarPin(view === 'idle' ? savedCar() : null);
   $('hud').hidden = view !== 'idle' || overlay === 'area-pick' || overlay === 'photoview' || overlay === 'pointback';
@@ -2556,7 +2562,10 @@ addEventListener('popstate', (e) => {
   if (was === 'pointback' && S.overlay !== 'pointback') closePointBack();
   if (was === 'ride' && S.overlay !== 'ride') endRide();
   if (was === 'sos') S.sosCtrl?.abort();
-  if (was === 'explore' && S.overlay !== 'explore') closeExplore();
+  if (was === 'explore' && S.overlay !== 'explore' && !['placecard', 'foodspin', 'foodroom', 'foodpass'].includes(S.overlay)) closeExplore();
+  if (was === 'foodroom' && S.overlay !== 'foodroom') { clearInterval(S.roomTimer); S.room = null; }
+  if (was === 'foodspin' && S.overlay !== 'foodspin') clearTimeout(S.spin?.timer);
+  if (S.overlay === 'explore' && ['placecard', 'foodpass', 'foodroom'].includes(was) && S.exploreCat === 'food') { renderFoodTools(); if (S.nearby?.length) renderNearby(exploreCenter()); }
   if (was === 'placecard' && S.overlay !== 'placecard' && S.view === 'idle') mapView?.setDestination(null);
   if (was === 'placecard' && S.overlay !== 'placecard') stopDepartures();
   if (st.view === 'idle' && (S.view === 'preview' || S.view === 'search')) leaveDestination();
@@ -3217,6 +3226,12 @@ function openIncoming(search = location.search) {
     if (!togetherReady()) return;
     if (watch) openWatch(watch);
     else offerConvoy(convoy);
+    return;
+  }
+  const makan = q.get('makan');
+  if (isCode(makan, 6)) {
+    history.replaceState(history.state, '', location.pathname);
+    if (togetherReady()) openRoom(makan);
     return;
   }
   const go = q.get('go');
@@ -7503,7 +7518,8 @@ function goTo(place, { remember = true } = {}) {
 // the map flown to it, close up, or for a town or a country, to see it whole.
 function onPlaceTap(place) {
   if (S.view !== 'idle' || (S.overlay && S.overlay !== 'placecard')) return;
-  showPlace({ name: place.name, detail: kindLabel(place.kind, getLang()), lng: place.lng, lat: place.lat, country: '' }, { zoom: place.zoom });
+  const tapped = { name: place.name, detail: kindLabel(place.kind, getLang()), lng: place.lng, lat: place.lat, country: '' };
+  showPlace(FOOD_KINDS.has(place.kind) && place.name ? { ...tapped, food: { key: placeKey(place), id: '', hours: '', cuisine: '', kind: place.kind, halal: null } } : tapped, { zoom: place.zoom });
 }
 
 // A place to look at before deciding: its card, its pin, and, unless it was
@@ -7511,7 +7527,7 @@ function onPlaceTap(place) {
 function showPlace(place, { from = 'map', fly = true, zoom = null } = {}) {
   // How far back the main screen is: past the search too, if it came from one.
   // A card already open keeps its own.
-  if (S.overlay !== 'placecard') S.tappedBack = from === 'search' ? 2 : 1;
+  if (S.overlay !== 'placecard') S.tappedBack = from === 'search' || from === 'explore' ? 2 : 1;
   S.tapped = place;
   fillPlaceCard(place);
   mapView?.setDestination(place);
@@ -7529,6 +7545,7 @@ function fillPlaceCard(place) {
   $('placecard-detail').textContent = [place.detail, far != null ? t('placeAway', { distance: fmtDistance(far) }) : ''].filter(Boolean).join(' · ');
   renderPlacePhotos();
   renderPlaceDepartures();
+  renderPlaceFood();
 }
 
 /* ---------- The next buses and trains from a stop ---------- */
@@ -7869,7 +7886,7 @@ function sharePlace() {
 
 function openExplore(category, ask = null) {
   gps.start();
-  if (S.overlay !== 'explore') { S.supper = null; S.marketDay = null; }
+  if (S.overlay !== 'explore') { S.supper = null; S.marketDay = null; S.foodView = 'near'; }
   S.exploreCat = category;
   S.exploreAsk = ask;
   if (S.overlay !== 'explore') openOverlay('explore');
@@ -7952,6 +7969,7 @@ async function loadNearby() {
     S.nearby = named(list);
     renderNearby(center);
     status.textContent = S.nearby.length ? '' : category === 'market' ? marketNoneText() : t('nearbyNone');
+    if (category === 'food') { renderNearby(center); loadSaid(center); }
   } catch {
     if (ctrl.signal.aborted) return;
     status.classList.add('is-error');
@@ -7973,6 +7991,8 @@ function renderExploreAsk(openUnknown) {
   if (ask?.term) bits.push(ask.term.charAt(0).toUpperCase() + ask.term.slice(1));
   if (ask?.open) bits.push(t('exploreOpenOnly'));
   if (ask?.open && openUnknown) bits.push(t('exploreOpenUnknown', { n: openUnknown }));
+  if (S.exploreCat === 'food' && S.foodView === 'gems') bits.push(t('gemsNote'));
+  if (S.exploreCat === 'food' && S.foodView === 'try') bits.push(t('tryNote'));
   if (S.exploreCat === 'sunset' && S.sunsetInfo?.sunset) {
     const sun = S.sunsetInfo;
     bits.push(t(sun.tomorrow ? 'sunsetTomorrow' : 'sunsetToday', { clock: fmtClock(new Date(sun.sunset), getLang()) }));
@@ -8032,15 +8052,16 @@ function renderNearby(center) {
   let openUnknown = 0;
   const list = { ...all };
   const food = S.exploreCat === 'food';
-  if (food) list.shown = list.shown.map((p) => ({ ...p, open: foodSure(p).level }));
+  if (food) list.shown = foodViewList(list.shown.map((p) => ({ ...p, open: foodSure(p).level })), center);
   // Supper: the best bets late at night, best first.
-  if (food && S.supper) {
+  if (food && S.supper && (S.foodView || 'near') === 'near') {
     list.shown = supperPicks(list.shown, { lineOf: (p) => openLine(p.hours, Date.now(), p), saidOf: saidAbout });
   } else if (S.exploreAsk?.open) {
     openUnknown = all.shown.filter((p) => !p.hours).length;
     list.shown = all.shown.filter((p) => { const o = openLine(p.hours, Date.now(), p); return o && o.kind !== 'shut'; });
   }
   renderExploreAsk(openUnknown);
+  if (food) S.foodShown = list.shown;
   $('explore-list').replaceChildren(...list.shown.map((p) => {
     const li = document.createElement('li');
     const btn = document.createElement('button');
@@ -8056,7 +8077,7 @@ function renderNearby(center) {
     btn.addEventListener('click', () => pickNearby(p));
     li.append(btn);
     return li;
-  }), ...halalMoreRow(list, () => renderNearby(center)));
+  }), ...(food && S.foodView && S.foodView !== 'near' ? [] : halalMoreRow(list, () => renderNearby(center))));
   mapView?.setPins(list.shown, pickNearby);
   if (list.shown.length) {
     const pad = { top: 120, bottom: $('explore').offsetHeight + 30, left: 40, right: 40 };
@@ -8064,6 +8085,8 @@ function renderNearby(center) {
   }
   if (list.on && !list.shown.length && !list.unknown) $('explore-status').textContent = t('halalNone');
   if (food && S.supper && !list.shown.length && S.nearby.length) $('explore-status').textContent = t('supperNone');
+  if (food && S.foodView === 'try') $('explore-status').textContent = list.shown.length ? '' : t('tryEmpty');
+  if (food && S.foodView === 'gems') $('explore-status').textContent = list.shown.length ? '' : t('gemsNone');
 }
 
 /* ---------- Food: how sure it's open, supper, pasar malam any night ---------- */
@@ -8104,12 +8127,26 @@ function renderFoodTools() {
   if (!food) return;
   // Late at night, supper's best bets come first by themselves (it can be turned off).
   if (S.supper == null) S.supper = supperTime();
-  const btn = $('food-supper');
-  btn.textContent = t('supperMode');
-  btn.setAttribute('aria-pressed', String(!!S.supper));
+  const tool = (id, icon, text, pressed) => {
+    const b = $(id);
+    b.innerHTML = icon;
+    b.append(text);
+    if (pressed != null) b.setAttribute('aria-pressed', String(!!pressed));
+  };
+  const view = S.foodView || 'near';
+  const tries = nakCuba().length;
+  tool('food-supper', UI.moon, t('supperMode'), S.supper && view === 'near');
+  tool('food-spin', UI.dice, t('spinTool'));
+  tool('food-room', UI.people, t('roomTool'));
+  tool('food-try', UI.bookmark, tries ? t('tryToolN', { n: tries }) : t('tryTool'), view === 'try');
+  tool('food-gems', UI.gem, t('gemsTool'), view === 'gems');
+  tool('food-pass', UI.stamp, t('passTool'));
+  $('food-room').hidden = !CONFIG.server;
+  watchShake(true);
 }
 function toggleSupper() {
-  S.supper = !S.supper;
+  S.supper = !(S.supper && (S.foodView || 'near') === 'near');
+  S.foodView = 'near';
   renderFoodTools();
   if (S.nearby?.length) renderNearby(exploreCenter()); else loadNearby();
 }
@@ -8142,6 +8179,623 @@ function renderMarketDays() {
     });
     return b;
   }));
+}
+
+/* ---------- Food: the place card, Nak cuba, hidden gems ---------- */
+
+const FOOD_KINDS = new Set(['restaurant', 'fast_food', 'cafe', 'food_court', 'marketplace']);
+const SAID_NEAR_M = 300;          // "Dah buka?" is for someone there
+const foodPass = () => ({ ...emptyPass(), ...load('foodPass', {}) });
+const saveFoodPass = (p) => save('foodPass', p);
+const nakCuba = () => load('nakCuba', []);
+// The food places on the list now (after the halal filter and the rest), for a spin or a room.
+const foodShown = () => S.foodShown || [];
+
+// A food place as its card and the food screens carry it.
+function foodPlace(p) {
+  return {
+    name: p.name, detail: [cookingLabel(p), kindLabel(p.kind, getLang())].filter(Boolean)[0] || '', lng: p.lng, lat: p.lat, country: '',
+    food: { key: placeKey(p), id: p.id || '', hours: p.hours || '', cuisine: p.cuisine || '', kind: p.kind || '', halal: p.halal || null },
+  };
+}
+// The card's place, as the food logic wants it.
+const asFood = (place) => ({ ...place.food, id: place.food.id || place.food.key, name: place.name, lng: place.lng, lat: place.lat });
+
+function renderPlaceFood() {
+  const place = S.tapped;
+  const box = $('placecard-food');
+  box.hidden = !place?.food;
+  if (box.hidden) return;
+  const p = asFood(place);
+  const sure = foodSure(p);
+  const open = $('placecard-open');
+  open.dataset.open = sure.level;
+  open.textContent = foodOpenText(p);
+  $('placecard-said-q').textContent = t('saidAsk');
+  $('placecard-said-open').textContent = t('saidYesOpen');
+  $('placecard-said-shut').textContent = t('saidNoShut');
+  const tried = nakCuba().some((x) => x.key === p.key);
+  $('placecard-try').innerHTML = UI.bookmark;
+  $('placecard-try').append(t(tried ? 'tryOn' : 'tryAdd'));
+  $('placecard-try').setAttribute('aria-pressed', String(tried));
+  const pass = foodPass();
+  const had = pass.places[p.key];
+  const top = $('placecard-top');
+  top.hidden = !had;
+  top.innerHTML = UI.trophy;
+  top.append(t(pass.top.includes(p.key) ? 'topOn' : 'topAdd'));
+  top.setAttribute('aria-pressed', String(pass.top.includes(p.key)));
+  $('placecard-pass').textContent = had
+    ? t(had.visits === 1 ? 'passOnce' : 'passTimes', { n: had.visits, first: new Date(had.first).toLocaleDateString(locale(), { day: 'numeric', month: 'short', year: 'numeric' }) })
+    : t('passNone');
+}
+
+// "Dah buka?": said by someone there, sent with no name, and a stamp in their passport if it's open.
+async function sayOpen(open) {
+  const place = S.tapped;
+  if (!place?.food) return;
+  const p = asFood(place);
+  const far = S.fix ? haversine([S.fix.lng, S.fix.lat], [p.lng, p.lat]) : Infinity;
+  if (far > SAID_NEAR_M) { toast(t('saidNear')); return; }
+  const now = Date.now();
+  // Shown at once, here and on the list.
+  S.said ??= new Map();
+  S.said.set(p.key, [{ open, at: now }, ...(S.said.get(p.key) || [])]);
+  let pass = foodPass();
+  const said = saidPoints(pass, p.key, open, now);
+  pass = said.pass;
+  let earned = said.earned;
+  let fresh = false;
+  if (open && far <= STAMP_NEAR_M * 2) {
+    const st = stamp(pass, p, { key: p.key, at: now, state: stateOf(p) || null, abroad: abroadAt(p.lng, p.lat) });
+    pass = st.pass;
+    earned += st.earned;
+    fresh = st.fresh;
+  }
+  const badges = newBadges(pass, now);
+  saveFoodPass(badges.pass);
+  toast(earned ? t(fresh ? 'saidThanksStamp' : 'saidThanks', { n: earned }) : t('saidThanksAgain'));
+  for (const b of badges.got) setTimeout(() => toast(t('badgeNew', { name: t(`badge_${b}`) })), 2200);
+  // Tried it: off the list of places to try.
+  if (open && nakCuba().some((x) => x.key === p.key)) {
+    save('nakCuba', nakCuba().filter((x) => x.key !== p.key));
+    setTimeout(() => toast(t('tryDone')), badges.got.length ? 4400 : 2200);
+  }
+  renderPlaceFood();
+  if (S.overlay === 'explore' || S.nearby?.length) renderNearby(exploreCenter());
+  if (CONFIG.server) post('/food/said/add', { device: deviceCode(), place: p.key, lng: p.lng, lat: p.lat, open }).catch(() => {});
+}
+
+function toggleTry() {
+  const place = S.tapped;
+  if (!place?.food) return;
+  const p = asFood(place);
+  const list = nakCuba();
+  const had = list.some((x) => x.key === p.key);
+  save('nakCuba', had ? list.filter((x) => x.key !== p.key)
+    : [{ key: p.key, id: p.id, name: p.name, lng: p.lng, lat: p.lat, cuisine: p.cuisine, kind: p.kind, hours: p.hours, halal: p.halal, added: Date.now() }, ...list].slice(0, 200));
+  toast(t(had ? 'tryRemoved' : 'tryAdded', { name: p.name }));
+  renderPlaceFood();
+  renderFoodTools();
+}
+
+function toggleTop() {
+  const place = S.tapped;
+  if (!place?.food) return;
+  const pass = foodPass();
+  const on = !pass.top.includes(place.food.key);
+  saveFoodPass(topSet(pass, place.food.key, on));
+  toast(t(on ? 'topAdded' : 'topRemoved', { name: place.name }));
+  renderPlaceFood();
+}
+
+// Arrived somewhere to eat with Pintu: a stamp.
+function arrivedAtFood(place) {
+  const p = asFood(place);
+  const st = stamp(foodPass(), p, { key: p.key, at: Date.now(), state: stateOf(p) || null, abroad: abroadAt(p.lng, p.lat) });
+  if (st.again) return;
+  const badges = newBadges(st.pass);
+  saveFoodPass(badges.pass);
+  setTimeout(() => toast(t(st.fresh ? 'stampFresh' : 'stampAgain', { name: p.name, n: st.earned })), 1500);
+  for (const b of badges.got) setTimeout(() => toast(t('badgeNew', { name: t(`badge_${b}`) })), 4000);
+}
+
+// What people said near where the list is, from the hub: S.said, by place.
+async function loadSaid(center) {
+  if (!CONFIG.server) return;
+  const d = 0.06;
+  try {
+    const json = await get(`/food/said?bbox=${[center.lng - d, center.lat - d, center.lng + d, center.lat + d].map((v) => v.toFixed(4)).join(',')}`);
+    const map = new Map();
+    for (const s of json?.said || []) {
+      if (!map.has(s.place)) map.set(s.place, []);
+      map.get(s.place).push({ open: !!s.open, at: s.at });
+    }
+    // What you said yourself, which may not be back from the hub yet.
+    for (const [k, list] of S.said || []) for (const s of list) if (!(map.get(k) || []).some((x) => x.at === s.at)) map.set(k, [s, ...(map.get(k) || [])]);
+    S.said = map;
+    if (S.overlay === 'explore' && S.exploreCat === 'food' && S.nearby?.length) renderNearby(center);
+  } catch { /* the hours alone, then */ }
+}
+
+// The list as Nak cuba or hidden gems has it, in place of what's near.
+function foodViewList(shown, center) {
+  if (S.foodView === 'try') {
+    return nakCuba().map((x) => ({ ...x, id: x.id || x.key, category: 'food', label: x.name, distance: haversine([center.lng, center.lat], [x.lng, x.lat]) }))
+      .sort((a, b) => a.distance - b.distance)
+      .map((p) => ({ ...p, open: foodSure(p).level }));
+  }
+  if (S.foodView === 'gems') return gems(shown, { tried: new Set(Object.keys(foodPass().places)), keyOf: placeKey, chain: isChain });
+  return shown;
+}
+
+function setFoodView(view) {
+  S.foodView = S.foodView === view ? 'near' : view;
+  if (S.foodView !== 'near') S.supper = false;
+  renderFoodTools();
+  renderNearby(exploreCenter());
+}
+
+/* ---------- Food: Makan apa? ---------- */
+
+function openSpin() {
+  const pool = spinPool(foodShown(), foodSure);
+  if (!pool.length) { toast(t('spinNone')); return; }
+  S.spin = { pool, pick: null, timer: null };
+  openOverlay('foodspin');
+  $('foodspin-title').textContent = t('spinTitle');
+  $('foodspin-hint').textContent = t('spinHint');
+  label($('foodspin-back'), t('back'), UI.close);
+  $('foodspin-go').textContent = t('goHere');
+  $('foodspin-again').textContent = t('spinAgain');
+  $('foodspin-see').textContent = t('spinSee');
+  runSpin();
+}
+
+// The names roll past, slowing, and stop on one.
+function runSpin() {
+  const sp = S.spin;
+  if (!sp) return;
+  clearTimeout(sp.timer);
+  const pick = spinPick(sp.pool, { not: sp.pick ? placeKey(sp.pick) : null, keyOf: placeKey });
+  sp.pick = null;
+  const name = $('foodspin-name');
+  const line = $('foodspin-line');
+  $('foodspin-go').disabled = true;
+  const land = () => {
+    sp.pick = pick;
+    name.textContent = pick.name;
+    line.textContent = nearbyLine(pick, getLang());
+    $('foodspin-window').dataset.open = foodSure(pick).level;
+    $('foodspin-window').classList.remove('is-rolling');
+    $('foodspin-go').disabled = false;
+    try { navigator.vibrate?.(30); } catch { /* none */ }
+  };
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches || sp.pool.length < 2) { land(); return; }
+  $('foodspin-window').classList.add('is-rolling');
+  line.textContent = '';
+  let i = Math.floor(Math.random() * sp.pool.length);
+  let gap = 60;
+  const step = () => {
+    if (S.spin !== sp || S.overlay !== 'foodspin') return;
+    i = (i + 1) % sp.pool.length;
+    name.textContent = sp.pool[i].name;
+    gap *= 1.16;
+    if (gap > 320) { land(); return; }
+    sp.timer = setTimeout(step, gap);
+  };
+  step();
+}
+
+function goSpin() {
+  const p = S.spin?.pick;
+  if (!p) return;
+  const place = foodPlace(p);
+  S.afterBack = () => goTo(place);
+  history.go(-2);
+}
+function seeSpin() {
+  const p = S.spin?.pick;
+  if (!p) return;
+  S.afterBack = () => showPlace(foodPlace(p), { from: 'explore' });
+  history.back();
+}
+
+// A shake, while choosing food: a spin.
+function watchShake(on) {
+  if (on && !S.shake) {
+    const shook = shakeWatcher();
+    S.shake = (e) => {
+      const a = e.acceleration?.x != null ? e.acceleration : e.accelerationIncludingGravity;
+      if (!a || !shook(a, performance.now(), { gravity: a === e.accelerationIncludingGravity })) return;
+      if (S.overlay === 'foodspin') runSpin();
+      else if (S.overlay === 'explore' && S.exploreCat === 'food') openSpin();
+    };
+    addEventListener('devicemotion', S.shake);
+  } else if (!on && S.shake) {
+    removeEventListener('devicemotion', S.shake);
+    S.shake = null;
+  }
+}
+
+/* ---------- Food: where we makan? ---------- */
+
+const ROOM_POLL_MS = 4000;
+const roomMember = (id) => {
+  const all = load('roomMembers', {});
+  if (!isCode(all[id], 10)) {
+    all[id] = randomCode(10);
+    save('roomMembers', Object.fromEntries(Object.entries(all).slice(-20)));
+  }
+  return all[id];
+};
+
+// From the food list: a room with the places on it, or one with a code.
+function openRoomStart() {
+  S.room = { id: null, state: null, votes: {}, at: 0, mode: 'start', back: 2 };
+  openOverlay('foodroom');
+  renderRoom();
+}
+
+async function startRoom() {
+  const offered = roomPlaces(foodShown(), foodSure);
+  if (offered.length < 2) { toast(t('roomTooFew')); return; }
+  const places = offered.map((p) => ({ key: placeKey(p), name: p.name, lng: p.lng, lat: p.lat, about: [cookingLabel(p) || kindLabel(p.kind, getLang()), p.hours ? openLine(p.hours, Date.now(), p)?.text : ''].filter(Boolean).join(' · ').slice(0, 60), halal: ['yes', 'likely', 'porkfree'].includes(p.halal) ? p.halal : undefined }));
+  $('foodroom-status').textContent = t('roomMaking');
+  try {
+    const made = await post('/food/room/start', { device: deviceCode(), places });
+    S.room = { ...S.room, id: made.id, state: made, mode: 'vote', at: 0, votes: {} };
+    $('foodroom-status').textContent = '';
+    renderRoom();
+    pollRoom();
+  } catch {
+    $('foodroom-status').textContent = t('roomFailed');
+  }
+}
+
+// Someone's link (?makan=code), or a code typed in.
+async function openRoom(id, { back = 1 } = {}) {
+  if (!isCode(id, 6)) { toast(t('roomBadCode')); return; }
+  if (S.overlay !== 'foodroom') {
+    S.room = { id, state: null, votes: {}, at: 0, mode: 'loading', back };
+    openOverlay('foodroom');
+  } else {
+    S.room = { ...S.room, id, state: null, votes: {}, at: 0, mode: 'loading' };
+  }
+  renderRoom();
+  try {
+    const state = await get(`/food/room?id=${id}`);
+    if (S.room?.id !== id) return;
+    S.room.state = state;
+    S.room.mode = 'vote';
+    renderRoom();
+    pollRoom();
+  } catch (e) {
+    if (S.room?.id !== id) return;
+    S.room.mode = 'gone';
+    renderRoom();
+  }
+}
+
+function pollRoom() {
+  clearInterval(S.roomTimer);
+  S.roomTimer = setInterval(async () => {
+    const r = S.room;
+    if (!r?.id || S.overlay !== 'foodroom') { clearInterval(S.roomTimer); return; }
+    try {
+      const state = await get(`/food/room?id=${r.id}`);
+      if (S.room !== r) return;
+      r.state = state;
+      if (r.mode === 'done') renderRoom();
+      else renderRoomHead();
+    } catch { /* again next time */ }
+  }, ROOM_POLL_MS);
+}
+
+function roomVote(yes) {
+  const r = S.room;
+  const place = r?.state?.places?.[r.at];
+  if (!place) return;
+  r.votes[place.key] = yes ? 1 : 0;
+  r.at++;
+  if (r.at >= r.state.places.length) sendRoomVotes();
+  else renderRoom();
+}
+
+async function sendRoomVotes() {
+  const r = S.room;
+  r.mode = 'done';
+  renderRoom();
+  try {
+    r.state = await post('/food/room/vote', { id: r.id, member: roomMember(r.id), name: S.settings.name || '', votes: r.votes });
+    renderRoom();
+  } catch {
+    $('foodroom-status').textContent = t('roomFailed');
+  }
+}
+
+function renderRoomHead() {
+  const r = S.room;
+  const st = r?.state;
+  $('foodroom-title').textContent = t('roomTitle');
+  label($('foodroom-back'), t('back'), UI.close);
+  $('foodroom-sub').textContent = st ? [t(st.voters === 1 ? 'roomVotersOne' : 'roomVoters', { n: st.voters }), st.names?.length ? st.names.join(', ') : ''].filter(Boolean).join(': ') : '';
+  $('foodroom-share').hidden = !r?.id;
+  if (r?.id) {
+    $('foodroom-code').textContent = r.id.toUpperCase();
+    $('foodroom-code-label').textContent = t('roomCode');
+    $('foodroom-send').textContent = t('roomSend');
+  }
+}
+
+function renderRoom() {
+  const r = S.room;
+  if (!r || S.overlay !== 'foodroom') return;
+  renderRoomHead();
+  const start = r.mode === 'start';
+  $('foodroom-start').hidden = !start;
+  if (start) {
+    $('foodroom-start-text').textContent = t('roomStartText', { n: Math.min(foodShown().length, 8) });
+    $('foodroom-make').textContent = t('roomMake');
+    $('foodroom-code-in').placeholder = t('roomCodeIn');
+    $('foodroom-join').textContent = t('roomJoin');
+  }
+  const voting = r.mode === 'vote' && r.state && r.at < r.state.places.length;
+  $('foodroom-card').hidden = !voting;
+  if (voting) {
+    const p = r.state.places[r.at];
+    $('foodroom-place').textContent = p.name;
+    const far = S.fix ? fmtDistance(haversine([S.fix.lng, S.fix.lat], [p.lng, p.lat])) : '';
+    $('foodroom-about').textContent = [far, p.about, p.halal ? t(p.halal === 'yes' ? 'halalYes' : p.halal === 'porkfree' ? 'halalPorkFree' : 'halalLikely') : ''].filter(Boolean).join(' · ');
+    $('foodroom-count').textContent = t('roomCount', { at: r.at + 1, of: r.state.places.length });
+    $('foodroom-no').innerHTML = UI.close;
+    $('foodroom-no').append(t('roomNo'));
+    $('foodroom-yes').innerHTML = UI.check;
+    $('foodroom-yes').append(t('roomYes'));
+  }
+  const done = r.mode === 'done' && r.state;
+  $('foodroom-tally').hidden = !done;
+  $('foodroom-go').hidden = true;
+  $('foodroom-again').hidden = !done;
+  if (done) {
+    const res = roomResult(r.state);
+    const most = Math.max(1, res.voters);
+    $('foodroom-tally').replaceChildren(...res.ranked.map((x, i) => {
+      const li = document.createElement('li');
+      if (i === 0 && res.winner) li.className = 'is-winner';
+      const name = document.createElement('strong');
+      name.textContent = x.place.name;
+      const bar = document.createElement('span');
+      bar.className = 'room-bar';
+      bar.style.setProperty('--w', `${Math.round((100 * x.yes) / most)}%`);
+      const n = document.createElement('span');
+      n.className = 'room-n';
+      n.textContent = t('roomYesCount', { n: x.yes });
+      li.append(name, bar, n);
+      return li;
+    }));
+    if (res.winner) {
+      $('foodroom-go').hidden = false;
+      $('foodroom-go').textContent = t('roomGo', { name: res.winner.place.name });
+    }
+    $('foodroom-again').textContent = t('roomAgain');
+  }
+  $('foodroom-status').textContent = r.mode === 'loading' ? t('roomLoading') : r.mode === 'gone' ? t('roomGone') : '';
+}
+
+function roomGo() {
+  const r = S.room;
+  const win = r?.state ? roomResult(r.state).winner : null;
+  if (!win) return;
+  const p = win.place;
+  const place = { name: p.name, detail: p.about || '', lng: p.lng, lat: p.lat, country: '', food: { key: p.key, id: /^(node|way|relation)\//.test(p.key) ? p.key : '', hours: '', cuisine: '', kind: 'restaurant', halal: p.halal || null } };
+  S.afterBack = () => goTo(place);
+  history.go(-(r.back || 1));
+}
+
+// Swiped: right for yes, left for no.
+function watchRoomSwipe() {
+  const card = $('foodroom-card');
+  let x0 = null;
+  // Not from its buttons: a tap there is a tap.
+  card.addEventListener('pointerdown', (e) => { if (e.target.closest('button')) return; x0 = e.clientX; card.setPointerCapture?.(e.pointerId); });
+  card.addEventListener('pointermove', (e) => { if (x0 != null) card.style.setProperty('--dx', `${e.clientX - x0}px`); });
+  const end = (e) => {
+    if (x0 == null) return;
+    const dx = e.clientX - x0;
+    x0 = null;
+    card.style.setProperty('--dx', '0px');
+    if (Math.abs(dx) > 80) roomVote(dx > 0);
+  };
+  card.addEventListener('pointerup', end);
+  card.addEventListener('pointercancel', () => { x0 = null; card.style.setProperty('--dx', '0px'); });
+}
+
+/* ---------- Food: your passport, Top makan, Lawan, your makan year ---------- */
+
+function openPass() {
+  openOverlay('foodpass');
+  renderPass();
+  loadLawan();
+}
+
+function renderPass() {
+  if (S.overlay !== 'foodpass') return;
+  const pass = foodPass();
+  const s = passStats(pass);
+  const streak = streakOf(pass);
+  $('foodpass-title').textContent = t('passTitle');
+  label($('foodpass-back'), t('back'), UI.close);
+  $('foodpass-sub').textContent = t('passSub', { points: pass.points.toLocaleString(locale()), n: streak });
+  $('foodpass-flame').innerHTML = UI.flame;
+  $('foodpass-flame').hidden = !streak;
+  // The numbers.
+  const stat = (value, name) => { const d = document.createElement('div'); const dd = document.createElement('dd'); dd.textContent = value; const dt = document.createElement('dt'); dt.textContent = name; d.append(dt, dd); return d; };
+  $('foodpass-stats').replaceChildren(stat(s.places, t('passPlaces')), stat(s.visits, t('passVisits')), stat(Object.keys(pass.badges).length, t('passBadges')), stat(longestStreak(pass), t('passBest')));
+  // The badges: had, and still to get.
+  $('foodpass-badges-title').textContent = t('passBadgesTitle');
+  $('foodpass-badges').replaceChildren(...BADGES.map((b) => {
+    const li = document.createElement('li');
+    li.className = pass.badges[b.id] ? 'is-had' : '';
+    const name = document.createElement('strong');
+    name.textContent = t(`badge_${b.id}`);
+    const how = document.createElement('span');
+    how.textContent = t(`badgeHow_${b.id}`);
+    li.append(name, how);
+    return li;
+  }));
+  // Top makan.
+  $('foodpass-top-title').textContent = t('topTitle');
+  const top = pass.top.filter((k) => pass.places[k]);
+  $('foodpass-top-none').hidden = !!top.length;
+  $('foodpass-top-none').textContent = t('topNone');
+  $('foodpass-top').replaceChildren(...top.map((k, i) => {
+    const li = document.createElement('li');
+    const name = document.createElement('strong');
+    name.textContent = pass.places[k].name;
+    const tools = document.createElement('span');
+    tools.className = 'top-tools';
+    const btn = (icon, text, run, off) => {
+      const b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'icon-btn';
+      label(b, text, icon);
+      b.disabled = !!off;
+      b.addEventListener('click', run);
+      return b;
+    };
+    tools.append(
+      btn(UI.back.replace('<path d="M15 5l-7 7 7 7"/>', '<path d="M5 15l7-7 7 7"/>'), t('topUp'), () => { saveFoodPass(topMove(foodPass(), k, -1)); renderPass(); }, i === 0),
+      btn(UI.back.replace('<path d="M15 5l-7 7 7 7"/>', '<path d="M5 9l7 7 7-7"/>'), t('topDown'), () => { saveFoodPass(topMove(foodPass(), k, 1)); renderPass(); }, i === top.length - 1),
+      btn(UI.close, t('topOff'), () => { saveFoodPass(topSet(foodPass(), k, false)); renderPass(); }),
+    );
+    li.append(name, tools);
+    return li;
+  }));
+  // Your makan year.
+  const year = new Date(Date.now() + 8 * 3600e3).getUTCFullYear();
+  const has = [year, year - 1].find((y) => makanYear(pass, y));
+  S.passYear = has || null;
+  $('foodpass-year').hidden = !has;
+  if (has) $('foodpass-year').textContent = t('yearOpen', { year: has });
+  // Places stamped, latest first.
+  $('foodpass-places-title').textContent = t('passPlacesTitle');
+  const places = Object.entries(pass.places).sort((a, b) => b[1].last - a[1].last).slice(0, 40);
+  $('foodpass-none').hidden = !!places.length;
+  $('foodpass-none').textContent = t('passEmpty');
+  $('foodpass-places').replaceChildren(...places.map(([, p]) => {
+    const li = document.createElement('li');
+    const name = document.createElement('strong');
+    name.textContent = p.name;
+    const sub = document.createElement('span');
+    sub.textContent = [t(p.visits === 1 ? 'passOnceShort' : 'passTimesShort', { n: p.visits }), new Date(p.last).toLocaleDateString(locale(), { day: 'numeric', month: 'short' }), p.state || ''].filter(Boolean).join(' · ');
+    li.append(name, sub);
+    return li;
+  }));
+  renderLawan();
+}
+
+// Lawan: this week's two, everyone's vote; last week's winner.
+async function loadLawan() {
+  if (!CONFIG.server) return;
+  try {
+    S.lawan = await get(`/food/lawan?device=${deviceCode()}`);
+    renderLawan();
+  } catch { /* shown without it */ }
+}
+
+function renderLawan() {
+  const l = S.lawan;
+  const pair = l ? lawanOf(l.week) : null;
+  $('foodpass-lawan').hidden = !pair;
+  if (!pair) return;
+  $('foodpass-lawan-title').textContent = t('lawanTitle');
+  const total = l.tally[0] + l.tally[1];
+  const voted = l.mine != null;
+  [0, 1].forEach((i) => {
+    const b = $(`lawan-${i}`);
+    b.replaceChildren();
+    const name = document.createElement('strong');
+    name.textContent = pair[i];
+    b.append(name);
+    if (voted) {
+      const pct = total ? Math.round((100 * l.tally[i]) / total) : 0;
+      const n = document.createElement('span');
+      n.textContent = `${pct}%`;
+      b.append(n);
+      b.style.setProperty('--w', `${pct}%`);
+    } else {
+      b.style.setProperty('--w', '0%');
+    }
+    b.setAttribute('aria-pressed', String(l.mine === i));
+  });
+  $('foodpass-lawan').classList.toggle('is-voted', voted);
+  const lastPair = lawanOf(l.last?.week);
+  const lt = l.last?.tally || [0, 0];
+  const lastLine = lastPair && lt[0] + lt[1] ? (lt[0] === lt[1] ? t('lawanLastTie', { a: lastPair[0], b: lastPair[1] }) : t('lawanLast', { name: lastPair[lt[0] > lt[1] ? 0 : 1], pct: Math.round((100 * Math.max(...lt)) / (lt[0] + lt[1])) })) : '';
+  $('foodpass-lawan-note').textContent = [voted ? t(total === 1 ? 'lawanVotesOne' : 'lawanVotes', { n: total }) : t('lawanAsk'), lastLine].filter(Boolean).join(' ');
+}
+
+async function voteLawan(pick) {
+  const l = S.lawan;
+  if (!l) return;
+  try {
+    S.lawan = await post('/food/lawan/vote', { device: deviceCode(), week: l.week, pick });
+    renderLawan();
+  } catch {
+    toast(t('lawanFailed'));
+  }
+}
+
+function openFoodYear(year) {
+  const sum = makanYear(foodPass(), year);
+  if (!sum) return;
+  S.wrapped = { year, food: sum, at: 0 };
+  openOverlay('wrapped');
+  renderWrapped(true);
+}
+
+// The makan year as cards, like the driving year's.
+function foodYearCards(w, plate) {
+  const s = w.food;
+  const pass = foodPass();
+  const cards = [];
+  cards.push(() => plate('green', 'intro', [h('p', 'wr-small', t('yearTitle')), h('p', 'wr-year', String(s.year))], [h('p', 'wr-sub', t('yearIntro')), h('p', 'wr-foot', t('wrappedTap'))]));
+  cards.push(() => {
+    const big = h('p', 'wr-big');
+    countUp(big, s.places, t('yearPlacesUnit'));
+    return plate('blue', 'distance', [h('p', 'wr-small', t('yearPlaces')), big], [h('p', 'wr-sub', t('yearVisits', { n: wholeNumber(s.visits), fresh: wholeNumber(s.fresh) }))]);
+  });
+  if (s.most) {
+    cards.push(() => plate('green', 'month', [h('p', 'wr-small', t('yearMost')), h('p', 'wr-word', s.most.name)],
+      [h('p', 'wr-sub', t('yearMostTimes', { n: s.most.times })), s.cooking ? h('p', 'wr-line', t('yearCooking', { cooking: cookingLabel({ cuisine: s.cooking }) })) : null]));
+  }
+  cards.push(() => {
+    const rows = h('ul', 'wr-rows');
+    const add = (text) => rows.append(h('li', '', text));
+    if (s.latest) add(t('yearLatest', { clock: fmtClock(new Date(s.latest.at), getLang()), name: s.latest.name }));
+    if (s.streak > 1) add(t('yearStreak', { n: s.streak }));
+    if (s.states > 1) add(t('yearStates', { n: s.states }));
+    if (s.said) add(t('yearSaid', { n: s.said }));
+    if (s.badges.length) add(t('yearBadges', { list: s.badges.map((b) => t(`badge_${b}`)).join(', ') }));
+    if (!rows.children.length) add(t('yearQuiet'));
+    return plate('blue', 'habits', [h('p', 'wr-small', t('yearHabits'))], [rows]);
+  });
+  const top = pass.top.filter((k) => pass.places[k]).slice(0, 5);
+  if (top.length) {
+    cards.push(() => {
+      const list = h('ol', 'wr-places');
+      for (const k of top) list.append(h('li', '', pass.places[k].name));
+      return plate('green', 'places', [h('p', 'wr-small', t('topTitle'))], [list]);
+    });
+  }
+  cards.push(() => {
+    const share = h('button', 'wr-share', t('shareTrip'));
+    share.type = 'button';
+    share.addEventListener('click', () => shareLink(new URL('./', location.href).href, t('yearShareText', { year: s.year, places: s.places, visits: s.visits, most: s.most?.name || '' }).replace(/ \(\)/, ''), `Pintu ${s.year}`));
+    return plate('green', 'end', [h('p', 'wr-small', t('yearTitle')), h('p', 'wr-year', String(s.year))], [h('p', 'wr-sub', t('yearEnd', { points: pass.points.toLocaleString(locale()) })), share, h('p', 'wr-foot', t('wrappedOnPhone'))]);
+  });
+  return cards;
 }
 
 /* ---------- Holidays by state ---------- */
@@ -8946,6 +9600,8 @@ function toggleHalal(reload) {
 }
 
 function pickNearby(p) {
+  // Food: its card first, to see how sure it's open, say "Dah buka?", keep it to try.
+  if (p.category === 'food') { showPlace(foodPlace(p), { from: 'explore' }); return; }
   const place = { name: p.name, detail: kindLabel(p.kind, getLang()), lng: p.lng, lat: p.lat, country: '' };
   S.afterBack = () => goTo(place);
   history.back();
@@ -8953,6 +9609,7 @@ function pickNearby(p) {
 
 function closeExplore() {
   S.nearbyCtrl?.abort();
+  watchShake(false);
   mapView?.setPins([], pickNearby);
 }
 
@@ -11160,6 +11817,7 @@ function finishTrip() {
   $('arrival-note').hidden = !note;
   if (note) $('arrival-note').textContent = t('noteArrive', { text: note.text });
   renderArrivedSafe(place, !simulated);
+  if (!simulated && place?.food) arrivedAtFood(place);
   const backSeat = $('arrival-backseat');
   backSeat.hidden = !(drove && S.settings.backSeat && driveMode() !== 'motorcycle');
   backSeat.replaceChildren();
@@ -12902,6 +13560,32 @@ function wire() {
 
   $('explore-halal-btn').addEventListener('click', () => toggleHalal(loadNearby));
   $('food-supper').addEventListener('click', toggleSupper);
+  $('food-spin').addEventListener('click', openSpin);
+  $('food-room').addEventListener('click', openRoomStart);
+  $('food-try').addEventListener('click', () => setFoodView('try'));
+  $('food-gems').addEventListener('click', () => setFoodView('gems'));
+  $('food-pass').addEventListener('click', openPass);
+  $('placecard-said-open').addEventListener('click', () => sayOpen(true));
+  $('placecard-said-shut').addEventListener('click', () => sayOpen(false));
+  $('placecard-try').addEventListener('click', toggleTry);
+  $('placecard-top').addEventListener('click', toggleTop);
+  $('foodspin-back').addEventListener('click', () => history.back());
+  $('foodspin-again').addEventListener('click', runSpin);
+  $('foodspin-go').addEventListener('click', goSpin);
+  $('foodspin-see').addEventListener('click', seeSpin);
+  $('foodroom-back').addEventListener('click', () => history.back());
+  $('foodroom-make').addEventListener('click', startRoom);
+  $('foodroom-join').addEventListener('click', () => openRoom($('foodroom-code-in').value.trim().toLowerCase(), { back: S.room?.back || 2 }));
+  $('foodroom-send').addEventListener('click', () => S.room?.id && shareLink(`${location.origin}${location.pathname}?makan=${S.room.id}`, t('roomShareText', { code: S.room.id.toUpperCase() }), t('roomTitle')));
+  $('foodroom-yes').addEventListener('click', () => roomVote(true));
+  $('foodroom-no').addEventListener('click', () => roomVote(false));
+  $('foodroom-go').addEventListener('click', roomGo);
+  $('foodroom-again').addEventListener('click', () => { if (!S.room) return; S.room.mode = 'vote'; S.room.at = 0; S.room.votes = {}; renderRoom(); });
+  watchRoomSwipe();
+  $('foodpass-back').addEventListener('click', () => history.back());
+  $('foodpass-year').addEventListener('click', () => S.passYear && openFoodYear(S.passYear));
+  $('lawan-0').addEventListener('click', () => voteLawan(0));
+  $('lawan-1').addEventListener('click', () => voteLawan(1));
   $('stops-halal-btn').addEventListener('click', () => toggleHalal(loadStops));
   $('move-make').addEventListener('click', makeMoveCode);
   $('move-take').addEventListener('click', takeMoveCode);
@@ -14642,6 +15326,7 @@ function wrappedCards(w) {
     d.append(top, rest);
     return d;
   };
+  if (w.food) return foodYearCards(w, plate);
   const cards = [];
 
   cards.push(() => plate('green', 'intro',

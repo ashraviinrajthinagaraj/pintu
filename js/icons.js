@@ -189,6 +189,14 @@ export const UI = {
   card: line('<rect x="2.5" y="6" width="15" height="10.5" rx="2"/><path d="M2.5 10h15M20 8.5c1.2 1.6 1.2 4.4 0 6M22 6.5c2 2.8 2 7.6 0 10.4"/>'),
   hospital: line('<rect x="3.5" y="3.5" width="17" height="17" rx="3"/><path d="M12 7.5v9M7.5 12h9" stroke-width="3"/>'),
   route: line('<circle cx="6" cy="19" r="2"/><circle cx="18" cy="5" r="2"/><path d="M6 17V12a4 4 0 0 1 4-4h6M8 19h6a4 4 0 0 0 4-4V7"/>'),
+  // Food (js/food.js).
+  dice: line('<rect x="4" y="4" width="16" height="16" rx="3.5"/><circle cx="9" cy="9" r="1.2" fill="currentColor"/><circle cx="15" cy="15" r="1.2" fill="currentColor"/><circle cx="15" cy="9" r="1.2" fill="currentColor"/><circle cx="9" cy="15" r="1.2" fill="currentColor"/>'),
+  bookmark: line('<path d="M7 3.5h10v17l-5-3.6-5 3.6Z"/>'),
+  gem: line('<path d="M7 4h10l4 5-9 11L3 9Z"/><path d="M3 9h18M9.5 4 8 9l4 11 4-11-1.5-5"/>'),
+  stamp: line('<circle cx="12" cy="8" r="4"/><path d="M10 12l-1 4h6l-1-4M5 20h14M6 16.5h12"/>'),
+  trophy: line('<path d="M7 4h10v5a5 5 0 0 1-10 0Z"/><path d="M7 6H4a3 3 0 0 0 3 4M17 6h3a3 3 0 0 1-3 4M12 14v3M8.5 20h7M9.5 17h5"/>'),
+  flame: line('<path d="M12 21c-4 0-6.5-2.6-6.5-6 0-3.6 3-5.5 3.5-9 2 1.5 3 3.5 3 5 1-1 1.5-2.5 1.5-3.5 2.5 2 5 4.5 5 7.5 0 3.4-2.5 6-6.5 6Z"/>'),
+  check: line('<path d="m5 12.5 4.5 4.5L19 7.5"/>'),
 };
 
 export const CATEGORY_ICONS = { hospital: UI.hospital, sights: UI.star, hotel: UI.bed, parking: UI.parking, fuel: UI.fuel, ev: UI.ev, rest: UI.rest, surau: UI.surau, food: UI.food, drivethru: UI.driveThru, night: UI.moon, market: UI.market, ideas: UI.ideas, toilets: UI.toilet, playground: UI.playground, sunset: UI.sunset, dropoff: UI.dropOff };

@@ -49,7 +49,7 @@ const ORIGIN = `http://127.0.0.1:${server.address().port}/`;
 
 const stub = await readFile(path.join(root, 'tests/e2e/stub-maplibre.js'), 'utf8');
 const CORS = { 'access-control-allow-origin': '*', 'access-control-allow-headers': '*', 'access-control-allow-methods': '*' };
-const HUB_PATHS = /^\/(share|reports|convoy|commute|push|remind|leave|fares|marks|hike|move|guard)(\/|$)/;
+const HUB_PATHS = /^\/(share|reports|convoy|commute|push|remind|leave|fares|marks|hike|move|guard|food)(\/|$)/;
 
 // The real hub from server/hub.js, on an in-memory database, as a stand-in server.
 function standInHub({ now = () => Date.now(), env = {}, fetchImpl } = {}) {
@@ -5478,6 +5478,197 @@ await check('halal: "no pork, no lard" too, when asked for, after the halal ones
   await ctx.close();
 });
 
+await check('a food place\'s card: how sure it\'s open, "Dah buka?" there for a stamp and points, kept to try, back to the list', async () => {
+  const fresh = standInHub();
+  const overpass = { elements: [foodAt(51, 'Kopitiam Lama', { cuisine: 'coffee_shop', opening_hours: '24/7' }, 0.0004), foodAt(52, 'Restoran Jauh', { cuisine: 'malay' }, 0.004)] };
+  const { ctx, page, log } = await newApp(browser, { ...quiet, overpass, hub: fresh });
+  await openFood(page);
+  await page.waitForFunction(() => document.querySelectorAll('#explore-list .place[data-open]').length === 2);
+  // The far one: not there, so no "Dah buka?" from here.
+  await page.locator('#explore-list .place', { hasText: 'Restoran Jauh' }).click();
+  await page.waitForSelector('#placecard-food:not([hidden])');
+  assert.equal(await text(page, '#placecard-open'), 'Waktu tak diketahui');
+  await page.click('#placecard-said-open');
+  await page.waitForFunction(() => /Jawab Dah buka\? bila anda berada/.test(document.getElementById('toast').textContent));
+  // Kept to try.
+  await page.click('#placecard-try');
+  assert.equal(await page.getAttribute('#placecard-try', 'aria-pressed'), 'true');
+  await page.click('#placecard-back');
+  await page.waitForSelector('#explore:not([hidden])');
+  assert.equal(await text(page, '#food-try'), 'Nak cuba (1)');
+  // The near one: open, said so, stamped.
+  await page.locator('#explore-list .place', { hasText: 'Kopitiam Lama' }).click();
+  await page.waitForSelector('#placecard-food:not([hidden])');
+  assert.equal(await page.getAttribute('#placecard-open', 'data-open'), 'open');
+  assert.equal(await text(page, '#placecard-said-q'), 'Dah buka?');
+  assert.equal(await vis(page, '#placecard-top'), false, 'Top makan once stamped');
+  await page.click('#placecard-said-open');
+  await page.waitForFunction(() => /Cop baharu! \+30 mata/.test(document.getElementById('toast').textContent));
+  await page.waitForFunction(() => /Lencana baharu: Cop pertama!/.test(document.getElementById('toast').textContent), null, { timeout: 5000 });
+  assert.match(await text(page, '#placecard-pass'), /^Cop sekali, /);
+  assert.equal(await vis(page, '#placecard-top'), true);
+  assert.match(await text(page, '#placecard-open'), /Buka 24 jam, disahkan 1 orang, 1 min lalu/);
+  const pass = await page.evaluate(() => JSON.parse(localStorage.getItem('pintu.foodPass')));
+  assert.equal(pass.points, 30);
+  assert.deepEqual(Object.values(pass.places).map((p) => [p.name, p.visits]), [['Kopitiam Lama', 1]]);
+  const said = log.hub.find((x) => x.path === '/food/said/add');
+  assert.deepEqual([said.body.place, said.body.open], ['node/51', true], 'sent with no name, by its OpenStreetMap id');
+  assert.equal(said.body.device.length, 16);
+  await noOverflow(page, 'food card');
+  await page.screenshot({ path: `${shots}/food-card.png` });
+  // Go: straight to the route, back past the list.
+  await page.click('#placecard-go');
+  await page.waitForSelector('#preview:not([hidden])');
+  assert.equal(await text(page, '#dest-name'), 'Kopitiam Lama');
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
+await check('makan apa?: picked from those open, spun again, and gone to', async () => {
+  const overpass = { elements: [
+    foodAt(61, 'Restoran Satu', { opening_hours: '24/7' }, 0.0004), foodAt(62, 'Restoran Dua', { opening_hours: '24/7' }, 0.0008),
+    foodAt(63, 'Restoran Tiga', { opening_hours: '24/7' }, 0.0012), foodAt(64, 'Kafe Tutup', { opening_hours: 'Mo-Su 00:00-00:01' }, 0.0016),
+  ] };
+  const { ctx, page, log } = await newApp(browser, { ...quiet, overpass });
+  await openFood(page);
+  await page.waitForFunction(() => document.querySelectorAll('#explore-list .place[data-open]').length === 4);
+  if (await page.getAttribute('#food-supper', 'aria-pressed') === 'true') await page.click('#food-supper');
+  assert.equal(await text(page, '#food-spin'), 'Makan apa?');
+  await page.click('#food-spin');
+  await page.waitForSelector('#foodspin:not([hidden])');
+  assert.equal(await text(page, '#foodspin-hint'), 'Atau goncang telefon');
+  await page.waitForFunction(() => !document.getElementById('foodspin-go').disabled, null, { timeout: 5000 });
+  const first = await text(page, '#foodspin-name');
+  assert.ok(['Restoran Satu', 'Restoran Dua', 'Restoran Tiga'].includes(first), `never the shut one: ${first}`);
+  await page.click('#foodspin-again');
+  await page.waitForFunction((was) => !document.getElementById('foodspin-go').disabled && document.getElementById('foodspin-name').textContent !== was, first, { timeout: 5000 });
+  const second = await text(page, '#foodspin-name');
+  await noOverflow(page, 'spin');
+  await page.click('#foodspin-go');
+  await page.waitForSelector('#preview:not([hidden])');
+  assert.equal(await text(page, '#dest-name'), second);
+  // Back from the plan: the main screen, not the spin.
+  await page.goBack();
+  await page.waitForFunction(() => document.getElementById('preview').hidden && document.getElementById('foodspin').hidden);
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
+await check('where we makan?: a room from the list, a friend votes by the link, the most wanted wins', async () => {
+  const fresh = standInHub();
+  const overpass = { elements: [foodAt(71, 'Nasi Kandar Pelita', { cuisine: 'nasi_kandar', 'diet:halal': 'yes' }, 0.0004), foodAt(72, 'Kedai Kopi Lim', {}, 0.0008), foodAt(73, 'Warung Pak Abu', { cuisine: 'malay' }, 0.0012)] };
+  const { ctx, page, log } = await newApp(browser, { ...quiet, overpass, hub: fresh });
+  await openFood(page);
+  await page.waitForFunction(() => document.querySelectorAll('#explore-list .place[data-open]').length === 3);
+  await page.click('#food-room');
+  await page.waitForSelector('#foodroom:not([hidden])');
+  assert.match(await text(page, '#foodroom-start-text'), /^Mulakan bilik dengan 3 tempat terdekat/);
+  await page.click('#foodroom-make');
+  await page.waitForSelector('#foodroom-card:not([hidden])');
+  const code = (await text(page, '#foodroom-code')).toLowerCase();
+  assert.match(code, /^[a-z2-9]{6}$/);
+  assert.equal(await text(page, '#foodroom-place'), 'Nasi Kandar Pelita');
+  assert.match(await text(page, '#foodroom-about'), /Nasi kandar · Halal$/);
+  assert.equal(await text(page, '#foodroom-count'), '1 daripada 3');
+  await noOverflow(page, 'room vote');
+  await page.screenshot({ path: `${shots}/food-room.png` });
+  // Yes, no, yes.
+  await page.click('#foodroom-yes');
+  await page.click('#foodroom-no');
+  await page.click('#foodroom-yes');
+  await page.waitForSelector('#foodroom-tally:not([hidden])');
+  // A friend opens the link and swipes: right for Warung Pak Abu.
+  const friend = await newApp(browser, { ...quiet, hub: fresh, url: `${ORIGIN}?makan=${code}` });
+  await friend.page.waitForSelector('#foodroom-card:not([hidden])');
+  await friend.page.click('#foodroom-no');
+  await friend.page.click('#foodroom-no');
+  const box = await friend.page.locator('#foodroom-card').boundingBox();
+  await friend.page.mouse.move(box.x + 60, box.y + 40);
+  await friend.page.mouse.down();
+  await friend.page.mouse.move(box.x + 220, box.y + 44, { steps: 6 });
+  await friend.page.mouse.up();
+  await friend.page.waitForSelector('#foodroom-tally:not([hidden])');
+  assert.equal(await text(friend.page, '#foodroom-tally li.is-winner strong'), 'Warung Pak Abu');
+  // Back on the first phone, it comes in by itself.
+  await page.waitForFunction(() => /^2 orang dah pilih/.test(document.getElementById('foodroom-sub').textContent), null, { timeout: 10000 });
+  await page.waitForFunction(() => document.querySelector('#foodroom-tally li.is-winner strong')?.textContent === 'Warung Pak Abu', null, { timeout: 10000 });
+  assert.equal(await text(page, '#foodroom-go'), 'Pergi ke Warung Pak Abu');
+  await page.click('#foodroom-go');
+  await page.waitForSelector('#preview:not([hidden])');
+  assert.equal(await text(page, '#dest-name'), 'Warung Pak Abu');
+  assert.deepEqual([...log.errors, ...friend.log.errors], []);
+  await friend.ctx.close();
+  await ctx.close();
+});
+
+await check('hidden gems and the places to try: their own lists, in place of what\'s near', async () => {
+  const overpass = { elements: [
+    foodAt(81, "McDonald's Ampang", { amenity: 'fast_food', brand: "McDonald's", cuisine: 'burger' }, 0.0004),
+    foodAt(82, 'Kopitiam Lama', { cuisine: 'coffee_shop' }, 0.0008),
+    foodAt(83, 'Kedai Tanpa Apa', {}, 0.0012),
+  ] };
+  const tryList = [{ key: 'node/99', id: 'node/99', name: 'Warung Nun Jauh', lng: P.a[0] + 0.01, lat: P.a[1] + 0.01, cuisine: 'malay', added: 1 }];
+  const { ctx, page, log } = await newApp(browser, { ...quiet, overpass, storage: { ...quiet.storage, 'pintu.nakCuba': tryList } });
+  await openFood(page);
+  await page.waitForFunction(() => document.querySelectorAll('#explore-list .place[data-open]').length === 3);
+  await page.click('#food-gems');
+  await page.waitForFunction(() => document.querySelectorAll('#explore-list .place').length === 1);
+  assert.equal(await text(page, '#explore-list .place strong'), 'Kopitiam Lama');
+  assert.match(await text(page, '#explore-ask'), /^Kedai bebas, bukan rangkaian/);
+  await page.click('#food-try');
+  await page.waitForFunction(() => document.querySelector('#explore-list .place strong')?.textContent === 'Warung Nun Jauh');
+  assert.equal(await page.getAttribute('#food-try', 'aria-pressed'), 'true');
+  await page.click('#food-try');
+  await page.waitForFunction(() => document.querySelectorAll('#explore-list .place').length === 3);
+  await noOverflow(page, 'food tools');
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
+await check('the food passport: points, a streak, badges, Top makan in order, this week\'s Lawan, and the makan year', async () => {
+  const fresh = standInHub();
+  const day = 86400e3;
+  const now = Date.now();
+  const place = (name, cuisine, i) => ({ name, lng: 101.7, lat: 3.15, cuisine, kind: 'restaurant', state: 'Selangor', first: now - (5 - i) * day, last: now - (5 - i) * day, visits: 1 });
+  const pass = {
+    places: { 'node/1': place('Ali Maju', 'indian_muslim', 0), 'node/2': place('Kopitiam Lama', 'coffee_shop', 1), 'node/3': place('Warung Pak Abu', 'malay', 2) },
+    log: [0, 1, 2].map((i) => ({ k: `node/${i + 1}`, at: now - (2 - i) * day })), said: [], points: 60, badges: { first: now - 2 * day }, top: ['node/1', 'node/2'],
+  };
+  const { ctx, page, log } = await newApp(browser, { ...quiet, hub: fresh, overpass: { elements: [] }, storage: { ...quiet.storage, 'pintu.foodPass': pass } });
+  await page.click('#btn-locate');
+  await page.evaluate(([lng, lat]) => window.__gps.push(lng, lat, { accuracy: 10 }), P.a);
+  await page.click('.explore-chip[data-cat="food"]');
+  await page.click('#food-pass');
+  await page.waitForSelector('#foodpass:not([hidden])');
+  assert.equal(await text(page, '#foodpass-sub'), '60 mata · 3 hari berturut');
+  const stats = await page.$$eval('#foodpass-stats div', (els) => els.map((d) => [d.querySelector('dt').textContent, d.querySelector('dd').textContent]));
+  assert.deepEqual(stats, [['Tempat', '3'], ['Cop', '3'], ['Lencana', '1'], ['Paling lama', '3']]);
+  assert.equal(await page.locator('#foodpass-badges li.is-had').count(), 1);
+  // Top makan: Kopitiam Lama up.
+  assert.deepEqual(await page.$$eval('#foodpass-top strong', (els) => els.map((e) => e.textContent)), ['Ali Maju', 'Kopitiam Lama']);
+  await page.locator('#foodpass-top li', { hasText: 'Kopitiam Lama' }).getByRole('button', { name: 'Naik' }).click();
+  assert.deepEqual(await page.$$eval('#foodpass-top strong', (els) => els.map((e) => e.textContent)), ['Kopitiam Lama', 'Ali Maju']);
+  // Lawan: vote, and the count.
+  await page.waitForSelector('#foodpass-lawan:not([hidden])');
+  assert.equal(await text(page, '#foodpass-lawan-title'), 'Lawan minggu ini');
+  await page.click('#lawan-1');
+  await page.waitForFunction(() => document.getElementById('lawan-1').getAttribute('aria-pressed') === 'true');
+  assert.match(await text(page, '#lawan-1'), /100%$/);
+  assert.match(await text(page, '#foodpass-lawan-note'), /^1 undian minggu ini\./);
+  await noOverflow(page, 'passport');
+  await page.screenshot({ path: `${shots}/food-pass.png` });
+  // The makan year, as cards.
+  const year = new Date(now + 8 * 3600e3).getUTCFullYear();
+  assert.equal(await text(page, '#foodpass-year'), `Tahun makan ${year}`);
+  await page.click('#foodpass-year');
+  await page.waitForSelector('#wrapped:not([hidden])');
+  assert.match(await text(page, '#wrapped-card'), new RegExp(`Tahun makan\\s*${year}`));
+  await page.click('#wrapped-next');
+  assert.match(await text(page, '#wrapped-card'), /Tempat dicop/);
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
 await check('a long drive, too far for the routing server in one go: worked out in parts, broken at Bangkok, joined as one', async () => {
   const KL = [101.6869, 3.139], WAT = [99.8592, 19.91];
   const km = ([a, b], [c, d]) => {
@@ -8578,7 +8769,8 @@ await check('nearby: food near you, closest first, on the map too, one tap to go
   assert.equal(await page.locator('.map-pin').count(), names.length);
   await page.screenshot({ path: `${shots}/64-nearby.png` });
   await noOverflow(page, 'nearby');
-  assert.ok(!log.overpass.length, 'the tiles had plenty');
+  // Food: the tiles' places at once, and OpenStreetMap asked for what it says about each (hours, cooking).
+  assert.ok(log.overpass.some((q) => /restaurant\|fast_food/.test(decodeURIComponent(q))), 'OpenStreetMap asked about the food places');
 
   await page.locator('#explore-cats .cat', { hasText: 'Hotel' }).click();
   await page.waitForFunction(() => document.querySelector('#explore-list .place strong')?.textContent === 'Hotel Seri');
@@ -9118,7 +9310,8 @@ await check('your year with Pintu: road signs tapped through, with the distance,
   const card = () => text(page, '#wrapped-card');
   const bars = await page.locator('#wrapped-bars span').count();
   assert.equal(bars, 8);
-  assert.match(await card(), new RegExp(`Pintu\\s*${y}\\s*Tahun anda bersama Pintu, setakat ini`));
+  // "So far" until December.
+  assert.match(await card(), new RegExp(`Pintu\\s*${y}\\s*Tahun anda bersama Pintu${new Date().getMonth() < 11 ? ', setakat ini' : '\\s*Ketik'}`));
   await noOverflow(page, 'wrapped intro');
   await page.screenshot({ path: `${shots}/108-wrapped-intro.png` });
 

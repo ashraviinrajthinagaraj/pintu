@@ -6,6 +6,7 @@ import { DatabaseSync } from 'node:sqlite';
 import {
   CONVOY_MAX, CONVOY_MS, Hub, MEMBER_STALE_MS, REPORTS_PER_HOUR, REPORT_LIFE_MIN, SHARE_AFTER_MS, SHARE_QUIET_MS, TESTS_PER_DAY,
   PARKING_WARN_MS, cleanPos, cleanSubscription, commuteDue, commuteMessage, leaveMessage, localNow, parkingMessage, vapidHeader, vapidKeys,
+  ROOM_MEMBERS_MAX, ROOM_MS, SAID_SHOWN_MS, weekOf,
 } from '../server/hub.js';
 
 function fakeState() {
@@ -594,4 +595,74 @@ test('crash contacts: an invitation nobody took up is let go after a month; one 
   await call('/cron');
   assert.equal((await call(`/guard?id=${lone.id}`)).status, 404);
   assert.equal((await call(`/guard?id=${kept.id}`)).status, 200);
+});
+
+/* ---------- Food ---------- */
+
+const FOOD_A = { key: 'node/11', name: 'Restoran Ali Maju', lng: 101.7, lat: 3.15, about: 'Mamak', halal: 'likely' };
+const FOOD_B = { key: 'node/12', name: 'Kedai Kopi Lim', lng: 101.701, lat: 3.151, about: 'Kopitiam' };
+const FOOD_C = { key: '3.1520,101.7020', name: 'Warung Pak Abu', lng: 101.702, lat: 3.152, about: '' };
+
+test('where we makan: a room with a few places, friends say which they\'d go to, only the counts handed out', async () => {
+  const { call, tick } = hub();
+  assert.equal((await call('/food/room/start', { device: DEVICE, places: [FOOD_A] })).status, 400, 'two places at least');
+  const made = await call('/food/room/start', { device: DEVICE, places: [FOOD_A, FOOD_B, FOOD_C, { key: 'bad key', name: 'x', lng: 1, lat: 1 }].slice(0, 3) });
+  assert.equal(made.status, 200);
+  const { id } = made.body;
+  assert.match(id, /^[a-z2-9]{6}$/);
+  assert.deepEqual(made.body.places.map((p) => p.key), ['node/11', 'node/12', '3.1520,101.7020']);
+  assert.equal(made.body.places[0].halal, 'likely');
+  // Two friends, and one changing their mind.
+  await call('/food/room/vote', { id, member: 'aaaaaaaaaa', name: 'Ash', votes: { 'node/11': 1, 'node/12': 0, '3.1520,101.7020': 1 } });
+  await call('/food/room/vote', { id, member: 'bbbbbbbbbb', votes: { 'node/11': 1, 'node/12': 1, 'not/here': 1 } });
+  const again = await call('/food/room/vote', { id, member: 'bbbbbbbbbb', votes: { 'node/11': 0, 'node/12': 1 } });
+  assert.deepEqual(again.body.tally, { 'node/11': 1, 'node/12': 1, '3.1520,101.7020': 1 });
+  assert.equal(again.body.voters, 2);
+  assert.deepEqual(again.body.names, ['Ash']);
+  assert.ok(!JSON.stringify(again.body).includes('aaaaaaaaaa'), 'who chose what isn\'t handed out');
+  assert.equal((await call(`/food/room?id=${id}`)).body.voters, 2);
+  assert.equal((await call('/food/room?id=zzzzzz')).status, 404);
+  // Full.
+  for (let i = 2; i < ROOM_MEMBERS_MAX; i++) await call('/food/room/vote', { id, member: 'abcdefghjkmnpqrstuvw'[i].repeat(10), votes: {} });
+  const voters = (await call(`/food/room?id=${id}`)).body.voters;
+  assert.equal(voters, ROOM_MEMBERS_MAX);
+  assert.equal((await call('/food/room/vote', { id, member: 'zzzzzzzzzz', votes: {} })).status, 429);
+  // A day after the last vote: gone.
+  tick(ROOM_MS + 60e3);
+  await call('/cron');
+  assert.equal((await call(`/food/room?id=${id}`)).status, 404);
+});
+
+test('dah buka?: what people at a place said in the last three hours, one answer per phone there in half an hour', async () => {
+  const { call, tick } = hub();
+  const at = { place: 'node/11', lng: 101.7, lat: 3.15 };
+  assert.equal((await call('/food/said/add', { device: DEVICE, ...at, open: 'yes' })).status, 400);
+  assert.equal((await call('/food/said/add', { device: DEVICE, ...at, place: 'somewhere', open: true })).status, 400);
+  await call('/food/said/add', { device: DEVICE, ...at, open: true });
+  tick(10 * 60e3);
+  await call('/food/said/add', { device: DEVICE, ...at, open: false });           // changed their mind: one answer
+  await call('/food/said/add', { device: DEVICE2, ...at, open: false });
+  await call('/food/said/add', { device: DEVICE3, place: '3.1520,101.7020', lng: 101.702, lat: 3.152, open: true });
+  const list = await call('/food/said?bbox=101.6,3.1,101.8,3.2');
+  assert.deepEqual(list.body.said.map((x) => [x.place, x.open]).sort(), [['3.1520,101.7020', true], ['node/11', false], ['node/11', false]]);
+  assert.ok(!JSON.stringify(list.body).includes(DEVICE), 'not who said it');
+  assert.equal((await call('/food/said?bbox=100,3,102,4')).status, 400, 'too big an area');
+  tick(SAID_SHOWN_MS + 60e3);
+  assert.deepEqual((await call('/food/said?bbox=101.6,3.1,101.8,3.2')).body.said, [], 'three hours on, no longer handed out');
+});
+
+test('lawan: one vote a phone a week, this week\'s count and last week\'s', async () => {
+  const { call, tick, now } = hub();
+  const week = weekOf(now());
+  assert.equal(week, '2026-W46');
+  assert.equal((await call('/food/lawan/vote', { device: DEVICE, week: '2026-W45', pick: 0 })).status, 400, 'only this week');
+  await call('/food/lawan/vote', { device: DEVICE, week, pick: 0 });
+  await call('/food/lawan/vote', { device: DEVICE, week, pick: 1 });   // changed
+  const two = await call('/food/lawan/vote', { device: DEVICE2, week, pick: 1 });
+  assert.deepEqual([two.body.tally, two.body.mine], [[0, 2], 1]);
+  tick(7 * 86400e3);
+  const next = await call(`/food/lawan?device=${DEVICE}`);
+  assert.deepEqual([next.body.week, next.body.tally, next.body.last, next.body.mine], ['2026-W47', [0, 0], { week: '2026-W46', tally: [0, 2] }, null]);
+  assert.equal(weekOf(Date.parse('2027-01-03T15:59:00Z')), '2026-W53');
+  assert.equal(weekOf(Date.parse('2027-01-03T16:01:00Z')), '2027-W01', 'Monday, Malaysia time');
 });

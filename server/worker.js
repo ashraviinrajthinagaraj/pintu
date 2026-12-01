@@ -40,8 +40,8 @@ import { askCheck, askRoute } from './ask.js';
 // The hub is a Durable Object, which Cloudflare finds by this name.
 export { Hub } from './hub.js';
 
-const HUB_GETS = ['/share', '/reports', '/convoy', '/push/key', '/fares', '/marks', '/hike', '/move', '/guard'];
-const HUB_POSTS = ['/move/put', '/share/start', '/share/update', '/share/end', '/reports/add', '/reports/vote', '/convoy/start', '/convoy/join',
+const HUB_GETS = ['/share', '/reports', '/convoy', '/push/key', '/fares', '/marks', '/hike', '/move', '/guard', '/food/room', '/food/said', '/food/lawan'];
+const HUB_POSTS = ['/food/room/start', '/food/room/vote', '/food/said/add', '/food/lawan/vote', '/move/put', '/share/start', '/share/update', '/share/end', '/reports/add', '/reports/vote', '/convoy/start', '/convoy/join',
   '/convoy/update', '/convoy/leave', '/commute/set', '/commute/off', '/commute/test', '/commute/message', '/remind/set', '/remind/off', '/leave/set', '/leave/off', '/fares/add', '/marks/add',
   '/hike/start', '/hike/update', '/hike/end', '/hike/watch', '/guard/start', '/guard/watch', '/guard/alert', '/guard/ok', '/guard/end'];
 const HUB_MAX_BODY = 20000;
