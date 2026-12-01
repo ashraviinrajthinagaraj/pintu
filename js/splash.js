@@ -66,6 +66,12 @@ export const motifSvg = (name) => (MOTIFS[name] ? `<svg viewBox="0 0 24 24" aria
 
 // What's new, said once when Pintu opens after updating itself to that version.
 export const WHATS_NEW = {
+  '0.10.81': {
+    ms: 'Makan: titik berwarna tunjuk sejauh mana pasti sesebuah tempat buka, mod Supper untuk lewat malam, pasar malam ikut hari, dan "tiada babi, tiada lard".',
+    en: 'Food: a coloured dot shows how sure it is a place is open, Supper for late at night, pasar malam by night, and "no pork, no lard".',
+    zh: '美食：彩色圆点显示营业的把握程度，深夜有宵夜模式，夜市可按星期看，还有“无猪肉无猪油”。',
+    ta: 'உணவு: ஒரு இடம் திறந்திருப்பது எவ்வளவு உறுதி என வண்ணப் புள்ளி காட்டும்; இரவுக்கு இரவு உணவு முறை, நாள்வாரியாக இரவுச் சந்தை, "பன்றி இல்லை" தேர்வு.',
+  },
   '0.10.80': {
     ms: 'Semak kemas kini dalam Tetapan, dan Pintu kini bertukar ke versi baharu sendiri bila ia dibiarkan di skrin utama.',
     en: 'Check for updates in Settings, and Pintu now moves to a new version by itself when it’s left on the main screen.',

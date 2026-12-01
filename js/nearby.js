@@ -109,7 +109,12 @@ export function parseNearby(json) {
       lng,
       lat,
       ...(tags.opening_hours ? { hours: tags.opening_hours } : {}),
-      ...(FOOD.has(tags.amenity) ? { halal: halalOf({ name: tags.name || '', brand: tags.brand || '', tags }) } : {}),
+      // Food: halal or not, its cooking and its brand (for chains), for the food screens (food.js).
+      ...(FOOD.has(tags.amenity) ? {
+        halal: halalOf({ name: tags.name || '', brand: tags.brand || '', tags }),
+        ...(tags.cuisine ? { cuisine: tags.cuisine } : {}),
+        ...(tags.brand ? { brand: tags.brand } : {}),
+      } : {}),
       // What a toilet has, and which way a viewpoint looks.
       ...(tags.amenity === 'toilets' ? { toilet: { fee: tags.fee || '', wheelchair: tags.wheelchair || '', changing: tags.changing_table || '' } } : {}),
       ...(tags.direction ? { direction: tags.direction } : {}),

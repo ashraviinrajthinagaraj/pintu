@@ -2179,6 +2179,34 @@ html.is-car .maplibregl-ctrl-bottom-left { left: var(--car-left, 0px); bottom: v
 .halal-mark.is-yes { background: #1F7A4C; color: #fff; }
 .halal-mark.is-likely { background: var(--panel-2); color: var(--ink); }
 .halal-more { margin: 6px 0; }
+.halal-mark.is-porkfree { background: transparent; color: var(--ink); border: 1.5px solid var(--mute); }
+.halal-btn.porkfree-btn[aria-pressed="true"] { background: var(--panel-3); border-color: var(--ink); color: var(--ink); }
+
+/* Food: the tools over the list (supper, makan apa?, ...), and how sure each place is open. */
+.food-tools { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 8px; }
+.food-tools[hidden] { display: none; }
+.food-tool { flex: none; display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; }
+.food-tool svg { width: 18px; height: 18px; }
+.food-tool#food-supper[aria-pressed="true"] { background: #2B2F6B; border-color: #2B2F6B; color: #fff; }
+.place[data-open] span:first-of-type::before { content: ""; display: inline-block; width: 9px; height: 9px; margin: 0 7px 1px 0; border-radius: 50%; vertical-align: middle; box-sizing: border-box; }
+.place[data-open="open"] span:first-of-type::before { background: #3FD47E; }
+.place[data-open="maybe"] span:first-of-type::before { background: #F2C14E; }
+.place[data-open="doubt"] span:first-of-type::before { background: #F2994A; }
+.place[data-open="shut"] span:first-of-type::before { background: var(--red); }
+.place[data-open="unknown"] span:first-of-type::before { border: 1.5px solid var(--mute); }
+.map-pin[data-open] { position: relative; }
+.map-pin[data-open]::after { content: ""; position: absolute; top: -3px; right: -3px; width: 11px; height: 11px; border-radius: 50%; border: 2px solid #fff; box-sizing: border-box; }
+.map-pin[data-open="open"]::after { background: #2FB36A; }
+.map-pin[data-open="maybe"]::after { background: #F2C14E; }
+.map-pin[data-open="doubt"]::after { background: #F2994A; }
+.map-pin[data-open="shut"]::after { background: #E5484D; }
+.map-pin[data-open="unknown"]::after { display: none; }
+/* Pasar malam: which night. */
+.day-chips { display: grid; grid-template-columns: auto repeat(6, minmax(0, 1fr)); gap: 5px; margin: 0 0 8px; }
+.day-chips[hidden] { display: none; }
+.day-chip { min-width: 0; min-height: 40px; padding: 6px 2px; border-radius: 20px; border: 1.5px solid var(--line); color: var(--ink); font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: clip; }
+.day-chip:first-child { padding: 6px 12px; }
+.day-chip[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--bg); }
 
 /* ---------- The year with Pintu: a road sign at a time ---------- */
 .year-btns { display: flex; flex-direction: column; gap: 10px; margin: 10px 0 6px; }

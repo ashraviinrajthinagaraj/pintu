@@ -5385,6 +5385,99 @@ await check('halal only: food marked halal first, then likely halal, none marked
   await ctx.close();
 });
 
+// Food places near P.a, from OpenStreetMap.
+const foodAt = (id, name, tags = {}, d = 0) => ({ type: 'node', id, lat: P.a[1] + d, lon: P.a[0] + d, tags: { amenity: 'restaurant', name, ...tags } });
+async function openFood(page) {
+  await page.click('#btn-locate');
+  await page.evaluate(([lng, lat]) => window.__gps.push(lng, lat, { accuracy: 10 }), P.a);
+  await page.click('.explore-chip[data-cat="food"]');
+  await page.waitForSelector('#explore-list .place');
+}
+const rows = (page) => page.$$eval('#explore-list .place', (els) => els.map((b) => [b.querySelector('strong').textContent, b.dataset.open || '', b.querySelector('span').textContent]));
+
+await check('food: how sure each place is open, on the list and the map, and supper\'s best bets late at night', async () => {
+  const overpass = { elements: [
+    foodAt(21, 'Restoran Sentiasa', { opening_hours: '24/7' }, 0.0005),
+    foodAt(22, 'Kafe Pagi', { opening_hours: 'Mo-Su 00:00-00:01' }, 0.001),
+    foodAt(23, 'Restoran Ali Maju', { cuisine: 'indian_muslim' }, 0.0015),
+    foodAt(24, 'Kedai Senyap', {}, 0.002),
+  ] };
+  const { ctx, page, log } = await newApp(browser, { ...quiet, overpass });
+  await openFood(page);
+  await page.waitForFunction(() => document.querySelectorAll('#explore-list .place[data-open]').length === 4);
+  const all = await rows(page);
+  assert.deepEqual(all.map(([n, o]) => [n, o]), [['Restoran Sentiasa', 'open'], ['Kafe Pagi', 'shut'], ['Restoran Ali Maju', 'unknown'], ['Kedai Senyap', 'unknown']]);
+  assert.match(all[0][2], /Buka 24 jam$/);
+  assert.match(all[2][2], /· Mamak · Waktu tak diketahui$/, 'its cooking, and that its hours aren\'t known');
+  assert.equal(await page.locator('.map-pin[data-open="open"]').count(), 1, 'on the map too');
+  await page.waitForFunction(() => !document.getElementById('splash'));
+  await page.screenshot({ path: `${shots}/food-sure.png` });
+  // Supper: open all night first, then the kinds often open late; known shut and not known left out.
+  assert.equal(await text(page, '#food-supper'), 'Supper');
+  if (await page.getAttribute('#food-supper', 'aria-pressed') !== 'true') await page.click('#food-supper');
+  await page.waitForFunction(() => document.querySelectorAll('#explore-list .place').length === 2);
+  const late = await rows(page);
+  assert.deepEqual(late.map(([n]) => n), ['Restoran Sentiasa', 'Restoran Ali Maju']);
+  assert.match(late[1][2], /Selalunya buka lewat, tiada waktu di peta$/);
+  // Off again: all of them.
+  await page.click('#food-supper');
+  await page.waitForFunction(() => document.querySelectorAll('#explore-list .place').length === 4);
+  await noOverflow(page, 'food tools');
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
+await check('pasar malam any night: Friday\'s, asked on another day', async () => {
+  const days = ['Su', 'Mo', 'Tu', 'We', 'Th', 'Fr', 'Sa'];
+  const today = new Date(Date.now() + 8 * 3600e3).getUTCDay();
+  const later = (today + 2) % 7;
+  const market = (id, name, day, d) => ({ type: 'node', id, lat: P.a[1] + d, lon: P.a[0] + d, tags: { amenity: 'marketplace', name, opening_hours: `${days[day]} 17:00-22:00` } });
+  const overpass = { elements: [market(31, 'Pasar Malam Hari Ini', today, 0.001), market(32, 'Pasar Malam Lusa', later, 0.002)] };
+  const { ctx, page, log } = await newApp(browser, { ...quiet, overpass });
+  await page.click('#btn-locate');
+  await page.evaluate(([lng, lat]) => window.__gps.push(lng, lat, { accuracy: 10 }), P.a);
+  await page.click('.explore-chip[data-cat="food"]');
+  await page.locator('#explore-cats .cat', { hasText: 'Pasar malam' }).click();
+  await page.waitForSelector('#explore-list .place');
+  assert.equal(await vis(page, '#explore-days'), true);
+  const chips = await page.$$eval('#explore-days .day-chip', (els) => els.map((b) => [b.textContent, b.getAttribute('aria-pressed')]));
+  assert.equal(chips.length, 7);
+  assert.deepEqual(chips[0], ['Malam ini', 'true']);
+  assert.equal(await text(page, '#explore-list li:first-child .place strong'), 'Pasar Malam Hari Ini');
+  await page.click('#explore-days .day-chip:nth-child(3)');
+  await page.waitForFunction(() => document.querySelector('#explore-list .place strong')?.textContent === 'Pasar Malam Lusa');
+  const dayName = new Date(Date.UTC(2026, 10, 1 + later)).toLocaleDateString('ms-MY', { weekday: 'long', timeZone: 'UTC' });
+  assert.match(await text(page, '#explore-list li:first-child .place span'), new RegExp(`· ${dayName} malam, `));
+  assert.equal(await vis(page, '#explore-food'), false, 'no food tools for markets');
+  await page.screenshot({ path: `${shots}/market-nights.png` });
+  await noOverflow(page, 'nights');
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
+await check('halal: "no pork, no lard" too, when asked for, after the halal ones, marked as not halal', async () => {
+  const overpass = { elements: [
+    foodAt(41, 'Restoran Hock Kee (No Pork)', { cuisine: 'chinese' }, 0.0005),
+    foodAt(42, 'Restoran Seri Melayu', { 'diet:halal': 'yes' }, 0.001),
+    foodAt(43, 'Kedai Kopi Lim', {}, 0.0015),
+  ] };
+  const { ctx, page, log } = await newApp(browser, { ...quiet, overpass });
+  await openFood(page);
+  await page.click('#explore-halal-btn');
+  await page.waitForFunction(() => document.querySelector('#explore-list .halal-mark'));
+  const marks = () => page.$$eval('#explore-list .place', (els) => els.map((b) => [b.querySelector('strong').textContent, b.querySelector('.halal-mark')?.textContent || '']));
+  assert.deepEqual(await marks(), [['Restoran Seri Melayu', 'Halal']]);
+  assert.equal(await text(page, '#explore-porkfree-btn'), '+ Tiada babi, tiada lard');
+  await page.click('#explore-porkfree-btn');
+  await page.waitForFunction(() => document.querySelectorAll('#explore-list .halal-mark').length === 2);
+  assert.deepEqual(await marks(), [['Restoran Seri Melayu', 'Halal'], ['Restoran Hock Kee (No Pork)', 'Tiada babi']]);
+  assert.match(await text(page, '#explore-halal .halal-note'), /"Tiada babi" bukan halal yang disahkan\./);
+  assert.equal(await page.evaluate(() => JSON.parse(localStorage.getItem('pintu.settings')).halalPorkFree), true, 'kept on');
+  await noOverflow(page, 'no pork');
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
 await check('a long drive, too far for the routing server in one go: worked out in parts, broken at Bangkok, joined as one', async () => {
   const KL = [101.6869, 3.139], WAT = [99.8592, 19.91];
   const km = ([a, b], [c, d]) => {

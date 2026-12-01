@@ -1453,8 +1453,10 @@ and Chinese were each understood by both, Gemini in about 0.8 seconds and SEA-LI
 
 In Explore, "Pasar malam": markets from OpenStreetMap within 15 km, tonight's first (from their
 opening hours: on at some hour of the evening), then the others with the nights they're on, then
-those named "pasar malam" whose nights aren't known; day markets are left out. On an evening drive,
-a market on the road while it's on is in the plan: the road may be slow or part closed.
+those named "pasar malam" whose nights aren't known; day markets are left out. A row of nights
+over the list ("Malam ini", then the next six days) shows which are on another night of the week
+instead. On an evening drive, a market on the road while it's on is in the plan: the road may be
+slow or part closed.
 
 ## Weekend ideas
 
@@ -1721,10 +1723,28 @@ says about each place (`js/halal.js`):
   Secret Recipe, Tealive and others), or Malay, mamak, nasi kandar, Arab or other Muslim cooking.
 - **Not halal**, never shown with the button on: marked `diet:halal=no`, pork in the name or
   cuisine (babi, bak kut teh, char siu, their Chinese characters), a bar or pub, or beer served.
+- **No pork, no lard**: says so ("no pork", "pork-free", "tanpa babi", 无猪肉) without saying
+  halal, often a Chinese restaurant that doesn't serve pork. Not halal: shown only with "+ Tiada
+  babi, tiada lard" pressed as well, after the halal ones, marked as such.
 - Nothing known: behind a "show the rest" row at the bottom, as many places aren't tagged.
 
-With the button on, Pintu asks Overpass for the halal tags as well as the map's tiles, since the
-tiles don't carry them.
+Pintu can't tell which places JAKIM has certified: its directory isn't open data.
+
+Food nearby always asks Overpass for what OpenStreetMap says about each place (the map's tiles
+don't carry it): whether it's halal, its cooking, its hours.
+
+## Food
+
+Explore's "Makan" (`js/food.js`) is for finding somewhere to eat, choosing, and keeping track.
+
+- **How sure it's open**: a dot before each place's line, and on its pin on the map. Green, open
+  by its opening hours on the map; red, shut by them; amber or orange, no hours (or hours that
+  people there have just said otherwise), but people using Pintu there in the last three hours
+  said open, or shut; an empty ring, nothing to go by ("Waktu tak diketahui").
+- **Supper**: late at night (ten to five) it's on by itself, and can be turned on or off. The best
+  bets first: open by their hours for half an hour more at least, or all night; then those people
+  there said were open lately; then the kinds often open late in Malaysia (mamak, nasi kandar, any
+  with "24 jam" in the name), said as such, never as open. Known shut is left out.
 
 ## Photos of a place
 

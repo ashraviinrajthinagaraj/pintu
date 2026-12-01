@@ -83,6 +83,7 @@ import { fetchShops, mallFor, searchShops } from './malls.js';
 import { parseCoordinates, reversePlace, searchPlaces } from './search.js';
 import { load, remove, save } from './store.js';
 import { FLAG_BAR, WHATS_NEW, festivalOn, greetingAt, justUpdated, motifSvg, waitingFor } from './splash.js';
+import { eveningOf, openSureness, supperPicks, supperTime, weekdayNow } from './food.js';
 import { DEFAULT_LOOKS, levelAfter, rangeLeft, rangeWarning, reserveKm, tripPlan } from './vehicle.js';
 import { initVehicleUI } from './vehicle-ui.js';
 import { GRADES, fetchFuelPrices, isStale, keptFuelPrices, priced } from './fuel-price.js';
@@ -207,7 +208,7 @@ const S = {
   routeError: null,
   mode: load('mode', 'car'),
   avoidTolls: load('avoidTolls', false),
-  settings: { lang: 'ms', theme: 'auto', muted: false, view3d: true, solat: true, simSpeed: 4, voiceLevel: 'full', voiceCharacter: 'standard', speedLimit: true, newDriver: false, crashDetect: true, dashcam: false, weather: true, radarMap: false, halal: false, hudMirror: true, hudInk: 'white', speedCameras: true, camerasMap: true, satellite: false, transit: false, hiking: false, backSeat: true, quietKnown: true, corners: true, tour: false, photos: true, aiSearch: true, litAtNight: true, wheelchair: false, roadWarnings: true, sayLights: false, traffic: true, trafficMap: true, offlineMap: true, dataSaverAbroad: true, keepDrive: true, keepTrips: true, saver: 'auto', name: '', commute: { ...COMMUTE_DEFAULTS }, ...load('settings', {}) },
+  settings: { lang: 'ms', theme: 'auto', muted: false, view3d: true, solat: true, simSpeed: 4, voiceLevel: 'full', voiceCharacter: 'standard', speedLimit: true, newDriver: false, crashDetect: true, dashcam: false, weather: true, radarMap: false, halal: false, halalPorkFree: false, hudMirror: true, hudInk: 'white', speedCameras: true, camerasMap: true, satellite: false, transit: false, hiking: false, backSeat: true, quietKnown: true, corners: true, tour: false, photos: true, aiSearch: true, litAtNight: true, wheelchair: false, roadWarnings: true, sayLights: false, traffic: true, trafficMap: true, offlineMap: true, dataSaverAbroad: true, keepDrive: true, keepTrips: true, saver: 'auto', name: '', commute: { ...COMMUTE_DEFAULTS }, ...load('settings', {}) },
   vehicles: load('vehicles', {}),
   looks: { ...DEFAULT_LOOKS, ...load('looks', {}) },
   scene: null,
@@ -7868,6 +7869,7 @@ function sharePlace() {
 
 function openExplore(category, ask = null) {
   gps.start();
+  if (S.overlay !== 'explore') { S.supper = null; S.marketDay = null; }
   S.exploreCat = category;
   S.exploreAsk = ask;
   if (S.overlay !== 'explore') openOverlay('explore');
@@ -7909,6 +7911,8 @@ async function loadNearby() {
   $('explore-ask').hidden = true;
   S.halalMore = false;
   renderHalalBar('explore', category);
+  renderFoodTools();
+  renderMarketDays();
   const status = $('explore-status');
   status.classList.remove('is-error');
   status.textContent = t('nearbySearching');
@@ -7917,11 +7921,12 @@ async function loadNearby() {
   const named = (list) => list.map((p) => ({ ...p, name: p.name || t(`unnamed_${category}`), category, label: p.name || t(`unnamed_${category}`) }));
   try {
     const found = await findNearby(center, category, {
-      signal: ctrl.signal, tileUrl: mapView?.tileUrl(), tags: category === 'food' && S.settings.halal, term: ask?.term || '',
+      signal: ctrl.signal, tileUrl: mapView?.tileUrl(), tags: category === 'food', term: ask?.term || '',
       // Shown as each source answers, while the slower ones are still being asked.
       onPart: (part) => {
         if (ctrl.signal.aborted || !part.length) return;
-        const shaped = category === 'market' ? marketsTonight(part, Date.now(), { parseHours, isOpenAt })
+        if (category === 'market') S.marketRaw = part;
+        const shaped = category === 'market' ? marketsTonight(part, marketNight(), { parseHours, isOpenAt })
           : category === 'sunset' ? pickSunset(part) : category === 'ideas' ? pickIdeas(part) : part;
         if (!shaped.length) return;
         S.nearby = named(shaped);
@@ -7932,7 +7937,7 @@ async function loadNearby() {
     if (ctrl.signal.aborted) return;
     let list = found;
     // Pasar malam: tonight's first. Weekend ideas: a few of each, with the weekend's weather.
-    if (category === 'market') list = marketsTonight(found, Date.now(), { parseHours, isOpenAt });
+    if (category === 'market') { S.marketRaw = found; list = marketsTonight(found, marketNight(), { parseHours, isOpenAt }); }
     if (category === 'sunset') {
       list = pickSunset(found);
       S.sunsetInfo = await sunsetFor(center, list, ctrl.signal).catch(() => null);
@@ -7946,7 +7951,7 @@ async function loadNearby() {
     }
     S.nearby = named(list);
     renderNearby(center);
-    status.textContent = S.nearby.length ? '' : t(category === 'market' ? 'marketNone' : 'nearbyNone');
+    status.textContent = S.nearby.length ? '' : category === 'market' ? marketNoneText() : t('nearbyNone');
   } catch {
     if (ctrl.signal.aborted) return;
     status.classList.add('is-error');
@@ -7987,7 +7992,8 @@ function nearbyLine(p, lang) {
   if (p.category === 'market' && p.market) {
     const m = p.market;
     const nights = m.nights.map((d) => new Date(Date.UTC(2026, 10, 1 + d)).toLocaleDateString(localeOf(lang), { weekday: 'short', timeZone: 'UTC' })).join(', ');
-    const when = m.tonight ? [t('marketTonight'), openLine(p.hours, Date.now(), p)?.text].filter(Boolean).join(', ') : m.known ? t('marketNights', { days: nights }) : t('marketUnknown');
+    const night = S.marketDay != null && S.marketDay !== weekdayNow() ? t('marketOnNight', { day: nightName(S.marketDay, lang) }) : t('marketTonight');
+    const when = m.tonight ? [night, openLine(p.hours, marketNight(), p)?.text].filter(Boolean).join(', ') : m.known ? t('marketNights', { days: nights }) : t('marketUnknown');
     return [fmtDistance(p.distance), when].join(' · ');
   }
   if (p.category === 'sunset') {
@@ -8001,6 +8007,7 @@ function nearbyLine(p, lang) {
     const has = [p.toilet.fee === 'no' ? t('toiletFree') : p.toilet.fee === 'yes' ? t('toiletFee') : '', p.toilet.wheelchair === 'yes' ? t('toiletWheelchair') : '', p.toilet.changing === 'yes' ? t('toiletChanging') : ''];
     return [fmtDistance(p.distance), ...has, openLine(p.hours, Date.now(), p)?.text].filter(Boolean).join(' · ');
   }
+  if (p.category === 'food') return [fmtDistance(p.distance), cookingLabel(p) || kindLabel(p.kind, lang), foodOpenText(p)].filter(Boolean).join(' · ');
   return [fmtDistance(p.distance), kindLabel(p.kind, lang), openLine(p.hours, Date.now(), p)?.text].filter(Boolean).join(' · ');
 }
 
@@ -8024,7 +8031,12 @@ function renderNearby(center) {
   // Open now, when asked: those known to be open; how many more aren't known.
   let openUnknown = 0;
   const list = { ...all };
-  if (S.exploreAsk?.open) {
+  const food = S.exploreCat === 'food';
+  if (food) list.shown = list.shown.map((p) => ({ ...p, open: foodSure(p).level }));
+  // Supper: the best bets late at night, best first.
+  if (food && S.supper) {
+    list.shown = supperPicks(list.shown, { lineOf: (p) => openLine(p.hours, Date.now(), p), saidOf: saidAbout });
+  } else if (S.exploreAsk?.open) {
     openUnknown = all.shown.filter((p) => !p.hours).length;
     list.shown = all.shown.filter((p) => { const o = openLine(p.hours, Date.now(), p); return o && o.kind !== 'shut'; });
   }
@@ -8037,7 +8049,8 @@ function renderNearby(center) {
     const strong = document.createElement('strong');
     strong.textContent = p.name;
     const span = document.createElement('span');
-    span.textContent = nearbyLine(p, lang);
+    span.textContent = p.supper ? supperLine(p, lang) : nearbyLine(p, lang);
+    if (p.open) btn.dataset.open = p.open;
     btn.append(strong, span);
     halalMark(btn, p, list.on);
     btn.addEventListener('click', () => pickNearby(p));
@@ -8050,6 +8063,85 @@ function renderNearby(center) {
     mapView?.fit([[[center.lng, center.lat], ...list.shown.slice(0, 12).map((p) => [p.lng, p.lat])]], pad);
   }
   if (list.on && !list.shown.length && !list.unknown) $('explore-status').textContent = t('halalNone');
+  if (food && S.supper && !list.shown.length && S.nearby.length) $('explore-status').textContent = t('supperNone');
+}
+
+/* ---------- Food: how sure it's open, supper, pasar malam any night ---------- */
+
+// A place as Pintu keeps track of it: its OpenStreetMap id, or where it is.
+const placeKey = (p) => (/^(node|way|relation)\/\d+$/.test(p?.id || '') ? p.id : `${Number(p.lat).toFixed(4)},${Number(p.lng).toFixed(4)}`);
+// What people there said lately (see "Dah buka?"), newest first.
+const saidAbout = (p) => S.said?.get(placeKey(p)) || [];
+const foodSure = (p) => openSureness(openLine(p.hours, Date.now(), p), saidAbout(p));
+const agoText = (at) => { const min = Math.max(1, Math.round((Date.now() - at) / 60000)); return min < 60 ? t('agoMin', { n: min }) : t('agoHour', { n: Math.round(min / 60) }); };
+
+// What its hours say, or what people there said, or that neither is known.
+function foodOpenText(p) {
+  const sure = foodSure(p);
+  const line = openLine(p.hours, Date.now(), p);
+  if (sure.by === 'hours') return sure.people ? `${line.text}, ${t(sure.open ? 'saidOpenToo' : 'saidShutToo', { n: sure.people.n, ago: agoText(sure.people.at) })}` : line.text;
+  if (sure.by === 'people') return t(sure.open ? 'saidOpen' : 'saidShut', { n: sure.people.n, ago: agoText(sure.people.at) });
+  return t('hoursUnknown');
+}
+function supperLine(p, lang) {
+  const why = p.supper === 'usually' ? t('supperUsually') : foodOpenText(p);
+  return [fmtDistance(p.distance), cookingLabel(p) || kindLabel(p.kind, lang), why].filter(Boolean).join(' · ');
+}
+
+// Its cooking, in words: "Mamak", "Cina", "Nasi kandar" (OpenStreetMap's first one).
+function cookingLabel(p) {
+  const c = String(p?.cuisine || '').split(/[;,]/)[0].trim().toLowerCase();
+  if (!c) return '';
+  const said = t(`cuisine_${c}`);
+  return said === `cuisine_${c}` ? c.replace(/_/g, ' ').replace(/^./, (x) => x.toUpperCase()) : said;
+}
+
+// The food tools over the list of food places: supper, and the rest.
+function renderFoodTools() {
+  const row = $('explore-food');
+  const food = S.exploreCat === 'food';
+  row.hidden = !food;
+  if (!food) return;
+  // Late at night, supper's best bets come first by themselves (it can be turned off).
+  if (S.supper == null) S.supper = supperTime();
+  const btn = $('food-supper');
+  btn.textContent = t('supperMode');
+  btn.setAttribute('aria-pressed', String(!!S.supper));
+}
+function toggleSupper() {
+  S.supper = !S.supper;
+  renderFoodTools();
+  if (S.nearby?.length) renderNearby(exploreCenter()); else loadNearby();
+}
+const exploreCenter = () => S.exploreAsk?.center || (S.fix ? { lng: S.fix.lng, lat: S.fix.lat } : mapView?.center() || { lng: CONFIG.home.center[0], lat: CONFIG.home.center[1] });
+
+// Pasar malam on any night of the week: tonight, or the next Monday, Tuesday...
+const marketNight = () => (S.marketDay == null || S.marketDay === weekdayNow() ? Date.now() : eveningOf(S.marketDay));
+const nightName = (d, lang, style = 'long') => new Date(Date.UTC(2026, 10, 1 + d)).toLocaleDateString(localeOf(lang), { weekday: style, timeZone: 'UTC' });
+const marketNoneText = () => (S.marketDay != null && S.marketDay !== weekdayNow() ? t('marketNoneNight', { day: nightName(S.marketDay, getLang()) }) : t('marketNone'));
+function renderMarketDays() {
+  const row = $('explore-days');
+  row.hidden = S.exploreCat !== 'market';
+  if (row.hidden) return;
+  const lang = getLang();
+  const today = weekdayNow();
+  const days = [0, 1, 2, 3, 4, 5, 6].map((i) => (today + i) % 7);
+  row.replaceChildren(...days.map((d, i) => {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'day-chip';
+    b.textContent = i === 0 ? t('marketTonightChip') : nightName(d, lang, 'short');
+    b.setAttribute('aria-pressed', String((S.marketDay ?? today) === d));
+    b.addEventListener('click', () => {
+      S.marketDay = d === today ? null : d;
+      renderMarketDays();
+      if (!S.marketRaw) return;
+      S.nearby = marketsTonight(S.marketRaw, marketNight(), { parseHours, isOpenAt }).map((p) => ({ ...p, name: p.name || t('unnamed_market'), category: 'market', label: p.name || t('unnamed_market') }));
+      renderNearby(exploreCenter());
+      $('explore-status').textContent = S.nearby.length ? '' : marketNoneText();
+    });
+    return b;
+  }));
 }
 
 /* ---------- Holidays by state ---------- */
@@ -8121,8 +8213,8 @@ function openLine(text, at, place) {
   const now = h ? atArrival(h, at, place ? holidayThere(place) : null) : null;
   if (!now) return null;
   if (h.always) return { kind: 'always', text: t('openAlways') };
-  if (now.state === 'shut') return { kind: 'shut', text: now.opens ? t('openShutThen', { opens: whenText(now.opens) }) : t('openShutNow') };
-  return now.closes ? { kind: now.state, text: t('openTill', { closes: whenText(now.closes) }) } : { kind: 'always', text: t('openAlways') };
+  if (now.state === 'shut') return { kind: 'shut', opens: now.opens, text: now.opens ? t('openShutThen', { opens: whenText(now.opens) }) : t('openShutNow') };
+  return now.closes ? { kind: now.state, closes: now.closes, text: t('openTill', { closes: whenText(now.closes) }) } : { kind: 'always', text: t('openAlways') };
 }
 
 /* ---------- Notes on places ---------- */
@@ -8792,7 +8884,7 @@ function halalFilter(places, category) {
   // not necessarily those there. Look for the halal mark there.
   const away = (p) => (coverNow() ? abroadAt(p.lng, p.lat) : !!S.country && S.country !== 'MY');
   const judged = places.map((p) => (p.halal === 'likely' && isChain(p) && away(p) ? { ...p, halal: null } : p));
-  const { shown, unknown } = halalFirst(judged);
+  const { shown, unknown } = halalFirst(judged, { porkFree: !!S.settings.halalPorkFree });
   return { on, shown: S.halalMore ? [...shown, ...unknown] : shown, unknown: S.halalMore ? 0 : unknown.length };
 }
 
@@ -8800,7 +8892,7 @@ function halalMark(btn, p, on) {
   if (!on || !p.halal) return;
   const mark = document.createElement('span');
   mark.className = `halal-mark is-${p.halal}`;
-  mark.textContent = t(p.halal === 'yes' ? 'halalYes' : 'halalLikely');
+  mark.textContent = t(p.halal === 'yes' ? 'halalYes' : p.halal === 'porkfree' ? 'halalPorkFree' : 'halalLikely');
   btn.append(mark);
 }
 
@@ -8826,8 +8918,25 @@ function renderHalalBar(where, category) {
   const btn = $(`${where}-halal-btn`);
   btn.textContent = t('halalOnly');
   btn.setAttribute('aria-pressed', String(!!S.settings.halal));
+  // "No pork, no lard" too, if wanted: after the halal ones, marked as not halal.
+  let pork = bar.querySelector('.porkfree-btn');
+  if (!pork) {
+    pork = document.createElement('button');
+    pork.type = 'button';
+    pork.id = `${where}-porkfree-btn`;
+    pork.className = 'halal-btn porkfree-btn';
+    pork.addEventListener('click', () => {
+      setSetting('halalPorkFree', !S.settings.halalPorkFree);
+      S.halalMore = false;
+      if (where === 'explore') loadNearby(); else loadStops();
+    });
+    btn.after(pork);
+  }
+  pork.hidden = !S.settings.halal;
+  pork.textContent = t('halalPorkFreeToo');
+  pork.setAttribute('aria-pressed', String(!!S.settings.halalPorkFree));
   // Abroad: chains aren't taken as halal there (see halalFilter).
-  bar.querySelector('.halal-note').textContent = S.settings.halal ? [t('halalNote'), ...(S.country && S.country !== 'MY' ? [t('halalAbroad')] : [])].join(' ') : '';
+  bar.querySelector('.halal-note').textContent = S.settings.halal ? [t('halalNote'), ...(S.settings.halalPorkFree ? [t('halalPorkFreeNote')] : []), ...(S.country && S.country !== 'MY' ? [t('halalAbroad')] : [])].join(' ') : '';
 }
 
 function toggleHalal(reload) {
@@ -12792,6 +12901,7 @@ function wire() {
   $('refill-no').addEventListener('click', () => { $('refill').hidden = true; });
 
   $('explore-halal-btn').addEventListener('click', () => toggleHalal(loadNearby));
+  $('food-supper').addEventListener('click', toggleSupper);
   $('stops-halal-btn').addEventListener('click', () => toggleHalal(loadStops));
   $('move-make').addEventListener('click', makeMoveCode);
   $('move-take').addEventListener('click', takeMoveCode);

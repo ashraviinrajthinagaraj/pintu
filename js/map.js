@@ -1500,6 +1500,8 @@ export class MapView {
       const el = document.createElement('button');
       el.type = 'button';
       el.className = 'map-pin';
+      // Food: how sure it is that it's open, as a dot on the pin (see food.js).
+      if (place.open) el.dataset.open = place.open;
       el.setAttribute('aria-label', place.label);
       el.innerHTML = CATEGORY_ICONS[place.category] || '';
       el.addEventListener('click', (e) => { e.stopPropagation(); onPick(place); });
