@@ -77,7 +77,7 @@ import { findParking } from './parking.js';
 import { leaveBy } from './leaveby.js';
 import { JUNCTION_RANGE, junctionFor, junctionSvg } from './junction.js';
 import { kindLabel } from './kinds.js';
-import { NEARBY_ORDER, findNearby, marketsTonight, pickIdeas } from './nearby.js';
+import { MAX_SHOWN, NEARBY_ORDER, findNearby, marketsTonight, pickIdeas, wideRadius } from './nearby.js';
 import { parseLocationText, readResolved, resolveShortLink } from './links.js';
 import { fetchShops, mallFor, searchShops } from './malls.js';
 import { parseCoordinates, reversePlace, searchPlaces } from './search.js';
@@ -7935,6 +7935,9 @@ async function loadNearby() {
   status.textContent = t('nearbySearching');
   $('explore-list').replaceChildren();
   mapView?.setPins([], pickNearby);
+  S.nearbyPage = MAX_SHOWN;
+  S.nearbyDone = false;
+  S.nearbyWhole = true;
   const named = (list) => list.map((p) => ({ ...p, name: p.name || t(`unnamed_${category}`), category, label: p.name || t(`unnamed_${category}`) }));
   try {
     const found = await findNearby(center, category, {
@@ -7948,7 +7951,7 @@ async function loadNearby() {
         if (!shaped.length) return;
         S.nearby = named(shaped);
         renderNearby(center);
-        status.textContent = t('nearbyMore');
+        status.textContent = '';
       },
     });
     if (ctrl.signal.aborted) return;
@@ -7967,21 +7970,31 @@ async function loadNearby() {
       list = pickIdeas(found, { wet: !!wet?.both });
     }
     S.nearby = named(list);
+    S.nearbyDone = true;
+    // Only the nearest answered, not out to 38 km: said, not counted as all of them.
+    S.nearbyWhole = found.whole !== false;
     renderNearby(center);
-    status.textContent = S.nearby.length ? '' : category === 'market' ? marketNoneText() : t('nearbyNone');
-    if (category === 'food') { renderNearby(center); loadSaid(center); }
+    const km = Math.round(wideRadius(category) / 1000);
+    if (S.nearby.length) status.textContent = '';
+    else if (!S.nearbyWhole) status.replaceChildren(`${t('nearbyNone')} ${t('nearbyFarFailed', { km })} `, retryButton());
+    else status.textContent = category === 'market' ? marketNoneText() : t('nearbyNoneWide', { km });
+    if (category === 'food') loadSaid(center);
   } catch {
     if (ctrl.signal.aborted) return;
     status.classList.add('is-error');
     const msg = document.createElement('p');
     msg.textContent = t('nearbyFailed');
-    const retry = document.createElement('button');
-    retry.type = 'button';
-    retry.className = 'link-btn';
-    retry.textContent = t('retry');
-    retry.addEventListener('click', loadNearby);
-    status.replaceChildren(msg, retry);
+    status.replaceChildren(msg, retryButton());
   }
+}
+
+function retryButton() {
+  const retry = document.createElement('button');
+  retry.type = 'button';
+  retry.className = 'link-btn';
+  retry.textContent = t('retry');
+  retry.addEventListener('click', loadNearby);
+  return retry;
 }
 
 // What was asked for, and how the list is narrowed: "Nasi lemak · buka sekarang".
@@ -8052,7 +8065,7 @@ function renderNearby(center) {
   let openUnknown = 0;
   const list = { ...all };
   const food = S.exploreCat === 'food';
-  if (food) list.shown = foodViewList(list.shown.map((p) => ({ ...p, open: foodSure(p).level })), center);
+  if (food) list.shown = foodViewList(list.shown, center);
   // Supper: the best bets late at night, best first.
   if (food && S.supper && (S.foodView || 'near') === 'near') {
     list.shown = supperPicks(list.shown, { lineOf: (p) => openLine(p.hours, Date.now(), p), saidOf: saidAbout });
@@ -8061,8 +8074,11 @@ function renderNearby(center) {
     list.shown = all.shown.filter((p) => { const o = openLine(p.hours, Date.now(), p); return o && o.kind !== 'shut'; });
   }
   renderExploreAsk(openUnknown);
-  if (food) S.foodShown = list.shown;
-  $('explore-list').replaceChildren(...list.shown.map((p) => {
+  // Everything out to 38 km is there; shown thirty at a time, nearest first.
+  const total = list.shown.length;
+  const page = list.shown.slice(0, S.nearbyPage || MAX_SHOWN).map((p) => (food && !p.open ? { ...p, open: foodSure(p).level } : p));
+  if (food) S.foodShown = page;
+  $('explore-list').replaceChildren(...page.map((p) => {
     const li = document.createElement('li');
     const btn = document.createElement('button');
     btn.type = 'button';
@@ -8077,8 +8093,8 @@ function renderNearby(center) {
     btn.addEventListener('click', () => pickNearby(p));
     li.append(btn);
     return li;
-  }), ...(food && S.foodView && S.foodView !== 'near' ? [] : halalMoreRow(list, () => renderNearby(center))));
-  mapView?.setPins(list.shown, pickNearby);
+  }), ...(food && S.foodView && S.foodView !== 'near' ? [] : halalMoreRow(list, () => renderNearby(center))), ...nearbyFooter(total, page.length, center));
+  mapView?.setPins(page, pickNearby);
   if (list.shown.length) {
     const pad = { top: 120, bottom: $('explore').offsetHeight + 30, left: 40, right: 40 };
     mapView?.fit([[[center.lng, center.lat], ...list.shown.slice(0, 12).map((p) => [p.lng, p.lat])]], pad);
@@ -8087,6 +8103,34 @@ function renderNearby(center) {
   if (food && S.supper && !list.shown.length && S.nearby.length) $('explore-status').textContent = t('supperNone');
   if (food && S.foodView === 'try') $('explore-status').textContent = list.shown.length ? '' : t('tryEmpty');
   if (food && S.foodView === 'gems') $('explore-status').textContent = list.shown.length ? '' : t('gemsNone');
+}
+
+// Under the list: how many there are out to 38 km (or still being looked for),
+// and the next thirty.
+function nearbyFooter(total, shown, center) {
+  if (!total || (S.exploreCat === 'food' && S.foodView === 'try')) return [];
+  const li = document.createElement('li');
+  li.className = 'nearby-more';
+  const km = Math.round(wideRadius(S.exploreCat) / 1000);
+  if (shown < total) {
+    const more = document.createElement('button');
+    more.type = 'button';
+    more.className = 'halal-btn';
+    more.textContent = t('nearbyShowMore', { n: Math.min(MAX_SHOWN, total - shown) });
+    more.addEventListener('click', () => {
+      S.nearbyPage = shown + MAX_SHOWN;
+      renderNearby(center);
+    });
+    li.append(more);
+  }
+  const note = document.createElement('span');
+  const n = total.toLocaleString(locale());
+  if (!S.nearbyDone) note.textContent = t('nearbyWiding', { n, km });
+  else if (S.nearbyWhole) note.textContent = t(total === 1 ? 'nearbyCountOne' : 'nearbyCount', { n, km });
+  else note.textContent = `${t('nearbyCountNear', { n })}. ${t('nearbyFarFailed', { km })}`;
+  li.append(note);
+  if (S.nearbyDone && !S.nearbyWhole) li.append(retryButton());
+  return [li];
 }
 
 /* ---------- Food: how sure it's open, supper, pasar malam any night ---------- */
@@ -8303,7 +8347,7 @@ function arrivedAtFood(place) {
 // What people said near where the list is, from the hub: S.said, by place.
 async function loadSaid(center) {
   if (!CONFIG.server) return;
-  const d = 0.06;
+  const d = 0.35;    // about 38 km
   try {
     const json = await get(`/food/said?bbox=${[center.lng - d, center.lat - d, center.lng + d, center.lat + d].map((v) => v.toFixed(4)).join(',')}`);
     const map = new Map();
@@ -8862,13 +8906,31 @@ function countryName(cc) {
 
 // "Buka 24 jam", "Buka hingga 10:00 mlm", "Tutup · buka 7:00 pg" for a place
 // with opening hours, at the time you'd be there; null when not known.
+// Opening hours, each kind written once worked out (a list out to 38 km has thousands).
+const HOURS_SEEN = new Map();
+function hoursParsed(text) {
+  if (!HOURS_SEEN.has(text)) {
+    if (HOURS_SEEN.size > 4000) HOURS_SEEN.clear();
+    HOURS_SEEN.set(text, parseHours(text));
+  }
+  return HOURS_SEEN.get(text);
+}
+// The same hours, in the same state, in the same minute say the same: worked out once.
+const LINES_SEEN = new Map();
 function openLine(text, at, place) {
-  const h = text ? parseHours(text) : null;
+  if (!text) return null;
+  const abroad = place && /^[A-Z]{2}$/.test(place.country || '') && place.country !== 'MY';
+  const key = `${text}|${place ? (abroad ? `${place.country}${Math.round(place.lng)}` : stateOf(place) || '') : '-'}|${Math.floor(at / 60000)}|${getLang()}`;
+  if (LINES_SEEN.has(key)) return LINES_SEEN.get(key);
+  const h = hoursParsed(text);
   const now = h ? atArrival(h, at, place ? holidayThere(place) : null) : null;
-  if (!now) return null;
-  if (h.always) return { kind: 'always', text: t('openAlways') };
-  if (now.state === 'shut') return { kind: 'shut', opens: now.opens, text: now.opens ? t('openShutThen', { opens: whenText(now.opens) }) : t('openShutNow') };
-  return now.closes ? { kind: now.state, closes: now.closes, text: t('openTill', { closes: whenText(now.closes) }) } : { kind: 'always', text: t('openAlways') };
+  const line = !now ? null
+    : h.always ? { kind: 'always', text: t('openAlways') }
+      : now.state === 'shut' ? { kind: 'shut', opens: now.opens, text: now.opens ? t('openShutThen', { opens: whenText(now.opens) }) : t('openShutNow') }
+        : now.closes ? { kind: now.state, closes: now.closes, text: t('openTill', { closes: whenText(now.closes) }) } : { kind: 'always', text: t('openAlways') };
+  if (LINES_SEEN.size > 3000) LINES_SEEN.clear();
+  LINES_SEEN.set(key, line);
+  return line;
 }
 
 /* ---------- Notes on places ---------- */
@@ -10861,7 +10923,15 @@ function stateOf(p) {
     S.statesAsked = true;
     loadStates().then((list) => { S.statesList = list; rerenderPlan(); }).catch(() => { S.statesAsked = false; });
   }
-  return S.statesList && p ? stateAt(S.statesList, p.lng, p.lat) : null;
+  if (!S.statesList || !p) return null;
+  // Each place worked out once: a list out to 38 km asks about thousands, each time it's drawn.
+  const key = `${Number(p.lng).toFixed(5)},${Number(p.lat).toFixed(5)}`;
+  S.stateSeen ??= new Map();
+  if (!S.stateSeen.has(key)) {
+    if (S.stateSeen.size > 5000) S.stateSeen.clear();
+    S.stateSeen.set(key, stateAt(S.statesList, p.lng, p.lat));
+  }
+  return S.stateSeen.get(key);
 }
 function holidays() {
   if (!S.holidays && !S.holidaysAsked) {

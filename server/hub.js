@@ -76,7 +76,7 @@ export const SAID_KEEP_MS = 24 * 3600e3;
 export const SAID_SHOWN_MS = 3 * 3600e3;       // what's handed out: the last three hours
 export const SAID_PER_DAY = 60;
 export const SAID_AGAIN_MS = 30 * 60e3;        // the same phone at the same place: one answer in this long
-const SAID_BOX_DEG = 0.5;
+const SAID_BOX_DEG = 0.8;           // about 38 km each way from you
 export const LAWAN_KEEP_MS = 400 * 86400e3;
 const FOOD_PLACE = /^((node|way|relation)\/\d{1,12}|-?\d{1,3}\.\d{4},-?\d{1,3}\.\d{4})$/;
 

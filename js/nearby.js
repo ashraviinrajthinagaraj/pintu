@@ -16,7 +16,9 @@ const FOOD = new Set(['restaurant', 'fast_food', 'food_court', 'cafe']);
 const SIGHTS = new Set(['attraction', 'museum', 'viewpoint', 'theme_park', 'zoo', 'aquarium', 'gallery', 'monument', 'memorial', 'castle', 'ruins', 'fort']);
 const STAYS = new Set(['hotel', 'motel', 'guest_house', 'hostel', 'resort']);
 
-// `radius` is how far OpenStreetMap is asked to look when the tiles aren't enough.
+// `radius` is how far OpenStreetMap is asked first, for the nearest quickly;
+// then it's asked out to WIDE_M (38 km), or further where the category already
+// looks further (weekend ideas, sunsets), and everything in it is kept.
 export const NEARBY = {
   sights: {
     tile: (p) => !!p.name && (SIGHTS.has(p.subclass) || SIGHTS.has(p.class)),
@@ -72,16 +74,22 @@ export const NEARBY_ORDER = ['sights', 'food', 'market', 'ideas', 'sunset', 'toi
 const TILE_RADIUS = 2500;
 const TILE_WAIT_MS = 6000;
 const SEARCH_WAIT_MS = 6000;
-const QUICK_MS = 2500;       // the tiles and the search server, waited for this long before OpenStreetMap is asked too
-const ENOUGH = 8;            // that many from them, and OpenStreetMap isn't needed
-const OSM_WAIT_MS = 25000;   // OpenStreetMap's busy servers: no longer than this, with the others shown meanwhile
-const MAX_SHOWN = 30;
+const OSM_WAIT_MS = 25000;   // OpenStreetMap's busy servers, for the nearest: no longer than this, with the others shown meanwhile
+export const WIDE_M = 38000; // and then everything this far, for every category
+export const WIDE_MAX = 20000;          // places, at most, from one ask (more than any category has within 38 km, but food in a city)
+const WIDE_WAIT_MS = 90000;
+const WIDE_KEEP_MS = 20 * 60e3;         // asked again here within this long: kept from last time
+export const MAX_SHOWN = 30;            // shown at a time; "Tunjuk lagi" for the next
 
 const at = (center) => `${center.lat.toFixed(5)},${center.lng.toFixed(5)}`;
+// How far a category is searched in all: 38 km, or further where it already looked further.
+export const wideRadius = (category) => Math.max(NEARBY[category].radius, WIDE_M);
 
-export function nearbyQuery(category, center) {
+// The nearest first (its own radius, a few), or `wide`: everything out to 38 km.
+export function nearbyQuery(category, center, { wide = false } = {}) {
   const { query, queries, radius } = NEARBY[category];
-  if (queries) return `[out:json][timeout:25];(${queries.map(([q, r]) => `nwr${q}(around:${r},${at(center)});`).join('')});out center tags 400;`;
+  if (queries) return `[out:json][timeout:90];(${queries.map(([q, r]) => `nwr${q}(around:${Math.max(r, WIDE_M)},${at(center)});`).join('')});out center tags ${WIDE_MAX};`;
+  if (wide) return `[out:json][timeout:90];nwr${query}(around:${wideRadius(category)},${at(center)});out center tags ${WIDE_MAX};`;
   return `[out:json][timeout:15];nwr${query}(around:${radius},${at(center)});out center tags 120;`;
 }
 
@@ -92,7 +100,8 @@ const regexSafe = (s) => s.replace(/[\\^$.*+?()[\]{}|"]/g, '').trim();
 export function termQuery(term, center, radius = 5000) {
   const name = regexSafe(term);
   const cuisine = name.toLowerCase().replace(/\s+/g, '_');
-  return `[out:json][timeout:15];(nwr${FOOD_PLACES}["name"~"${name}",i](around:${radius},${at(center)});nwr${FOOD_PLACES}["cuisine"~"${cuisine}",i](around:${radius},${at(center)}););out center tags 120;`;
+  const wide = radius > 5000;
+  return `[out:json][timeout:${wide ? 90 : 15}];(nwr${FOOD_PLACES}["name"~"${name}",i](around:${radius},${at(center)});nwr${FOOD_PLACES}["cuisine"~"${cuisine}",i](around:${radius},${at(center)}););out center tags ${wide ? WIDE_MAX : 120};`;
 }
 
 export function parseNearby(json) {
@@ -125,19 +134,38 @@ export function parseNearby(json) {
   return out;
 }
 
-// Closest first, each place once, never more than a screenful or two.
-export function rankNearby(places, center, radius, most = MAX_SHOWN) {
+// Closest first, each place once (the same place from two sources, or twice on
+// the map, is one). Thousands at a time, out to 38 km: twins are looked for only
+// in the squares around each place, about 220 m across.
+const CELL = 0.002;
+const MORE = ['hours', 'cuisine', 'brand', 'detail', 'halal'];
+export function rankNearby(places, center, radius, most = Infinity) {
   const near = places
     .map((p) => ({ ...p, distance: haversine([center.lng, center.lat], [p.lng, p.lat]) }))
     .filter((p) => p.distance <= radius)
     .sort((a, b) => a.distance - b.distance);
   const out = [];
+  const cells = new Map();
   for (const p of near) {
-    const twin = out.find((q) => haversine([q.lng, q.lat], [p.lng, p.lat]) < (p.name && p.name === q.name ? 120 : 30));
-    if (!twin) out.push(p);
-    // What one source knew about halal food, the other may not have.
-    else if (twin.halal == null && p.halal != null) twin.halal = p.halal;
-    if (out.length === most) break;
+    const cx = Math.floor(p.lng / CELL), cy = Math.floor(p.lat / CELL);
+    let twin = null;
+    for (let dx = -1; dx <= 1 && !twin; dx++) {
+      for (let dy = -1; dy <= 1 && !twin; dy++) {
+        twin = (cells.get(`${cx + dx},${cy + dy}`) || []).find((q) => haversine([q.lng, q.lat], [p.lng, p.lat]) < (p.name && p.name === q.name ? 120 : 30)) || null;
+      }
+    }
+    if (!twin) {
+      out.push(p);
+      const k = `${cx},${cy}`;
+      if (!cells.has(k)) cells.set(k, []);
+      cells.get(k).push(p);
+      if (out.length === most) break;
+      continue;
+    }
+    // What one source knew about it, the other may not have: its hours, its
+    // cooking, whether it's halal, and its OpenStreetMap id.
+    for (const k of MORE) if (twin[k] == null && p[k] != null) twin[k] = p[k];
+    if (/^(node|way|relation)\//.test(p.id || '') && !/^(node|way|relation)\//.test(twin.id || '')) twin.id = p.id;
   }
   return out;
 }
@@ -194,7 +222,9 @@ export async function fromSearch(center, include, { signal, fetchImpl, term = ''
 }
 
 // All the sources at once; `onPart(list)` with what's found so far, each time
-// one answers. Throws only when none could be asked.
+// one answers. Throws only when none could be asked. The list's `whole` says
+// whether it's everything out to 38 km, or only the nearest (the wide ask
+// didn't answer).
 export async function findNearby(center, category, {
   signal = new AbortController().signal,
   fetchImpl = (...a) => fetch(...a),
@@ -204,14 +234,14 @@ export async function findNearby(center, category, {
   term = '',        // one kind of food, by name
   onPart,
   osmWait = OSM_WAIT_MS,
+  wideWait = WIDE_WAIT_MS,
 } = {}) {
   const cat = NEARBY[category];
   const byName = !!(term && category === 'food');
-  const radius = byName ? 5000 : cat.radius;
-  const most = category === 'ideas' ? 400 : MAX_SHOWN;
-  const got = { osm: null, kept: null, search: null, tiles: null };
+  const radius = byName ? WIDE_M : wideRadius(category);
+  const got = { osm: null, near: null, kept: null, search: null, tiles: null };
   // OpenStreetMap's first: it says more about each place than the others do.
-  const ranked = () => rankNearby([...(got.osm || []), ...(got.kept || []), ...(got.search || []), ...(got.tiles || [])], center, radius, most);
+  const ranked = () => rankNearby([...(got.osm || []), ...(got.near || []), ...(got.kept || []), ...(got.search || []), ...(got.tiles || [])], center, radius);
   const asks = [];
   const ask = (key, run) => {
     const done = run().then((list) => {
@@ -234,28 +264,40 @@ export async function findNearby(center, category, {
     });
   }
   if (cat.photon?.length) ask('search', () => fromSearch(center, cat.photon, { signal, fetchImpl, term: byName ? term : '', radius }));
-  // The quick ones first, for a moment: with enough from them, and nothing more
-  // wanted about each place that only OpenStreetMap says (whether food is
-  // halal, which nights a market is on), that's all.
-  const quickWill = !tags && !byName && !cat.overpassOnly && !cat.queries;
-  if (asks.length && quickWill) {
-    let timer;
-    await Promise.race([Promise.all(asks), new Promise((r) => { timer = setTimeout(r, QUICK_MS); })]);
-    clearTimeout(timer);
-    if (signal.aborted) return [];
-    // The kept copy has them all: OpenStreetMap would add nothing.
-    if (ranked().length >= ENOUGH || got.kept) { await Promise.all(asks); return ranked(); }
+  // OpenStreetMap: the nearest first, quickly, and then everything out to 38 km
+  // (one ask at a time: its servers take two from a phone at most). What it said
+  // here a little while ago is kept, and not asked again.
+  const keep = `${category}:${byName ? term.toLowerCase() : ''}:${center.lat.toFixed(2)},${center.lng.toFixed(2)}`;
+  const kept = wideKept.get(keep);
+  if (kept && Date.now() - kept.at < WIDE_KEEP_MS) {
+    got.osm = kept.list;
+    onPart?.(ranked());
+  } else if (!keptHere) {
+    const nearFirst = cat.queries ? Promise.resolve() : ask('near', async () => {
+      const json = await within(osmWait, signal, (s) => overpass(byName ? termQuery(term, center) : nearbyQuery(category, center), { signal: s, fetchImpl, servers }));
+      if (!json) throw new Error('nothing answered');
+      return parseNearby(json);
+    });
+    ask('osm', async () => {
+      await nearFirst;
+      if (signal.aborted) throw new Error('stopped');
+      const json = await within(wideWait, signal, (s) => overpass(byName ? termQuery(term, center, WIDE_M) : nearbyQuery(category, center, { wide: true }), { signal: s, fetchImpl, servers }));
+      if (!json) throw new Error('nothing answered');
+      const list = parseNearby(json);
+      wideKept.set(keep, { at: Date.now(), list });
+      if (wideKept.size > 24) wideKept.delete(wideKept.keys().next().value);
+      return list;
+    });
   }
-  ask('osm', async () => {
-    const json = await within(osmWait, signal, (s) => overpass(byName ? termQuery(term, center) : nearbyQuery(category, center), { signal: s, fetchImpl, servers }));
-    if (!json) throw new Error('nothing answered');
-    return parseNearby(json);
-  });
   await Promise.all(asks);
   if (signal.aborted) return [];
-  if (!got.osm && !got.search && !got.tiles) throw new Error('nothing answered');
-  return ranked();
+  if (!got.osm && !got.near && !got.search && !got.tiles && !got.kept) throw new Error('nothing answered');
+  const out = ranked();
+  Object.defineProperty(out, 'whole', { value: !!(got.osm || (keptHere && got.kept)) });
+  return out;
 }
+const wideKept = new Map();
+export const forgetNearby = () => wideKept.clear();
 
 /* ---------- Pasar malam ---------- */
 

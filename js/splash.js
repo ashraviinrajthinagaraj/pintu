@@ -66,6 +66,12 @@ export const motifSvg = (name) => (MOTIFS[name] ? `<svg viewBox="0 0 24 24" aria
 
 // What's new, said once when Pintu opens after updating itself to that version.
 export const WHATS_NEW = {
+  '0.10.83': {
+    ms: 'Berdekatan kini mencari sehingga 38 km untuk setiap jenis tempat, dan mengira semuanya: 30 yang terdekat dahulu, "Tunjuk 30 lagi" untuk yang seterusnya.',
+    en: 'Nearby now looks out to 38 km for every kind of place, and counts them all: the nearest 30 first, "Show 30 more" for the next.',
+    zh: '附近现在每类地方都找到 38 公里，全部计算在内：先显示最近的 30 个，按“再显示 30 个”看下一批。',
+    ta: 'அருகில் இப்போது ஒவ்வொரு வகை இடத்துக்கும் 38 கி.மீ. வரை தேடி அனைத்தையும் எண்ணுகிறது: அருகிலுள்ள 30 முதலில், அடுத்தவற்றுக்கு "மேலும் 30 காட்டு".',
+  },
   '0.10.82': {
     ms: 'Banyak yang baharu dalam Makan: titik "buka", Supper, pasar malam ikut hari, Makan apa?, bilik Makan mana?, Dah buka?, pasport makan, Lawan mingguan dan Tahun makan.',
     en: 'Lots new in Food: the "open" dot, Supper, pasar malam by night, What to eat?, Where we makan? rooms, Open now?, a food passport, the weekly Lawan and your makan year.',

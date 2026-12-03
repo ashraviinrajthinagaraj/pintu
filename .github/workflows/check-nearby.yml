@@ -28,5 +28,5 @@ jobs:
       - env:
           PLACES: ${{ inputs.places }}
           KINDS: ${{ inputs.kinds }}
-          NO_OSM: ${{ inputs.osm && '' || '1' }}
+          NO_OSM: ${{ inputs.osm == false && '1' || '' }}
         run: node tests/live/nearby.mjs $PLACES

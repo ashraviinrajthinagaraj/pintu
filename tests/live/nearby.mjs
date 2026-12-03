@@ -55,7 +55,7 @@ for (const c of centres) {
     {
       const t0 = Date.now();
       let first = null;
-      const r = await timed(40000, (s) => findNearby(c, cat, { signal: s, tileUrl, fetchImpl: (url, init) => (String(url).startsWith('./data/') ? readFile(new URL(`../../${String(url).slice(2)}`, import.meta.url)).then((b) => new Response(b)) : get(url, init?.signal || s, init)), onPart: (l) => { if (first == null && l.length) first = { ms: Date.now() - t0, n: l.length }; } }));
+      const r = await timed(130000, (s) => findNearby(c, cat, { signal: s, tileUrl, fetchImpl: (url, init) => (String(url).startsWith('./data/') ? readFile(new URL(`../../${String(url).slice(2)}`, import.meta.url)).then((b) => new Response(b)) : get(url, init?.signal || s, init)), onPart: (l) => { if (first == null && l.length) first = { ms: Date.now() - t0, n: l.length }; } }));
       console.log(`  the app: ${first ? `first ${first.n} shown after ${first.ms} ms, ` : ''}${r.error || `${r.value.length} in the end`} (${r.ms} ms)${r.value?.length ? `: ${r.value.slice(0, 4).map((p) => `${p.name || '?'} ${(p.distance / 1000).toFixed(1)} km`).join('; ')}` : ''}`);
       await new Promise((res) => setTimeout(res, 1500));
     }
@@ -93,17 +93,22 @@ for (const c of centres) {
       if (r.value?.length) console.log(`    first: ${r.value.slice(0, 5).map((p) => `${p.name} ${(haversine([c.lng, c.lat], [p.lng, p.lat]) / 1000).toFixed(1)} km`).join('; ')}`);
     }
     // Each Overpass server.
+    // Each Overpass server: the nearest, and everything out to 38 km (how many, how big, how long).
     for (const server of process.env.NO_OSM ? [] : CONFIG.overpass) {
-      const r = await timed(30000, async (s) => {
-        const res = await get(server, s, { method: 'POST', body: new URLSearchParams({ data: nearbyQuery(cat, c) }) });
-        if (!res.ok) throw new Error(`${res.status}`);
-        const text = await res.text();
-        if (!text.startsWith('{')) throw new Error(text.slice(0, 120).replace(/\s+/g, ' '));
-        const json = JSON.parse(text);
-        if (json.remark) throw new Error(json.remark.slice(0, 120));
-        return parseNearby(json);
-      });
-      console.log(`  ${new URL(server).host}: ${r.error || `${r.value.length} found${spread(r.value, c)}`} (${r.ms} ms)`);
+      for (const wide of [false, true]) {
+        let bytes = 0;
+        const r = await timed(wide ? 100000 : 30000, async (s) => {
+          const res = await get(server, s, { method: 'POST', headers: { 'Accept-Encoding': 'gzip' }, body: new URLSearchParams({ data: nearbyQuery(cat, c, { wide }) }) });
+          if (!res.ok) throw new Error(`${res.status}`);
+          const text = await res.text();
+          bytes = text.length;
+          if (!text.startsWith('{')) throw new Error(text.slice(0, 120).replace(/\s+/g, ' '));
+          const json = JSON.parse(text);
+          if (json.remark) throw new Error(json.remark.slice(0, 120));
+          return parseNearby(json);
+        });
+        console.log(`  ${new URL(server).host}${wide ? ' out to 38 km' : ''}: ${r.error || `${r.value.length} found${spread(r.value, c)}, ${(bytes / 1024).toFixed(0)} KB`} (${r.ms} ms)`);
+      }
     }
   }
 }

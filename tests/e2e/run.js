@@ -5973,7 +5973,10 @@ await check('drive-thrus and places open all night: on the way, and near you, wi
   await kept.page.locator('.explore-chip', { hasText: 'Tempat menarik' }).click();
   await kept.page.locator('#explore-cats .cat', { hasText: 'Pandu lalu' }).click();
   await kept.page.waitForFunction(() => /McDonald's Ampang/.test(document.getElementById('explore-list').textContent));
-  assert.doesNotMatch(await text(kept.page, '#explore-list'), /Jauh Sangat/);
+  // 35 km away: within the 38 km everything's looked for in, after the near one.
+  await kept.page.waitForFunction(() => /Jauh Sangat/.test(document.getElementById('explore-list').textContent));
+  assert.match(await text(kept.page, '#explore-list'), /McDonald's Ampang[\s\S]*Jauh Sangat\s*3\d km/);
+  assert.equal(await text(kept.page, '#explore-list .nearby-more'), '2 tempat dalam 38 km, yang terdekat dahulu');
   assert.equal(await text(kept.page, '#explore-status'), '');
   assert.ok(!kept.log.overpass.some((q) => /drive_through/.test(decodeURIComponent(q))));
   assert.deepEqual(kept.log.errors, []);
@@ -8782,6 +8785,54 @@ await check('nearby: food near you, closest first, on the map too, one tap to go
   await ctx.close();
 });
 
+await check('nearby: everything out to 38 km, counted, thirty at a time, nearest first', async () => {
+  // 75 toilets out to about 33 km, and one beyond 38 km.
+  const loos = Array.from({ length: 75 }, (_, i) => ({ type: 'node', id: 500 + i, lat: P.a[1], lon: P.a[0] + 0.001 + i * 0.004, tags: { amenity: 'toilets', name: `Tandas ${i + 1}` } }));
+  loos.push({ type: 'node', id: 999, lat: P.a[1] + 0.4, lon: P.a[0], tags: { amenity: 'toilets', name: 'Tandas Terlalu Jauh' } });
+  const { ctx, page, log } = await newApp(browser, { ...quiet, tiles: [], overpass: { elements: loos } });
+  await page.click('#btn-locate');
+  await page.evaluate(([lng, lat]) => window.__gps.push(lng, lat, { accuracy: 10 }), P.a);
+  await page.locator('.explore-chip', { hasText: 'Tempat menarik' }).click();
+  await page.locator('#explore-cats .cat', { hasText: 'Tandas' }).click();
+  await page.waitForFunction(() => /75 tempat dalam 38 km/.test(document.querySelector('#explore-list .nearby-more')?.textContent || ''));
+  assert.ok(log.overpass.some((q) => /around:38000,/.test(decodeURIComponent(q))), 'asked out to 38 km');
+  const names = () => page.$$eval('#explore-list .place strong', (els) => els.map((e) => e.textContent));
+  assert.equal((await names()).length, 30);
+  assert.equal((await names())[0], 'Tandas 1');
+  assert.equal(await page.locator('.map-pin:not(.is-stop):not(.is-car)').count(), 30, 'pins for those shown');
+  await page.click('#explore-list .nearby-more button');
+  await page.waitForFunction(() => document.querySelectorAll('#explore-list .place').length === 60);
+  assert.equal(await text(page, '#explore-list .nearby-more button'), 'Tunjuk 15 lagi');
+  await page.click('#explore-list .nearby-more button');
+  await page.waitForFunction(() => document.querySelectorAll('#explore-list .place').length === 75);
+  assert.equal(await page.locator('#explore-list .nearby-more button').count(), 0, 'all of them shown');
+  assert.equal((await names()).at(-1), 'Tandas 75');
+  assert.match(await text(page, '#explore-list li:nth-last-child(2) .place span'), /^3\d(,\d)? km/);
+  assert.ok(!(await names()).includes('Tandas Terlalu Jauh'), 'beyond 38 km');
+  await noOverflow(page, 'more');
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
+await check('nearby: out to 38 km not answering, the nearest still shown, said to be only those, and tried again', async () => {
+  const near = { elements: [{ type: 'node', id: 7, lat: P.a[1], lon: P.a[0] + 0.002, tags: { amenity: 'toilets', name: 'Tandas Dekat' } }] };
+  let wideOk = false;
+  const { ctx, page } = await newApp(browser, { ...quiet, tiles: [], overpass: (q) => (/toilets.*around:38000,/.test(q) && !wideOk ? { __status: 429 } : near) });
+  await page.click('#btn-locate');
+  await page.evaluate(([lng, lat]) => window.__gps.push(lng, lat, { accuracy: 10 }), P.a);
+  await page.locator('.explore-chip', { hasText: 'Tempat menarik' }).click();
+  await page.locator('#explore-cats .cat', { hasText: 'Tandas' }).click();
+  await page.waitForFunction(() => /tak dapat dicari/.test(document.querySelector('#explore-list .nearby-more')?.textContent || ''), null, { timeout: 30000 });
+  assert.equal(await text(page, '#explore-list .nearby-more span'), '1 tempat berdekatan. Yang lebih jauh, sehingga 38 km, tak dapat dicari sekarang.');
+  assert.match(await text(page, '#explore-list'), /Tandas Dekat/);
+  // The servers that said no are left alone for a minute; a minute on, tried again.
+  await page.clock.setFixedTime(new Date(Date.now() + 120000));
+  wideOk = true;
+  await page.click('#explore-list .nearby-more button');
+  await page.waitForFunction(() => /1 tempat dalam 38 km/.test(document.querySelector('#explore-list .nearby-more')?.textContent || ''), null, { timeout: 30000 });
+  await ctx.close();
+});
+
 await check('nearby: few in the map tiles, so OpenStreetMap is asked further out', async () => {
   const sights = { elements: [{ type: 'way', id: 5, center: { lat: P.c[1], lon: P.c[0] }, tags: { tourism: 'museum', name: 'Muzium Negara' } }] };
   const { ctx, page, log } = await newApp(browser, { ...quiet, tiles: [], overpass: sights });
@@ -8813,7 +8864,7 @@ await check('nearby: hospitals from the search server at once, while OpenStreetM
   await page.locator('#explore-cats .cat', { hasText: 'Hospital' }).click();
   await page.waitForFunction(() => document.querySelectorAll('#explore-list .place').length === 2);
   assert.deepEqual(asked.at(-1), ['osm.amenity.hospital']);
-  assert.equal(await text(page, '#explore-status'), 'Mencari lagi…');
+  assert.equal(await text(page, '#explore-list .nearby-more'), '2 setakat ini, mencari sehingga 38 km…');
   assert.match(await text(page, '#explore-list'), /Hospital Kuala Lumpur[\s\S]*Hospital Pantai/);
   // OpenStreetMap asked too, once the quick ones had too few.
   for (let i = 0; i < 60 && !answer; i++) await page.waitForTimeout(100);

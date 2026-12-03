@@ -1241,8 +1241,8 @@ the stops made and when, the towns the tour guide told about, the highest point.
 
 ## Toilets and playgrounds
 
-In "Berhampiran" and on the way: "Tandas" (public toilets within 3 km, from OpenStreetMap's
-`amenity=toilets`) and "Taman permainan" (playgrounds within 5 km, `leisure=playground`). A toilet
+In "Berhampiran" and on the way: "Tandas" (public toilets, from OpenStreetMap's `amenity=toilets`)
+and "Taman permainan" (playgrounds, `leisure=playground`), out to 38 km like everything nearby. A toilet
 says what's mapped: free or pay to use, wheelchair access, baby changing. Asked for by voice too
 ("tandas terdekat").
 
@@ -1451,7 +1451,7 @@ and Chinese were each understood by both, Gemini in about 0.8 seconds and SEA-LI
 
 ## Pasar malam
 
-In Explore, "Pasar malam": markets from OpenStreetMap within 15 km, tonight's first (from their
+In Explore, "Pasar malam": markets from OpenStreetMap within 38 km, tonight's first (from their
 opening hours: on at some hour of the evening), then the others with the nights they're on, then
 those named "pasar malam" whose nights aren't known; day markets are left out. A row of nights
 over the list ("Malam ini", then the next six days) shows which are on another night of the week
@@ -1703,14 +1703,19 @@ and airports: the names of towns, countries, islands, peaks and seas can be tapp
 the world, and are flown to as a whole (a town about zoom 12, a country 5), never further out than
 the map already is. Where a place to go and a town's name are both under your finger, the place wins. The chips at the top find places to visit,
 food, petrol, EV charging and hotels near you, or near the middle of the map without a position
-(`js/nearby.js`). Every source is asked at once and each shown as it answers, with "Mencari lagi…"
-under them while the others are still at it: the map's tiles within 2.5 km, Photon by kind within
-the search's distance (any of the kinds, as for stops, in a box that size), and Overpass. Checked on
-the real servers (`tests/live/nearby.mjs`, the **Check nearby** workflow), the tiles and Photon
-answered in well under a second, while the public Overpass servers mostly took 25 seconds or
-didn't answer in 30; so Overpass is asked only when the tiles and Photon have fewer than eight
-between them after 2.5 seconds, or for what only it says (halal food, which nights a market is on,
-toilets' fees), and is waited for no longer than 25 seconds.
+(`js/nearby.js`). Every category looks out to **38 km** (weekend ideas and sunsets further, as
+before), and everything in it is kept and counted. Every source is asked at once and each shown as
+it answers: the map's tiles within 2.5 km and Photon by kind in a box 76 km across, in well under a
+second; then Overpass, first within the category's own few kilometres (food 3, toilets 3, fuel 6,
+hospitals 30...), waited for no longer than 25 seconds, for the nearest quickly; then out to 38 km,
+up to 20,000 places, waited for no longer than 90 seconds (one at a time: its servers take two from
+a phone at most). What it said is kept for 20 minutes for the same kilometre or so. The list shows
+thirty at a time, nearest first, the map's pins for those, and under them "1,234 tempat dalam 38
+km" (or how many so far while it's still looking) with "Tunjuk 30 lagi". If the 38 km ask doesn't
+answer, the nearest are still shown, said to be only those ("12 tempat berdekatan. Yang lebih jauh,
+sehingga 38 km, tak dapat dicari sekarang.") with "Cuba lagi", never counted as all. The same place from two
+sources is one, keeping what each knew (its hours, cooking, halal, OpenStreetMap id), looked for
+only among the places within about 220 m, so thousands take a moment.
 
 ### Halal only
 

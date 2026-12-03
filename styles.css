@@ -2568,3 +2568,7 @@ body.simple #btn-3d, body.simple #btn-dashcam, body.simple #btn-report, body.sim
 .lawan-btn span { font-family: var(--condensed); font-size: 22px; font-weight: 800; }
 .lawan-btn[aria-pressed="true"] { border-color: var(--sky); }
 @media (prefers-reduced-motion: reduce) { .lawan-btn::before { transition: none; } }
+
+/* Under Explore's list: the next thirty, and how many out to 38 km. */
+.nearby-more { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 8px 12px; padding: 12px 0 4px; text-align: center; }
+.nearby-more span { color: var(--mute); font-size: 14px; }
