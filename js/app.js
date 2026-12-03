@@ -80,6 +80,7 @@ import { kindLabel } from './kinds.js';
 import { MAX_SHOWN, NEARBY_ORDER, findNearby, marketsTonight, pickIdeas, wideRadius } from './nearby.js';
 import { parseLocationText, readResolved, resolveShortLink } from './links.js';
 import { fetchShops, mallFor, searchShops } from './malls.js';
+import { canBeInMall, loadMalls, mallAt, mallsNow, withMall } from './mall-data.js';
 import { parseCoordinates, reversePlace, searchPlaces } from './search.js';
 import { load, remove, save } from './store.js';
 import { FLAG_BAR, WHATS_NEW, festivalOn, greetingAt, justUpdated, motifSvg, waitingFor } from './splash.js';
@@ -2933,8 +2934,13 @@ function toggle3D() {
 
 /* ---------- Search ---------- */
 
+// The malls' outlines, for a shop or restaurant found inside one to be called
+// by it ("Oriental Kopi @ IOI City Mall"): asked for as soon as they might be wanted.
+const wantMalls = () => { loadMalls().catch(() => {}); };
+
 function openSearch() {
   gps.start();
+  wantMalls();
   S.searchFor = 'destination';
   pushHistory('search');
   show('search');
@@ -2942,6 +2948,7 @@ function openSearch() {
 }
 
 function openStopSearch() {
+  wantMalls();
   S.searchFor = 'stop';
   openOverlay('stopsearch');
   resetSearch();
@@ -7938,7 +7945,16 @@ async function loadNearby() {
   S.nearbyPage = MAX_SHOWN;
   S.nearbyDone = false;
   S.nearbyWhole = true;
-  const named = (list) => list.map((p) => ({ ...p, name: p.name || t(`unnamed_${category}`), category, label: p.name || t(`unnamed_${category}`) }));
+  wantMalls();
+  // Shown by name, and by the mall it's in: "Oriental Kopi @ IOI City Mall".
+  const named = (list) => {
+    const malls = mallsNow();
+    return list.map((p) => {
+      const name = p.name || t(`unnamed_${category}`);
+      const mall = malls && p.name && canBeInMall(p.kind) ? mallAt(malls, p.lng, p.lat) : null;
+      return { ...p, name, category, label: withMall(name, mall), ...(mall ? { mall } : {}) };
+    });
+  };
   try {
     const found = await findNearby(center, category, {
       signal: ctrl.signal, tileUrl: mapView?.tileUrl(), tags: category === 'food', term: ask?.term || '',
@@ -8084,7 +8100,7 @@ function renderNearby(center) {
     btn.type = 'button';
     btn.className = 'place';
     const strong = document.createElement('strong');
-    strong.textContent = p.name;
+    strong.textContent = p.label || p.name;
     const span = document.createElement('span');
     span.textContent = p.supper ? supperLine(p, lang) : nearbyLine(p, lang);
     if (p.open) btn.dataset.open = p.open;
@@ -8238,7 +8254,7 @@ const foodShown = () => S.foodShown || [];
 // A food place as its card and the food screens carry it.
 function foodPlace(p) {
   return {
-    name: p.name, detail: [cookingLabel(p), kindLabel(p.kind, getLang())].filter(Boolean)[0] || '', lng: p.lng, lat: p.lat, country: '',
+    name: p.label || p.name, detail: [cookingLabel(p), kindLabel(p.kind, getLang())].filter(Boolean)[0] || '', lng: p.lng, lat: p.lat, country: '',
     food: { key: placeKey(p), id: p.id || '', hours: p.hours || '', cuisine: p.cuisine || '', kind: p.kind || '', halal: p.halal || null },
   };
 }
@@ -8408,7 +8424,7 @@ function runSpin() {
   $('foodspin-go').disabled = true;
   const land = () => {
     sp.pick = pick;
-    name.textContent = pick.name;
+    name.textContent = pick.label || pick.name;
     line.textContent = nearbyLine(pick, getLang());
     $('foodspin-window').dataset.open = foodSure(pick).level;
     $('foodspin-window').classList.remove('is-rolling');
@@ -8423,7 +8439,7 @@ function runSpin() {
   const step = () => {
     if (S.spin !== sp || S.overlay !== 'foodspin') return;
     i = (i + 1) % sp.pool.length;
-    name.textContent = sp.pool[i].name;
+    name.textContent = sp.pool[i].label || sp.pool[i].name;
     gap *= 1.16;
     if (gap > 320) { land(); return; }
     sp.timer = setTimeout(step, gap);
@@ -8484,7 +8500,7 @@ function openRoomStart() {
 async function startRoom() {
   const offered = roomPlaces(foodShown(), foodSure);
   if (offered.length < 2) { toast(t('roomTooFew')); return; }
-  const places = offered.map((p) => ({ key: placeKey(p), name: p.name, lng: p.lng, lat: p.lat, about: [cookingLabel(p) || kindLabel(p.kind, getLang()), p.hours ? openLine(p.hours, Date.now(), p)?.text : ''].filter(Boolean).join(' · ').slice(0, 60), halal: ['yes', 'likely', 'porkfree'].includes(p.halal) ? p.halal : undefined }));
+  const places = offered.map((p) => ({ key: placeKey(p), name: p.label || p.name, lng: p.lng, lat: p.lat, about: [cookingLabel(p) || kindLabel(p.kind, getLang()), p.hours ? openLine(p.hours, Date.now(), p)?.text : ''].filter(Boolean).join(' · ').slice(0, 60), halal: ['yes', 'likely', 'porkfree'].includes(p.halal) ? p.halal : undefined }));
   $('foodroom-status').textContent = t('roomMaking');
   try {
     const made = await post('/food/room/start', { device: deviceCode(), places });
@@ -9664,7 +9680,7 @@ function toggleHalal(reload) {
 function pickNearby(p) {
   // Food: its card first, to see how sure it's open, say "Dah buka?", keep it to try.
   if (p.category === 'food') { showPlace(foodPlace(p), { from: 'explore' }); return; }
-  const place = { name: p.name, detail: kindLabel(p.kind, getLang()), lng: p.lng, lat: p.lat, country: '' };
+  const place = { name: p.label || p.name, detail: kindLabel(p.kind, getLang()), lng: p.lng, lat: p.lat, country: '' };
   S.afterBack = () => goTo(place);
   history.back();
 }

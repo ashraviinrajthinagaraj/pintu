@@ -1,0 +1,23 @@
+# Search against the real server, by hand: which results are found inside a
+# mall and how they're called ("Oriental Kopi @ IOI City Mall").
+name: Check malls
+
+on:
+  workflow_dispatch:
+    inputs:
+      asks:
+        description: 'Searches, each as words@lng,lat, + between words (spaces between searches)'
+        default: 'oriental+kopi@101.6869,3.1390 oriental+kopi@103.7618,1.4927 manhattan+fish+market@101.6869,3.1390 sushi+king@101.6869,3.1390 starbucks@101.6100,3.0730 kfc@101.7100,2.9900'
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - env:
+          ASKS: ${{ inputs.asks }}
+        run: node tests/live/malls.mjs $ASKS

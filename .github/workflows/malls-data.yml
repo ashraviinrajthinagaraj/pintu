@@ -1,0 +1,45 @@
+# Keeps data/malls.json up to date: the outline of every mall OpenStreetMap knows in
+# Malaysia, Singapore and Brunei, so a shop found inside one is called by it
+# ("Oriental Kopi @ IOI City Mall"). Runs every Monday morning.
+name: Mall data
+
+on:
+  schedule:
+    - cron: '47 20 * * 0'    # Monday 04:47 in Malaysia
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/malls-data.mjs'
+      - '.github/workflows/malls-data.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: malls-data
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Fetch from OpenStreetMap
+        run: node scripts/malls-data.mjs
+      - name: Save if changed
+        run: |
+          if git diff --quiet -- data/malls.json && git ls-files --error-unmatch data/malls.json >/dev/null 2>&1; then
+            echo "No change."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/malls.json
+          git commit -m "Update malls from OpenStreetMap"
+          git pull --rebase origin main
+          git push origin HEAD:main

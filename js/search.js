@@ -1,26 +1,33 @@
 import { CONFIG } from './config.js';
 import { readableName } from './thai.js';
+import { canBeInMall, mallAt, mallsNow, mallsWithin, sameAsMall, withMall } from './mall-data.js';
 
 const uniq = (list) => [...new Set(list.filter(Boolean))];
 
-export function toPlace(feature) {
+// `malls`: the outlines of the malls (see mall-data.js), for a shop or a
+// restaurant inside one to be called by it.
+export function toPlace(feature, { malls = null } = {}) {
   const p = feature.properties || {};
   const [lng, lat] = feature.geometry.coordinates;
   const street = [p.street, p.housenumber].filter(Boolean).join(' ');
   const own = p.name || street || p.city || p.county || p.state || '';
   // In Thai: in English letters, with the Thai first in the detail, to match the signs.
-  const name = readableName(own);
-  const detail = uniq([own !== name ? own : '', ...uniq([p.name ? street : '', p.district || p.locality, p.city, p.state || p.county]).filter((x) => x !== own).map((x) => readableName(x))])
-    .filter((x) => x !== name)
-    .join(', ');
+  const plain = readableName(own);
   // What sort of place: a station or a bus stop gets its departures shown.
   const kind = [p.osm_value, p.osm_key].filter((k) => typeof k === 'string' && k);
+  // Inside a mall: "Oriental Kopi @ IOI City Mall", and the mall said instead of
+  // the street (search gives the nearest road, often a car park's).
+  const mall = malls && p.name && canBeInMall(kind) ? mallAt(malls, lng, lat) : null;
+  const name = mall ? withMall(plain, mall) : plain;
+  const detail = uniq([own !== plain ? own : '', ...uniq([p.name && !mall ? street : '', p.district || p.locality, p.city, p.state || p.county]).filter((x) => x !== own && !sameAsMall(x, mall)).map((x) => readableName(x))])
+    .filter((x) => x !== plain)
+    .join(', ');
   // Its town, for the year's summary of where you went.
   const town = readableName(p.city || p.county || '');
   // Its OpenStreetMap id: its opening hours can be asked for by it.
   const type = { N: 'node', W: 'way', R: 'relation' }[p.osm_type];
   const osm = type && Number.isFinite(+p.osm_id) ? `${type}/${p.osm_id}` : '';
-  return { name, detail, lng, lat, country: p.countrycode || '', ...(kind.length ? { kind } : {}), ...(town && town !== name ? { town } : {}), ...(osm ? { osm } : {}) };
+  return { name, detail, lng, lat, country: p.countrycode || '', ...(kind.length ? { kind } : {}), ...(town && town !== plain ? { town } : {}), ...(osm ? { osm } : {}), ...(mall ? { mall } : {}) };
 }
 
 // Where the kept copies are, and names are in letters everyone here reads.
@@ -52,11 +59,11 @@ export function mergeSearch(near, wide, q) {
   return out.slice(0, 10);
 }
 
-export function parseResults(json) {
+export function parseResults(json, { malls = null } = {}) {
   const seen = new Set();
   const places = [];
   for (const f of json.features || []) {
-    const place = toPlace(f);
+    const place = toPlace(f, { malls });
     if (!place.name) continue;
     const key = `${place.name}|${place.detail}`;
     if (seen.has(key)) continue;
@@ -75,7 +82,11 @@ export function parseCoordinates(text) {
   return { name: `${lat.toFixed(5)}, ${lng.toFixed(5)}`, detail: '', lat, lng, country: '' };
 }
 
-export async function searchPlaces(q, { near, signal, fetchImpl = (...a) => fetch(...a) } = {}) {
+// How long a search waits for the malls' outlines the first time (they're
+// asked for as the search box opens, so usually they're there already).
+const MALLS_WAIT_MS = 1500;
+
+export async function searchPlaces(q, { near, signal, fetchImpl = (...a) => fetch(...a), malls = () => mallsWithin(MALLS_WAIT_MS) } = {}) {
   const coords = parseCoordinates(q);
   if (coords) return [coords];
   // Anywhere in the world: those nearer where you are (or the map is) first, and
@@ -87,18 +98,19 @@ export async function searchPlaces(q, { near, signal, fetchImpl = (...a) => fetc
     params.set('location_bias_scale', '0.3');
   }
   const wide = new URLSearchParams({ q, limit: '5', lang: 'en' });
-  const [res, far] = await Promise.all([
+  const [res, far, outlines] = await Promise.all([
     fetchImpl(`${CONFIG.search.url}?${params}`, { signal }),
     fetchImpl(`${CONFIG.search.url}?${wide}`, { signal }).then((r) => (r.ok ? r.json() : null)).catch(() => null),
+    Promise.resolve().then(malls).catch(() => null),
   ]);
   if (!res.ok) throw new Error(`search ${res.status}`);
-  return mergeSearch(parseResults(await res.json()), far ? parseResults(far) : [], q);
+  return mergeSearch(parseResults(await res.json(), { malls: outlines }), far ? parseResults(far, { malls: outlines }) : [], q);
 }
 
 export async function reversePlace(lng, lat, { signal, fetchImpl = (...a) => fetch(...a) } = {}) {
   const params = new URLSearchParams({ lat: lat.toFixed(6), lon: lng.toFixed(6), limit: '1' });
   const res = await fetchImpl(`${CONFIG.search.reverseUrl}?${params}`, { signal });
   if (!res.ok) throw new Error(`reverse ${res.status}`);
-  const [place] = parseResults(await res.json());
+  const [place] = parseResults(await res.json(), { malls: mallsNow() });
   return place ? { ...place, lng, lat } : null;
 }

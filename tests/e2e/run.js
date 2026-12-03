@@ -8,6 +8,7 @@ import { DatabaseSync } from 'node:sqlite';
 import { Hub } from '../../server/hub.js';
 import { compact, serialise } from '../../scripts/along-data.mjs';
 import { compact as compactSights, serialise as serialiseSights } from '../../scripts/sights-data.mjs';
+import { compact as compactMalls, serialise as serialiseMalls } from '../../scripts/malls-data.mjs';
 import { built as seaBuilt } from '../helpers/sea-world.js';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -95,7 +96,7 @@ async function pickPlace(page, n = 0) {
   if (await page.locator('#placecard').isVisible()) await page.click('#placecard-go');
 }
 
-async function newApp(browser, { humanVoices = true, realAudio = false, tiles, hangAll = false, forecast, warnings, appServer, photonFeatures, url: startUrl, viewport = { width: 390, height: 844 }, stadia = 401, voices = [{ lang: 'ms-MY', name: 'Malay' }, { lang: 'en-GB', name: 'British' }], routeResponse, storage, mapFail, sw = 'block', scale = 1, locale = 'ms-MY', overpass = OVERPASS, alongData, solat, traffic, tomtom, fuel, init, hub, transit, terrain, radar, radarClock = () => Date.now(), haze, wiki, roads, roadways, corners, marine, sightsData, photonNear, photonWide, photonReverse, aladhan, driveThrus, air } = {}) {
+async function newApp(browser, { humanVoices = true, realAudio = false, tiles, hangAll = false, forecast, warnings, appServer, photonFeatures, url: startUrl, viewport = { width: 390, height: 844 }, stadia = 401, voices = [{ lang: 'ms-MY', name: 'Malay' }, { lang: 'en-GB', name: 'British' }], routeResponse, storage, mapFail, sw = 'block', scale = 1, locale = 'ms-MY', overpass = OVERPASS, alongData, solat, traffic, tomtom, fuel, init, hub, transit, terrain, radar, radarClock = () => Date.now(), haze, wiki, roads, roadways, corners, marine, sightsData, photonNear, photonWide, photonReverse, aladhan, driveThrus, air, malls } = {}) {
   const ctx = await browser.newContext({ viewport, deviceScaleFactor: scale, hasTouch: true, serviceWorkers: sw, locale, timezoneId: 'Asia/Kuala_Lumpur' });
   const log = { detours: [], roadways: [], corners: [], hours: [], dropoff: [], marine: [], sightsData: 0, wiki: [], haze: 0, sea: [], stadia: 0, alongData: 0, sgCameras: 0, transit: [], fossgis: [], matrix: [], compare: [], photon: [], photonWide: [], overpass: [], solat: [], aladhan: [], air: [], trace: [], tiles: [], forecast: [], warnings: 0, server: [], traffic: [], tomtom: [], fuel: [], hub: [], terrain: [], radar: [], errors: [], external: new Set() };
   // Never the real server: a stand-in if the test wants one, and otherwise as if there were none.
@@ -127,6 +128,13 @@ async function newApp(browser, { humanVoices = true, realAudio = false, tiles, h
     log.driveThrus = (log.driveThrus || 0) + 1;
     if (!driveThrus) return route.fulfill({ status: 404, body: 'not found' });
     return route.fulfill({ contentType: 'application/json', body: JSON.stringify({ updated: '2026-11-28', places: driveThrus }) });
+  });
+  // The malls' outlines kept with the app: none unless a test gives them (as
+  // OpenStreetMap answers scripts/malls-data.mjs).
+  await ctx.route('**/data/malls.json', async (route) => {
+    log.malls = (log.malls || 0) + 1;
+    if (!malls) return route.fulfill({ status: 404, body: 'not found' });
+    return route.fulfill({ contentType: 'application/json', body: serialiseMalls(compactMalls(malls, '2026-12-03')) });
   });
   // Land, ferries and airports for the way across the sea: the tests' rough world.
   await ctx.route('**/data/sea/**', async (route) => {
@@ -559,6 +567,34 @@ await check('search: results, safe text, anywhere in the world, near you', async
   log.searchFail = true;
   await page.fill('#search-input', 'gagal');
   await page.waitForFunction(() => /Carian tak dapat/.test(document.getElementById('search-status').textContent));
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
+// A mall about 220 m across, as OpenStreetMap has it.
+const mallAround = (id, name, [x, y], d = 0.001) => ({ type: 'way', id, tags: { shop: 'mall', name },
+  geometry: [[x - d, y - d], [x + d, y - d], [x + d, y + d], [x - d, y + d], [x - d, y - d]].map(([lon, lat]) => ({ lon, lat })) });
+
+await check('search: a restaurant in a mall called by it, "Oriental Kopi @ IOI City Mall", and the mall said instead of the car park\'s road', async () => {
+  const kopi = (id, [lng, lat], extra) => ({ type: 'Feature', geometry: { type: 'Point', coordinates: [lng, lat] },
+    properties: { osm_type: 'N', osm_id: id, osm_key: 'amenity', osm_value: 'cafe', name: 'Oriental Kopi', countrycode: 'MY', ...extra } });
+  const { ctx, page, log } = await newApp(browser, { ...quiet, malls: { elements: [mallAround(1, 'IOI City Mall', [101.7149, 2.9701])] }, photonFeatures: [
+    kopi(1, [101.7146, 2.9699], { street: 'To Car Park', district: 'IOI City Mall', city: 'Putrajaya', state: 'Putrajaya' }),
+    kopi(2, [101.6963, 3.1430], { street: 'Jalan Raja', district: 'Bukit Bintang', city: 'Kuala Lumpur' }),
+    { type: 'Feature', geometry: { type: 'Point', coordinates: [101.7149, 2.9701] }, properties: { osm_type: 'W', osm_id: 1, osm_key: 'shop', osm_value: 'mall', name: 'IOI City Mall', countrycode: 'MY', city: 'Putrajaya' } },
+  ] });
+  await page.click('#where');
+  await page.fill('#search-input', 'oriental kopi');
+  await page.waitForSelector('#search-results .place');
+  const shown = await page.$$eval('#search-results .place', (els) => els.map((b) => [b.querySelector('strong').textContent, b.querySelector('span')?.textContent || '']));
+  assert.deepEqual(shown, [
+    ['Oriental Kopi @ IOI City Mall', 'Putrajaya'],
+    ['Oriental Kopi', 'Jalan Raja, Bukit Bintang, Kuala Lumpur'],
+    ['IOI City Mall', 'Putrajaya'],
+  ]);
+  assert.equal(log.malls, 1, 'the outlines asked for once');
+  await page.click('#search-results .place >> nth=0');
+  await page.waitForFunction(() => /Oriental Kopi @ IOI City Mall/.test(document.body.innerText));
   assert.deepEqual(log.errors, []);
   await ctx.close();
 });
@@ -8782,6 +8818,23 @@ await check('nearby: food near you, closest first, on the map too, one tap to go
   assert.equal(await text(page, '#dest-name'), 'Hotel Seri');
   assert.equal(await page.locator('.map-pin:not(.is-stop):not(.is-car)').count(), 0, 'the nearby pins are gone');
   assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
+await check('nearby: a chain in a mall called by it on the list, the map and its card; the same chain outside, as it is', async () => {
+  const overpass = { elements: [
+    foodAt(31, 'Oriental Kopi', { amenity: 'cafe' }, 0.0004),
+    foodAt(32, 'Oriental Kopi', { amenity: 'cafe' }, 0.01),
+    foodAt(33, 'Restoran Sunway Pyramid', {}, 0.0006),
+  ] };
+  const { ctx, page } = await newApp(browser, { ...quiet, tiles: [], overpass, malls: { elements: [mallAround(1, 'Sunway Pyramid', [P.a[0] + 0.0005, P.a[1] + 0.0005], 0.0004)] } });
+  await openFood(page);
+  await page.waitForFunction(() => /@ Sunway Pyramid/.test(document.querySelector('#explore-list')?.textContent || ''));
+  const names = await page.locator('#explore-list .place strong').allInnerTexts();
+  assert.deepEqual(names, ['Oriental Kopi @ Sunway Pyramid', 'Restoran Sunway Pyramid', 'Oriental Kopi']);
+  assert.equal(await page.locator('.map-pin[aria-label="Oriental Kopi @ Sunway Pyramid"]').count(), 1);
+  await page.locator('#explore-list .place >> nth=0').click();
+  await page.waitForFunction(() => document.querySelector('#placecard-name')?.textContent === 'Oriental Kopi @ Sunway Pyramid');
   await ctx.close();
 });
 

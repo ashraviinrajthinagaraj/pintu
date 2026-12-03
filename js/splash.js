@@ -66,6 +66,12 @@ export const motifSvg = (name) => (MOTIFS[name] ? `<svg viewBox="0 0 24 24" aria
 
 // What's new, said once when Pintu opens after updating itself to that version.
 export const WHATS_NEW = {
+  '0.10.84': {
+    ms: 'Kedai dan restoran dalam pusat beli-belah kini dinamakan dengan pusat itu: "Oriental Kopi @ IOI City Mall", dalam carian dan Berdekatan.',
+    en: 'Shops and restaurants inside a mall are now called by it: "Oriental Kopi @ IOI City Mall", in search and Nearby.',
+    zh: '商场里的店铺和餐馆现在会带上商场名：“Oriental Kopi @ IOI City Mall”，搜索和附近都一样。',
+    ta: 'வணிக வளாகத்துக்குள் உள்ள கடைகளும் உணவகங்களும் இப்போது அதன் பெயருடன் காட்டப்படும்: "Oriental Kopi @ IOI City Mall", தேடலிலும் அருகிலும்.',
+  },
   '0.10.83': {
     ms: 'Berdekatan kini mencari sehingga 38 km untuk setiap jenis tempat, dan mengira semuanya: 30 yang terdekat dahulu, "Tunjuk 30 lagi" untuk yang seterusnya.',
     en: 'Nearby now looks out to 38 km for every kind of place, and counts them all: the nearest 30 first, "Show 30 more" for the next.',
