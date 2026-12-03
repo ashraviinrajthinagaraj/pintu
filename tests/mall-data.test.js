@@ -21,7 +21,7 @@ test('the malls file: every outline in Malaysia, Singapore and Brunei, small and
   assert.match(QUERY, /MY\|SG\|BN/);
   assert.match(QUERY, /way\["shop"="mall"\]/);
   assert.match(QUERY, /relation\["shop"="mall"\]/);
-  assert.match(QUERY, /out geom tags/);
+  assert.match(QUERY, /out geom;$/, 'with a relation\'s members');
   assert.ok(AT_LEAST >= 100);
   const data = compact({ elements: [
     IOI,

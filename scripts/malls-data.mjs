@@ -17,9 +17,10 @@ const SERVERS = [
 ];
 
 // Outlines only: a mall that's just a point can't say what's inside it.
+// (`out geom`, not `out geom tags`: a relation's pieces only come with its members.)
 export const QUERY = '[out:json][timeout:240];'
   + 'area["ISO3166-1"~"^(MY|SG|BN)$"][admin_level=2]->.a;'
-  + '(way["shop"="mall"](area.a);relation["shop"="mall"](area.a););out geom tags;';
+  + '(way["shop"="mall"](area.a);relation["shop"="mall"](area.a););out geom;';
 
 // Fewer than this means something went wrong, not that they all closed.
 export const AT_LEAST = 300;
@@ -53,7 +54,8 @@ export function rings(el) {
     const r = pts(el.geometry);
     return r.length >= 4 ? [r] : [];
   }
-  const pieces = (el.members || []).filter((m) => m.type === 'way' && (m.role === 'outer' || m.role === '')).map((m) => pts(m.geometry)).filter((p) => p.length >= 2);
+  // A multipolygon's outer ways; a site's outline ("perimeter") or its buildings.
+  const pieces = (el.members || []).filter((m) => m.type === 'way' && ['outer', '', 'perimeter'].includes(m.role)).map((m) => pts(m.geometry)).filter((p) => p.length >= 2);
   const same = (a, b) => a[0] === b[0] && a[1] === b[1];
   const out = [];
   while (pieces.length) {
