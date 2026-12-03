@@ -1,32 +1,24 @@
-# Nearby, against the real servers, by hand: how long each source takes for
-# each kind of place, and what comes back.
+# Probe only.
 name: Check nearby
 
 on:
   workflow_dispatch:
     inputs:
       places:
-        description: 'Where, as lng,lat (several with spaces between)'
-        default: '101.9424,2.7258 101.6869,3.1390'
+        default: ''
       kinds:
-        description: 'Only these kinds (comma between), or all'
         default: ''
       osm:
-        description: 'Ask the Overpass servers too'
         type: boolean
         default: true
 
 jobs:
   check:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - env:
-          PLACES: ${{ inputs.places }}
-          KINDS: ${{ inputs.kinds }}
-          NO_OSM: ${{ inputs.osm == false && '1' || '' }}
-        run: node tests/live/nearby.mjs $PLACES
+      - run: node tests/live/malls.mjs oriental+kopi@101.6869,3.1390 oriental+kopi@103.7618,1.4927 oriental+kopi@101.6200,3.0200 manhattan+fish+market@101.6869,3.1390 sushi+king@101.6869,3.1390 starbucks@101.6100,3.0730 kfc@101.7100,2.9900 nando@101.6869,3.1390
