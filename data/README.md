@@ -46,6 +46,12 @@ countries (public domain), by `scripts/sides-data.mjs` through `.github/workflow
 Which countries keep left is listed in that script, checked against Wikipedia's "Left- and right-hand
 traffic".
 
+`malls.json`: the outline of every mall in Malaysia, Singapore and Brunei that OpenStreetMap has as
+a building or an area (`shop=mall`), each as `[id, name, ring, …]`, a ring being whole numbers: the
+first point in hundred-thousandths of a degree (longitude, latitude), then each as the step from the
+one before, simplified to within about 2 m. Rebuilt every Monday by `scripts/malls-data.mjs` through
+`.github/workflows/malls-data.yml`. © OpenStreetMap contributors, under the same licence as above.
+
 `holidays-abroad.json`: each country's national public holidays (outside Malaysia) for this year
 and next, in English where there's an English name, from the
 [holidays](https://github.com/vacanza/holidays) library (MIT licence), by

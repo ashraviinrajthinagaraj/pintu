@@ -32,6 +32,7 @@ folder as it is.
 | Trips by bus and train | [Transitous](https://transitous.org/sources/), a free community journey planner fed with the operators' timetables (Prasarana, KTMB, BAS.MY, Rapid Penang, Singapore's LTA and more) and OpenStreetMap, asked through Pintu's server | For open-source, non-commercial apps; each request names Pintu and links here; no more than 600 searches a day from the server. Credited under the trips |
 | Buses and trains (if shown) | Lines, stations and route names in `data/transit.json`, from the [GTFS timetables](https://developer.data.gov.my/realtime-api/gtfs-static) on data.gov.my, refreshed every Monday (`scripts/transit-data.mjs`); live positions from the [GTFS Realtime feeds](https://developer.data.gov.my/realtime-api/gtfs-realtime), asked for by the phone | Prasarana, KTMB and BAS.MY, CC BY 4.0, credited on the map. 4 requests a minute, so no more than one every 16 s |
 | Solat times | [Waktu Solat API](https://api.waktusolat.app/), from JAKIM e-Solat; outside Malaysia (or if that's down), [AlAdhan](https://aladhan.com/prayer-times-api) | Neither run by JAKIM. AlAdhan works the times out by the method of the authority where you are. If neither answers, Pintu shows no times |
+| Which mall a shop is in | `data/malls.json`: the outline of every mall in Malaysia, Singapore and Brunei, kept with the app and refreshed from OpenStreetMap every Monday by a GitHub workflow (`scripts/malls-data.mjs`) | © OpenStreetMap contributors, ODbL. See Places in a mall |
 | Driving side | `data/sides/`: where traffic keeps left, in 10° squares, simplified from [Natural Earth](https://www.naturalearthdata.com/)'s 1:10m countries | Public domain. Rebuilt each quarter |
 | Public holidays abroad | `data/holidays-abroad.json`, from the [holidays](https://github.com/vacanza/holidays) library | MIT licence. Rebuilt each month |
 | Air quality abroad | [Open-Meteo Air Quality API](https://open-meteo.com/en/docs/air-quality-api) (Copernicus CAMS) | CC BY 4.0, credited on the haze row. Free, no key |
@@ -1716,6 +1717,25 @@ answer, the nearest are still shown, said to be only those ("12 tempat berdekata
 sehingga 38 km, tak dapat dicari sekarang.") with "Cuba lagi", never counted as all. The same place from two
 sources is one, keeping what each knew (its hours, cooking, halal, OpenStreetMap id), looked for
 only among the places within about 220 m, so thousands take a moment.
+
+### Places in a mall
+
+A chain has many branches, and search says only "Oriental Kopi" and the nearest road (often a car
+park's, "To Car Park"). So a shop, restaurant, clinic, cinema or anything else found inside a mall
+is called by it: "Oriental Kopi @ IOI City Mall", with the town and state under it instead of the
+road. The same in search, in Nearby's lists, pins and cards, in "Makan apa?" and where we makan,
+and in the trip's name once you go. A name that says where already ("Starbucks Sunway Pyramid",
+"Oriental Kopi @ Bandar Puteri") is left as it is, and so are the mall itself, its car parks and
+anything outside it.
+
+Which mall comes from `data/malls.json` (`js/mall-data.js`): the outline of every mall
+OpenStreetMap has as a building or an area (`shop=mall`) in Malaysia, Singapore and Brunei, about
+600, kept to within about 2 m, in whole-number steps (about 80 KB, 30 KB as sent). Rebuilt every
+Monday by `scripts/malls-data.mjs` (`.github/workflows/malls-data.yml`). A point is in a mall if it's
+inside the outline; where one outline is inside another (a wing in a mall), the smaller. The file
+is asked for as search or Nearby opens, and a search waits for it no longer than 1.5 seconds the
+first time. Malls OpenStreetMap has only as a point, or not at all, can't say what's inside them,
+so nothing is added there: no guessed mall is better than a wrong one. Abroad, nothing is added.
 
 ### Halal only
 
