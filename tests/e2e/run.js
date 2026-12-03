@@ -588,7 +588,7 @@ await check('search: a restaurant in a mall called by it, "Oriental Kopi @ IOI C
   await page.waitForSelector('#search-results .place');
   const shown = await page.$$eval('#search-results .place', (els) => els.map((b) => [b.querySelector('strong').textContent, b.querySelector('span')?.textContent || '']));
   assert.deepEqual(shown, [
-    ['Oriental Kopi @ IOI City Mall', 'Putrajaya, Putrajaya'],
+    ['Oriental Kopi @ IOI City Mall', 'Putrajaya'],
     ['Oriental Kopi', 'Jalan Raja, Bukit Bintang, Kuala Lumpur'],
     ['IOI City Mall', 'Putrajaya'],
   ]);
