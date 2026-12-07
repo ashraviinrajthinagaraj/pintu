@@ -1,4 +1,4 @@
-{"source":"© OpenStreetMap contributors, ODbL","updated":"2026-11-28",
+{"source":"© OpenStreetMap contributors, ODbL","updated":"2026-12-07",
 "places":[
 ["n10061664522",5.21244,100.61294,"KFC","fast_food","10:00-23:00"],
 ["n10107373669",3.06968,101.60254,"Midnight Burger Stall","fast_food","Mo-Sa 18:00-04:00"],
@@ -55,6 +55,7 @@
 ["n14254614320",3.29212,101.47939,"Texas Chicken","fast_food"],
 ["n14308919517",3.18607,101.72917,"Shawarma City","fast_food"],
 ["n14353802112",2.04848,102.59041,"McDonald's","fast_food","Mo-Su"],
+["n14454425339",2.0527,103.35096,"Marrybrown","fast_food","Mo-Su 10:00-23:00"],
 ["n1583572726",3.19742,101.74378,"KFC","fast_food","24/7"],
 ["n1746291478",3.09244,101.68606,"KFC","fast_food","24/7"],
 ["n247184140",2.99139,101.79475,"KFC","fast_food","24/7"],
@@ -150,7 +151,7 @@
 ["r17205574",3.10501,101.59788,"McDonald's","fast_food"],
 ["w1009409998",6.12837,102.24821,"Texas Chicken","fast_food","24/7"],
 ["w1009814925",5.28366,100.47609,"McDonald's","fast_food"],
-["w1018568468",5.3693,100.21714,"McDonalds","cafe"],
+["w1018568468",5.3693,100.21714,"McDonald's","fast_food"],
 ["w1018568469",5.36964,100.21697,"KFC","fast_food"],
 ["w1026971821",4.77201,100.9329,"McDonald's","fast_food"],
 ["w1027358208",5.42327,100.41193,"McDonald's","fast_food"],
