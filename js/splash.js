@@ -66,6 +66,12 @@ export const motifSvg = (name) => (MOTIFS[name] ? `<svg viewBox="0 0 24 24" aria
 
 // What's new, said once when Pintu opens after updating itself to that version.
 export const WHATS_NEW = {
+  '0.10.85': {
+    ms: 'Untuk memandu di mana-mana negara: nombor kecemasan setiap negara, nama minyak anda di pam (Gazole ialah diesel!), had laju lebih rendah di hadapan, haiwan melintas, semakan laju purata, jarak jauh tanpa stesen minyak, dan amaran kamera mengikut undang-undang di sana.',
+    en: 'For driving in any country: every country\'s emergency numbers, your fuel\'s name at the pump (Gazole is diesel!), a lower limit ahead, animals crossing, average speed checks, long ways with no fuel, and camera warnings as the law there allows.',
+    zh: '在任何国家开车都更方便：各国紧急电话、你的油在当地油泵上的名字（Gazole 是柴油！）、前方限速降低、动物穿越、区间测速、长距离没有加油站，以及按当地法律处理的测速提醒。',
+    ta: 'எந்த நாட்டிலும் ஓட்ட: ஒவ்வொரு நாட்டின் அவசர எண்கள், பம்பில் உங்கள் எரிபொருளின் பெயர் (Gazole என்பது டீசல்!), முன்னால் குறைந்த வேக வரம்பு, விலங்குகள் கடப்பது, சராசரி வேகச் சோதனைகள், எரிபொருள் இல்லாத நீண்ட வழிகள், அங்குள்ள சட்டப்படி கேமரா எச்சரிக்கைகள்.',
+  },
   '0.10.84': {
     ms: 'Kedai dan restoran dalam pusat beli-belah kini dinamakan dengan pusat itu: "Oriental Kopi @ IOI City Mall", dalam carian dan Berdekatan.',
     en: 'Shops and restaurants inside a mall are now called by it: "Oriental Kopi @ IOI City Mall", in search and Nearby.',
