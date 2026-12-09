@@ -19,6 +19,7 @@ import { countriesAlong, countryNow } from './world.js';
 import { cameraLaw, lawfulCameras, shownCameras, toZones } from './camera-law.js';
 import { FROM_M as FUEL_GAP_FROM_M, PAD_M as FUEL_PAD_M, fuelGaps, fuelOnRoute, fuelQuery, gapAhead, parseFuel } from './fuel-gaps.js';
 import { pumpAdvice } from './pump-names.js';
+import { alcoholFor, kitFor, roadLimitsFor, winterNow } from './road-rules.js';
 import { WrongWayWatch, againstTraffic, roadsAround, toSegment, tunnelsOn } from './roadlines.js';
 import { QUIET_KINDS, QUIET_SHARE, TripCells, knownAt, knownShare, withTrip } from './familiar.js';
 import { GLARE_SAY_M, betterLeave, glareAlong, glareMetres, sunPosition } from './glare.js';
@@ -1998,11 +1999,38 @@ function pumpLine(cc, { wrong = false } = {}) {
   return parts.join(' ');
 }
 
-// The usual limits there, where a source lists them.
+// The usual limits there, where a source lists them: checked by hand first
+// (countries.js), then Wikipedia's table (road-rules.js), with what it has.
 function limitsLine(cc) {
   const l = limitsFor(cc);
-  if (!l) return null;
-  return t('countryLimits', { town: l[0], out: l[1], fast: l[2], unit: usesMph(cc) ? 'mph' : t('kmhShort') });
+  if (l) return t('countryLimits', { town: l[0], out: l[1], fast: l[2], unit: usesMph(cc) ? 'mph' : t('kmhShort') });
+  const w = roadLimitsFor(cc);
+  if (!w || usesMph(cc)) return null;
+  const parts = [['limTown', w[0]], ['limOut', w[1]], ['limFast', w[2]]].filter(([, v]) => v).map(([k, v]) => t(k, { v }));
+  return parts.length ? t('countryLimitsSome', { list: parts.join(', '), unit: t('kmhShort') }) : null;
+}
+
+// The legal alcohol limit there.
+function alcoholLine(cc) {
+  const a = alcoholFor(cc);
+  if (a == null) return null;
+  if (a === 'banned') return t('alcoholBanned');
+  if (a === '0') return t('alcoholZero');
+  return t('alcoholLimit', { pct: a.replace(/^\./, '0.') });
+}
+
+// What must be in the car there.
+function kitLine(cc) {
+  const kit = kitFor(cc);
+  return kit ? t('kitLine', { items: kit.map((k) => t(`kit_${k}`)).join(', ') }) : null;
+}
+
+// Winter tyres, in (or coming up to) the season there.
+function winterLine(cc, ms = Date.now()) {
+  const w = winterNow(cc, ms);
+  if (!w) return null;
+  const day = (md) => { const [m, d] = md.split('-').map(Number); return new Intl.DateTimeFormat(localeOf(getLang()), { day: 'numeric', month: 'short', timeZone: 'UTC' }).format(new Date(Date.UTC(2026, m - 1, d))); };
+  return t(`winter_${w.when}`, w.from ? { from: day(w.from), to: day(w.to) } : {});
 }
 
 // On the plan for a drive that ends abroad (not over one of Malaysia's own
@@ -2024,12 +2052,17 @@ function renderPlanCountry(route) {
   renderPhrases(cc, 'plan-country');
 }
 
-// What the law in a country changes for you, as lines (camera-law.js).
-function lawLines(cc) {
+// What the law in a country changes for you, as lines: camera warnings
+// (camera-law.js), what must be in the car, alcohol, winter tyres
+// (road-rules.js), and with `limits` the usual speed limits.
+function lawLines(cc, { limits = false } = {}) {
   const lines = [];
   const cams = cameraLaw(cc);
-  if (cams && S.settings.speedCameras && !(cams === 'driver' && S.passenger)) lines.push(t(`camLaw_${cams}`, { country: countryName(cc) }));
-  return lines;
+  if (cams && S.settings.speedCameras && !(cams === 'driver' && S.passenger)) lines.push(t(`camLaw_${cams}`));
+  if (onFoot() || S.mode === 'transit') return lines;
+  if (limits) lines.push(limitsLine(cc));
+  if (S.mode !== 'bicycle') lines.push(alcoholLine(cc), S.mode === 'car' ? kitLine(cc) : null, winterLine(cc));
+  return lines.filter(Boolean);
 }
 
 // The law in each country the route goes through, where it changes what
@@ -2042,14 +2075,19 @@ function renderPlanLaws(route) {
     routeCountries(route).then(() => { if (S.routes[S.selected] === route) renderPlanLaws(route); });
     return;
   }
-  const lines = route.countries.flatMap((c) => lawLines(c.cc));
-  row.hidden = !lines.length;
+  const own = homeCc();
+  const each = [...new Set(route.countries.map((c) => c.cc))]
+    .map((cc) => [cc, lawLines(cc, { limits: cc !== own && !(!$('plan-country').hidden && S.planCountry === cc) })])
+    .filter(([cc, lines]) => lines.length && (cc !== own || cameraLaw(cc)));
+  row.hidden = !each.length;
   if (row.hidden) return;
   $('plan-laws-icon').innerHTML = UI.flag;
   $('plan-laws-title').textContent = t('lawsTitle');
-  $('plan-laws-list').replaceChildren(...[...new Set(lines)].map((line) => {
+  $('plan-laws-list').replaceChildren(...each.map(([cc, lines]) => {
     const li = document.createElement('li');
-    li.textContent = line;
+    const name = document.createElement('b');
+    name.textContent = `${countryName(cc)}: `;
+    li.append(name, lines.join(' '));
     return li;
   }));
 }

@@ -3148,7 +3148,7 @@ await check('emergency abroad: in Hat Yai, Thailand\'s numbers on the SOS screen
   await page.waitForFunction(() => document.getElementById('sos-call').getAttribute('href') === 'tel:1669');
   assert.equal(await text(page, '#sos-call'), 'Telefon 1669');
   assert.equal(await text(page, '#sos-others'), 'Thailand: Polis 191 · Bomba 199');
-  assert.ok(log.photon.some((u) => u.includes('/reverse')), 'asked which country');
+  assert.ok(!log.photon.some((u) => u.includes('/reverse')), 'known from the countries\' outlines kept with the app, without asking');
   assert.deepEqual(log.errors, []);
   await ctx.close();
 });
