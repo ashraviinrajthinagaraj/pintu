@@ -65,7 +65,6 @@ import { alertDistance, cameraAhead, camerasOnRoute, fetchCameras } from './came
 import { PAD_M as AVG_PAD_M, averageAhead, averageOnRoute, averageQuery, averageSoFar, parseAverage } from './average-speed.js';
 import { fetchTolls, tollAhead, tollsOnRoute } from './tolls.js';
 import { QUICK_WAITS, SLOW_WAITS, alongRoute, fetchAlong, findAlong, restsOnRoute } from './along.js';
-import { dataNear, loadAlongData } from './along-data.js';
 import { nextRest } from './rest-stop.js';
 import { MARK_KINDS, fetchMarks, markCameras, markFeatures, marksBox, sendMark } from './marks.js';
 import { StopWatch, lightsToAsk, rememberStop, settleSpot } from './stop-learn.js';
@@ -10844,10 +10843,11 @@ function renderLimitDrop(fix, st, limit) {
 
 /* ---------- Speed cameras ---------- */
 
-// Cameras or toll booths near the route, from the copy kept with the app.
+// Cameras or toll booths near the route, from the copy kept with the app, and
+// for any part of it abroad (where the copy doesn't reach) from the map server.
 async function fromData(route, kind) {
-  const near = dataNear(await loadAlongData(), [route], { tolls: kind === 'tolls', cameras: kind === 'cameras', rests: false });
-  return near[kind];
+  const found = await findAlong([route], { tolls: kind === 'tolls', cameras: kind === 'cameras', rests: false });
+  return found[kind];
 }
 
 function loadCameras(route) {

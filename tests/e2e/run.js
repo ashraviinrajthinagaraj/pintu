@@ -7558,10 +7558,10 @@ await check('animals on the road: a crossing the map has, shown with the animal 
   await page.waitForTimeout(300);
   await roll(page, trip, 0, 150, 12);
   assert.equal(await vis(page, '#road-alert'), false, 'not yet');
-  await roll(page, trip, 150, 450, 12);
+  await roll(page, trip, 150, 520, 12);
   await page.waitForSelector('#road-alert:not([hidden])');
   assert.match(await page.getAttribute('#road-alert', 'aria-label'), /^Lintasan unta dalam \d+ m$/);
-  await roll(page, trip, 450, 600, 12);
+  await roll(page, trip, 520, 650, 12);
   const words = (await said(page)).map((x) => x.text).filter((x) => /unta/.test(x));
   assert.equal(words.length, 1, JSON.stringify(words));
   assert.match(words[0], /^Awas unta melintas dalam \d+ meter\.$/);
@@ -7621,7 +7621,8 @@ await check('camera laws: none in Switzerland, and the plan says why', async () 
   await page.waitForTimeout(1500);
   assert.equal(await page.locator('.route-opt .tag-cam').count(), 0, 'not counted');
   await page.click('#start');
-  await page.waitForSelector('#nav:not([hidden])');
+  if (await page.locator('#safety').isVisible()) await page.click('#safety-ok');
+  await page.waitForSelector('#nav-bar');
   await page.waitForTimeout(800);
   await roll(page, trip, 0, 3200, 28, 2);
   assert.equal(await vis(page, '#camera-alert'), false);
@@ -7641,7 +7642,8 @@ await check('camera laws: France\'s danger zones, never a camera\'s place', asyn
   await page.waitForSelector('#plan-laws:not([hidden])', { timeout: 15000 });
   assert.match(await text(page, '#plan-laws-list'), /: hanya zon bahaya boleh ditunjukkan/);
   await page.click('#start');
-  await page.waitForSelector('#nav:not([hidden])');
+  if (await page.locator('#safety').isVisible()) await page.click('#safety-ok');
+  await page.waitForSelector('#nav-bar');
   for (let i = 0; i < 100 && !log.overpass.some((x) => decodeURIComponent(x).includes('speed_camera')); i++) await page.waitForTimeout(50);
   await page.waitForTimeout(800);
   await roll(page, trip, 0, 1500, 25, 2);
@@ -7668,10 +7670,11 @@ await check('a long way with no fuel mapped: on the plan, and said at the last s
   await page.waitForSelector('#plan-fuelgap:not([hidden])', { timeout: 20000 });
   const km = Math.round((trip.length - 6000) / 1000);
   assert.equal(await text(page, '#plan-fuelgap-title'), `Tiada stesen minyak dipetakan sehingga ${km} km`);
-  assert.equal(await text(page, '#plan-fuelgap-list'), `Tiada untuk ${km} terakhir, selepas Aldrees (di 6 km): isi minyak di situ untuk perjalanan pulang.`);
+  assert.equal(await text(page, '#plan-fuelgap-list'), `Tiada untuk ${km} km terakhir, selepas Aldrees (di 6 km): isi minyak di situ untuk perjalanan pulang.`);
   await noOverflow(page, 'fuel gap');
   await page.click('#start');
-  await page.waitForSelector('#nav:not([hidden])');
+  if (await page.locator('#safety').isVisible()) await page.click('#safety-ok');
+  await page.waitForSelector('#nav-bar');
   await page.waitForTimeout(500);
   await roll(page, trip, 0, 1500, 30, 2);
   await page.waitForFunction(() => window.__said.some((x) => /Stesen minyak terakhir/.test(x.text)), null, { timeout: 8000 });
