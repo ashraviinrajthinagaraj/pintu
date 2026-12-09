@@ -1,0 +1,18 @@
+# Against the real map servers, by hand: average speed checks, fuel along a
+# desert road, animal crossings and cameras where the law says no, with the
+# countries' outlines kept with the app.
+name: Check world
+
+on:
+  workflow_dispatch:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node tests/live/world.mjs
