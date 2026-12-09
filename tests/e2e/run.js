@@ -96,7 +96,7 @@ async function pickPlace(page, n = 0) {
   if (await page.locator('#placecard').isVisible()) await page.click('#placecard-go');
 }
 
-async function newApp(browser, { humanVoices = true, realAudio = false, tiles, hangAll = false, forecast, warnings, appServer, photonFeatures, url: startUrl, viewport = { width: 390, height: 844 }, stadia = 401, voices = [{ lang: 'ms-MY', name: 'Malay' }, { lang: 'en-GB', name: 'British' }], routeResponse, storage, mapFail, sw = 'block', scale = 1, locale = 'ms-MY', overpass = OVERPASS, alongData, solat, traffic, tomtom, fuel, init, hub, transit, terrain, radar, radarClock = () => Date.now(), haze, wiki, roads, roadways, corners, marine, sightsData, photonNear, photonWide, photonReverse, aladhan, driveThrus, air, malls } = {}) {
+async function newApp(browser, { humanVoices = true, realAudio = false, tiles, hangAll = false, forecast, warnings, appServer, photonFeatures, url: startUrl, viewport = { width: 390, height: 844 }, stadia = 401, voices = [{ lang: 'ms-MY', name: 'Malay' }, { lang: 'en-GB', name: 'British' }], routeResponse, storage, mapFail, sw = 'block', scale = 1, locale = 'ms-MY', overpass = OVERPASS, alongData, solat, traffic, tomtom, fuel, init, hub, transit, terrain, radar, radarClock = () => Date.now(), haze, wiki, roads, roadways, corners, marine, sightsData, photonNear, photonWide, photonReverse, aladhan, driveThrus, air, malls, daytime = false } = {}) {
   const ctx = await browser.newContext({ viewport, deviceScaleFactor: scale, hasTouch: true, serviceWorkers: sw, locale, timezoneId: 'Asia/Kuala_Lumpur' });
   const log = { detours: [], roadways: [], corners: [], hours: [], dropoff: [], marine: [], sightsData: 0, wiki: [], haze: 0, sea: [], stadia: 0, alongData: 0, sgCameras: 0, transit: [], fossgis: [], matrix: [], compare: [], photon: [], photonWide: [], overpass: [], solat: [], aladhan: [], air: [], trace: [], tiles: [], forecast: [], warnings: 0, server: [], traffic: [], tomtom: [], fuel: [], hub: [], terrain: [], radar: [], errors: [], external: new Set() };
   // Never the real server: a stand-in if the test wants one, and otherwise as if there were none.
@@ -251,6 +251,13 @@ async function newApp(browser, { humanVoices = true, realAudio = false, tiles, h
       const answer = transit ? await transit(url) : feedRT([]);
       if (answer.__status) return route.fulfill({ status: answer.__status, body: '', headers: CORS });
       return route.fulfill({ body: Buffer.from(answer), contentType: 'application/x-protobuf', headers: CORS });
+    }
+    if (host === 'api.frankfurter.dev') {
+      // Frankfurter's rates for any base: so much of each for one of the base.
+      log.frankfurter = [...(log.frankfurter || []), url];
+      const base = new URL(url).searchParams.get('base');
+      const per = { EUR: { THB: 38.5, TRY: 49.1, MYR: 4.85 }, TRY: { THB: 0.784, EUR: 0.02037, MYR: 0.0988 } }[base] || {};
+      return route.fulfill({ json: Object.entries(per).map(([quote, rate]) => ({ date: '2026-12-09', base, quote, rate })), headers: CORS });
     }
     if (host === 'api.data.gov.my' && url.includes('exchangerates')) {
       // Bank Negara's noon rates: the baht and rupiah per 100, as some are given.
@@ -441,6 +448,9 @@ async function newApp(browser, { humanVoices = true, realAudio = false, tiles, h
   const page = await ctx.newPage();
   page.on('pageerror', (e) => log.errors.push(`pageerror: ${e.message}`));
   page.on('console', (m) => { if (m.type() === 'error' && !/Failed to load resource|net::ERR/.test(m.text())) log.errors.push(`console: ${m.text()}`); });
+  // Today at noon in Malaysia, the clock running on from there: for what
+  // depends on the time of day (which places are open, supper after 10 pm).
+  if (daytime) await page.clock.install({ time: new Date(`${new Date(Date.now() + 8 * 3600e3).toISOString().slice(0, 10)}T12:00:00+08:00`) });
   await page.goto(startUrl || ORIGIN);
   await page.waitForFunction(() => window.__map?.ready || document.querySelector('#map-problem:not([hidden])'));
   return { ctx, page, log };
@@ -3328,9 +3338,8 @@ await check('over any border while driving: welcomed to Laos, with its side of t
 await check('halal abroad: a chain isn\'t taken as halal outside Malaysia, and the list says so', async () => {
   const food = (id, name, tags = {}, d = 0) => ({ type: 'node', id, lat: 7.0086 + d, lon: 100.4747 + d, tags: { amenity: 'restaurant', name, ...tags } });
   const overpass = { elements: [food(13, "McDonald's Hat Yai", { amenity: 'fast_food', brand: "McDonald's" }, 0.0015), food(15, 'Restoran Pak Din', { 'diet:halal': 'yes' }, 0.0025)] };
-  const { ctx, page, log } = await newApp(browser, { ...quiet, overpass, photonReverse: inCountry('TH') });
   // At lunchtime: late at night, supper's picks come first by themselves.
-  await page.clock.setFixedTime(new Date('2026-11-22T12:00:00+08:00'));
+  const { ctx, page, log } = await newApp(browser, { ...quiet, overpass, photonReverse: inCountry('TH'), daytime: true });
   await page.click('#btn-locate');
   await page.evaluate(() => window.__gps.push(100.4747, 7.0086, { accuracy: 10 }));
   await page.click('.explore-chip[data-cat="food"]');
@@ -5396,7 +5405,7 @@ await check('halal only: food marked halal first, then likely halal, none marked
     food(14, 'Warung Pak Abu', { cuisine: 'malay' }, 0.002),
     food(15, 'Restoran Seri Melayu', { 'diet:halal': 'yes' }, 0.0025),
   ] };
-  const { ctx, page, log } = await newApp(browser, { ...quiet, scale: 2, overpass });
+  const { ctx, page, log } = await newApp(browser, { daytime: true, ...quiet, scale: 2, overpass });
   await page.click('#btn-locate');
   await page.evaluate(([lng, lat]) => window.__gps.push(lng, lat, { accuracy: 10 }), P.a);
   await page.click('.explore-chip[data-cat="food"]');
@@ -5440,7 +5449,7 @@ await check('food: how sure each place is open, on the list and the map, and sup
     foodAt(23, 'Restoran Ali Maju', { cuisine: 'indian_muslim' }, 0.0015),
     foodAt(24, 'Kedai Senyap', {}, 0.002),
   ] };
-  const { ctx, page, log } = await newApp(browser, { ...quiet, overpass });
+  const { ctx, page, log } = await newApp(browser, { daytime: true, ...quiet, overpass });
   await openFood(page);
   await page.waitForFunction(() => document.querySelectorAll('#explore-list .place[data-open]').length === 4);
   const all = await rows(page);
@@ -5499,7 +5508,7 @@ await check('halal: "no pork, no lard" too, when asked for, after the halal ones
     foodAt(42, 'Restoran Seri Melayu', { 'diet:halal': 'yes' }, 0.001),
     foodAt(43, 'Kedai Kopi Lim', {}, 0.0015),
   ] };
-  const { ctx, page, log } = await newApp(browser, { ...quiet, overpass });
+  const { ctx, page, log } = await newApp(browser, { daytime: true, ...quiet, overpass });
   await openFood(page);
   await page.click('#explore-halal-btn');
   await page.waitForFunction(() => document.querySelector('#explore-list .halal-mark'));
@@ -5519,7 +5528,7 @@ await check('halal: "no pork, no lard" too, when asked for, after the halal ones
 await check('a food place\'s card: how sure it\'s open, "Dah buka?" there for a stamp and points, kept to try, back to the list', async () => {
   const fresh = standInHub();
   const overpass = { elements: [foodAt(51, 'Kopitiam Lama', { cuisine: 'coffee_shop', opening_hours: '24/7' }, 0.0004), foodAt(52, 'Restoran Jauh', { cuisine: 'malay' }, 0.004)] };
-  const { ctx, page, log } = await newApp(browser, { ...quiet, overpass, hub: fresh });
+  const { ctx, page, log } = await newApp(browser, { daytime: true, ...quiet, overpass, hub: fresh });
   await openFood(page);
   await page.waitForFunction(() => document.querySelectorAll('#explore-list .place[data-open]').length === 2);
   // The far one: not there, so no "Dah buka?" from here.
@@ -5567,7 +5576,7 @@ await check('makan apa?: picked from those open, spun again, and gone to', async
     foodAt(61, 'Restoran Satu', { opening_hours: '24/7' }, 0.0004), foodAt(62, 'Restoran Dua', { opening_hours: '24/7' }, 0.0008),
     foodAt(63, 'Restoran Tiga', { opening_hours: '24/7' }, 0.0012), foodAt(64, 'Kafe Tutup', { opening_hours: 'Mo-Su 00:00-00:01' }, 0.0016),
   ] };
-  const { ctx, page, log } = await newApp(browser, { ...quiet, overpass });
+  const { ctx, page, log } = await newApp(browser, { daytime: true, ...quiet, overpass });
   await openFood(page);
   await page.waitForFunction(() => document.querySelectorAll('#explore-list .place[data-open]').length === 4);
   if (await page.getAttribute('#food-supper', 'aria-pressed') === 'true') await page.click('#food-supper');
@@ -5595,7 +5604,7 @@ await check('makan apa?: picked from those open, spun again, and gone to', async
 await check('where we makan?: a room from the list, a friend votes by the link, the most wanted wins', async () => {
   const fresh = standInHub();
   const overpass = { elements: [foodAt(71, 'Nasi Kandar Pelita', { cuisine: 'nasi_kandar', 'diet:halal': 'yes' }, 0.0004), foodAt(72, 'Kedai Kopi Lim', {}, 0.0008), foodAt(73, 'Warung Pak Abu', { cuisine: 'malay' }, 0.0012)] };
-  const { ctx, page, log } = await newApp(browser, { ...quiet, overpass, hub: fresh });
+  const { ctx, page, log } = await newApp(browser, { daytime: true, ...quiet, overpass, hub: fresh });
   await openFood(page);
   await page.waitForFunction(() => document.querySelectorAll('#explore-list .place[data-open]').length === 3);
   await page.click('#food-room');
@@ -5646,7 +5655,7 @@ await check('hidden gems and the places to try: their own lists, in place of wha
     foodAt(83, 'Kedai Tanpa Apa', {}, 0.0012),
   ] };
   const tryList = [{ key: 'node/99', id: 'node/99', name: 'Warung Nun Jauh', lng: P.a[0] + 0.01, lat: P.a[1] + 0.01, cuisine: 'malay', added: 1 }];
-  const { ctx, page, log } = await newApp(browser, { ...quiet, overpass, storage: { ...quiet.storage, 'pintu.nakCuba': tryList } });
+  const { ctx, page, log } = await newApp(browser, { daytime: true, ...quiet, overpass, storage: { ...quiet.storage, 'pintu.nakCuba': tryList } });
   await openFood(page);
   await page.waitForFunction(() => document.querySelectorAll('#explore-list .place[data-open]').length === 3);
   await page.click('#food-gems');
@@ -7657,6 +7666,60 @@ await check('camera laws: France\'s danger zones, never a camera\'s place', asyn
   assert.match(words[0], /^Zon bahaya dalam \d+ meter, sepanjang 2 kilometer\.$/, 'the zone\'s length, never where the camera is');
   await roll(page, trip, 1800, 2300, 20);
   assert.match(await text(page, '#camera-alert'), /^Zon, 1[.,]\d km lagi/);
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
+await check('the rules in Turkey: what must be in the car, alcohol, and tolls by HGS only, with a way round', async () => {
+  const from = [28.98, 41.04], to = [29.40, 40.80];
+  const route = () => ({ trip: buildTrip(from, [{ to, type: 1, street: 'O-4', kph: 110, toll: true }], { has_toll: true }) });
+  const { ctx, page, log } = await newApp(browser, { ...quiet, scale: 2, overpass: { elements: [] }, alongData: () => ({ elements: [] }), routeResponse: route, photonFeatures: placeAt(to, 'Gebze', 'TR') });
+  await planTo(page, from, 'gebze');
+  await page.waitForSelector('#plan-laws:not([hidden])', { timeout: 15000 });
+  const tr = await page.evaluate(() => new Intl.DisplayNames(['ms'], { type: 'region' }).of('TR'));
+  const laws = await text(page, '#plan-laws-list');
+  assert.ok(laws.startsWith(`${tr}: `), laws);
+  assert.match(laws, /Had alkohol 0\.05% /);
+  assert.match(laws, /Wajib ada dalam kereta: kit pertolongan cemas, alat pemadam api, dua segi tiga amaran\./);
+  await page.waitForSelector('#plan-tollsabroad:not([hidden])');
+  assert.equal(await text(page, '#plan-tollsabroad-title'), 'Bayaran jalan di sana');
+  assert.match(await text(page, '#plan-tollsabroad-list'), /: tol dibayar dengan pelekat HGS sahaja, tiada tunai atau kad di plaza\./);
+  await noOverflow(page, 'rules abroad');
+  await page.screenshot({ path: `${shots}/57d-rules-abroad.png` });
+  const before = log.fossgis.length;
+  await page.click('#plan-tollsabroad-avoid');
+  assert.equal(await page.isChecked('#avoid-tolls'), true, 'the way without tolls asked for');
+  for (let i = 0; i < 60 && log.fossgis.length === before; i++) await page.waitForTimeout(50);
+  assert.ok(log.fossgis.length > before);
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
+await check('vignettes: Austria\'s on the plan, whatever the tolls', async () => {
+  const from = [16.30, 48.20], to = [16.20, 47.90];
+  const route = () => ({ trip: buildTrip(from, [{ to, type: 1, street: 'A2', kph: 120 }]) });
+  const { ctx, page, log } = await newApp(browser, { ...quiet, scale: 2, overpass: { elements: [] }, alongData: () => ({ elements: [] }), routeResponse: route, photonFeatures: placeAt(to, 'Baden', 'AT') });
+  await planTo(page, from, 'baden');
+  await page.waitForSelector('#plan-tollsabroad:not([hidden])', { timeout: 15000 });
+  assert.match(await text(page, '#plan-tollsabroad-list'), /: lebuh raya dan jalan ekspres perlukan vignet, dibeli sebelum memandu di atasnya/);
+  assert.equal(await vis(page, '#plan-tollsabroad-avoid'), false, 'no tolls to avoid');
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
+await check('your own country: a Turk in Thailand sees baht in lira, clocks against Turkey\'s, and is welcomed back home', async () => {
+  const { ctx, page, log } = await newApp(browser, { ...quiet, storage: { 'pintu.safetySeen': 'true', 'pintu.settings': { home: 'TR', lang: 'en' } }, routeResponse: () => ({ trip: inThailand() }), photonReverse: inCountry('TH'), photonFeatures: toSongkhla });
+  await page.click('#btn-settings');
+  assert.equal(await page.locator('#home-country').inputValue(), 'TR');
+  assert.equal(await text(page, '#set-home-title'), 'Your country');
+  await page.click('#settings-back');
+  await planInThailand(page);
+  await page.waitForSelector('#plan-country:not([hidden])');
+  assert.match(await text(page, '#plan-country-detail'), /^Clocks there are 4 hr? ahead of Türkiye\.|^Clocks there are 4 hours? ahead of T/);
+  await page.waitForSelector('#plan-country-fx:not([hidden])');
+  assert.match(await text(page, '#plan-country-fx'), /^฿100 = ₺78\.4\d \(Frankfurter, 2026-12-09\)$/);
+  assert.ok((log.frankfurter || []).every((u) => u.includes('base=TRY')), 'against your own money');
+  assert.equal(log.fx || 0, 0, 'Bank Negara\'s ringgit rates aren\'t needed');
   assert.deepEqual(log.errors, []);
   await ctx.close();
 });

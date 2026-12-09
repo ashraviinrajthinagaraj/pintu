@@ -138,7 +138,7 @@ import { LONG_KM, festivalNear, isRamadan, planDrive, prayersBetween, restOfStop
 import { DAY_S, planDays } from './roadtrip.js';
 import { BUKIT_CHAGAR, FROM_2027, RTS_FROM, nearJb, sgCharges, sgTotal } from './sgcost.js';
 import { WHY as FILL_WHY, fillAhead, lastStation } from './fillup.js';
-import { CURRENCY, SYMBOL, fmtMoney, fmtRM, loadRates, roundUnit, toRinggit } from './fx.js';
+import { CURRENCY, SYMBOL, fmtMoney, fmtMoneyExact, fmtRM, loadRates, loadWorldRates, roundUnit, toRinggit } from './fx.js';
 import { ANSWER_S, CrashWatch, endGuard, followGuard, guardAlert, guardLink, guardOk, guardStatus, myGuard, startGuard, watchGuard } from './crash.js';
 import { farAs, keepYears, mapOf, yearSummary, yearsToTell } from './wrapped.js';
 import { HikeLog, climbLeft, darkness, downSeconds, heightAt, isDark, profileOf, profileShape, profileStats, sunTimes } from './hike.js';
@@ -462,6 +462,8 @@ function applyStaticText() {
   $('settings-title').textContent = t('settingsTitle');
   $('set-vehicle-title').textContent = t('setVehicle');
   $('set-lang-title').textContent = t('setLang');
+  $('set-home-title').textContent = t('setHome');
+  $('home-note').textContent = t('homeNote');
   $('set-voice-title').textContent = t('setVoice');
   $('voice-test').textContent = t('voiceTest');
   $('voice-check').textContent = t('voiceCheck');
@@ -923,6 +925,7 @@ function renderSegments() {
   $('tomtom-use').textContent = t('tomtomUse', { today: used.today, month: used.month, cap: DAILY_CAP });
   $('offline-on').checked = S.settings.offlineMap;
   $('roam-on').checked = S.settings.dataSaverAbroad;
+  renderHomeCountry();
   const kept = load('mapSaved', null);
   $('offline-last').hidden = !kept;
   if (kept) $('offline-last').textContent = t('offlineLast', { n: kept.tiles, mb: Math.max(1, Math.round(kept.bytes / 1e6)) });
@@ -1865,7 +1868,30 @@ function emergencyLine() {
   if (e.ambulance && e.ambulance !== e.call) parts.push(t('sosAmbulance', { n: e.ambulance }));
   if (e.fire && e.fire !== e.call) parts.push(t('sosFire', { n: e.fire }));
   if (!parts.length) return '';
-  return `${S.country && S.country !== 'MY' ? `${countryName(S.country)}: ` : ''}${parts.join(' · ')}`;
+  return `${S.country && S.country !== homeCc() ? `${countryName(S.country)}: ` : ''}${parts.join(' · ')}`;
+}
+
+// Your own country (Settings): Malaysia unless you say otherwise. Money abroad
+// is shown in its currency, clocks against its time, and it's where you're
+// welcomed back to.
+const homeCc = () => (/^[A-Z]{2}$/.test(S.settings.home || '') ? S.settings.home : 'MY');
+
+// Every country by its name in your language, yours chosen.
+function renderHomeCountry() {
+  const sel = $('home-country');
+  const lang = getLang();
+  if (sel.dataset.lang !== lang) {
+    const names = Object.keys(CURRENCY).map((cc) => [cc, countryName(cc)]).sort((a, b) => a[1].localeCompare(b[1], localeOf(lang)));
+    sel.replaceChildren(...names.map(([cc, name]) => {
+      const opt = document.createElement('option');
+      opt.value = cc;
+      opt.textContent = name;
+      return opt;
+    }));
+    sel.dataset.lang = lang;
+  }
+  sel.value = homeCc();
+  sel.setAttribute('aria-label', t('setHome'));
 }
 
 // A speed limit as the signs there give it: km/h, or mph in Britain and the US.
@@ -1875,7 +1901,7 @@ const shownLimit = (kmh) => (usesMph(S.country) ? Math.round(kmh / KMH_PER_MPH) 
 // rain are looked at a third as often, the satellite photos are put away, and
 // the map isn't saved along the route by itself.
 function roaming() {
-  if (!S.settings.dataSaverAbroad || !S.country || S.country === 'MY') return false;
+  if (!S.settings.dataSaverAbroad || !S.country || S.country === homeCc()) return false;
   return navigator.connection?.type !== 'wifi';
 }
 function onRoaming() {
@@ -1883,7 +1909,7 @@ function onRoaming() {
     S.satBeforeRoaming = true;
     setSatellite(false);
     toast(t('roamSatOff'), 6000);
-  } else if (!roaming() && S.satBeforeRoaming && S.country === 'MY') {
+  } else if (!roaming() && S.satBeforeRoaming && S.country === homeCc()) {
     S.satBeforeRoaming = false;
     setSatellite(true);
   }
@@ -1916,9 +1942,9 @@ function welcome(was, cc) {
   S.welcomed ??= new Map();
   if (Date.now() - (S.welcomed.get(cc) || 0) < WELCOME_AGAIN_MS) return;
   S.welcomed.set(cc, Date.now());
-  const home = cc === 'MY';
+  const home = cc === homeCc();
   const side = sideAt(S.route, S.lastState?.s ?? 0);
-  const lines = home ? [sosLine('MY')] : [
+  const lines = home ? [sosLine(cc)] : [
     t(side === 'right' ? 'welcomeRight' : 'welcomeLeft'),
     clockLine(cc, S.fix?.lng),
     sosLine(cc),
@@ -1927,7 +1953,8 @@ function welcome(was, cc) {
     pumpLine(cc),
     ...lawLines(cc),
   ];
-  $('welcome-title').textContent = t(home ? 'welcomeHome' : 'welcomeTitle', { country: countryName(cc) });
+  const back = cc === 'MY' ? t('welcomeHome') : t('welcomeBack', { country: countryName(cc) });
+  $('welcome-title').textContent = home ? back : t('welcomeTitle', { country: countryName(cc) });
   $('welcome-detail').textContent = lines.filter(Boolean).join(' ');
   $('welcome-ok').textContent = t('safetyOk');
   $('welcome').hidden = false;
@@ -1937,7 +1964,8 @@ function welcome(was, cc) {
   const saidAtBorder = S.navBorders?.routeId === S.route?.id && [...(S.navBorders.said || [])].some((k) => k.endsWith(':now'));
   if (S.settings.voiceLevel === 'off' || saidAtBorder) return;
   const e = emergencyFor(cc);
-  speakText(t(home ? 'welcomeHomeSay' : 'welcomeSay', { country: countryName(cc), n: e.call }), { wait: voice.WAIT_TURN_MS });
+  const backSay = cc === 'MY' ? t('welcomeHomeSay') : t('welcomeBackSay', { country: countryName(cc) });
+  speakText(home ? backSay : t('welcomeSay', { country: countryName(cc), n: e.call }), { wait: voice.WAIT_TURN_MS });
 }
 
 /* ---------- Going abroad: what's different there ---------- */
@@ -1957,25 +1985,44 @@ const abroadAt = (lng, lat) => { const c = coverNow(); return !!c && !c.inside(l
 function clockLine(cc, lng) {
   const zone = zoneFor(cc, lng);
   const there = zone && offsetAt(zone);
-  const home = offsetAt('Asia/Kuala_Lumpur');
+  const own = homeCc();
+  const home = offsetAt(own === 'MY' ? 'Asia/Kuala_Lumpur' : zoneFor(own));
   if (there == null || home == null || there === home) return null;
   const diff = fmtDuration(Math.abs(there - home) * 60, getLang());
+  if (own !== 'MY') return t(there < home ? 'countryBehindHome' : 'countryAheadHome', { diff, home: countryName(own) });
   return t(there < home ? 'countryBehind' : 'countryAhead', { diff });
 }
 
-// Money there, from Bank Negara's rate: "฿100 = RM13.05 (Bank Negara, ...)".
+// Money there against yours: Bank Negara's rate for ringgit where it publishes
+// one ("฿100 = RM13.05 (Bank Negara, ...)"), and Frankfurter's for every other
+// currency, and for anyone whose money isn't the ringgit ("₺100 = €2.71").
 function moneyLine(cc) {
   const code = CURRENCY[cc];
-  if (!code) return null;
-  if (!S.fx) {
-    S.fx = { state: 'loading' };
-    loadRates().then((rates) => { S.fx = { state: 'ready', rates }; rerenderPlan(); }).catch(() => { S.fx = { state: 'error' }; });
+  const own = CURRENCY[homeCc()] || 'myr';
+  if (!code || code === own) return null;
+  if (own === 'myr') {
+    if (!S.fx) {
+      S.fx = { state: 'loading' };
+      loadRates().then((rates) => { S.fx = { state: 'ready', rates }; rerenderPlan(); }).catch(() => { S.fx = { state: 'error' }; rerenderPlan(); });
+      return null;
+    }
+    const rate = S.fx.rates?.[code];
+    if (rate) {
+      const unit = roundUnit(rate);
+      return t('fxLine', { amount: fmtMoney(unit, code, locale()), rm: `RM${(rate * unit).toFixed(2)}`, date: S.fx.rates.date });
+    }
+    if (S.fx.state === 'loading') return null;
+  }
+  if (S.fxWorld?.base !== own) {
+    S.fxWorld = { base: own, state: 'loading' };
+    loadWorldRates(own).then((rates) => { if (S.fxWorld?.base === own) S.fxWorld = { base: own, state: 'ready', rates }; rerenderPlan(); })
+      .catch(() => { if (S.fxWorld?.base === own) S.fxWorld = { base: own, state: 'error' }; });
     return null;
   }
-  const rate = S.fx.rates?.[code];
+  const rate = S.fxWorld.rates?.[code];
   if (!rate) return null;
   const unit = roundUnit(rate);
-  return t('fxLine', { amount: fmtMoney(unit, code, locale()), rm: `RM${(rate * unit).toFixed(2)}`, date: S.fx.rates.date });
+  return t('fxLineWorld', { amount: fmtMoney(unit, code, locale()), home: fmtMoneyExact(rate * unit, own, locale()), date: S.fxWorld.rates.date });
 }
 
 // Who to call there.
@@ -11215,7 +11262,7 @@ function holidays() {
 }
 function rerenderPlan() {
   const route = S.routes[S.selected];
-  if (S.view === 'preview' && route && S.routeState === 'ready') { renderPlanHoliday(route); renderPlanOpen(route); }
+  if (S.view === 'preview' && route && S.routeState === 'ready') { renderPlanHoliday(route); renderPlanOpen(route); renderPlanCountry(route); }
 }
 
 function renderRoadFeature(st, fix) {
@@ -13514,6 +13561,7 @@ function wire() {
   $('lights-say').addEventListener('change', (e) => setSetting('sayLights', e.target.checked));
   $('offline-on').addEventListener('change', (e) => setSetting('offlineMap', e.target.checked));
   $('roam-on').addEventListener('change', (e) => { setSetting('dataSaverAbroad', e.target.checked); onRoaming(); });
+  $('home-country').addEventListener('change', (e) => { setSetting('home', e.target.value); S.fxWorld = null; onRoaming(); });
   $('plan-savemap-go').addEventListener('click', saveMapNow);
   $('update-check').addEventListener('click', checkUpdateNow);
   $('welcome-ok').addEventListener('click', () => { $('welcome').hidden = true; clearTimeout(S.welcomeTimer); });

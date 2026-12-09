@@ -44,12 +44,11 @@ export async function loadRates({ fetchImpl = (...a) => fetch(...a), now = Date.
   }
 }
 
-export const CURRENCY = {
-  SG: 'sgd', BN: 'bnd', TH: 'thb', ID: 'idr', PH: 'php', VN: 'vnd', KH: 'khr', MM: 'mmk', CN: 'cny', HK: 'hkd',
-  TW: 'twd', KR: 'krw', JP: 'jpy', IN: 'inr', PK: 'pkr', NP: 'npr', SA: 'sar', AE: 'aed', EG: 'egp', GB: 'gbp',
-  AU: 'aud', NZ: 'nzd', CA: 'cad', US: 'usd', CH: 'chf', BR: 'brl',
-  ...Object.fromEntries(['AT', 'BE', 'HR', 'CY', 'EE', 'FI', 'FR', 'DE', 'GR', 'IE', 'IT', 'LV', 'LT', 'LU', 'MT', 'NL', 'PT', 'SK', 'SI', 'ES'].map((cc) => [cc, 'eur'])),
-};
+// Each country's money (ISO 4217, in small letters as Bank Negara's figures
+// are named), from the ISO 4217 list: Bulgaria has had the euro since 2026,
+// Curaçao and Sint Maarten the Caribbean guilder since 2025.
+const MONEY = 'AD eur AE aed AF afn AG xcd AI xcd AL all AM amd AO aoa AR ars AS usd AT eur AU aud AW awg AX eur AZ azn BA bam BB bbd BD bdt BE eur BF xof BG eur BH bhd BI bif BJ xof BL eur BM bmd BN bnd BO bob BR brl BS bsd BT btn BW bwp BY byn BZ bzd CA cad CD cdf CF xaf CG xaf CH chf CI xof CK nzd CL clp CM xaf CN cny CO cop CR crc CU cup CV cve CW xcg CY eur CZ czk DE eur DJ djf DK dkk DM xcd DO dop DZ dzd EC usd EE eur EG egp EH mad ER ern ES eur ET etb FI eur FJ fjd FK fkp FM usd FO dkk FR eur GA xaf GB gbp GD xcd GE gel GG gbp GH ghs GL dkk GM gmd GN gnf GQ xaf GR eur GT gtq GU usd GW xof GY gyd HK hkd HN hnl HR eur HT htg HU huf ID idr IE eur IL ils IM gbp IN inr IQ iqd IR irr IS isk IT eur JE gbp JM jmd JO jod JP jpy KE kes KG kgs KH khr KI aud KM kmf KN xcd KP kpw KR krw KW kwd KY kyd KZ kzt LA lak LB lbp LC xcd LI chf LK lkr LR lrd LS lsl LT eur LU eur LV eur LY lyd MA mad MC eur MD mdl ME eur MF eur MG mga MH usd MK mkd ML xof MM mmk MN mnt MO mop MP usd MR mru MS xcd MT eur MU mur MV mvr MW mwk MX mxn MY myr MZ mzn NA nad NC xpf NE xof NF aud NG ngn NI nio NL eur NO nok NP npr NR aud NU nzd NZ nzd OM omr PA usd PE pen PF xpf PG pgk PH php PK pkr PL pln PM eur PR usd PS ils PT eur PW usd PY pyg QA qar RO ron RS rsd RU rub RW rwf SA sar SB sbd SC scr SD sdg SE sek SG sgd SH shp SI eur SK eur SL sle SM eur SN xof SO sos SR srd SS ssp ST stn SV usd SX xcg SY syp SZ szl TC usd TD xaf TG xof TH thb TJ tjs TL usd TM tmt TN tnd TO top TR try TT ttd TV aud TW twd TZ tzs UA uah UG ugx US usd UY uyu UZ uzs VA eur VC xcd VE ves VG usd VI usd VN vnd VU vuv WF xpf WS wst XK eur YE yer ZA zar ZM zmw ZW zwg';
+export const CURRENCY = Object.fromEntries(MONEY.split(' ').reduce((out, x, i, all) => (i % 2 ? out : [...out, [x, all[i + 1]]]), []));
 export const SYMBOL = { sgd: 'S$', bnd: 'B$', thb: '฿', idr: 'Rp' };
 
 // A round amount of a currency worth RM10 or more (฿100, Rp100,000, ¥1,000),
@@ -67,6 +66,50 @@ export function fmtMoney(amount, code, locale) {
     return `${code.toUpperCase()} ${Math.round(amount).toLocaleString('en-MY')}`;
   }
 }
+// The rest of the world's money, for anyone, from Frankfurter (frankfurter.dev:
+// the European Central Bank's and 100 or so other central banks' published
+// rates, free, no key): one request a day for every currency against your own.
+// Rates are your money for one unit of theirs.
+export const WORLD_FX_URL = (base) => `https://api.frankfurter.dev/v2/rates?base=${String(base).toUpperCase()}`;
+export function worldRatesOf(json, base) {
+  const rows = Array.isArray(json) ? json : [];
+  const out = { date: '', base: String(base).toLowerCase() };
+  for (const r of rows) {
+    const rate = Number(r?.rate);
+    if (!r?.quote || !Number.isFinite(rate) || rate <= 0) continue;
+    out[String(r.quote).toLowerCase()] = 1 / rate;
+    if (String(r.date || '') > out.date) out.date = String(r.date);
+  }
+  return out.date ? out : null;
+}
+export async function loadWorldRates(base, { fetchImpl = (...a) => fetch(...a), now = Date.now() } = {}) {
+  const key = `fxWorld.${String(base).toLowerCase()}`;
+  const kept = load(key, null);
+  if (kept && now - kept.at < KEEP_MS) return kept.rates;
+  try {
+    const res = await fetchImpl(WORLD_FX_URL(base));
+    if (!res.ok) throw new Error(`${res.status}`);
+    const rates = worldRatesOf(await res.json(), base);
+    if (!rates) throw new Error('no rates');
+    save(key, { at: now, rates });
+    return rates;
+  } catch (err) {
+    if (kept) return kept.rates;
+    throw err;
+  }
+}
+// An amount to the cent, as it's written where `locale` is: €2.71, RM13.05.
+export function fmtMoneyExact(amount, code, locale) {
+  if (code === 'myr') return `RM${amount.toFixed(2)}`;
+  try {
+    const out = new Intl.NumberFormat(locale, { style: 'currency', currency: code.toUpperCase(), currencyDisplay: 'narrowSymbol', minimumFractionDigits: 2, maximumFractionDigits: 2 }).format(amount);
+    if (out.includes('$') && code !== 'usd') throw new Error('which dollar');
+    return out;
+  } catch {
+    return `${code.toUpperCase()} ${amount.toFixed(2)}`;
+  }
+}
+
 // Ringgit for an amount, to the ringgit (or the sen, under RM10).
 export const toRinggit = (amount, code, rates) => (rates?.[code] ? amount * rates[code] : null);
 export const fmtRM = (rm) => (rm == null ? '' : `RM${rm < 10 ? rm.toFixed(2) : Math.round(rm).toLocaleString('en-MY')}`);
