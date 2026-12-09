@@ -20,6 +20,7 @@ import { cameraLaw, lawfulCameras, shownCameras, toZones } from './camera-law.js
 import { FROM_M as FUEL_GAP_FROM_M, PAD_M as FUEL_PAD_M, fuelGaps, fuelOnRoute, fuelQuery, gapAhead, parseFuel } from './fuel-gaps.js';
 import { pumpAdvice } from './pump-names.js';
 import { alcoholFor, kitFor, roadLimitsFor, winterNow } from './road-rules.js';
+import { payAhead } from './tolls-abroad.js';
 import { WrongWayWatch, againstTraffic, roadsAround, toSegment, tunnelsOn } from './roadlines.js';
 import { QUIET_KINDS, QUIET_SHARE, TripCells, knownAt, knownShare, withTrip } from './familiar.js';
 import { GLARE_SAY_M, betterLeave, glareAlong, glareMetres, sunPosition } from './glare.js';
@@ -2072,7 +2073,11 @@ function renderPlanLaws(route) {
   if (!route || onFoot()) { row.hidden = true; return; }
   if (!route.countries) {
     row.hidden = true;
-    routeCountries(route).then(() => { if (S.routes[S.selected] === route) renderPlanLaws(route); });
+    routeCountries(route).then(() => {
+      if (S.view !== 'preview' || S.routes[S.selected] !== route) return;
+      renderPlanLaws(route);
+      renderPlanTollsAbroad(route);
+    });
     return;
   }
   const own = homeCc();
@@ -2151,20 +2156,37 @@ function sayFuelGap(st) {
 
 // Tolls on the road abroad: how many, and how they're paid where the map
 // says. Touch 'n Go is Malaysia's.
+// And roads abroad you can't pay for at a booth (tolls-abroad.js): a vignette
+// to buy before, or a toll taken electronically; with a way round the tolls.
 function renderPlanTollsAbroad(route) {
   const row = $('plan-tollsabroad');
   const on = route && S.along?.state === 'ready' ? S.along.byRoute.get(route.id) : null;
   const plazas = (on?.plazas || []).filter((p) => abroadAt(p.lng, p.lat));
-  row.hidden = !plazas.length || onFoot();
+  const driving = S.mode === 'car' || S.mode === 'motorcycle';
+  const ahead = route && driving ? payAhead((route.countries || []).map((c) => c.cc), { hasToll: route.hasToll, home: homeCc() }) : [];
+  row.hidden = (!plazas.length && !ahead.length) || onFoot();
   if (row.hidden) return;
   $('plan-tollsabroad-icon').innerHTML = UI.toll;
-  $('plan-tollsabroad-title').textContent = t(plazas.length === 1 ? 'tollsAbroadOne' : 'tollsAbroadTitle', { n: plazas.length });
+  $('plan-tollsabroad-title').textContent = plazas.length ? t(plazas.length === 1 ? 'tollsAbroadOne' : 'tollsAbroadTitle', { n: plazas.length }) : t('tollsAbroadRoads');
   const ways = [...new Set(plazas.flatMap((p) => p.pay || []))].map((w) => t(`pay_${w}`)).filter((w) => !/^pay_/.test(w));
   const parts = [];
   if (ways.length) parts.push(t('tollsAbroadPay', { ways: ways.join(', ') }));
   if (plazas.some((p) => p.gantry)) parts.push(t('tollsAbroadGantry'));
-  parts.push(t('tollsAbroadTng'));
+  if (homeCc() === 'MY' && plazas.length) parts.push(t('tollsAbroadTng'));
   $('plan-tollsabroad-detail').textContent = parts.join(' ');
+  const list = $('plan-tollsabroad-list');
+  list.hidden = !ahead.length;
+  list.replaceChildren(...ahead.map((a) => {
+    const li = document.createElement('li');
+    const name = document.createElement('b');
+    name.textContent = `${countryName(a.cc)}: `;
+    li.append(name, t(a.kind === 'vignette' ? `vignette_${a.how}` : `noBooth_${a.how}`));
+    return li;
+  }));
+  // A way round them: the same as the toll-free choice above.
+  const avoid = $('plan-tollsabroad-avoid');
+  avoid.hidden = !route.hasToll || S.avoidTolls || S.mode !== 'car';
+  avoid.textContent = t('tollsAvoidGo');
 }
 
 /* ---------- The route's map, saved now ---------- */
@@ -13785,6 +13807,11 @@ function wire() {
     setSetting('radarMap', true);
     $('radar-map-on').checked = $('weather-radar-map').checked = true;
     renderRadarLayer();
+  });
+  $('plan-tollsabroad-avoid').addEventListener('click', () => {
+    const box = $('avoid-tolls');
+    box.checked = true;
+    box.dispatchEvent(new Event('change'));
   });
   $('avoid-tolls').addEventListener('change', (e) => {
     S.avoidTolls = e.target.checked;

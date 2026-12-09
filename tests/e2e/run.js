@@ -3329,10 +3329,12 @@ await check('halal abroad: a chain isn\'t taken as halal outside Malaysia, and t
   const food = (id, name, tags = {}, d = 0) => ({ type: 'node', id, lat: 7.0086 + d, lon: 100.4747 + d, tags: { amenity: 'restaurant', name, ...tags } });
   const overpass = { elements: [food(13, "McDonald's Hat Yai", { amenity: 'fast_food', brand: "McDonald's" }, 0.0015), food(15, 'Restoran Pak Din', { 'diet:halal': 'yes' }, 0.0025)] };
   const { ctx, page, log } = await newApp(browser, { ...quiet, overpass, photonReverse: inCountry('TH') });
+  // At lunchtime: late at night, supper's picks come first by themselves.
+  await page.clock.setFixedTime(new Date('2026-11-22T12:00:00+08:00'));
   await page.click('#btn-locate');
   await page.evaluate(() => window.__gps.push(100.4747, 7.0086, { accuracy: 10 }));
   await page.click('.explore-chip[data-cat="food"]');
-  await page.waitForSelector('#explore-list .place');
+  await page.waitForSelector('#explore-list .place').catch(async (e) => { throw new Error(`${e.message}; status: ${await page.locator('#explore-status').innerText().catch(() => '?')}; overpass ${log.overpass.length}; photon ${log.photon.join(' ')}; errors ${log.errors.join(' ')}`); });
   await page.click('#explore-halal-btn');
   await page.waitForFunction(() => document.querySelector('#explore-list .halal-mark'));
   const names = await page.$$eval('#explore-list .place', (els) => els.map((b) => [b.querySelector('strong').textContent, b.querySelector('.halal-mark')?.textContent || '']));
