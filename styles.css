@@ -529,6 +529,8 @@ a { color: inherit; }
 .plan-main { flex: 1; min-width: 0; display: block; }
 .plan-main strong { display: block; font-weight: 600; font-size: 16px; }
 .plan-main > span { display: block; font-size: 14px; color: var(--mute); }
+.plan-list { list-style: none; margin: 2px 0 0; padding: 0; font-size: 14px; color: var(--mute); }
+.plan-list li + li { margin-top: 4px; }
 .plan-chev { width: 18px; height: 18px; flex: none; color: var(--mute); }
 .plan-fuel { position: relative; align-items: flex-start; padding-top: 10px; }
 .plan-fuel.is-short .plan-main strong, .plan-fuel.is-tight .plan-main strong { color: var(--yellow); }
@@ -1061,6 +1063,22 @@ a { color: inherit; }
   font-variant-numeric: tabular-nums;
   box-shadow: var(--lift);
 }
+/* A lower limit coming up: its sign, smaller, with how far. */
+.limit-next {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px 4px 4px;
+  border-radius: 999px;
+  background: var(--panel);
+  color: var(--ink);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  box-shadow: var(--lift);
+}
+.limit-next[hidden] { display: none; }
+.limit-sign.limit-sign-small { width: 34px; height: 34px; border-width: 4px; font-size: 15px; box-shadow: none; }
+
 .speed.is-over { background: #D3202B; border-color: #fff; color: #fff; }
 .speed.is-over span { color: #fff; }
 
@@ -1295,6 +1313,9 @@ a { color: inherit; }
   box-shadow: var(--lift);
 }
 .camera-alert[hidden] { display: none; }
+/* An average speed check: the words are longer; over the limit on average, it says so in red. */
+.camera-alert.is-average, .camera-alert.is-zone { font-size: 17px; }
+.camera-alert.is-over { background: #D32F2F; color: #fff; }
 /* Lights, bumps and level crossings ahead: the colours of their road signs */
 .road-alert {
   display: flex;

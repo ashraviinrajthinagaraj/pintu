@@ -14,6 +14,11 @@ import { hoursQuery, pickHours, atArrival, othersQuery, parseOthers, openOnes, p
 import { noteFor, withNote } from './notes.js';
 import { pickupDue, sendMessage, smsLink } from './message.js';
 import { bendAhead, bendSeries, bendsOn } from './bends.js';
+import { lowerLimitAhead, worthSaying } from './limit-ahead.js';
+import { countriesAlong, countryNow } from './world.js';
+import { cameraLaw, lawfulCameras, shownCameras, toZones } from './camera-law.js';
+import { FROM_M as FUEL_GAP_FROM_M, PAD_M as FUEL_PAD_M, fuelGaps, fuelOnRoute, fuelQuery, gapAhead, parseFuel } from './fuel-gaps.js';
+import { pumpAdvice } from './pump-names.js';
 import { WrongWayWatch, againstTraffic, roadsAround, toSegment, tunnelsOn } from './roadlines.js';
 import { QUIET_KINDS, QUIET_SHARE, TripCells, knownAt, knownShare, withTrip } from './familiar.js';
 import { GLARE_SAY_M, betterLeave, glareAlong, glareMetres, sunPosition } from './glare.js';
@@ -56,7 +61,8 @@ import { CHARACTER_IDS, characterAbout, characterName, characterTag, characterVo
 import { plainSpeech } from './delivery.js';
 import { DriveWatch, OVER_BY_KMH, RESTED_MS } from './drive-watch.js';
 import { checkRouteWeather } from './weather.js';
-import { cameraAhead, camerasOnRoute, fetchCameras } from './cameras.js';
+import { alertDistance, cameraAhead, camerasOnRoute, fetchCameras } from './cameras.js';
+import { PAD_M as AVG_PAD_M, averageAhead, averageOnRoute, averageQuery, averageSoFar, parseAverage } from './average-speed.js';
 import { fetchTolls, tollAhead, tollsOnRoute } from './tolls.js';
 import { QUICK_WAITS, SLOW_WAITS, alongRoute, fetchAlong, findAlong, restsOnRoute } from './along.js';
 import { dataNear, loadAlongData } from './along-data.js';
@@ -231,6 +237,8 @@ const S = {
   arrivedAt: null,
   returnMode: null,
   mall: null,
+  // The countries each route goes through (world.js).
+  routeCountries: new Map(),
   following: true,
   followTimer: null,
   followPad: { top: 0, bottom: 0, left: 0, right: 0 },
@@ -1915,6 +1923,8 @@ function welcome(was, cc) {
     sosLine(cc),
     limitsLine(cc),
     moneyLine(cc),
+    pumpLine(cc),
+    ...lawLines(cc),
   ];
   $('welcome-title').textContent = t(home ? 'welcomeHome' : 'welcomeTitle', { country: countryName(cc) });
   $('welcome-detail').textContent = lines.filter(Boolean).join(' ');
@@ -1975,6 +1985,20 @@ function sosLine(cc) {
   return t('countrySos', { ambulance: e.ambulance, police: e.police, fire: e.fire });
 }
 
+// What your fuel is called at the pumps there (pump-names.js), and the one not
+// to put in. `wrong` adds what a mistake costs.
+function pumpLine(cc, { wrong = false } = {}) {
+  const v = vehicle();
+  if (v?.kind === 'ev' || S.mode === 'bicycle' || onFoot()) return null;
+  const a = pumpAdvice(cc, v?.kind || 'petrol', v?.grade);
+  if (!a) return null;
+  const parts = [t(v ? (a.kind === 'diesel' ? 'pumpDiesel' : 'pumpPetrol') : 'pumpBoth', { yours: a.yours, other: a.other })];
+  if (a.labelled) parts.push(t(a.kind === 'diesel' ? 'pumpLabelDiesel' : 'pumpLabelPetrol'));
+  if (a.note) parts.push(t(`pumpNote_${a.note}`));
+  if (wrong) parts.push(t('pumpWrong'));
+  return parts.join(' ');
+}
+
 // The usual limits there, where a source lists them.
 function limitsLine(cc) {
   const l = limitsFor(cc);
@@ -1994,11 +2018,98 @@ function renderPlanCountry(route) {
   S.planCountry = cc;
   $('plan-country-icon').innerHTML = UI.flag;
   $('plan-country-title').textContent = t('countryTitle', { country: countryName(cc) });
-  $('plan-country-detail').textContent = [clockLine(cc, S.dest.lng), sosLine(cc), limitsLine(cc)].filter(Boolean).join(' ');
+  $('plan-country-detail').textContent = [clockLine(cc, S.dest.lng), sosLine(cc), limitsLine(cc), pumpLine(cc, { wrong: true })].filter(Boolean).join(' ');
   const fx = moneyLine(cc);
   $('plan-country-fx').hidden = !fx;
   $('plan-country-fx').textContent = fx || '';
   renderPhrases(cc, 'plan-country');
+}
+
+// What the law in a country changes for you, as lines (camera-law.js).
+function lawLines(cc) {
+  const lines = [];
+  const cams = cameraLaw(cc);
+  if (cams && S.settings.speedCameras && !(cams === 'driver' && S.passenger)) lines.push(t(`camLaw_${cams}`, { country: countryName(cc) }));
+  return lines;
+}
+
+// The law in each country the route goes through, where it changes what
+// Pintu does or what you need. The countries are found once per route.
+function renderPlanLaws(route) {
+  const row = $('plan-laws');
+  if (!route || onFoot()) { row.hidden = true; return; }
+  if (!route.countries) {
+    row.hidden = true;
+    routeCountries(route).then(() => { if (S.routes[S.selected] === route) renderPlanLaws(route); });
+    return;
+  }
+  const lines = route.countries.flatMap((c) => lawLines(c.cc));
+  row.hidden = !lines.length;
+  if (row.hidden) return;
+  $('plan-laws-icon').innerHTML = UI.flag;
+  $('plan-laws-title').textContent = t('lawsTitle');
+  $('plan-laws-list').replaceChildren(...[...new Set(lines)].map((line) => {
+    const li = document.createElement('li');
+    li.textContent = line;
+    return li;
+  }));
+}
+
+// Long stretches with no fuel station mapped (fuel-gaps.js), asked once per
+// route for a long drive. Null while asking, or if part of the road couldn't
+// be asked about: then nothing is said, rather than a gap that isn't one.
+const needsFuel = () => (S.mode === 'car' || S.mode === 'motorcycle') && vehicle()?.kind !== 'ev';
+function loadFuelGaps(route) {
+  if (!route?.coords || route.length < FUEL_GAP_FROM_M || route.fuelGaps !== undefined || !needsFuel()) return Promise.resolve(route?.fuelGaps ?? null);
+  route.fuelGaps = null;
+  route.fuelGapsJob ||= overpassAlong(route, fuelQuery, { padM: FUEL_PAD_M }).then(({ elements, failed }) => {
+    route.fuelGaps = failed ? null : fuelGaps(fuelOnRoute(route, parseFuel(elements)), route.length);
+    return route.fuelGaps;
+  }).catch(() => null);
+  return route.fuelGapsJob;
+}
+
+const kmAlong = (m) => `${Math.round(m / 1000)} km`;
+const gapText = (g) => {
+  const km = kmAlong(g.toS - g.fromS);
+  if (!g.after) return t('fuelGapStart', { km });
+  const where = { km, name: g.after.name || t('fuelStation'), at: kmAlong(g.after.along) };
+  return t(g.toEnd ? 'fuelGapEnd' : 'fuelGapAfter', where);
+};
+
+function renderPlanFuelGap(route) {
+  const row = $('plan-fuelgap');
+  const gaps = route && !onFoot() && needsFuel() ? route.fuelGaps : null;
+  if (route && gaps === undefined && needsFuel() && route.length >= FUEL_GAP_FROM_M) {
+    loadFuelGaps(route).then(() => { if (S.view === 'preview' && S.routes[S.selected] === route) renderPlanFuelGap(route); });
+  }
+  row.hidden = !gaps?.length;
+  if (row.hidden) return;
+  $('plan-fuelgap-icon').innerHTML = UI.fuel;
+  const longest = Math.max(...gaps.map((g) => g.toS - g.fromS));
+  $('plan-fuelgap-title').textContent = t('fuelGapTitle', { km: kmAlong(longest) });
+  $('plan-fuelgap-list').replaceChildren(...gaps.slice(0, 4).map((g) => {
+    const li = document.createElement('li');
+    li.textContent = gapText(g);
+    return li;
+  }));
+}
+
+// On the drive: the last station before a long way without one, once each.
+function sayFuelGap(st) {
+  if (!needsFuel() || S.passenger) return;
+  if (S.route.fuelGaps === undefined) loadFuelGaps(S.route);
+  const near = gapAhead(S.route.fuelGaps, st.s);
+  if (!near) return;
+  const key = `gap:${S.route.id}:${Math.round(near.gap.fromS)}`;
+  if (S.featuresSaid.has(key) || voice.busy()) return;
+  S.featuresSaid.add(key);
+  const km = kmAlong(near.gap.toS - near.gap.fromS);
+  const words = near.gap.after
+    ? t('fuelLastSay', { km, name: near.gap.after.name || t('fuelStation'), distance: sayDistance(Math.max(near.ahead, 50), getLang()) })
+    : t('fuelNoneSay', { km });
+  toast(words, 8000);
+  if (S.settings.voiceLevel === 'full' && !(S.sim && S.sim.factor >= SIM_FAST)) speakText(words, { wait: voice.WAIT_NORMAL_MS });
 }
 
 // Tolls on the road abroad: how many, and how they're paid where the map
@@ -4696,6 +4807,8 @@ function renderPlan() {
   renderPlanBorder(route);
   renderPlanSide(route);
   renderPlanCountry(route);
+  renderPlanLaws(route);
+  renderPlanFuelGap(route);
   renderPlanTollsAbroad(route);
   renderPlanSaveMap(route);
   renderPlanSg(route);
@@ -4861,10 +4974,10 @@ function loadAlong() {
     }, ALONG_SLOW_MS);
     // First what matters before setting off: tolls, cameras and R&Rs. Lights,
     // bumps and crossings, which are many more, are asked for after.
-    Promise.all([findAlong(routes, { signal: ctrl.signal, waits: QUICK_WAITS, ...opts }), marks]).then(([found, fixes]) => {
+    Promise.all([findAlong(routes, { signal: ctrl.signal, waits: QUICK_WAITS, ...opts }), marks, ...routes.map(routeCountries)]).then(([found, fixes]) => {
       if (S.along?.key !== key) return;
       S.marks = fixes;
-      const fixed = { ...found, features: [], cameras: markCameras(found.cameras, fixes) };
+      const fixed = { ...found, features: [], cameras: shownCameras(lawful(markCameras(found.cameras, fixes))) };
       const byRoute = new Map(routes.map((r) => {
         const on = alongRoute(r, fixed);
         return [r.id, { ...on, plazas: on.tolls, tolls: priceTolls(r, on.tolls, S.driverFares) }];
@@ -10208,6 +10321,9 @@ function startGuidance({ simulate }) {
   S.camerasSaid = new Set();
   S.cameraPool = [];
   S.cameras = [];
+  S.averages = [];
+  S.averagePool = [];
+  S.averageEntry = null;
   S.cameraFetchedAt = 0;
   loadCameras(S.route);
   S.tollPool = [];
@@ -10353,6 +10469,7 @@ function onNavFix(fix, takenAt) {
   if (!st.prompts.length) sayFog(st);
   if (!st.prompts.length) sayUnlit(st, fix);
   if (!st.prompts.length) sayJumaat(st);
+  if (!st.prompts.length) sayFuelGap(st);
   if (!st.prompts.length) sayTour(st);
   if (!st.prompts.length) sayHaze(st);
   if (!st.prompts.length) sayBorder(st);
@@ -10702,6 +10819,27 @@ function renderSpeed(fix, st) {
   }
   const over = known && limit && fix.speed * 3.6 > limit + OVER_BY_KMH;
   $('speed').classList.toggle('is-over', !!over);
+  renderLimitDrop(fix, st, limit);
+}
+
+// A lower limit coming up: beside the sign, and said once if you're faster
+// than it. See limit-ahead.js.
+function renderLimitDrop(fix, st, limit) {
+  const box = $('limit-next');
+  const drop = limit ? lowerLimitAhead((s) => limitHere({ ...st, s }), st.s, fix.speed ?? 0) : null;
+  box.hidden = !drop;
+  if (!drop) return;
+  const shown = shownLimit(drop.limit);
+  const distance = fmtDistance(Math.max(drop.ahead, 10));
+  $('limit-next-sign').textContent = String(shown);
+  $('limit-next-distance').textContent = distance;
+  box.setAttribute('aria-label', t('limitDropAria', { limit: shown, distance }));
+  const key = `drop:${S.route?.id}:${Math.round(drop.at / 50)}`;
+  if (S.featuresSaid.has(key) || !worthSaying(drop, (fix.speed ?? 0) * 3.6)) return;
+  if (!st.prompts.length && voice.busy() && drop.ahead > 120) return;
+  S.featuresSaid.add(key);
+  if (S.settings.voiceLevel !== 'full' || (S.sim && S.sim.factor >= SIM_FAST)) return;
+  speakText(t('limitDropSay', { limit: `${shown}${usesMph(S.country) ? ' mph' : ''}`, distance: sayDistance(drop.ahead, getLang()) }), { wait: voice.WAIT_TURN_MS });
 }
 
 /* ---------- Speed cameras ---------- */
@@ -10719,7 +10857,9 @@ function loadCameras(route) {
   S.cameraCtrl = ctrl;
   S.cameraFetchedAt = Date.now();
   const timer = setTimeout(() => ctrl.abort(), 30000);
-  fromData(route, 'cameras').catch(() => fetchCameras(route, { signal: ctrl.signal })).then((found) => {
+  const cameras = fromData(route, 'cameras').catch(() => fetchCameras(route, { signal: ctrl.signal }));
+  Promise.all([cameras, routeCountries(route)]).then(([found]) => {
+    if (S.route === route) loadAverages(route);
     S.cameraPool = found;
     if (S.view === 'nav' && S.route) S.cameras = placeCameras(S.route);
     renderMapCameras();
@@ -10877,31 +11017,88 @@ function loadTolls(route) {
 
 function renderCamera(st, fix) {
   const box = $('camera-alert');
-  const near = S.settings.speedCameras && st.onRoute && !onFoot() ? cameraAhead(S.cameras, st.s, fix.speed ?? 0) : null;
+  const on = S.settings.speedCameras && st.onRoute && !onFoot();
+  const near = on ? cameraAhead(S.cameras, st.s, fix.speed ?? 0) : null;
+  // An average speed check you're in or coming to, unless a camera is right ahead.
+  const avg = on ? averageAhead(S.averages, st.s, alertDistance(fix.speed ?? 0)) : null;
+  if (avg && !(near && near.ahead < 300 && !avg.inside)) { renderAverage(st, fix, avg); return; }
+  if (!avg) S.averageEntry = null;
   box.hidden = !near;
+  box.classList.remove('is-average', 'is-over');
   if (!near) return;
   S.cameraNear = near.camera;
   const lang = getLang();
-  const limit = near.camera.limit ?? currentLimit(st);
-  const distance = fmtDistance(Math.max(near.ahead, 10));
-  $('camera-distance').textContent = distance;
-  box.setAttribute('aria-label', t('cameraAria', { distance }));
+  const zone = !!near.camera.zone;
+  box.classList.toggle('is-zone', zone);
+  $('camera-icon').innerHTML = zone ? UI.hazard : UI.camera;
+  const limit = zone ? currentLimit(st) : near.camera.limit ?? currentLimit(st);
+  // A danger zone: how far it goes on once you're in it, never where a camera is.
+  const inZone = zone && near.ahead <= 0;
+  const distance = fmtDistance(Math.max(inZone ? near.camera.end - st.s : near.ahead, 10));
+  $('camera-distance').textContent = zone ? t(inZone ? 'zoneFor' : 'zoneIn', { distance }) : distance;
+  box.setAttribute('aria-label', t(zone ? (inZone ? 'zoneForAria' : 'zoneInAria') : 'cameraAria', { distance }));
   $('camera-limit').hidden = !limit;
   $('camera-limit').textContent = limit ? String(shownLimit(limit)) : '';
   if (S.camerasSaid.has(near.camera.id)) return;
+  // Already in a danger zone (a drive that starts in one): shown, not said.
+  if (zone && near.ahead <= 0) { S.camerasSaid.add(near.camera.id); return; }
   // Not over a direction that's being said, unless it's nearly too late.
   if (!st.prompts.length && voice.busy() && near.ahead > 150) return;
   S.camerasSaid.add(near.camera.id);
   if (S.settings.voiceLevel !== 'full' || (S.sim && S.sim.factor >= SIM_FAST)) return;
-  const words = { distance: sayDistance(near.ahead, lang), limit: limit ? `${shownLimit(limit)}${usesMph(S.country) ? ' mph' : ''}` : '' };
-  speakText(t(limit ? 'cameraSayLimit' : 'cameraSay', words), { wait: voice.WAIT_TURN_MS });
+  const words = { distance: sayDistance(near.ahead, lang), length: sayDistance(near.camera.length || 0, lang), limit: limit ? `${shownLimit(limit)}${usesMph(S.country) ? ' mph' : ''}` : '' };
+  const say = zone ? (limit ? 'zoneSayLimit' : 'zoneSay') : (limit ? 'cameraSayLimit' : 'cameraSay');
+  speakText(t(say, words), { wait: voice.WAIT_TURN_MS });
+}
+
+// An average speed check (average-speed.js): how far it goes on, and your
+// average since it started, against the limit.
+function renderAverage(st, fix, avg) {
+  const box = $('camera-alert');
+  const z = avg.zone;
+  box.hidden = false;
+  box.classList.add('is-average');
+  box.classList.remove('is-zone');
+  S.cameraNear = null;
+  $('camera-icon').innerHTML = UI.camera;
+  const limit = z.limit ?? currentLimit(st);
+  const now = fix.time ?? Date.now();
+  if (avg.inside && S.averageEntry?.id !== z.id) S.averageEntry = { id: z.id, s: Math.max(z.fromS, st.s), t: now };
+  const mean = avg.inside ? averageSoFar(S.averageEntry, st.s, now) : null;
+  const distance = fmtDistance(Math.max(avg.inside ? avg.left : avg.ahead, 10));
+  const length = fmtDistance(z.length);
+  $('camera-distance').textContent = avg.inside
+    ? (mean ? t('averageNow', { speed: shownLimit(Math.round(mean)), distance }) : t('averageLeft', { distance }))
+    : t('averageIn', { distance });
+  box.classList.toggle('is-over', !!(mean && limit && mean > limit + 2));
+  box.setAttribute('aria-label', avg.inside ? t('averageAriaIn', { distance }) : t('averageAria', { distance, length }));
+  $('camera-limit').hidden = !limit;
+  $('camera-limit').textContent = limit ? String(shownLimit(limit)) : '';
+  const key = `avg:${z.id}`;
+  if (S.camerasSaid.has(key)) return;
+  if (!st.prompts.length && voice.busy() && avg.ahead > 150) return;
+  S.camerasSaid.add(key);
+  if (S.settings.voiceLevel !== 'full' || (S.sim && S.sim.factor >= SIM_FAST)) return;
+  const lang = getLang();
+  const words = { distance: sayDistance(Math.max(avg.ahead, 0), lang), length: sayDistance(z.length, lang), limit: limit ? `${shownLimit(limit)}${usesMph(S.country) ? ' mph' : ''}` : '' };
+  speakText(t(limit ? 'averageSayLimit' : 'averageSay', words), { wait: voice.WAIT_TURN_MS });
+}
+
+// Average speed checks along the route, as the law where each is allows them.
+function loadAverages(route) {
+  if (!S.settings.speedCameras || onFoot()) return;
+  overpassAlong(route, averageQuery, { padM: AVG_PAD_M }).then(({ elements }) => {
+    if (S.view !== 'nav') return;
+    S.averagePool = parseAverage(elements).filter((z) => !cameraLaw(countryNow(z.from.lng, z.from.lat) || S.country));
+    if (S.route) S.averages = averageOnRoute(S.route, S.averagePool);
+  }).catch(() => { /* none known: nothing to say */ });
 }
 
 /* ---------- Traffic lights, bumps and railway crossings ---------- */
 
 const BUMP_SAY_KMH = 30;      // slower than this, you'll see it in time anyway
 const BUMP_QUIET_M = 150;     // a row of bumps is said once
-const ROAD_ICONS_AHEAD = { light: () => UI.signal, bump: () => UI.bump, rail: () => UI.railCross, school: () => UI.school };
+const ROAD_ICONS_AHEAD = { light: () => UI.signal, bump: () => UI.bump, rail: () => UI.railCross, school: () => UI.school, animal: (f) => (f?.animal === 'elephant' ? UI.elephant : UI.paw) };
 
 // Lights, bumps, crossings and places to rest, for a route the plan didn't ask about.
 function loadFeatures(route) {
@@ -10964,7 +11161,7 @@ function rerenderPlan() {
 function renderRoadFeature(st, fix) {
   const box = $('road-alert');
   const on = S.settings.roadWarnings && st.onRoute && !onFoot();
-  const near = on ? featureAhead(S.features, st.s, fix.speed ?? 0, { light: true, bump: true, rail: true, school: schoolHours(fix) }) : null;
+  const near = on ? featureAhead(S.features, st.s, fix.speed ?? 0, { light: true, bump: true, rail: true, school: schoolHours(fix), animal: true }) : null;
   box.hidden = !near;
   if (!near) {
     if (on && !renderWildAhead(st, fix) && !renderBendAhead(st, fix) && !renderNarrowAhead(st) && !renderHillAhead(st)) renderSunAhead(st);
@@ -10975,9 +11172,9 @@ function renderRoadFeature(st, fix) {
   const lang = getLang();
   const distance = fmtDistance(Math.max(ahead, 10));
   box.dataset.kind = feature.kind;
-  $('road-alert-icon').innerHTML = ROAD_ICONS_AHEAD[feature.kind]();
+  $('road-alert-icon').innerHTML = ROAD_ICONS_AHEAD[feature.kind](feature);
   $('road-alert-distance').textContent = distance;
-  box.setAttribute('aria-label', t(`roadAria_${feature.kind}`, { distance }));
+  box.setAttribute('aria-label', feature.kind === 'animal' ? t('animalAria', { animal: animalName(feature.animal), distance }) : t(`roadAria_${feature.kind}`, { distance }));
   if (S.featuresSaid.has(feature.id)) return;
   if (!st.prompts.length && voice.busy() && ahead > 80) return;
   S.featuresSaid.add(feature.id);
@@ -10987,13 +11184,30 @@ function renderRoadFeature(st, fix) {
     if ((fix.speed ?? 0) * 3.6 < BUMP_SAY_KMH || feature.along - S.bumpSaidAt < BUMP_QUIET_M) return;
     S.bumpSaidAt = feature.along;
   }
-  speakText(t(`roadSay_${feature.kind}`, { distance: sayDistance(ahead, lang) }), { wait: voice.WAIT_TURN_MS });
+  const words = { distance: sayDistance(ahead, lang), animal: animalName(feature.animal) };
+  speakText(t(feature.kind === 'animal' ? 'animalSay' : `roadSay_${feature.kind}`, words), { wait: voice.WAIT_TURN_MS });
 }
+
+// "Camels", "deer", or "animals" where the map doesn't say which.
+const animalName = (a) => t(a ? `animal_${a}` : 'animal_any');
 
 /* ---------- Fixing the map ---------- */
 
 const placeFeatures = (route) => featuresOnRoute(route, markFeatures(S.featurePool || [], S.marks || []));
-const placeCameras = (route) => camerasOnRoute(route, markCameras(S.cameraPool || [], S.marks || []));
+const placeCameras = (route) => toZones(camerasOnRoute(route, lawful(markCameras(S.cameraPool || [], S.marks || []))));
+
+// Cameras as the law where each one is allows (camera-law.js): none where it
+// doesn't, France's as danger zones.
+const lawful = (cameras) => lawfulCameras(cameras, countryNow, S.country, { passenger: !!S.passenger }).kept;
+
+// The countries each route goes through (world.js), asked once per route.
+function routeCountries(route) {
+  if (!route?.coords) return Promise.resolve([]);
+  if (!S.routeCountries.has(route.id)) {
+    S.routeCountries.set(route.id, countriesAlong(route).catch(() => []).then((list) => { route.countries = list; return list; }));
+  }
+  return S.routeCountries.get(route.id);
+}
 const MARK_ICONS = { light: () => UI.signal, bump: () => UI.bump, camera: () => UI.camera };
 
 // For a drive started before the plan had asked.
@@ -11600,6 +11814,7 @@ function useRoute(route) {
   motion.setRoute(route);
   startScene(route);
   S.cameras = placeCameras(route);
+  S.averages = averageOnRoute(route, S.averagePool || []);
   renderMapCameras();
   if (Date.now() - (S.cameraFetchedAt || 0) > CAMERA_REFETCH_MS) loadCameras(route);
   S.tolls = tollsOnRoute(route, S.tollPool || []);
@@ -11801,6 +12016,8 @@ function stopGuidance() {
   S.arriving = false;
   S.cameraCtrl?.abort();
   S.cameras = [];
+  S.averages = [];
+  S.averageEntry = null;
   S.featureCtrl?.abort();
   S.features = [];
   hideRest();
@@ -13339,7 +13556,8 @@ function wire() {
   $('shelter-yes').addEventListener('click', takeShelter);
   $('shelter-no').addEventListener('click', hideShelter);
   $('road-alert').addEventListener('click', () => askNotHere(S.roadNear?.kind, S.roadNear));
-  $('camera-alert').addEventListener('click', () => askNotHere('camera', S.cameraNear));
+  // A danger zone has no camera to say isn't there.
+  $('camera-alert').addEventListener('click', () => { if (!S.cameraNear?.zone) askNotHere('camera', S.cameraNear); });
   $('mark-ask-yes').addEventListener('click', () => answerNotHere(true));
   $('mark-ask-no').addEventListener('click', () => answerNotHere(false));
   $('arrival-light-yes').addEventListener('click', () => answerLight(true));

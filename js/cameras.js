@@ -66,7 +66,8 @@ export const alertDistance = (speed) => clamp((speed || 0) * 25, 300, 800);
 export function cameraAhead(cameras, s, speed) {
   for (const camera of cameras || []) {
     const ahead = camera.along - s;
-    if (ahead < -BEHIND_M) continue;
+    // A danger zone (see camera-law.js) is with you until its end.
+    if ((camera.end ?? camera.along) - s < -BEHIND_M) continue;
     return ahead <= alertDistance(speed) ? { camera, ahead: Math.max(0, ahead) } : null;
   }
   return null;

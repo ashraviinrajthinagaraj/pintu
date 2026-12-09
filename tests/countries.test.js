@@ -20,6 +20,14 @@ test('who to call: 999 at home, the number there abroad, 112 where it isn\'t kno
   assert.equal(emergencyFor('ID').call, '112');
   assert.equal(emergencyFor('DE').call, '112');
   assert.deepEqual(emergencyFor('XX'), { call: '112', known: false });
+  // Everywhere else, from Wikipedia's list.
+  assert.equal(emergencyFor('SA').call, '911');
+  assert.equal(emergencyFor('VE').call, '911');
+  assert.equal(emergencyFor('KE').call, '112');
+  assert.deepEqual([emergencyFor('RU').call, emergencyFor('RU').ambulance], ['112', '103'], 'one for all, and the ambulance\'s own');
+  assert.deepEqual([emergencyFor('BR').call, emergencyFor('BR').police], ['192', '190']);
+  assert.equal(emergencyFor('UG').known, true);
+  assert.ok(Object.keys(EMERGENCY).length > 200, String(Object.keys(EMERGENCY).length));
   for (const [cc, e] of Object.entries(EMERGENCY)) assert.ok(e.one || (e.police && e.ambulance), cc);
 });
 
@@ -57,6 +65,8 @@ test('which country: Malaysia, Singapore and Brunei at once; elsewhere asked onc
   const fetchImpl = async (u) => {
     const url = String(u);
     if (url.endsWith('states.json')) return new Response(states);
+    // No outlines to hand: the search server is asked.
+    if (url.includes('data/countries/')) return new Response('', { status: 404 });
     asked.push(new URL(url));
     return new Response(JSON.stringify({ features: [{ properties: { countrycode: 'th' } }] }));
   };

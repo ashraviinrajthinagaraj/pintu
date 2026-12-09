@@ -3259,7 +3259,7 @@ await check('going to another country: on the plan, the clock there, who to call
   await planInThailand(page);
   await page.waitForSelector('#plan-country:not([hidden])');
   assert.equal(await text(page, '#plan-country-title'), 'Di Thailand');
-  assert.match(await text(page, '#plan-country-detail'), /^Jam di sana .+ lebih lewat daripada Malaysia\. Kecemasan: ambulans 1669, polis 191, bomba 199\. Had laju biasa, melainkan papan tanda kata lain: bandar 80, luar bandar 90, lebuh raya 120 km\/j\.$/);
+  assert.match(await text(page, '#plan-country-detail'), /^Jam di sana .+ lebih lewat daripada Malaysia\. Kecemasan: ambulans 1669, polis 191, bomba 199\. Had laju biasa, melainkan papan tanda kata lain: bandar 80, luar bandar 90, lebuh raya 120 km\/j\. Di pam, petrol ialah Gasohol 95 dan diesel ialah Diesel B7 \(ดีเซล\)\. E20 dan E85 .+ biasanya tidak menanggungnya\.$/);
   await page.waitForSelector('#plan-country-fx:not([hidden])');
   assert.match(await text(page, '#plan-country-fx'), /฿.*= RM\d+\.\d\d \(Bank Negara, 2026-11-24\)$/);
   await page.click('#plan-country-phrases-btn');
@@ -7519,6 +7519,165 @@ await check('speed cameras: none answered means no warnings, and no fuss', async
   await toNav(page);
   await roll(page, trip, 0, 1000, 12);
   assert.equal(await vis(page, '#camera-alert'), false);
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
+/* ---------- The road ahead, anywhere ---------- */
+
+await check('a lower limit ahead: the next sign shown, and said once if you\'re faster than it', async () => {
+  const trip = prepareTrip(cityTrip());
+  const { ctx, page, log } = await newApp(browser, { ...quiet, scale: 2 });
+  log.laneCounts = { edges: [{ length: 1, lane_count: 2, speed_limit: 90 }, { length: 10, lane_count: 2, speed_limit: 60 }] };
+  await toNav(page);
+  await roll(page, trip, 0, 400, 12);
+  await page.waitForFunction(() => document.getElementById('speed-limit').textContent === '90');
+  assert.equal(await vis(page, '#limit-next'), false, 'nothing lower ahead yet');
+  await roll(page, trip, 400, 760, 25);
+  await page.waitForSelector('#limit-next:not([hidden])');
+  assert.equal(await text(page, '#limit-next-sign'), '60');
+  assert.match(await text(page, '#limit-next-distance'), /^\d+ m$/);
+  await page.screenshot({ path: `${shots}/57b-limit-next.png` });
+  await roll(page, trip, 760, 950, 25);
+  const words = (await said(page)).map((x) => x.text).filter((x) => /Had laju turun/.test(x));
+  assert.equal(words.length, 1, JSON.stringify(words));
+  assert.match(words[0], /^Had laju turun ke 60 dalam \d+ meter\.$/);
+  await roll(page, trip, 950, 1150, 16);
+  assert.equal(await vis(page, '#limit-next'), false, 'gone once it\'s the limit');
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
+await check('animals on the road: a crossing the map has, shown with the animal and said once', async () => {
+  const trip = prepareTrip(cityTrip());
+  const [lng, lat] = pointAt(trip, 700);
+  const overpass = (q) => (/animal_crossing/.test(q) ? { elements: [{ type: 'node', id: 77, lat, lon: lng, tags: { hazard: 'animal_crossing', 'hazard:animal': 'camel' } }] } : OVERPASS);
+  const { ctx, page, log } = await newApp(browser, { ...quiet, scale: 2, overpass });
+  await toNav(page);
+  for (let i = 0; i < 80 && !log.overpass.some((b) => decodeURIComponent(b).includes('animal_crossing')); i++) await page.waitForTimeout(50);
+  await page.waitForTimeout(300);
+  await roll(page, trip, 0, 150, 12);
+  assert.equal(await vis(page, '#road-alert'), false, 'not yet');
+  await roll(page, trip, 150, 450, 12);
+  await page.waitForSelector('#road-alert:not([hidden])');
+  assert.match(await page.getAttribute('#road-alert', 'aria-label'), /^Lintasan unta dalam \d+ m$/);
+  await roll(page, trip, 450, 600, 12);
+  const words = (await said(page)).map((x) => x.text).filter((x) => /unta/.test(x));
+  assert.equal(words.length, 1, JSON.stringify(words));
+  assert.match(words[0], /^Awas unta melintas dalam \d+ meter\.$/);
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
+await check('an average speed check: said before it, then your average and what\'s left, in red when over', async () => {
+  const trip = prepareTrip(cityTrip());
+  const [a, b] = [pointAt(trip, 600), pointAt(trip, 2600)];
+  const zone = { type: 'relation', id: 66, tags: { type: 'enforcement', enforcement: 'average_speed', maxspeed: '50' }, members: [
+    { type: 'node', ref: 1, role: 'from', lat: a[1], lon: a[0] }, { type: 'node', ref: 2, role: 'to', lat: b[1], lon: b[0] }] };
+  const overpass = (q) => (/average_speed/.test(q) ? { elements: [zone] } : OVERPASS);
+  const { ctx, page, log } = await newApp(browser, { ...quiet, scale: 2, overpass });
+  await toNav(page);
+  for (let i = 0; i < 100 && !log.overpass.some((x) => decodeURIComponent(x).includes('average_speed')); i++) await page.waitForTimeout(50);
+  await page.waitForTimeout(300);
+  await roll(page, trip, 0, 350, 12);
+  await page.waitForSelector('#camera-alert.is-average:not([hidden])');
+  assert.match(await text(page, '#camera-alert'), /^Semakan purata dalam \d+ m\s*50$/);
+  const words = (await said(page)).map((x) => x.text).filter((x) => /purata/.test(x));
+  assert.equal(words.length, 1, JSON.stringify(words));
+  assert.match(words[0], /^Semakan laju purata dalam \d+ meter, sepanjang 2 kilometer\. Kekalkan purata bawah 50 sepanjang jalan\.$/);
+  // In it at 72 km/h: over on average.
+  await roll(page, trip, 350, 1300, 20);
+  await page.waitForFunction(() => /Purata \d+/.test(document.getElementById('camera-alert').textContent));
+  assert.match(await text(page, '#camera-alert'), /^Purata 7\d, 1[.,]\d km lagi\s*50$/);
+  assert.equal(await page.locator('#camera-alert.is-over').count(), 1);
+  await page.screenshot({ path: `${shots}/57c-average.png` });
+  await roll(page, trip, 1300, 2700, 20);
+  assert.equal(await page.locator('#camera-alert.is-average:not([hidden])').count(), 0, 'over at its end');
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
+// Abroad: from a start there to a place there.
+async function planTo(page, from, q) {
+  await page.evaluate(([lng, lat]) => window.__gps.push(lng, lat, { accuracy: 10 }), from);
+  await page.click('#where');
+  await page.fill('#search-input', q);
+  await page.waitForSelector('#search-results .place');
+  await pickPlace(page);
+  await page.waitForSelector('.route-opt');
+}
+const placeAt = ([lng, lat], name, cc) => [{ type: 'Feature', geometry: { type: 'Point', coordinates: [lng, lat] }, properties: { name, osm_key: 'place', osm_value: 'town', countrycode: cc } }];
+
+await check('camera laws: none in Switzerland, and the plan says why', async () => {
+  const from = [8.45, 47.37], to = [8.75, 47.37];
+  const trip = prepareTrip(buildTrip(from, [{ to, type: 1, street: 'A1', kph: 100 }]));
+  const cam = pointAt(trip, 3000);
+  const overpass = (q) => (/speed_camera/.test(q) ? { elements: [{ type: 'node', id: 41, lat: cam[1], lon: cam[0], tags: { highway: 'speed_camera', maxspeed: '100' } }] } : { elements: [] });
+  const { ctx, page, log } = await newApp(browser, { ...quiet, scale: 2, overpass, alongData: () => ({ elements: [] }), routeResponse: () => ({ trip: buildTrip(from, [{ to, type: 1, street: 'A1', kph: 100 }]) }), photonFeatures: placeAt(to, 'Winterthur', 'CH') });
+  await planTo(page, from, 'winterthur');
+  await page.waitForSelector('#plan-laws:not([hidden])', { timeout: 15000 });
+  assert.equal(await text(page, '#plan-laws-title'), 'Undang-undang di laluan');
+  assert.equal(await text(page, '#plan-laws-list'), 'Switzerland: amaran kamera laju tidak dibenarkan, jadi Pintu tidak memberinya di sana.'.replace('Switzerland', await page.evaluate(() => new Intl.DisplayNames(['ms'], { type: 'region' }).of('CH'))));
+  await page.waitForTimeout(1500);
+  assert.equal(await page.locator('.route-opt .tag-cam').count(), 0, 'not counted');
+  await page.click('#start');
+  await page.waitForSelector('#nav:not([hidden])');
+  await page.waitForTimeout(800);
+  await roll(page, trip, 0, 3200, 28, 2);
+  assert.equal(await vis(page, '#camera-alert'), false);
+  assert.ok(!(await said(page)).some((x) => /Kamera/.test(x.text)));
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
+await check('camera laws: France\'s danger zones, never a camera\'s place', async () => {
+  const from = [4.80, 45.70], to = [4.95, 45.70];
+  const route = () => ({ trip: buildTrip(from, [{ to, type: 1, street: 'D383', kph: 80 }]) });
+  const trip = prepareTrip(route().trip);
+  const cam = pointAt(trip, 2500);
+  const overpass = (q) => (/speed_camera/.test(q) ? { elements: [{ type: 'node', id: 42, lat: cam[1], lon: cam[0], tags: { highway: 'speed_camera', maxspeed: '80' } }] } : { elements: [] });
+  const { ctx, page, log } = await newApp(browser, { ...quiet, scale: 2, overpass, alongData: () => ({ elements: [] }), routeResponse: route, photonFeatures: placeAt(to, 'Meyzieu', 'FR') });
+  await planTo(page, from, 'meyzieu');
+  await page.waitForSelector('#plan-laws:not([hidden])', { timeout: 15000 });
+  assert.match(await text(page, '#plan-laws-list'), /: hanya zon bahaya boleh ditunjukkan/);
+  await page.click('#start');
+  await page.waitForSelector('#nav:not([hidden])');
+  for (let i = 0; i < 100 && !log.overpass.some((x) => decodeURIComponent(x).includes('speed_camera')); i++) await page.waitForTimeout(50);
+  await page.waitForTimeout(800);
+  await roll(page, trip, 0, 1500, 25, 2);
+  await roll(page, trip, 1500, 1800, 20);
+  await page.waitForSelector('#camera-alert.is-zone:not([hidden])');
+  assert.match(await text(page, '#camera-alert'), /^Zon dalam \d+ m/);
+  const words = (await said(page)).map((x) => x.text).filter((x) => /Zon bahaya/.test(x));
+  assert.equal(words.length, 1, JSON.stringify(words));
+  assert.match(words[0], /^Zon bahaya dalam \d+ meter, sepanjang 2 kilometer\. Had laju 80\.$/, 'the zone\'s, never the camera\'s distance');
+  await roll(page, trip, 1800, 2300, 20);
+  assert.match(await text(page, '#camera-alert'), /^Zon, 1[.,]\d km lagi/);
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
+await check('a long way with no fuel mapped: on the plan, and said at the last station before it', async () => {
+  const from = [46.70, 24.70], to = [48.30, 24.70];
+  const route = () => ({ trip: buildTrip(from, [{ to, type: 1, street: '10', kph: 110 }]) });
+  const trip = prepareTrip(route().trip);
+  const st = pointAt(trip, 6000);
+  const overpass = (q) => (/"amenity"="fuel"/.test(q) ? { elements: [{ type: 'node', id: 51, lat: st[1], lon: st[0], tags: { amenity: 'fuel', brand: 'Aldrees' } }] } : { elements: [] });
+  const { ctx, page, log } = await newApp(browser, { ...quiet, scale: 2, overpass, alongData: () => ({ elements: [] }), routeResponse: route, photonFeatures: placeAt(to, 'Hofuf', 'SA') });
+  await planTo(page, from, 'hofuf');
+  await page.waitForSelector('#plan-fuelgap:not([hidden])', { timeout: 20000 });
+  const km = Math.round((trip.length - 6000) / 1000);
+  assert.equal(await text(page, '#plan-fuelgap-title'), `Tiada stesen minyak dipetakan sehingga ${km} km`);
+  assert.equal(await text(page, '#plan-fuelgap-list'), `Tiada untuk ${km} terakhir, selepas Aldrees (di 6 km): isi minyak di situ untuk perjalanan pulang.`);
+  await noOverflow(page, 'fuel gap');
+  await page.click('#start');
+  await page.waitForSelector('#nav:not([hidden])');
+  await page.waitForTimeout(500);
+  await roll(page, trip, 0, 1500, 30, 2);
+  await page.waitForFunction(() => window.__said.some((x) => /Stesen minyak terakhir/.test(x.text)), null, { timeout: 8000 });
+  const words = (await said(page)).map((x) => x.text).filter((x) => /Stesen minyak terakhir/.test(x));
+  assert.equal(words.length, 1, JSON.stringify(words));
+  assert.match(words[0], new RegExp(`^Stesen minyak terakhir untuk ${km} km: Aldrees, dalam \\d+([.,]\\d)? (meter|kilometer)\\.$`));
   assert.deepEqual(log.errors, []);
   await ctx.close();
 });

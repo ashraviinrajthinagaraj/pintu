@@ -4,14 +4,18 @@
 // checkpoints' hours, the rules that differ).
 import { CONFIG } from './config.js';
 import { homeCountryAt } from './kept-area.js';
+import { countryOf } from './world.js';
+import { WORLD_EMERGENCY } from './emergency-world.js';
 
 // Emergency numbers, as listed by Microsoft's "Emergency numbers for countries"
 // (Teams' reference, 2026) and, for Southeast Asia by service, SEAsia.co's
 // "Southeast Asia emergency numbers" (September 2026). `one` is a number for
-// everything; otherwise police, ambulance and fire. Elsewhere, 112 reaches the
-// emergency services from most mobile phones.
+// everything; otherwise police, ambulance and fire. Every other country's are
+// from Wikipedia's list (emergency-world.js). Where none is known, 112 reaches
+// the emergency services from most mobile phones.
 const EU = ['AT', 'BE', 'BG', 'HR', 'CZ', 'DK', 'EE', 'FI', 'FR', 'DE', 'GR', 'HU', 'IT', 'LV', 'LT', 'LU', 'NL', 'PL', 'PT', 'RO', 'SK', 'SI', 'ES', 'SE', 'NO', 'CH', 'IS'];
 export const EMERGENCY = {
+  ...WORLD_EMERGENCY,
   MY: { one: '999' },
   SG: { police: '999', ambulance: '995', fire: '995' },
   BN: { police: '993', ambulance: '991', fire: '995' },
@@ -127,12 +131,15 @@ export function clockThere(place, ms = Date.now()) {
 
 /* ---------- Which country ---------- */
 
-// The country a point is in: at once in Malaysia, Singapore and Brunei, from
-// the search server's reverse lookup elsewhere (kept for the 0.25° square it's in).
+// The country a point is in: at once in Malaysia, Singapore and Brunei; from
+// the outlines kept with the app elsewhere (world.js), with or without signal;
+// failing those, the search server's reverse lookup (kept for the 0.25° square).
 const known = new Map();
 export async function countryAt(lng, lat, { fetchImpl = (...a) => fetch(...a), signal } = {}) {
   const home = await homeCountryAt(lng, lat).catch(() => null);
   if (home) return home;
+  const drawn = await countryOf(lng, lat, { fetchImpl }).catch(() => null);
+  if (drawn) return drawn;
   const key = `${Math.round(lng * 4)},${Math.round(lat * 4)}`;
   if (known.has(key)) return known.get(key);
   const params = new URLSearchParams({ lat: lat.toFixed(4), lon: lng.toFixed(4), limit: '1' });

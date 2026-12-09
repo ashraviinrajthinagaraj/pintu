@@ -182,6 +182,8 @@ export const UI = {
   // Fetch again, and throw away: for saved maps.
   refresh: line('<path d="M19.5 12a7.5 7.5 0 1 1-2.2-5.3M19.5 4v4.5H15"/>'),
   trash: line('<path d="M4.5 6.5h15M9.5 6.5V4.5h5v2M6.5 6.5l1 13h9l1-13M10 10.5v6M14 10.5v6"/>'),
+  // A paw: animals that cross the road (deer, camels, cattle, kangaroos).
+  paw: line('<ellipse cx="12" cy="16" rx="4.2" ry="3.6"/><circle cx="6" cy="10.5" r="1.8"/><circle cx="9.6" cy="6.6" r="1.8"/><circle cx="14.4" cy="6.6" r="1.8"/><circle cx="18" cy="10.5" r="1.8"/>'),
   elephant: line('<path d="M3.5 19.5v-7C3.5 8.6 6.4 6 10.5 6h3.2c3.7 0 6.3 2.6 6.3 6.4v4.4c0 1.4.6 2.2 1.8 2.2"/><path d="M12.6 7.2c-1.6 1.5-1.8 4.4.4 5.8"/><path d="M7.5 15v4.5M16.5 15.5v4"/><circle cx="17.3" cy="10" r="1" fill="currentColor" stroke="none"/>'),
   // The crossed boards that stand at a level crossing.
   railCross: line('<path d="M4.5 5.5l15 13M19.5 5.5l-15 13"/><path d="M12 12v9.5"/>'),
