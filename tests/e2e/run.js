@@ -7652,7 +7652,7 @@ await check('camera laws: France\'s danger zones, never a camera\'s place', asyn
   assert.match(await text(page, '#camera-alert'), /^Zon dalam \d+ m/);
   const words = (await said(page)).map((x) => x.text).filter((x) => /Zon bahaya/.test(x));
   assert.equal(words.length, 1, JSON.stringify(words));
-  assert.match(words[0], /^Zon bahaya dalam \d+ meter, sepanjang 2 kilometer\. Had laju 80\.$/, words[0]);
+  assert.match(words[0], /^Zon bahaya dalam \d+ meter, sepanjang 2 kilometer\.$/, 'the zone\'s length, never where the camera is');
   await roll(page, trip, 1800, 2300, 20);
   assert.match(await text(page, '#camera-alert'), /^Zon, 1[.,]\d km lagi/);
   assert.deepEqual(log.errors, []);
