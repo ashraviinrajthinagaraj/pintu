@@ -1,7 +1,7 @@
 // What a place is, in a word or two, from the map's own description of it.
 const WORDS = {
   ms: {
-    attraction: 'Tarikan', museum: 'Muzium', viewpoint: 'Tempat pemandangan', theme_park: 'Taman tema', zoo: 'Zoo',
+    'bicycle_rental': 'Sewa basikal', 'kick-scooter_rental': 'Sewa skuter', attraction: 'Tarikan', museum: 'Muzium', viewpoint: 'Tempat pemandangan', theme_park: 'Taman tema', zoo: 'Zoo',
     aquarium: 'Akuarium', gallery: 'Galeri', artwork: 'Karya seni', monument: 'Monumen', memorial: 'Tugu peringatan',
     castle: 'Istana', ruins: 'Runtuhan', fort: 'Kubu', restaurant: 'Restoran', fast_food: 'Makanan segera', cafe: 'Kafe',
     food_court: 'Medan selera', fuel: 'Stesen minyak', charging_station: 'Cas EV', hotel: 'Hotel', motel: 'Motel',
@@ -15,7 +15,7 @@ const WORDS = {
     toilets: 'Tandas', playground: 'Taman permainan', car_repair: 'Bengkel', tyres: 'Kedai tayar', waterfall: 'Air terjun', beach: 'Pantai', nature_reserve: 'Hutan simpan', marketplace: 'Pasar', island: 'Pulau', peak: 'Puncak gunung', volcano: 'Gunung berapi', lake: 'Tasik', sea: 'Laut', ocean: 'Lautan', bay: 'Teluk',
   },
   en: {
-    attraction: 'Attraction', museum: 'Museum', viewpoint: 'Viewpoint', theme_park: 'Theme park', zoo: 'Zoo',
+    'bicycle_rental': 'Bike hire', 'kick-scooter_rental': 'Scooter hire', attraction: 'Attraction', museum: 'Museum', viewpoint: 'Viewpoint', theme_park: 'Theme park', zoo: 'Zoo',
     aquarium: 'Aquarium', gallery: 'Gallery', artwork: 'Artwork', monument: 'Monument', memorial: 'Memorial',
     castle: 'Palace', ruins: 'Ruins', fort: 'Fort', restaurant: 'Restaurant', fast_food: 'Fast food', cafe: 'Café',
     food_court: 'Food court', fuel: 'Petrol station', charging_station: 'EV charging', hotel: 'Hotel', motel: 'Motel',
@@ -29,7 +29,7 @@ const WORDS = {
     toilets: 'Toilets', playground: 'Playground', car_repair: 'Workshop', tyres: 'Tyre shop', waterfall: 'Waterfall', beach: 'Beach', nature_reserve: 'Nature reserve', marketplace: 'Market', island: 'Island', peak: 'Mountain peak', volcano: 'Volcano', lake: 'Lake', sea: 'Sea', ocean: 'Ocean', bay: 'Bay',
   },
   zh: {
-    attraction: '景点', museum: '博物馆', viewpoint: '观景台', theme_park: '主题公园', zoo: '动物园',
+    'bicycle_rental': '自行车租赁', 'kick-scooter_rental': '滑板车租赁', attraction: '景点', museum: '博物馆', viewpoint: '观景台', theme_park: '主题公园', zoo: '动物园',
     aquarium: '水族馆', gallery: '画廊', artwork: '艺术品', monument: '纪念碑', memorial: '纪念馆',
     castle: '王宫', ruins: '遗迹', fort: '城堡', restaurant: '餐厅', fast_food: '快餐', cafe: '咖啡馆',
     food_court: '美食中心', fuel: '油站', charging_station: '电动车充电', hotel: '酒店', motel: '汽车旅馆',
@@ -43,7 +43,7 @@ const WORDS = {
     toilets: '厕所', playground: '游乐场', car_repair: '修车厂', tyres: '轮胎店', waterfall: '瀑布', beach: '海滩', nature_reserve: '自然保护区', marketplace: '市场', island: '岛屿', peak: '山峰', volcano: '火山', lake: '湖泊', sea: '海', ocean: '洋', bay: '海湾',
   },
   ta: {
-    attraction: 'சுற்றுலாத் தலம்', museum: 'அருங்காட்சியகம்', viewpoint: 'காட்சி முனை', theme_park: 'கருப்பொருள் பூங்கா', zoo: 'விலங்கியல் பூங்கா',
+    'bicycle_rental': 'சைக்கிள் வாடகை', 'kick-scooter_rental': 'ஸ்கூட்டர் வாடகை', attraction: 'சுற்றுலாத் தலம்', museum: 'அருங்காட்சியகம்', viewpoint: 'காட்சி முனை', theme_park: 'கருப்பொருள் பூங்கா', zoo: 'விலங்கியல் பூங்கா',
     aquarium: 'மீன் காட்சியகம்', gallery: 'கலைக்கூடம்', artwork: 'கலைப்படைப்பு', monument: 'நினைவுச்சின்னம்', memorial: 'நினைவகம்',
     castle: 'அரண்மனை', ruins: 'இடிபாடுகள்', fort: 'கோட்டை', restaurant: 'உணவகம்', fast_food: 'துரித உணவு', cafe: 'காபிக் கடை',
     food_court: 'உணவுக் கூடம்', fuel: 'பெட்ரோல் நிலையம்', charging_station: 'மின்வாகன சார்ஜிங்', hotel: 'ஹோட்டல்', motel: 'மோட்டல்',

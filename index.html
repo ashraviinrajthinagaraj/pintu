@@ -371,17 +371,31 @@
       <div class="plan-main">
         <strong id="plan-country-title"></strong><span id="plan-country-detail"></span>
         <span id="plan-country-fx" class="plan-credit" hidden></span>
-        <span class="plan-actions"><button id="plan-country-phrases-btn" class="link-btn" type="button" aria-expanded="false" aria-controls="plan-country-phrases" hidden></button></span>
+        <span id="plan-country-rides" class="plan-credit" hidden></span>
+        <span id="plan-country-advice" class="plan-credit" hidden></span>
+        <span class="plan-actions"><button id="plan-country-phrases-btn" class="link-btn" type="button" aria-expanded="false" aria-controls="plan-country-phrases" hidden></button><a id="plan-country-uber" class="link-btn" target="_blank" rel="noopener" hidden></a><a id="plan-country-advice-link" class="link-btn" target="_blank" rel="noopener" hidden></a></span>
         <div id="plan-country-phrases" class="phrases" hidden>
           <p id="plan-country-phrases-note" class="plan-credit"></p>
           <ol id="plan-country-phrase-list" class="phrase-list"></ol>
         </div>
       </div>
     </div>
+    <!-- The law in each country on the way, where it changes what Pintu does or what you need -->
+    <div id="plan-laws" class="plan-row plan-other" role="note" hidden>
+      <span id="plan-laws-icon" class="plan-icon"></span>
+      <div class="plan-main"><strong id="plan-laws-title"></strong><ul id="plan-laws-list" class="plan-list"></ul></div>
+    </div>
+    <!-- A long way with no fuel station mapped -->
+    <div id="plan-fuelgap" class="plan-row plan-other" role="note" hidden>
+      <span id="plan-fuelgap-icon" class="plan-icon"></span>
+      <div class="plan-main"><strong id="plan-fuelgap-title"></strong><ul id="plan-fuelgap-list" class="plan-list"></ul></div>
+    </div>
     <!-- Tolls abroad, and how they're paid -->
     <div id="plan-tollsabroad" class="plan-row plan-other" hidden>
       <span id="plan-tollsabroad-icon" class="plan-icon"></span>
-      <div class="plan-main"><strong id="plan-tollsabroad-title"></strong><span id="plan-tollsabroad-detail"></span></div>
+      <div class="plan-main"><strong id="plan-tollsabroad-title"></strong><span id="plan-tollsabroad-detail"></span>
+        <ul id="plan-tollsabroad-list" class="plan-list" hidden></ul>
+        <span class="plan-actions"><button id="plan-tollsabroad-avoid" class="link-btn" type="button" hidden></button></span></div>
     </div>
     <!-- Over a border into a country where traffic keeps to the right -->
     <!-- The map along a long route, saved now (on Wi-Fi, say) for where there's no signal -->
@@ -433,6 +447,31 @@
     <div id="plan-fog" class="plan-row plan-other plan-fog" hidden>
       <span id="plan-fog-icon" class="plan-icon"></span>
       <div class="plan-main"><strong id="plan-fog-title"></strong><span id="plan-fog-detail"></span><span id="plan-fog-credit" class="plan-credit"></span></div>
+    </div>
+    <!-- Official weather warnings on the way, abroad -->
+    <div id="plan-alerts" class="plan-row plan-other" role="note" hidden>
+      <span id="plan-alerts-icon" class="plan-icon"></span>
+      <div class="plan-main"><strong id="plan-alerts-title"></strong><ul id="plan-alerts-list" class="plan-list"></ul><span id="plan-alerts-credit" class="plan-credit"></span></div>
+    </div>
+    <!-- Unpaved road on the way, which rain can make impassable -->
+    <div id="plan-unpaved" class="plan-row plan-other" role="note" hidden>
+      <span id="plan-unpaved-icon" class="plan-icon"></span>
+      <div class="plan-main"><strong id="plan-unpaved-title"></strong><span id="plan-unpaved-detail"></span></div>
+    </div>
+    <!-- Dust or a sand storm on the way -->
+    <div id="plan-dust" class="plan-row plan-other" role="note" hidden>
+      <span id="plan-dust-icon" class="plan-icon"></span>
+      <div class="plan-main"><strong id="plan-dust-title"></strong><span id="plan-dust-detail"></span><span id="plan-dust-credit" class="plan-credit"></span></div>
+    </div>
+    <!-- A strong earthquake near the way in the last two days -->
+    <div id="plan-quake" class="plan-row plan-other" role="note" hidden>
+      <span id="plan-quake-icon" class="plan-icon"></span>
+      <div class="plan-main"><strong id="plan-quake-title"></strong><span id="plan-quake-detail"></span><span id="plan-quake-credit" class="plan-credit"></span></div>
+    </div>
+    <!-- Snow or ice on the way, and the winter tyres the law there asks for -->
+    <div id="plan-snow" class="plan-row plan-other" role="note" hidden>
+      <span id="plan-snow-icon" class="plan-icon"></span>
+      <div class="plan-main"><strong id="plan-snow-title"></strong><span id="plan-snow-detail"></span><span id="plan-snow-credit" class="plan-credit"></span></div>
     </div>
     <!-- Hot on the way, or where you get to -->
     <div id="plan-heat" class="plan-row plan-other plan-heat" hidden>
@@ -796,6 +835,7 @@
     <!-- Hiking: how high you are, and how much climbing is left -->
     <div id="nav-height" class="height-box" role="status" hidden><strong id="nav-height-m"></strong><span id="nav-height-left"></span></div>
     <div id="speed-limit" class="limit-sign" hidden></div>
+    <div id="limit-next" class="limit-next" role="status" hidden><span id="limit-next-sign" class="limit-sign limit-sign-small"></span><span id="limit-next-distance"></span></div>
     <div id="speed" class="speed" hidden><strong id="speed-value"></strong><span id="speed-unit"></span></div>
     <div id="camera-alert" class="camera-alert" role="status" hidden><span id="camera-icon" class="camera-icon"></span><span id="camera-distance"></span><span id="camera-limit" class="camera-limit" hidden></span></div>
     <div id="road-alert" class="road-alert" role="status" hidden><span id="road-alert-icon" class="road-alert-icon"></span><span id="road-alert-distance"></span></div>
@@ -951,6 +991,12 @@
   </div>
   <!-- Street photos of the place, from Mapillary, when there are some -->
   <div id="placecard-photos" class="photo-strip" hidden></div>
+  <!-- A fuel station: what drivers have said of it lately, and saying so -->
+  <div id="placecard-fuel" class="placecard-fuel" hidden>
+    <p id="placecard-fuel-prices" class="placecard-fuel-prices" hidden></p>
+    <p id="placecard-fuel-said" class="tip" hidden></p>
+    <div id="placecard-fuel-say" class="chip-row"><button id="placecard-fuel-queue" class="chip" type="button"></button><button id="placecard-fuel-none" class="chip" type="button"></button></div>
+  </div>
   <!-- The next buses and trains, for a stop or a station -->
   <div id="placecard-deps" class="deps" hidden>
     <h3 id="placecard-deps-title" class="deps-title"></h3>
@@ -1101,6 +1147,13 @@
   <button id="sos-breakdown" class="plate plate-btn plate-ghost sheet-action" type="button"></button>
   <p id="sos-told" class="sos-told" hidden></p>
   <button id="sos-ok" class="link-btn" type="button" hidden></button>
+  <div id="sos-embassy" class="sos-embassy" hidden>
+    <p id="sos-embassy-label" class="field-label"></p>
+    <p id="sos-embassy-status" class="tip"></p>
+    <ol id="sos-embassies" class="sos-hospitals"></ol>
+    <a id="sos-embassy-all" class="link-btn" target="_blank" rel="noopener" hidden></a>
+    <a id="sos-embassy-duty" class="link-btn" hidden></a>
+  </div>
   <p id="sos-hosp-label" class="field-label"></p>
   <p id="sos-hosp-status" class="tip"></p>
   <ol id="sos-hospitals" class="sos-hospitals"></ol>
@@ -1559,6 +1612,11 @@
       <p id="lang-note" class="tip field-gap" hidden></p>
     </div>
     <div class="setting">
+      <h3 id="set-home-title"></h3>
+      <p id="home-note" class="tip"></p>
+      <select id="home-country" class="text-input field-gap"></select>
+    </div>
+    <div class="setting">
       <h3 id="set-voice-title"></h3>
       <p id="voice-status" class="tip"></p>
       <button id="voice-check" class="outline-btn" type="button"></button>
@@ -1719,6 +1777,15 @@
         <input id="simple-on" type="checkbox">
         <span class="switch-track" aria-hidden="true"></span>
         <span id="simple-on-label"></span>
+      </label>
+    </div>
+    <div class="setting">
+      <h3 id="set-lite-title"></h3>
+      <p id="lite-text" class="tip"></p>
+      <label class="switch switch-block">
+        <input id="lite-on" type="checkbox">
+        <span class="switch-track" aria-hidden="true"></span>
+        <span id="lite-on-label"></span>
       </label>
     </div>
     <div class="setting">

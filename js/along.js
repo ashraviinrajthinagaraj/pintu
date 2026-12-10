@@ -86,7 +86,8 @@ export function alongQuery(routes, { tolls = true, cameras = true, rests = true,
     + (cameras ? each('node["highway"="speed_camera"]', near) : '')
     + (rests ? each('nwr["highway"="services"]', wide) + each('nwr["highway"="rest_area"]', wide) : '')
     + (features ? each('node["highway"="traffic_signals"]', near) + each(`node["traffic_calming"~"${BUMPS}"]`, near)
-      + each('node["railway"="level_crossing"]', near) + each('nwr["amenity"="school"]', near) : '');
+      + each('node["railway"="level_crossing"]', near) + each('nwr["amenity"="school"]', near)
+      + each('nwr["hazard"="animal_crossing"]', near) : '');
   return `[out:json][timeout:${timeout}];(${parts});out center tags 6000;`;
 }
 

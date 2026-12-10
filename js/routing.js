@@ -366,6 +366,52 @@ export async function fetchRoadDetails(route, fromS, toS, { fetchImpl = (...a) =
   throw new RouteError('offline');
 }
 
+// Unpaved stretches along a whole route (edge.unpaved, or a surface of dirt,
+// gravel or worse), for the plan: after rain they can turn to mud a small car
+// can't get through. Asked of the routing server's trace in one go, the line
+// thinned to at most 1,500 points.
+export const UNPAVED = new Set(['compacted', 'dirt', 'gravel', 'path', 'impassable']);
+export async function fetchUnpaved(route, { fetchImpl = (...a) => fetch(...a), providers = CONFIG.routing, signal, mode = 'car' } = {}) {
+  const step = Math.max(1, Math.ceil(route.coords.length / 1500));
+  const part = route.coords.filter((_, i) => i % step === 0 || i === route.coords.length - 1);
+  const body = {
+    encoded_polyline: encodePolyline(part),
+    costing: mode === 'motorcycle' ? 'motorcycle' : 'auto',
+    shape_match: 'map_snap',
+    filters: { attributes: ['edge.length', 'edge.unpaved', 'edge.surface'], action: 'include' },
+    directions_options: { units: 'kilometers' },
+  };
+  for (const provider of providers) {
+    if (skipped.has(provider.name) || !provider.traceUrl) continue;
+    let res;
+    try {
+      res = await call(provider, body, signal, fetchImpl, provider.traceUrl);
+    } catch (err) {
+      if (signal?.aborted) throw err;
+      continue;
+    }
+    if (res.status === 401 || res.status === 403) { skipped.add(provider.name); continue; }
+    if (!res.ok) continue;
+    return parseUnpaved(await res.json());
+  }
+  throw new RouteError('offline');
+}
+export function parseUnpaved(json) {
+  const out = [];
+  let s = 0;
+  for (const edge of json.edges || []) {
+    const len = (edge.length || 0) * 1000;
+    if (len <= 0) continue;
+    if (edge.unpaved === true || UNPAVED.has(edge.surface)) {
+      const last = out[out.length - 1];
+      if (last && last.to === s) last.to = s + len;
+      else out.push({ from: s, to: s + len });
+    }
+    s += len;
+  }
+  return out;
+}
+
 export function parseLaneCounts(json, baseS = 0) {
   const out = [];
   let s = baseS;

@@ -140,7 +140,37 @@ AES and AwAS cameras come from OpenStreetMap (`highway=speed_camera`), from the 
 app (`data/along.json`), or asked for along the whole route if that can't be loaded
 (`js/cameras.js`). A camera counts if it's mapped within 18 m of the
 route. The warning shows from 300 to 800 m ahead, depending on speed, and is said once. Only mapped
-cameras are known, so no warning never means no camera.
+cameras are known, so no warning never means no camera. On a drive that leaves Malaysia, Singapore
+and Brunei, the part abroad is asked of a map server while driving too, not only on the plan.
+
+### What the law there allows
+
+A few countries don't allow camera warnings, and Pintu keeps to their law (`js/camera-law.js`, from
+TomTom's "Are speed camera warnings legal?", Germany's StVO §23 (1c) and France's décret n° 2012-3):
+
+- **Switzerland, Liechtenstein, Cyprus, North Macedonia and Kuwait**: none at all, on the map, in
+  the plan's count or aloud.
+- **Germany**: the driver mustn't use them, so they're given only in passenger mode.
+- **France**: only "danger zones" may be shown. A camera there becomes the stretch of road it's in
+  (2 km, or 4 km on roads of 110 km/h and more), the same fixed squares along the road for every
+  camera, so where a zone starts says nothing about where the camera is. The warning says "Zon
+  dalam 600 m", then how much of the zone is left; nothing is drawn on the map, and the camera can't
+  be marked as gone.
+
+Which country each camera is in comes from the countries' outlines (see Anywhere in the world);
+where they can't tell, the country you're in decides. The plan lists the law for each country on the
+way ("Undang-undang di laluan"), and it's said with the welcome as you cross into one. Turkey and
+Malaysia allow camera apps; it's radar detectors, which Pintu isn't, that some countries ban.
+
+### Average speed checks
+
+Two cameras that time you between them (Turkey's "ortalama hız" corridors, Britain's average speed
+cameras, Italy's Tutor, Austria's Section Control) are mapped in OpenStreetMap as an enforcement
+relation with a start and an end (`js/average-speed.js`; 1,747 of them worldwide in December 2026).
+Those on your way, in your direction, are asked for as you set off. Before one: "Semakan laju
+purata dalam 300 meter, sepanjang 2 kilometer. Kekalkan purata bawah 50 sepanjang jalan." In it, the
+warning shows your average since its start and how far it goes on, red when your average is over
+the limit. Not in the countries above.
 
 ## Traffic and TomTom
 
@@ -1226,6 +1256,144 @@ provinces 50 or less), 120 on motorways where signed; a Malaysian (ASEAN) licenc
 IDP for Customs; seat belts, helmets (TAT; Wikipedia, "Speed limits in Thailand"; motorist.my).
 Singapore: 50 km/h unless signed, 30 or 40 in Silver Zones (LTA).
 
+## Anywhere in the world
+
+Pintu is made in Malaysia, but these work wherever you drive:
+
+- **Which country you're in**, with or without signal, from the countries' outlines kept with the
+  app (`data/countries/`, `js/world.js`): the world in 10° squares, each with every country's outline
+  in it, simplified to about a kilometre from Natural Earth's 1:10m countries (public domain;
+  `scripts/countries-data.mjs`). Only the squares a route goes through are fetched, and the phone
+  keeps them. A point within about 3 km of a coast counts as that country. Malaysia, Singapore and
+  Brunei still come from the copy of their states; the search server is asked only if the outlines
+  can't be had.
+- **Who to call**, for every country: police, ambulance and fire, or the one number for all, from
+  Wikipedia's "List of emergency telephone numbers" (CC BY-SA 4.0; `js/emergency-world.js`) behind
+  the ones checked by hand (`js/countries.js`). Shown on the SOS screen, the plan and the welcome.
+- **What your fuel is called at the pump** (`js/pump-names.js`): your petrol or diesel by its name
+  there, and the one not to put in (Gazole and Gasolio are diesel; Motorin is Turkey's diesel; 軽油
+  is Japan's), the EU's circle and square labels (E5/E10 for petrol, B7 for diesel), and that a
+  rental car's damage waiver usually doesn't cover the wrong fuel. About 50 countries; where Pintu
+  isn't sure of the names, it says nothing.
+- **A lower limit ahead** (`js/limit-ahead.js`): where the mapped limit drops by 10 km/h or more
+  within the next 15 seconds of driving (250 m to 1 km), a small sign shows it and how far, and if
+  you're faster than the new limit it's said once: "Had laju turun ke 60 dalam 300 meter."
+- **Animals that cross**: OpenStreetMap's `hazard=animal_crossing` (23,000 of them, points and
+  stretches of road), with the animal where it's tagged: camels, deer, moose, cattle, kangaroos.
+  Asked for with the traffic lights and bumps; shown and said once like them ("Awas unta melintas
+  dalam 200 meter").
+- **A long way with no fuel** (`js/fuel-gaps.js`): on a drive of 120 km or more, the fuel stations
+  within 1.5 km of the road are asked of OpenStreetMap a stretch at a time. Every 100 km or more with
+  none is on the plan ("180 km tanpa stesen selepas Aldrees (di 120 km): isi minyak di situ"), and
+  as you reach the last station before one it's said: "Stesen minyak terakhir untuk 180 km:
+  Aldrees, dalam 2 kilometer." If any stretch's answer doesn't come, nothing is said, rather than a
+  gap that's only a server that didn't answer. It's what's mapped: "no fuel mapped", not "no fuel".
+- **Your own country** (Settings, "Negara anda"; Malaysia unless you say): money abroad is shown in
+  its currency, clocks against its time, you're welcomed back to it, data saver abroad means outside
+  it, and the SOS screen looks for its embassies. Every country's currency is known (`js/fx.js`,
+  from ISO 4217). For ringgit, Bank Negara's rate where it publishes one; for every other currency,
+  and for anyone whose money isn't the ringgit, Frankfurter's (frankfurter.dev: the European Central
+  Bank's and about 100 other central banks' published rates, free and keyless), asked once a day:
+  "฿10 = ₺12.76 (Frankfurter, 2026-12-09)".
+- **The law on the way** (`js/road-rules.js`): for each country a drive goes into other than yours,
+  the usual limits (Wikipedia's "Speed limits by country", only where its table gives a plain
+  number or range, behind the ones checked by hand), the alcohol limit (Wikipedia's "Drunk driving
+  law by country", where it's stated plainly; Malaysia's 2020 limit read by hand), what must be in
+  the car (the AA's European compulsory equipment check, Kwik Fit's list for the hi-vis vest, and
+  Turkey's first-aid kit, fire extinguisher and two triangles), and winter tyres in their season
+  (the European Consumer Centres' and Continental's lists). Where none say, nothing is shown.
+- **Roads you can't pay for at a booth** (`js/tolls-abroad.js`): vignettes in Austria, Switzerland,
+  the Czech Republic, Hungary, Slovenia, Slovakia, Bulgaria, Romania and Moldova (Wikipedia,
+  "Vignette (road tax)"), and tolls taken electronically, with no booth: Turkey's HGS (no cash or
+  card; a sticker from PTT post offices or Şekerbank, which rental cars usually have), Norway's
+  AutoPASS, Chile's TAG, Israel's Highway 6, Australia's city motorways, some of Portugal's,
+  Ireland's and the US's. With "Elak tol", the way round them.
+- **Zones not every car may enter** (`js/zones.js`): low-emission zones mapped in OpenStreetMap
+  (`boundary=low_emission_zone`) that the drive goes into, by name, with what France (Crit'Air),
+  Germany (Umweltplakette), Britain (the daily charge) and Spain (the environmental label) ask for;
+  number-plate days in Jakarta (ganjil-genap, with its hours), São Paulo (rodízio, with its days),
+  Mexico City and the pico y placa cities of Colombia, Ecuador, Peru and Costa Rica (said as a rule
+  to check, since their days change); and Italy's camera-watched ZTL town centres.
+- **Snow and ice on the way**: from the same forecast as the rain (Open-Meteo), snow by its weather
+  codes and ice from freezing rain or wet at 0°C or below, when you'd be there; on the plan with
+  the country's winter tyre rule, and said 5 km before.
+- **Local ways** (`js/local-ways.js`): weekends on Friday and Saturday across much of the Middle
+  East and North Africa (Friday alone in Iran and Afghanistan, Friday and Sunday in Brunei), today's
+  date in Saudi Arabia's Hijri calendar or Iran's and Afghanistan's Solar Hijri one, and Saudi
+  shops closing for 15 to 30 minutes at prayer times. Makkah: only Muslims may enter, with
+  checkpoints on the roads in, and in the weeks of Hajj a Hajj permit is needed, which tourist and
+  visit visas don't give.
+- **Travel advice** (`js/travel-advice.js`): for where you're going, the UK government's (FCDO,
+  through the GOV.UK content API; Open Government Licence v3.0), the only one that covers every
+  country and allows reuse: how strongly it warns ("elak semua perjalanan ke sebahagian
+  kawasannya"), when it was last changed, and a link to read it all.
+- **Your embassy** (`js/embassy.js`): abroad, the SOS screen shows your own country's two nearest
+  embassies or consulates within 1,000 km, as mapped in OpenStreetMap (`office=diplomatic` with
+  `country=MY`), to call or go to; for Malaysians, with Wisma Putra's list of its missions and its
+  duty officer's number for after office hours.
+- **Official weather warnings** on the way abroad (`js/alerts-world.js`): every national weather
+  service in WMO's register that publishes CAP alerts (about 150 of them), gathered each hour by
+  `scripts/alerts-data.mjs` (`.github/workflows/alerts-data.yml`) into 10° squares kept on the
+  `alerts` branch, one commit replacing the last; moderate severity or worse, still in force, with
+  the areas they cover. The United States' are asked of the National Weather Service by place.
+  The plan lists those whose area the road goes into, worst first, with until when and who says.
+  MET Malaysia's own stay with the rain.
+- **Fires**: NASA FIRMS's active fire detections from the last 24 hours (VIIRS on NOAA-20), three or
+  more confident ones in a cell of 0.05°, gathered with the warnings; a cell within 5 km of the road
+  is listed with them ("Kebakaran dikesan satelit dalam sehari lalu").
+- **Earthquakes** (`js/quakes.js`): the European-Mediterranean Seismological Centre's catalogue
+  (EMSC, CC BY 4.0, worldwide), asked for the box around the routes: a 5.0 within 150 km of the road
+  in the last two days, or a 6.0 within 300 km, is on the plan with how far and how long ago, and
+  that roads, bridges and tunnels may be shut.
+- **Dust and sand storms** (`js/dust.js`): where they happen (the Arabian Peninsula, the Sahara and
+  the Sahel, Iran, Central Asia, northern China, Mongolia, north-west India and Pakistan, inland
+  Australia), the dust in the air when you'd be at each point, from Open-Meteo's air quality
+  forecast (CAMS): blowing dust from 300 µg/m³, a storm from 1,000, with what to do in one.
+- **Unpaved roads**: outside the places where nearly all roads are paved, the routing server's
+  trace of the whole route says which stretches are dirt, gravel or worse; 2 km or more is on the
+  plan, and that after rain (or with rain forecast) they can turn to mud a small car can't get
+  through.
+- **A few words** for much of the world (`js/phrases.js`): the same thirteen things (hello, thank
+  you, fill it up, where's the toilet, is there halal food, help) in Turkish, Arabic, Russian,
+  Spanish, French, German, Italian, Portuguese, Japanese, Korean and Swahili, with how to say them
+  where the script isn't Latin, for every country those are spoken in.
+- **Names you can read** (`js/romanize.js`): a place named only in Cyrillic, Greek, Korean,
+  Japanese kana, Georgian or Armenian is shown with its English name where the map has one, else
+  spelt in Latin letters ("Москва" → "Moskva"); Chinese characters are left as they are, since
+  there's no one right spelling.
+- **Plus Codes and Saudi short addresses** (`js/pluscode.js`): a Plus Code ("8Q7XJMRW+2H", or the
+  short "JMRW+2H Riyadh" near where you are) typed or pasted in search goes straight there (Google's
+  open-source algorithm, worked out on the phone); a Saudi national short address ("RRRD2929") is
+  recognised and said to need Saudi Post's own lookup. Sharing a place adds its Plus Code.
+- **Which floor** in a mall, where the map says (`level` or `addr:floor`): "Oriental Kopi @ IOI
+  City Mall, Aras 2".
+- **Getting a ride** (`js/rides-world.js`): the apps people use in each country (Uber, Bolt,
+  Careem, Yandex Go, DiDi, Grab, Gojek, inDrive and the like, about 80 countries), the motorbike
+  taxis and minibuses where they're the usual way (boda boda, ojek, dolmuş, matatu, marshrutka),
+  and a link that opens Uber with where you're going already filled in.
+- **A queue at the pump, or no fuel** (road reports, like the others): said from a station's card,
+  shared for an hour and a half (a queue) or six hours (no fuel), and shown on that station's card.
+- **What each pump charges** (`js/pump-prices.js`), where the country publishes every station's
+  price as it changes and lets a web page ask: France (the government's prix-carburants, through
+  data.economie.gouv.fr; a price not changed in a fortnight is left out) and Austria (E-Control's
+  Spritpreisrechner). On the station's card and on the list of stations near you: "Gazole €2.125 ·
+  SP95-E10 €1.865 (prix-carburants.gouv.fr, ditukar 3 jam lalu)". Elsewhere no price is shown.
+- **Bikes and scooters to hire** (`js/bikes.js`; "Basikal" in Berhampiran): docks and bike hire
+  from OpenStreetMap, and from every share scheme that publishes GBFS (MobilityData's list of over
+  a thousand, from Paris to Dubai to New York; gathered each week by `scripts/gbfs-data.mjs` onto
+  the `gbfs` branch, in 10° squares), what's at each dock now: "Basikal: 4 · Basikal elektrik: 2 ·
+  Ruang untuk pulang: 11", and the scooters and bikes left in the street within 500 m, with how
+  far the nearest one can go. A scheme whose feed a web page may read is asked straight from the
+  phone; the others through Pintu's server (`/gbfs`), which only fetches from the sites in that
+  list.
+- **Free spaces in car parks** (`js/carpark-live.js`): with the car parks by where you're going,
+  how many spaces each has now, where that's published openly: Singapore's HDB car parks
+  (data.gov.sg, every minute; where each is from HDB's list, turned from Singapore's SVY21 grid by
+  `scripts/carparks-data.mjs` each month; Singapore Open Data Licence) and the cities in ParkAPI
+  (Basel, Zürich, Dresden, Freiburg, Nürnberg, Magdeburg and others; a city whose count hasn't
+  changed in an hour and a half is left out). Istanbul's İSPARK doesn't answer from outside
+  Turkey, so it isn't used.
+
 ## Directions to your house
 
 In settings, "Arah ke rumah anda": for visitors, from a place they know (a toll plaza, a petrol
@@ -2155,7 +2323,29 @@ route store, and the phone is asked to keep them even when short of room. OpenFr
 date of its data in each piece's address and moves it on every week or so, so pieces are kept
 under an address without the date, and the service worker (`sw.js`) looks there before going
 to the network: a saved area still works months later, though it doesn't change until fetched
-again. Only the map itself is saved; search, routes and traffic still need signal.
+again. Routes and traffic still need signal, but search doesn't, quite: when an area has been
+saved, the names in its closest pieces (places, towns and streets) are listed once and kept with
+them (`js/offline-search.js`), and a search that can't reach the search server looks there
+instead: "Tiada isyarat. Daripada peta kawasan yang disimpan:", with each place's kind and the
+area it's in. An area saved before this was there is listed the first time it's searched.
+
+### Back to the route with no signal
+
+Off the route where there's no signal for a new one, Pintu says which way the planned route is
+and how far (`js/back-to-route.js`): on a chip, "Laluan asal: 300 m ke selatan", and said once,
+"Laluan baharu belum dapat. Laluan asal 300 meter di belakang." (behind you, ahead, to your left
+or right, from the way you're heading; by the compass when you're standing still). It's the
+nearest point of the part not yet driven (or up to 300 m back, for a missed turn), in a straight
+line: the phone has the route and where you are, not the roads between. Back on the route, it
+says so and carries on; with signal again, a new route comes as usual.
+
+## Lite mode
+
+In Settings, "Mod ringan", for an older phone or slow or costly data, anywhere: the map is drawn
+as the battery saver draws it, flat with no 3D car, without the satellite or street photos, with
+no tour guide, in the phone's own voice (nothing downloaded to speak), and with traffic and rain
+asked a third as often and the map not saved along the route by itself, as Data Saver does
+abroad. What it turns off is remembered and put back when it's turned off.
 
 ## Losing the route in the city
 

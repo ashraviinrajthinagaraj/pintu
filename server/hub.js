@@ -24,7 +24,8 @@ export const SHARE_QUIET_MS = 30 * 60e3;      // no word from the phone in this 
 export const CONVOY_MS = 12 * 3600e3;
 export const MEMBER_STALE_MS = 10 * 60e3;
 export const CONVOY_MAX = 12;
-export const REPORT_LIFE_MIN = { police: 60, crash: 90, hazard: 180, jam: 45, closed: 360 };
+// And at a fuel station: a long queue, or none to sell (where fuel runs short).
+export const REPORT_LIFE_MIN = { police: 60, crash: 90, hazard: 180, jam: 45, closed: 360, fuelQueue: 90, noFuel: 360 };
 export const REPORT_SAME_M = 150;
 export const REPORTS_PER_HOUR = 12;
 export const COMMUTE_PER_RUN = 15;

@@ -104,9 +104,20 @@ export function parseElements(json, category) {
       lng,
       ...(tags.opening_hours ? { hours: tags.opening_hours } : {}),
       ...(category === 'food' ? { halal: halalOf({ name: tags.name || '', brand: tags.brand || '', tags }) } : {}),
+      ...(levelOf(tags) ? { level: levelOf(tags) } : {}),
     });
   }
   return out;
+}
+
+// The floor a shop is on, as the signs say it where the map has that (level:ref,
+// addr:floor), else from its level number: 0 is G, -1 is B1.
+export function levelOf(tags) {
+  const said = String(tags['level:ref'] || tags['addr:floor'] || '').trim();
+  if (said && said.length <= 6) return said;
+  const n = Number(String(tags.level || '').split(';')[0]);
+  if (tags.level == null || tags.level === '' || !Number.isFinite(n) || Math.abs(n) > 20 || !Number.isInteger(n)) return null;
+  return n === 0 ? 'G' : n < 0 ? `B${-n}` : String(n);
 }
 
 // Where a place sits relative to the route ahead of you.

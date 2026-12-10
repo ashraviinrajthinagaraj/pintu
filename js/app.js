@@ -14,6 +14,25 @@ import { hoursQuery, pickHours, atArrival, othersQuery, parseOthers, openOnes, p
 import { noteFor, withNote } from './notes.js';
 import { pickupDue, sendMessage, smsLink } from './message.js';
 import { bendAhead, bendSeries, bendsOn } from './bends.js';
+import { lowerLimitAhead, worthSaying } from './limit-ahead.js';
+import { countriesAlong, countryAtS, countryNow, countryOf } from './world.js';
+import { wayBack } from './back-to-route.js';
+import { forgetIndex, indexArea, searchSaved } from './offline-search.js';
+import { PRICE_SOURCES, pricesAt, pricesNear } from './pump-prices.js';
+import { cameraLaw, lawfulCameras, shownCameras, toZones } from './camera-law.js';
+import { FROM_M as FUEL_GAP_FROM_M, PAD_M as FUEL_PAD_M, fuelGaps, fuelOnRoute, fuelQuery, gapAhead, parseFuel } from './fuel-gaps.js';
+import { pumpAdvice } from './pump-names.js';
+import { alcoholFor, kitFor, roadLimitsFor, winterNow } from './road-rules.js';
+import { payAhead } from './tolls-abroad.js';
+import { advicePage, loadAdvice } from './travel-advice.js';
+import { DUTY_PHONE, MISSIONS, embassyQuery, parseEmbassies } from './embassy.js';
+import { parseQuakes, quakeNear, quakeUrl } from './quakes.js';
+import { encode as encodePlus, isSaudiShort } from './pluscode.js';
+import { localRidesFor, rideAppsFor, uberLink } from './rides-world.js';
+import { DUST_BELT, dustOn, dustUrl } from './dust.js';
+import { usAlerts, worldAlerts } from './alerts-world.js';
+import { LEZ_COUNTRIES, LEZ_NEEDS, lezQuery, parseZones, platesOnRoute, zonesOnRoute as lezOnRoute } from './zones.js';
+import { PRAYER_SHUT, calendarOf, hajjSeason, holyOnRoute, weekendOf } from './local-ways.js';
 import { WrongWayWatch, againstTraffic, roadsAround, toSegment, tunnelsOn } from './roadlines.js';
 import { QUIET_KINDS, QUIET_SHARE, TripCells, knownAt, knownShare, withTrip } from './familiar.js';
 import { GLARE_SAY_M, betterLeave, glareAlong, glareMetres, sunPosition } from './glare.js';
@@ -43,7 +62,7 @@ import { DARK_PLAN_M, DARK_SAY_M, NARROW_PLAN_M, fetchRoadways, inTheDark, isNar
 import { fetchCorners } from './corners.js';
 import { avoidPointsOf, cleanAvoid, pointsAlong, roadsOf, stillOn, withRoad, withoutRoad } from './avoid.js';
 import { NAMES, PrayerTimes, closePrayer, fetchMonth, prayerDuringTrip } from './prayer.js';
-import { RouteError, distanceAfter, fetchDriveTimes, fetchRoadDetails, fetchRoutes, limitAt, roadOver, routeProviders, timeBetween } from './routing.js';
+import { RouteError, distanceAfter, fetchDriveTimes, fetchRoadDetails, fetchRoutes, fetchUnpaved, limitAt, roadOver, routeProviders, timeBetween } from './routing.js';
 import { MAX_STOPS, suggestOrder } from './errands.js';
 import { loadWildlife, zoneAhead, zonesOnRoute } from './wildlife.js';
 import { CROSSINGS, crossingOf, fetchCameras as fetchCrossingCameras, throughFor } from './crossings.js';
@@ -55,11 +74,11 @@ import { COUNTRIES, RULES, borderAhead, crossingsOn, openAt, opensNext } from '.
 import { CHARACTER_IDS, characterAbout, characterName, characterTag, characterVoice, dress, pick, sample } from './characters.js';
 import { plainSpeech } from './delivery.js';
 import { DriveWatch, OVER_BY_KMH, RESTED_MS } from './drive-watch.js';
-import { checkRouteWeather } from './weather.js';
-import { cameraAhead, camerasOnRoute, fetchCameras } from './cameras.js';
+import { checkRouteWeather, routeSamples } from './weather.js';
+import { alertDistance, cameraAhead, camerasOnRoute, fetchCameras } from './cameras.js';
+import { PAD_M as AVG_PAD_M, averageAhead, averageOnRoute, averageQuery, averageSoFar, parseAverage } from './average-speed.js';
 import { fetchTolls, tollAhead, tollsOnRoute } from './tolls.js';
 import { QUICK_WAITS, SLOW_WAITS, alongRoute, fetchAlong, findAlong, restsOnRoute } from './along.js';
-import { dataNear, loadAlongData } from './along-data.js';
 import { nextRest } from './rest-stop.js';
 import { MARK_KINDS, fetchMarks, markCameras, markFeatures, marksBox, sendMark } from './marks.js';
 import { StopWatch, lightsToAsk, rememberStop, settleSpot } from './stop-learn.js';
@@ -74,10 +93,12 @@ import { canSaveMap, saveRouteMap } from './offline.js';
 import { DAILY_CAP, usage } from './usage.js';
 import { DriveLog, forgetDrive, lastDrive, recentErrors, rememberError, reportText, shareReport } from './report.js';
 import { findParking } from './parking.js';
+import { liveLots, withSpaces } from './carpark-live.js';
 import { leaveBy } from './leaveby.js';
 import { JUNCTION_RANGE, junctionFor, junctionSvg } from './junction.js';
 import { kindLabel } from './kinds.js';
 import { MAX_SHOWN, NEARBY_ORDER, findNearby, marketsTonight, pickIdeas, wideRadius } from './nearby.js';
+import { bikesNear, mergeBikes } from './bikes.js';
 import { parseLocationText, readResolved, resolveShortLink } from './links.js';
 import { fetchShops, mallFor, searchShops } from './malls.js';
 import { canBeInMall, loadMalls, mallAt, mallsNow, withMall } from './mall-data.js';
@@ -115,7 +136,7 @@ import { PACKING, ticksFor, withTick } from './packing.js';
 import { LockTurns, roughMetres } from './lockturn.js';
 import { PLATES, PLATES_SOURCE, platesFound, withPlate } from './plates.js';
 import { halalFirst } from './halal.js';
-import { phrasesFor } from './phrases.js';
+import { phraseLang, phrasesFor } from './phrases.js';
 import { JB_SENTRAL, KTMB_URL, SRT_URL, trainToThailand } from './trains.js';
 import { MEET_ASKED, MEET_ENOUGH, MEET_MAX_M, MEET_MIN_S, dedupe, fairest, middles } from './halfway.js';
 import { fetchFrame, RADAR_CREDIT, RADAR_EVERY_MS, RadarReader, radarTiles, rainOnRoute } from './radar.js';
@@ -131,7 +152,7 @@ import { LONG_KM, festivalNear, isRamadan, planDrive, prayersBetween, restOfStop
 import { DAY_S, planDays } from './roadtrip.js';
 import { BUKIT_CHAGAR, FROM_2027, RTS_FROM, nearJb, sgCharges, sgTotal } from './sgcost.js';
 import { WHY as FILL_WHY, fillAhead, lastStation } from './fillup.js';
-import { CURRENCY, SYMBOL, fmtMoney, fmtRM, loadRates, roundUnit, toRinggit } from './fx.js';
+import { CURRENCY, SYMBOL, fmtMoney, fmtMoneyExact, fmtRM, loadRates, loadWorldRates, roundUnit, toRinggit } from './fx.js';
 import { ANSWER_S, CrashWatch, endGuard, followGuard, guardAlert, guardLink, guardOk, guardStatus, myGuard, startGuard, watchGuard } from './crash.js';
 import { farAs, keepYears, mapOf, yearSummary, yearsToTell } from './wrapped.js';
 import { HikeLog, climbLeft, darkness, downSeconds, heightAt, isDark, profileOf, profileShape, profileStats, sunTimes } from './hike.js';
@@ -231,6 +252,8 @@ const S = {
   arrivedAt: null,
   returnMode: null,
   mall: null,
+  // The countries each route goes through (world.js).
+  routeCountries: new Map(),
   following: true,
   followTimer: null,
   followPad: { top: 0, bottom: 0, left: 0, right: 0 },
@@ -453,6 +476,8 @@ function applyStaticText() {
   $('settings-title').textContent = t('settingsTitle');
   $('set-vehicle-title').textContent = t('setVehicle');
   $('set-lang-title').textContent = t('setLang');
+  $('set-home-title').textContent = t('setHome');
+  $('home-note').textContent = t('homeNote');
   $('set-voice-title').textContent = t('setVoice');
   $('voice-test').textContent = t('voiceTest');
   $('voice-check').textContent = t('voiceCheck');
@@ -620,6 +645,9 @@ function applyStaticText() {
   $('limit-on-label').textContent = t('limitOn');
   $('set-backseat-title').textContent = t('setBackSeat');
   $('set-simple-title').textContent = t('setSimple');
+  $('set-lite-title').textContent = t('setLite');
+  $('lite-text').textContent = t('liteText');
+  $('lite-on-label').textContent = t('liteOn');
   $('set-known-title').textContent = t('setKnown');
   $('set-corners-title').textContent = t('setCorners');
   $('set-tour-title').textContent = t('setTour');
@@ -914,6 +942,7 @@ function renderSegments() {
   $('tomtom-use').textContent = t('tomtomUse', { today: used.today, month: used.month, cap: DAILY_CAP });
   $('offline-on').checked = S.settings.offlineMap;
   $('roam-on').checked = S.settings.dataSaverAbroad;
+  renderHomeCountry();
   const kept = load('mapSaved', null);
   $('offline-last').hidden = !kept;
   if (kept) $('offline-last').textContent = t('offlineLast', { n: kept.tiles, mb: Math.max(1, Math.round(kept.bytes / 1e6)) });
@@ -925,6 +954,7 @@ function renderSegments() {
   $('weather-radar-map').checked = S.settings.radarMap;
   $('backseat-on').checked = S.settings.backSeat;
   $('simple-on').checked = !!S.settings.simple;
+  $('lite-on').checked = !!S.settings.lite;
   $('quiet-known-on').checked = !!S.settings.quietKnown;
   $('corners-on').checked = S.settings.corners !== false;
   $('tour-on').checked = !!S.settings.tour;
@@ -1647,11 +1677,15 @@ function renderPhrases(country, at = 'plan-border') {
   const open = !!set && S.phrasesOpen === `${at}:${country}`;
   box.hidden = !open;
   if (!set) return;
-  btn.textContent = t(open ? 'phrasesHide' : `phrases_${country}`);
+  // Malaysia's neighbours have their own words; elsewhere, the language's.
+  const own = t(`phrases_${country}`) !== `phrases_${country}`;
+  const lang = phraseLang(country);
+  const langName = own ? '' : (() => { try { return new Intl.DisplayNames([localeOf(getLang())], { type: 'language' }).of(lang) || lang; } catch { return lang; } })();
+  btn.textContent = open ? t('phrasesHide') : own ? t(`phrases_${country}`) : t('phrasesIn', { language: langName });
   btn.setAttribute('aria-expanded', String(open));
   if (!open) return;
   const heard = voice.canSpeakIn(set.tag);
-  $(`${at}-phrases-note`).textContent = [t(`phrasesNote_${country}`), t(heard ? 'phrasesTap' : 'phrasesShow')].join(' ');
+  $(`${at}-phrases-note`).textContent = [own ? t(`phrasesNote_${country}`) : t('phrasesNoteWorld'), t(heard ? 'phrasesTap' : 'phrasesShow')].join(' ');
   $(`${at}-phrase-list`).replaceChildren(...set.list.map((p) => {
     const li = document.createElement('li');
     const b = document.createElement('button');
@@ -1833,7 +1867,7 @@ function onCountry(was, cc) {
   welcome(was, cc);
   renderCallButtons();
   if (!$('explore-halal').hidden) renderHalalBar('explore', S.exploreCat);
-  if (S.overlay === 'sos') renderSos();
+  if (S.overlay === 'sos') { renderSos(); if (S.fix) loadSosEmbassies(S.fix); }
   onRoaming();
 }
 
@@ -1856,7 +1890,30 @@ function emergencyLine() {
   if (e.ambulance && e.ambulance !== e.call) parts.push(t('sosAmbulance', { n: e.ambulance }));
   if (e.fire && e.fire !== e.call) parts.push(t('sosFire', { n: e.fire }));
   if (!parts.length) return '';
-  return `${S.country && S.country !== 'MY' ? `${countryName(S.country)}: ` : ''}${parts.join(' · ')}`;
+  return `${S.country && S.country !== homeCc() ? `${countryName(S.country)}: ` : ''}${parts.join(' · ')}`;
+}
+
+// Your own country (Settings): Malaysia unless you say otherwise. Money abroad
+// is shown in its currency, clocks against its time, and it's where you're
+// welcomed back to.
+const homeCc = () => (/^[A-Z]{2}$/.test(S.settings.home || '') ? S.settings.home : 'MY');
+
+// Every country by its name in your language, yours chosen.
+function renderHomeCountry() {
+  const sel = $('home-country');
+  const lang = getLang();
+  if (sel.dataset.lang !== lang) {
+    const names = Object.keys(CURRENCY).map((cc) => [cc, countryName(cc)]).sort((a, b) => a[1].localeCompare(b[1], localeOf(lang)));
+    sel.replaceChildren(...names.map(([cc, name]) => {
+      const opt = document.createElement('option');
+      opt.value = cc;
+      opt.textContent = name;
+      return opt;
+    }));
+    sel.dataset.lang = lang;
+  }
+  sel.value = homeCc();
+  sel.setAttribute('aria-label', t('setHome'));
 }
 
 // A speed limit as the signs there give it: km/h, or mph in Britain and the US.
@@ -1866,7 +1923,9 @@ const shownLimit = (kmh) => (usesMph(S.country) ? Math.round(kmh / KMH_PER_MPH) 
 // rain are looked at a third as often, the satellite photos are put away, and
 // the map isn't saved along the route by itself.
 function roaming() {
-  if (!S.settings.dataSaverAbroad || !S.country || S.country === 'MY') return false;
+  // Lite mode asks as little at home as Data Saver does abroad.
+  if (S.settings.lite) return true;
+  if (!S.settings.dataSaverAbroad || !S.country || S.country === homeCc()) return false;
   return navigator.connection?.type !== 'wifi';
 }
 function onRoaming() {
@@ -1874,7 +1933,7 @@ function onRoaming() {
     S.satBeforeRoaming = true;
     setSatellite(false);
     toast(t('roamSatOff'), 6000);
-  } else if (!roaming() && S.satBeforeRoaming && S.country === 'MY') {
+  } else if (!roaming() && S.satBeforeRoaming && S.country === homeCc()) {
     S.satBeforeRoaming = false;
     setSatellite(true);
   }
@@ -1907,16 +1966,19 @@ function welcome(was, cc) {
   S.welcomed ??= new Map();
   if (Date.now() - (S.welcomed.get(cc) || 0) < WELCOME_AGAIN_MS) return;
   S.welcomed.set(cc, Date.now());
-  const home = cc === 'MY';
+  const home = cc === homeCc();
   const side = sideAt(S.route, S.lastState?.s ?? 0);
-  const lines = home ? [sosLine('MY')] : [
+  const lines = home ? [sosLine(cc)] : [
     t(side === 'right' ? 'welcomeRight' : 'welcomeLeft'),
     clockLine(cc, S.fix?.lng),
     sosLine(cc),
     limitsLine(cc),
     moneyLine(cc),
+    pumpLine(cc),
+    ...lawLines(cc),
   ];
-  $('welcome-title').textContent = t(home ? 'welcomeHome' : 'welcomeTitle', { country: countryName(cc) });
+  const back = cc === 'MY' ? t('welcomeHome') : t('welcomeBack', { country: countryName(cc) });
+  $('welcome-title').textContent = home ? back : t('welcomeTitle', { country: countryName(cc) });
   $('welcome-detail').textContent = lines.filter(Boolean).join(' ');
   $('welcome-ok').textContent = t('safetyOk');
   $('welcome').hidden = false;
@@ -1926,7 +1988,8 @@ function welcome(was, cc) {
   const saidAtBorder = S.navBorders?.routeId === S.route?.id && [...(S.navBorders.said || [])].some((k) => k.endsWith(':now'));
   if (S.settings.voiceLevel === 'off' || saidAtBorder) return;
   const e = emergencyFor(cc);
-  speakText(t(home ? 'welcomeHomeSay' : 'welcomeSay', { country: countryName(cc), n: e.call }), { wait: voice.WAIT_TURN_MS });
+  const backSay = cc === 'MY' ? t('welcomeHomeSay') : t('welcomeBackSay', { country: countryName(cc) });
+  speakText(home ? backSay : t('welcomeSay', { country: countryName(cc), n: e.call }), { wait: voice.WAIT_TURN_MS });
 }
 
 /* ---------- Going abroad: what's different there ---------- */
@@ -1946,25 +2009,44 @@ const abroadAt = (lng, lat) => { const c = coverNow(); return !!c && !c.inside(l
 function clockLine(cc, lng) {
   const zone = zoneFor(cc, lng);
   const there = zone && offsetAt(zone);
-  const home = offsetAt('Asia/Kuala_Lumpur');
+  const own = homeCc();
+  const home = offsetAt(own === 'MY' ? 'Asia/Kuala_Lumpur' : zoneFor(own));
   if (there == null || home == null || there === home) return null;
   const diff = fmtDuration(Math.abs(there - home) * 60, getLang());
+  if (own !== 'MY') return t(there < home ? 'countryBehindHome' : 'countryAheadHome', { diff, home: countryName(own) });
   return t(there < home ? 'countryBehind' : 'countryAhead', { diff });
 }
 
-// Money there, from Bank Negara's rate: "฿100 = RM13.05 (Bank Negara, ...)".
+// Money there against yours: Bank Negara's rate for ringgit where it publishes
+// one ("฿100 = RM13.05 (Bank Negara, ...)"), and Frankfurter's for every other
+// currency, and for anyone whose money isn't the ringgit ("₺100 = €2.71").
 function moneyLine(cc) {
   const code = CURRENCY[cc];
-  if (!code) return null;
-  if (!S.fx) {
-    S.fx = { state: 'loading' };
-    loadRates().then((rates) => { S.fx = { state: 'ready', rates }; rerenderPlan(); }).catch(() => { S.fx = { state: 'error' }; });
+  const own = CURRENCY[homeCc()] || 'myr';
+  if (!code || code === own) return null;
+  if (own === 'myr') {
+    if (!S.fx) {
+      S.fx = { state: 'loading' };
+      loadRates().then((rates) => { S.fx = { state: 'ready', rates }; rerenderPlan(); }).catch(() => { S.fx = { state: 'error' }; rerenderPlan(); });
+      return null;
+    }
+    const rate = S.fx.rates?.[code];
+    if (rate) {
+      const unit = roundUnit(rate);
+      return t('fxLine', { amount: fmtMoney(unit, code, locale()), rm: `RM${(rate * unit).toFixed(2)}`, date: S.fx.rates.date });
+    }
+    if (S.fx.state === 'loading') return null;
+  }
+  if (S.fxWorld?.base !== own) {
+    S.fxWorld = { base: own, state: 'loading' };
+    loadWorldRates(own).then((rates) => { if (S.fxWorld?.base === own) S.fxWorld = { base: own, state: 'ready', rates }; rerenderPlan(); })
+      .catch(() => { if (S.fxWorld?.base === own) S.fxWorld = { base: own, state: 'error' }; });
     return null;
   }
-  const rate = S.fx.rates?.[code];
+  const rate = S.fxWorld.rates?.[code];
   if (!rate) return null;
   const unit = roundUnit(rate);
-  return t('fxLine', { amount: fmtMoney(unit, code, locale()), rm: `RM${(rate * unit).toFixed(2)}`, date: S.fx.rates.date });
+  return t('fxLineWorld', { amount: fmtMoney(unit, code, locale()), home: fmtMoneyExact(rate * unit, own, locale()), date: S.fxWorld.rates.date });
 }
 
 // Who to call there.
@@ -1975,11 +2057,52 @@ function sosLine(cc) {
   return t('countrySos', { ambulance: e.ambulance, police: e.police, fire: e.fire });
 }
 
-// The usual limits there, where a source lists them.
+// What your fuel is called at the pumps there (pump-names.js), and the one not
+// to put in. `wrong` adds what a mistake costs.
+function pumpLine(cc, { wrong = false } = {}) {
+  const v = vehicle();
+  if (v?.kind === 'ev' || S.mode === 'bicycle' || onFoot()) return null;
+  const a = pumpAdvice(cc, v?.kind || 'petrol', v?.grade);
+  if (!a) return null;
+  const parts = [t(v ? (a.kind === 'diesel' ? 'pumpDiesel' : 'pumpPetrol') : 'pumpBoth', { yours: a.yours, other: a.other })];
+  if (a.labelled) parts.push(t(a.kind === 'diesel' ? 'pumpLabelDiesel' : 'pumpLabelPetrol'));
+  if (a.note) parts.push(t(`pumpNote_${a.note}`));
+  if (wrong) parts.push(t('pumpWrong'));
+  return parts.join(' ');
+}
+
+// The usual limits there, where a source lists them: checked by hand first
+// (countries.js), then Wikipedia's table (road-rules.js), with what it has.
 function limitsLine(cc) {
   const l = limitsFor(cc);
-  if (!l) return null;
-  return t('countryLimits', { town: l[0], out: l[1], fast: l[2], unit: usesMph(cc) ? 'mph' : t('kmhShort') });
+  if (l) return t('countryLimits', { town: l[0], out: l[1], fast: l[2], unit: usesMph(cc) ? 'mph' : t('kmhShort') });
+  const w = roadLimitsFor(cc);
+  if (!w || usesMph(cc)) return null;
+  const parts = [['limTown', w[0]], ['limOut', w[1]], ['limFast', w[2]]].filter(([, v]) => v).map(([k, v]) => t(k, { v }));
+  return parts.length ? t('countryLimitsSome', { list: parts.join(', '), unit: t('kmhShort') }) : null;
+}
+
+// The legal alcohol limit there.
+function alcoholLine(cc) {
+  const a = alcoholFor(cc);
+  if (a == null) return null;
+  if (a === 'banned') return t('alcoholBanned');
+  if (a === '0') return t('alcoholZero');
+  return t('alcoholLimit', { pct: a.replace(/^\./, '0.') });
+}
+
+// What must be in the car there.
+function kitLine(cc) {
+  const kit = kitFor(cc);
+  return kit ? t('kitLine', { items: kit.map((k) => t(`kit_${k}`)).join(', ') }) : null;
+}
+
+// Winter tyres, in (or coming up to) the season there.
+function winterLine(cc, ms = Date.now()) {
+  const w = winterNow(cc, ms);
+  if (!w) return null;
+  const day = (md) => { const [m, d] = md.split('-').map(Number); return new Intl.DateTimeFormat(localeOf(getLang()), { day: 'numeric', month: 'short', timeZone: 'UTC' }).format(new Date(Date.UTC(2026, m - 1, d))); };
+  return t(`winter_${w.when}`, w.from ? { from: day(w.from), to: day(w.to) } : {});
 }
 
 // On the plan for a drive that ends abroad (not over one of Malaysia's own
@@ -1987,36 +2110,233 @@ function limitsLine(cc) {
 // the usual limits, and a few words.
 function renderPlanCountry(route) {
   const row = $('plan-country');
-  const cc = S.dest?.country && /^[A-Z]{2}$/.test(S.dest.country) && S.dest.country !== 'MY' ? S.dest.country : null;
+  const cc = S.dest?.country && /^[A-Z]{2}$/.test(S.dest.country) && S.dest.country !== homeCc() ? S.dest.country : null;
   const viaOwnBorder = cc && S.borders?.routeId === route?.id && (S.borders.list || []).some((x) => x.into === cc);
   if (!route || onFoot() || !cc || viaOwnBorder) { row.hidden = true; return; }
   row.hidden = false;
   S.planCountry = cc;
   $('plan-country-icon').innerHTML = UI.flag;
   $('plan-country-title').textContent = t('countryTitle', { country: countryName(cc) });
-  $('plan-country-detail').textContent = [clockLine(cc, S.dest.lng), sosLine(cc), limitsLine(cc)].filter(Boolean).join(' ');
+  $('plan-country-detail').textContent = [clockLine(cc, S.dest.lng), weekLine(cc), sosLine(cc), limitsLine(cc), pumpLine(cc, { wrong: true })].filter(Boolean).join(' ');
   const fx = moneyLine(cc);
   $('plan-country-fx').hidden = !fx;
   $('plan-country-fx').textContent = fx || '';
+  renderAdvice(cc);
+  // Getting around there: the ride apps, motorbike taxis and minibuses.
+  const apps = rideAppsFor(cc);
+  const local = localRidesFor(cc) || [];
+  const rides = [apps ? t('ridesApps', { apps: apps.join(', ') }) : '', ...local.map((k) => t(`localRide_${k}`))].filter(Boolean).join(' ');
+  $('plan-country-rides').hidden = !rides;
+  $('plan-country-rides').textContent = rides;
+  const uber = uberLink(S.dest, cc);
+  $('plan-country-uber').hidden = !uber;
+  if (uber) { $('plan-country-uber').href = uber; $('plan-country-uber').textContent = t('uberGo'); }
   renderPhrases(cc, 'plan-country');
+}
+
+// Its weekend where it isn't Saturday and Sunday, today in its own calendar,
+// and shops shutting at prayer times (local-ways.js).
+function weekLine(cc) {
+  const lang = getLang();
+  const parts = [];
+  const days = weekendOf(cc);
+  if (days) {
+    const day = (d) => new Intl.DateTimeFormat(localeOf(lang), { weekday: 'long', timeZone: 'UTC' }).format(new Date(Date.UTC(2026, 10, 1 + d)));
+    parts.push(t(days.length === 1 ? 'weekendOne' : 'weekendTwo', { a: day(days[0]), b: day(days[1] ?? days[0]) }));
+  }
+  const cal = calendarOf(cc);
+  if (cal) {
+    try {
+      const date = new Intl.DateTimeFormat(`${localeOf(lang)}-u-ca-${cal}`, { day: 'numeric', month: 'long', year: 'numeric' }).format(new Date());
+      parts.push(t('calendarToday', { date }));
+    } catch { /* the phone doesn't have that calendar */ }
+  }
+  if (PRAYER_SHUT.has(cc)) parts.push(t('prayerShut'));
+  return parts.join(' ') || null;
+}
+
+// The UK government's travel advice for there (travel-advice.js): how strongly
+// it warns, when it changed, and a link to read it all.
+function renderAdvice(cc) {
+  const line = $('plan-country-advice');
+  const link = $('plan-country-advice-link');
+  const page = advicePage(cc);
+  const got = S.advice?.cc === cc ? S.advice : null;
+  if (page && !got) {
+    S.advice = { cc, state: 'loading' };
+    loadAdvice(cc).then((advice) => { S.advice = { cc, state: 'ready', advice }; }).catch(() => { S.advice = { cc, state: 'error' }; })
+      .finally(() => { if (S.view === 'preview' && S.planCountry === cc) renderAdvice(cc); });
+  }
+  const advice = got?.advice;
+  line.hidden = !advice;
+  link.hidden = !page;
+  if (page) { link.href = page; link.textContent = t('adviceRead'); }
+  if (!advice) return;
+  const date = new Intl.DateTimeFormat(localeOf(getLang()), { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' }).format(new Date(`${advice.updated}T00:00:00Z`));
+  line.textContent = t('adviceLine', { level: t(`advice_${advice.level}`), date });
+  line.classList.toggle('is-warn', advice.level !== 'none');
+}
+
+// What the law in a country changes for you, as lines: camera warnings
+// (camera-law.js), what must be in the car, alcohol, winter tyres
+// (road-rules.js), and with `limits` the usual speed limits.
+function lawLines(cc, { limits = false, route = null } = {}) {
+  const lines = [];
+  // Makkah: who may go in, and the permit in the weeks of Hajj.
+  if (route?.coords && holyOnRoute(route.coords).some((h) => h.cc === cc)) {
+    lines.push(t('makkahWho'));
+    if (hajjSeason()) lines.push(t('makkahHajj'));
+  }
+  // Low-emission zones and number-plate days on the way (zones.js), and
+  // Italy's camera-watched town centres.
+  if (route && !onFoot() && S.mode !== 'bicycle') {
+    for (const { zone, s } of route.zones || []) {
+      if (countryAtS(route.countries, s) !== cc) continue;
+      lines.push(t('lezLine', { name: zone.name || t('lezUnnamed') }) + (LEZ_NEEDS[cc] ? ` ${t(`lezNeed_${LEZ_NEEDS[cc]}`)}` : ''));
+    }
+    for (const city of platesOnRoute(route)) if (city.cc === cc) lines.push(t(`plates_${city.rule}`, { city: city.name }));
+    if (cc === 'IT') lines.push(t('ztlLine'));
+  }
+  const cams = cameraLaw(cc);
+  if (cams && S.settings.speedCameras && !(cams === 'driver' && S.passenger)) lines.push(t(`camLaw_${cams}`));
+  if (onFoot() || S.mode === 'transit') return lines;
+  if (limits) lines.push(limitsLine(cc));
+  if (S.mode !== 'bicycle') lines.push(alcoholLine(cc), S.mode === 'car' ? kitLine(cc) : null, winterLine(cc));
+  return lines.filter(Boolean);
+}
+
+// The law in each country the route goes through, where it changes what
+// Pintu does or what you need. The countries are found once per route.
+function renderPlanLaws(route) {
+  const row = $('plan-laws');
+  if (!route || onFoot()) { row.hidden = true; return; }
+  if (!route.countries) {
+    row.hidden = true;
+    routeCountries(route).then(() => {
+      if (S.view !== 'preview' || S.routes[S.selected] !== route) return;
+      renderPlanLaws(route);
+      renderPlanTollsAbroad(route);
+      renderPlanDust(route);
+      renderPlanUnpaved(route);
+      renderPlanAlerts(route);
+    });
+    return;
+  }
+  if (route.zones === undefined && !onFoot()) {
+    route.zones = [];
+    if (route.countries.some((c) => LEZ_COUNTRIES.has(c.cc)))
+    overpassAlong(route, lezQuery, { padM: 300 }).then(({ elements }) => {
+      route.zones = lezOnRoute(route, parseZones({ elements }));
+      if (route.zones.length && S.view === 'preview' && S.routes[S.selected] === route) renderPlanLaws(route);
+    }).catch(() => {});
+  }
+  const own = homeCc();
+  const each = [...new Set(route.countries.map((c) => c.cc))]
+    .map((cc) => [cc, lawLines(cc, { route, limits: cc !== own && !(!$('plan-country').hidden && S.planCountry === cc) })])
+    .filter(([cc, lines]) => lines.length && (cc !== own || cameraLaw(cc)));
+  row.hidden = !each.length;
+  if (row.hidden) return;
+  $('plan-laws-icon').innerHTML = UI.flag;
+  $('plan-laws-title').textContent = t('lawsTitle');
+  $('plan-laws-list').replaceChildren(...each.map(([cc, lines]) => {
+    const li = document.createElement('li');
+    const name = document.createElement('b');
+    name.textContent = `${countryName(cc)}: `;
+    li.append(name, lines.join(' '));
+    return li;
+  }));
+}
+
+// Long stretches with no fuel station mapped (fuel-gaps.js), asked once per
+// route for a long drive. Null while asking, or if part of the road couldn't
+// be asked about: then nothing is said, rather than a gap that isn't one.
+const needsFuel = () => (S.mode === 'car' || S.mode === 'motorcycle') && vehicle()?.kind !== 'ev';
+function loadFuelGaps(route) {
+  if (!route?.coords || route.length < FUEL_GAP_FROM_M || route.fuelGaps !== undefined || !needsFuel()) return Promise.resolve(route?.fuelGaps ?? null);
+  route.fuelGaps = null;
+  route.fuelGapsJob ||= overpassAlong(route, fuelQuery, { padM: FUEL_PAD_M }).then(({ elements, failed }) => {
+    route.fuelGaps = failed ? null : fuelGaps(fuelOnRoute(route, parseFuel(elements)), route.length);
+    return route.fuelGaps;
+  }).catch(() => null);
+  return route.fuelGapsJob;
+}
+
+const kmAlong = (m) => `${Math.round(m / 1000)} km`;
+const gapText = (g) => {
+  const km = kmAlong(g.toS - g.fromS);
+  if (!g.after) return t('fuelGapStart', { km });
+  const where = { km, name: g.after.name || t('fuelStation'), at: kmAlong(g.after.along) };
+  return t(g.toEnd ? 'fuelGapEnd' : 'fuelGapAfter', where);
+};
+
+function renderPlanFuelGap(route) {
+  const row = $('plan-fuelgap');
+  const gaps = route && !onFoot() && needsFuel() ? route.fuelGaps : null;
+  if (route && gaps === undefined && needsFuel() && route.length >= FUEL_GAP_FROM_M) {
+    loadFuelGaps(route).then(() => { if (S.view === 'preview' && S.routes[S.selected] === route) renderPlanFuelGap(route); });
+  }
+  row.hidden = !gaps?.length;
+  if (row.hidden) return;
+  $('plan-fuelgap-icon').innerHTML = UI.fuel;
+  const longest = Math.max(...gaps.map((g) => g.toS - g.fromS));
+  $('plan-fuelgap-title').textContent = t('fuelGapTitle', { km: kmAlong(longest) });
+  $('plan-fuelgap-list').replaceChildren(...gaps.slice(0, 4).map((g) => {
+    const li = document.createElement('li');
+    li.textContent = gapText(g);
+    return li;
+  }));
+}
+
+// On the drive: the last station before a long way without one, once each.
+function sayFuelGap(st) {
+  if (!needsFuel() || S.passenger) return;
+  if (S.route.fuelGaps === undefined) loadFuelGaps(S.route);
+  const near = gapAhead(S.route.fuelGaps, st.s);
+  if (!near) return;
+  const key = `gap:${S.route.id}:${Math.round(near.gap.fromS)}`;
+  if (S.featuresSaid.has(key) || voice.busy()) return;
+  S.featuresSaid.add(key);
+  const km = kmAlong(near.gap.toS - near.gap.fromS);
+  const words = near.gap.after
+    ? t('fuelLastSay', { km, name: near.gap.after.name || t('fuelStation'), distance: sayDistance(Math.max(near.ahead, 50), getLang()) })
+    : t('fuelNoneSay', { km });
+  toast(words, 8000);
+  if (S.settings.voiceLevel === 'full' && !(S.sim && S.sim.factor >= SIM_FAST)) speakText(words, { wait: voice.WAIT_NORMAL_MS });
 }
 
 // Tolls on the road abroad: how many, and how they're paid where the map
 // says. Touch 'n Go is Malaysia's.
+// And roads abroad you can't pay for at a booth (tolls-abroad.js): a vignette
+// to buy before, or a toll taken electronically; with a way round the tolls.
 function renderPlanTollsAbroad(route) {
   const row = $('plan-tollsabroad');
   const on = route && S.along?.state === 'ready' ? S.along.byRoute.get(route.id) : null;
   const plazas = (on?.plazas || []).filter((p) => abroadAt(p.lng, p.lat));
-  row.hidden = !plazas.length || onFoot();
+  const driving = S.mode === 'car' || S.mode === 'motorcycle';
+  const ahead = route && driving ? payAhead((route.countries || []).map((c) => c.cc), { hasToll: route.hasToll, home: homeCc() }) : [];
+  row.hidden = (!plazas.length && !ahead.length) || onFoot();
   if (row.hidden) return;
   $('plan-tollsabroad-icon').innerHTML = UI.toll;
-  $('plan-tollsabroad-title').textContent = t(plazas.length === 1 ? 'tollsAbroadOne' : 'tollsAbroadTitle', { n: plazas.length });
+  $('plan-tollsabroad-title').textContent = plazas.length ? t(plazas.length === 1 ? 'tollsAbroadOne' : 'tollsAbroadTitle', { n: plazas.length }) : t('tollsAbroadRoads');
   const ways = [...new Set(plazas.flatMap((p) => p.pay || []))].map((w) => t(`pay_${w}`)).filter((w) => !/^pay_/.test(w));
   const parts = [];
   if (ways.length) parts.push(t('tollsAbroadPay', { ways: ways.join(', ') }));
   if (plazas.some((p) => p.gantry)) parts.push(t('tollsAbroadGantry'));
-  parts.push(t('tollsAbroadTng'));
+  if (homeCc() === 'MY' && plazas.length) parts.push(t('tollsAbroadTng'));
   $('plan-tollsabroad-detail').textContent = parts.join(' ');
+  const list = $('plan-tollsabroad-list');
+  list.hidden = !ahead.length;
+  list.replaceChildren(...ahead.map((a) => {
+    const li = document.createElement('li');
+    const name = document.createElement('b');
+    name.textContent = `${countryName(a.cc)}: `;
+    li.append(name, t(a.kind === 'vignette' ? `vignette_${a.how}` : `noBooth_${a.how}`));
+    return li;
+  }));
+  // A way round them: the same as the toll-free choice above.
+  const avoid = $('plan-tollsabroad-avoid');
+  avoid.hidden = !route.hasToll || S.avoidTolls || S.mode !== 'car';
+  avoid.textContent = t('tollsAvoidGo');
 }
 
 /* ---------- The route's map, saved now ---------- */
@@ -3277,6 +3597,18 @@ async function runSearch(q, { near = null } = {}) {
   const ctrl = new AbortController();
   S.searchCtrl = ctrl;
   const around = near || S.fix;
+  // A Saudi national short address: only Saudi Post can place it, so it's
+  // opened in Google Maps.
+  if (isSaudiShort(q)) {
+    const a = document.createElement('a');
+    a.href = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(q.trim().toUpperCase())}`;
+    a.target = '_blank';
+    a.rel = 'noopener';
+    a.textContent = t('saudiShortOpen', { code: q.trim().toUpperCase() });
+    $('search-status').replaceChildren(t('saudiShort'), ' ', a);
+    renderSearch([]);
+    return;
+  }
   try {
     // Places by name from the usual search, street addresses from TomTom.
     let failed = null;
@@ -3292,9 +3624,23 @@ async function runSearch(q, { near = null } = {}) {
     renderSearch(results);
   } catch {
     if (ctrl.signal.aborted) return;
-    $('search-status').textContent = t('searchFailed');
-    renderSearch([]);
+    // No signal: what the areas saved for it have by that name.
+    const kept = await offlineResults(q, around).catch(() => []);
+    if (ctrl.signal.aborted) return;
+    $('search-status').textContent = kept.length ? t('searchOffline') : t('searchFailed');
+    renderSearch(kept);
   }
+}
+
+async function offlineResults(q, around) {
+  const areas = savedAreas().filter((a) => a.tiles > 0);
+  if (!areas.length) return [];
+  const hits = await searchSaved(q, areas, { near: around ? { lng: around.lng, lat: around.lat } : null });
+  const lang = getLang();
+  return hits.map((h) => ({
+    name: h.name, detail: [h.kind === 'street' ? t('offlineStreet') : kindLabel(h.kind, lang), h.area].filter(Boolean).join(', '),
+    lng: h.lng, lat: h.lat, country: '', kind: [h.kind], offline: true,
+  }));
 }
 
 function addRecent(place) {
@@ -3481,6 +3827,9 @@ async function downloadArea(id) {
     save('areas', savedAreas().map((a) => (a.id === id ? { ...a, tiles: got.saved, bytes: got.bytes, at: Date.now(), partial } : a)));
     const name = savedAreas().find((a) => a.id === id)?.name || '';
     toast(t(partial ? 'areaPartial' : 'areaSaved', { name, mb: mb(got.bytes) }), 6000);
+    // Its names listed now, for searching it with no signal.
+    const saved = savedAreas().find((a) => a.id === id);
+    if (saved) indexArea(saved).catch(() => {});
   } catch {
     toast(t('areaFailed'));
   } finally {
@@ -3499,7 +3848,7 @@ async function forgetArea(id) {
   // A saved hike's route goes with its map.
   if (area.trailId) save('trails', savedTrails().filter((tr) => tr.id !== area.trailId));
   renderAreas();
-  try { await removeArea(area, rest); } catch { /* the store tidies itself in time */ }
+  try { await removeArea(area, rest); await forgetIndex(area); } catch { /* the store tidies itself in time */ }
   toast(t('areaRemoved', { name: area.name }));
 }
 
@@ -4696,6 +5045,8 @@ function renderPlan() {
   renderPlanBorder(route);
   renderPlanSide(route);
   renderPlanCountry(route);
+  renderPlanLaws(route);
+  renderPlanFuelGap(route);
   renderPlanTollsAbroad(route);
   renderPlanSaveMap(route);
   renderPlanSg(route);
@@ -4861,10 +5212,10 @@ function loadAlong() {
     }, ALONG_SLOW_MS);
     // First what matters before setting off: tolls, cameras and R&Rs. Lights,
     // bumps and crossings, which are many more, are asked for after.
-    Promise.all([findAlong(routes, { signal: ctrl.signal, waits: QUICK_WAITS, ...opts }), marks]).then(([found, fixes]) => {
+    Promise.all([findAlong(routes, { signal: ctrl.signal, waits: QUICK_WAITS, ...opts }), marks, ...routes.map(routeCountries)]).then(([found, fixes]) => {
       if (S.along?.key !== key) return;
       S.marks = fixes;
-      const fixed = { ...found, features: [], cameras: markCameras(found.cameras, fixes) };
+      const fixed = { ...found, features: [], cameras: shownCameras(lawful(markCameras(found.cameras, fixes))) };
       const byRoute = new Map(routes.map((r) => {
         const on = alongRoute(r, fixed);
         return [r.id, { ...on, plazas: on.tolls, tolls: priceTolls(r, on.tolls, S.driverFares) }];
@@ -7287,9 +7638,15 @@ function loadParking(place) {
   const ctrl = new AbortController();
   S.parkingCtrl = ctrl;
   S.parking = { key, state: 'loading', list: [] };
-  findParking(place, { mode: S.mode, signal: ctrl.signal, tileUrl: mapView?.tileUrl() }).then((list) => {
+  // And how many spaces each has free now, where that's published (Singapore, ParkAPI's cities).
+  const live = S.mode === 'car' ? liveLots(place, { signal: ctrl.signal }).catch(() => null) : Promise.resolve(null);
+  findParking(place, { mode: S.mode, signal: ctrl.signal, tileUrl: mapView?.tileUrl() }).catch(async (err) => {
+    if ((await live)?.lots?.length) return [];
+    throw err;
+  }).then(async (found) => {
+    const counted = await live;
     if (S.parking?.key !== key) return;
-    S.parking = { key, state: 'ready', list };
+    S.parking = { key, state: 'ready', list: counted ? withSpaces(found, counted.lots, place) : found, source: counted?.source || '' };
   }).catch(() => {
     if (S.parking?.key === key) S.parking = { key, state: 'error', list: [] };
   }).finally(() => {
@@ -7330,12 +7687,20 @@ function renderPlanParking() {
     const name = document.createElement('strong');
     name.textContent = p.name || t('parkingUnnamed');
     const far = document.createElement('span');
-    far.textContent = t('parkingFrom', { distance: fmtDistance(p.distance) });
+    const spaces = p.shut ? t('parkingShut') : Number.isFinite(p.free) ? (Number.isFinite(p.total) ? t('parkingSpaces', { n: p.free, of: p.total }) : t('parkingSpacesSome', { n: p.free })) : '';
+    far.textContent = [t('parkingFrom', { distance: fmtDistance(p.distance) }), spaces].filter(Boolean).join(' · ');
     btn.append(name, far);
     btn.addEventListener('click', () => chooseParking(p));
     li.append(btn);
     return li;
-  }));
+  }), ...(found.source && found.list.some((p) => Number.isFinite(p.free)) ? [creditItem(t('parkingLiveFrom', { source: found.source }))] : []));
+}
+
+function creditItem(text) {
+  const li = document.createElement('li');
+  li.className = 'plan-credit';
+  li.textContent = text;
+  return li;
 }
 
 function chooseParking(p) {
@@ -7525,7 +7890,7 @@ function goTo(place, { remember = true } = {}) {
 // the map flown to it, close up, or for a town or a country, to see it whole.
 function onPlaceTap(place) {
   if (S.view !== 'idle' || (S.overlay && S.overlay !== 'placecard')) return;
-  const tapped = { name: place.name, detail: kindLabel(place.kind, getLang()), lng: place.lng, lat: place.lat, country: '' };
+  const tapped = { name: place.name, detail: kindLabel(place.kind, getLang()), lng: place.lng, lat: place.lat, country: '', ...(place.kind ? { kind: place.kind } : {}) };
   showPlace(FOOD_KINDS.has(place.kind) && place.name ? { ...tapped, food: { key: placeKey(place), id: '', hours: '', cuisine: '', kind: place.kind, halal: null } } : tapped, { zoom: place.zoom });
 }
 
@@ -7553,6 +7918,98 @@ function fillPlaceCard(place) {
   renderPlacePhotos();
   renderPlaceDepartures();
   renderPlaceFood();
+  renderPlaceFuel();
+}
+
+/* ---------- A fuel station: queues and none to sell, as drivers say ---------- */
+
+const isFuelStation = (p) => p?.category === 'fuel' || (Array.isArray(p?.kind) ? p.kind.includes('fuel') : p?.kind === 'fuel');
+
+// What others have reported here in the last hours (the same reports as on the
+// road, kept on the server), and two buttons to say so yourself.
+function renderPlaceFuel() {
+  const place = S.tapped;
+  const box = $('placecard-fuel');
+  const fuel = isFuelStation(place);
+  box.hidden = !fuel || !CONFIG.server;
+  if (!fuel) return;
+  // Shown, even without the server, when the country says what this one charges.
+  renderPlacePrices(place);
+  $('placecard-fuel-say').hidden = !CONFIG.server;
+  $('placecard-fuel-said').hidden = true;
+  if (!CONFIG.server) return;
+  $('placecard-fuel-queue').textContent = t('fuelSayQueue');
+  $('placecard-fuel-none').textContent = t('fuelSayNone');
+  const said = $('placecard-fuel-said');
+  said.hidden = true;
+  const d = 0.0015;
+  const bbox = [place.lng - d, place.lat - d, place.lng + d, place.lat + d].map((v) => v.toFixed(4)).join(',');
+  fetchReports(bbox).then((found) => {
+    if (S.tapped !== place) return;
+    const here = found.filter((r) => (r.kind === 'fuelQueue' || r.kind === 'noFuel') && haversine([r.lng, r.lat], [place.lng, place.lat]) < 120);
+    const latest = (kind) => here.filter((r) => r.kind === kind).sort((a, b) => b.at - a.at)[0];
+    const lines = [['noFuel', 'fuelSaidNone'], ['fuelQueue', 'fuelSaidQueue']].map(([kind, key]) => {
+      const r = latest(kind);
+      return r ? t(key, { ago: fmtDuration(Math.max(60, (Date.now() - r.at) / 1000), getLang()) }) : '';
+    }).filter(Boolean);
+    said.hidden = !lines.length;
+    said.textContent = lines.join(' ');
+  }).catch(() => {});
+}
+
+// What the station charges, where the country publishes it (France, Austria):
+// "Gazole €2.125 · SP95-E10 €1.865 (prix-carburants.gouv.fr, changed 3 hours ago)".
+function renderPlacePrices(place) {
+  const box = $('placecard-fuel-prices');
+  box.hidden = true;
+  countryOf(place.lng, place.lat).then(async (cc) => {
+    if (!PRICE_SOURCES[cc] || S.tapped !== place) return;
+    const st = pricesAt(await pricesNear(cc, place, { km: 2 }), place);
+    if (!st || S.tapped !== place) return;
+    box.textContent = `${priceList(st.prices, cc)} (${priceSource(st.prices, cc)})`;
+    box.hidden = false;
+    $('placecard-fuel').hidden = false;
+  }).catch(() => {});
+}
+
+const priceList = (prices, cc, most = 6) => prices.slice(0, most).map((x) => `${x.fuel} ${fmtPumpPrice(x.price, cc)}`).join(' · ');
+
+function fmtPumpPrice(price, cc) {
+  const currency = PRICE_SOURCES[cc]?.currency || 'EUR';
+  return new Intl.NumberFormat(localeOf(getLang()), { style: 'currency', currency, minimumFractionDigits: 3, maximumFractionDigits: 3 }).format(price);
+}
+
+// Where the prices are from, and how long since the station last changed them.
+function priceSource(prices, cc) {
+  const source = PRICE_SOURCES[cc].name;
+  const newest = Math.max(...prices.map((x) => x.at));
+  const ago = Date.now() - newest;
+  return ago < 15 * 60000 ? source : t('pricesChanged', { source, ago: fmtDuration(ago / 1000, getLang()) });
+}
+
+// Prices on the list of stations near you, where the country publishes them.
+async function addPumpPrices(center, ctrl) {
+  const cc = await countryOf(center.lng, center.lat).catch(() => null);
+  if (!PRICE_SOURCES[cc] || ctrl.signal.aborted) return;
+  const stations = await pricesNear(cc, center, { signal: ctrl.signal, km: 5 }).catch(() => []);
+  if (!stations.length || ctrl.signal.aborted || S.exploreCat !== 'fuel') return;
+  S.nearby = S.nearby.map((p) => {
+    const st = pricesAt(stations, p);
+    return st ? { ...p, prices: st.prices, priceCc: cc } : p;
+  });
+  renderNearby(center);
+}
+
+async function sayFuelStation(kind) {
+  const place = S.tapped;
+  if (!place) return;
+  try {
+    await sendRoadReport(kind, { lng: place.lng, lat: place.lat });
+    toast(t('fuelSaidThanks'));
+    renderPlaceFuel();
+  } catch {
+    toast(t('fuelSaidFail'));
+  }
 }
 
 /* ---------- The next buses and trains from a stop ---------- */
@@ -7888,7 +8345,8 @@ function sharePlace() {
   const p = S.tapped;
   if (!p) return;
   const url = `https://www.google.com/maps/search/?api=1&query=${p.lat.toFixed(6)},${p.lng.toFixed(6)}`;
-  shareLink(url, [p.name, p.detail].filter(Boolean).join(', '), p.name);
+  // With its Plus Code, for where there's no street address to give.
+  shareLink(url, [p.name, p.detail, `Plus Code ${encodePlus(p.lat, p.lng)}`].filter(Boolean).join(', '), p.name);
 }
 
 function openExplore(category, ask = null) {
@@ -7945,6 +8403,9 @@ async function loadNearby() {
   S.nearbyPage = MAX_SHOWN;
   S.nearbyDone = false;
   S.nearbyWhole = true;
+  S.bikesLive = null;
+  // Bikes: what the share schemes here say is at each dock now, asked alongside the map.
+  const live = category === 'bikes' ? bikesNear(center, { signal: ctrl.signal, server: CONFIG.server }).catch(() => null) : null;
   wantMalls();
   // Shown by name, and by the mall it's in: "Oriental Kopi @ IOI City Mall".
   const named = (list) => {
@@ -7952,7 +8413,9 @@ async function loadNearby() {
     return list.map((p) => {
       const name = p.name || t(`unnamed_${category}`);
       const mall = malls && p.name && canBeInMall(p.kind) ? mallAt(malls, p.lng, p.lat) : null;
-      return { ...p, name, category, label: withMall(name, mall), ...(mall ? { mall } : {}) };
+      // And the floor, where the map says: "Oriental Kopi @ IOI City Mall, Level 2".
+      const label = withMall(name, mall);
+      return { ...p, name, category, label: mall && p.level ? `${label}, ${t('mallLevel', { level: p.level })}` : label, ...(mall ? { mall } : {}) };
     });
   };
   try {
@@ -7969,9 +8432,20 @@ async function loadNearby() {
         renderNearby(center);
         status.textContent = '';
       },
+    }).catch((err) => {
+      // The map didn't answer, but the bike schemes may have.
+      if (category === 'bikes' && !ctrl.signal.aborted) return Object.assign([], { whole: false });
+      throw err;
     });
     if (ctrl.signal.aborted) return;
     let list = found;
+    if (category === 'bikes') {
+      const got = await live;
+      if (ctrl.signal.aborted) return;
+      S.bikesLive = got;
+      list = [...floatingPlaces(got), ...mergeBikes(found, got?.stations || [])].sort((x, y) => x.distance - y.distance);
+      if (!found.length && !list.length && found.whole === false) throw new Error('nothing answered');
+    }
     // Pasar malam: tonight's first. Weekend ideas: a few of each, with the weekend's weather.
     if (category === 'market') { S.marketRaw = found; list = marketsTonight(found, marketNight(), { parseHours, isOpenAt }); }
     if (category === 'sunset') {
@@ -7995,6 +8469,7 @@ async function loadNearby() {
     else if (!S.nearbyWhole) status.replaceChildren(`${t('nearbyNone')} ${t('nearbyFarFailed', { km })} `, retryButton());
     else status.textContent = category === 'market' ? marketNoneText() : t('nearbyNoneWide', { km });
     if (category === 'food') loadSaid(center);
+    if (category === 'fuel') addPumpPrices(center, ctrl);
   } catch {
     if (ctrl.signal.aborted) return;
     status.classList.add('is-error');
@@ -8027,6 +8502,9 @@ function renderExploreAsk(openUnknown) {
     bits.push(t(sun.tomorrow ? 'sunsetTomorrow' : 'sunsetToday', { clock: fmtClock(new Date(sun.sunset), getLang()) }));
     if (sun.sky) bits.push(t('sunsetSky', { sky: t(`sky${sun.sky.charAt(0).toUpperCase()}${sun.sky.slice(1)}`) }));
   }
+  if (S.exploreCat === 'bikes' && S.bikesLive?.stations?.length) {
+    bits.push(t('bikesLive', { names: [...new Set(S.bikesLive.stations.map((s) => s.system))].slice(0, 3).join(', ') }));
+  }
   if (S.exploreCat === 'ideas' && S.ideasWeather) {
     const w = S.ideasWeather;
     bits.push(t('ideasWeekend', { days: w.days.map((d) => `${d.name} ${t(d.wet ? 'weekendWet' : 'weekendDry')}`).join(', ') }));
@@ -8052,12 +8530,35 @@ function nearbyLine(p, lang) {
     const when = by == null ? '' : by < Date.now() ? t('sunsetLate') : t('sunsetLeave', { clock: fmtClock(new Date(by), lang) });
     return [fmtDistance(p.distance), kindLabel(p.kind, lang), facesSunset(p) ? t('sunsetWest') : '', when].filter(Boolean).join(' · ');
   }
+  if (p.float) {
+    const f = p.float;
+    return [fmtDistance(p.distance), t('bikesFloat', { what: t(`bikeKind_${f.kind}`), n: f.count, m: 500 }), Number.isFinite(f.range) ? t('bikesRange', { km: Math.round(f.range / 1000) }) : ''].filter(Boolean).join(' · ');
+  }
+  if (p.system) return [fmtDistance(p.distance), p.system !== p.name ? p.system : '', ...bikeCounts(p)].filter(Boolean).join(' · ');
   if (p.toilet) {
     const has = [p.toilet.fee === 'no' ? t('toiletFree') : p.toilet.fee === 'yes' ? t('toiletFee') : '', p.toilet.wheelchair === 'yes' ? t('toiletWheelchair') : '', p.toilet.changing === 'yes' ? t('toiletChanging') : ''];
     return [fmtDistance(p.distance), ...has, openLine(p.hours, Date.now(), p)?.text].filter(Boolean).join(' · ');
   }
   if (p.category === 'food') return [fmtDistance(p.distance), cookingLabel(p) || kindLabel(p.kind, lang), foodOpenText(p)].filter(Boolean).join(' · ');
+  if (p.prices) return [fmtDistance(p.distance), priceList(p.prices, p.priceCc, 2), openLine(p.hours, Date.now(), p)?.text].filter(Boolean).join(' · ');
   return [fmtDistance(p.distance), kindLabel(p.kind, lang), openLine(p.hours, Date.now(), p)?.text].filter(Boolean).join(' · ');
+}
+
+// What's at a dock now: "Bikes: 4 · E-bikes: 2 · Spaces to return: 9".
+function bikeCounts(p) {
+  if (!p.renting) return [t('bikesClosed')];
+  const have = [p.bikes && t('bikesBikes', { n: p.bikes }), p.ebikes && t('bikesEbikes', { n: p.ebikes }), p.scooters && t('bikesScooters', { n: p.scooters })].filter(Boolean);
+  return [...(have.length ? have : [t('bikesNone')]), Number.isFinite(p.docks) ? t('bikesDocks', { n: p.docks }) : ''];
+}
+
+// Scooters and bikes left in the street: the nearest of each kind, from each
+// scheme, as a place to walk to, saying how many more there are about.
+function floatingPlaces(got) {
+  return (got?.floating || []).slice(0, 6).map((g) => ({
+    id: `float:${g.system}:${g.kind}`, name: g.system, kind: g.kind === 'scooter' || g.kind === 'moped' ? 'kick-scooter_rental' : 'bicycle_rental',
+    lng: g.nearest.lng, lat: g.nearest.lat, distance: g.nearest.distance,
+    float: { kind: g.kind, count: g.count, ...(Number.isFinite(g.nearest.range) ? { range: g.nearest.range } : {}) },
+  }));
 }
 
 // The weekend's weather where you are: { days: [{ name, wet }], both }.
@@ -9057,6 +9558,38 @@ function applySimple() {
   const on = !!S.settings.simple;
   document.body.classList.toggle('simple', on);
   voice.setSlower?.(on);
+}
+
+/* ---------- Lite mode ---------- */
+
+// For an older phone or slow, dear data, anywhere: the map drawn lighter (as
+// the battery saver does), flat with no 3D car, no satellite or street photos,
+// no tour guide, the phone's own voice, and traffic and rain asked a third as
+// often, with the map not saved along the route by itself (as Data Saver abroad).
+// What it turns off is remembered and put back when it's turned off again.
+const LITE = { view3d: false, satellite: false, photos: false, tour: false, saver: 'on' };
+
+function setLite(on) {
+  if (on === !!S.settings.lite) return;
+  if (on) {
+    setSetting('liteBefore', Object.fromEntries(Object.keys(LITE).map((k) => [k, S.settings[k]])));
+    for (const [k, v] of Object.entries(LITE)) applyLiteSetting(k, v);
+  } else {
+    const before = S.settings.liteBefore || {};
+    for (const k of Object.keys(LITE)) if (k in before) applyLiteSetting(k, before[k]);
+    setSetting('liteBefore', null);
+  }
+  setSetting('lite', on);
+  voice.setVoiceLight(on);
+  renderSegments();
+}
+
+function applyLiteSetting(key, value) {
+  if (S.settings[key] === value) return;
+  if (key === 'view3d') { toggle3D(); return; }
+  if (key === 'satellite') { setSatellite(value); return; }
+  if (key === 'saver') { setSaverSetting(value); return; }
+  setSetting(key, value);
 }
 
 /* ---------- Open when you get there ---------- */
@@ -10184,6 +10717,7 @@ function startGuidance({ simulate }) {
   S.following = true;
   S.rerouting = false;
   S.rerouteFailed = false;
+  S.wayBack = null;
   S.rerouteGap = 12000;
   S.lastFixAt = Date.now();
   S.drivenKm = 0;
@@ -10208,6 +10742,9 @@ function startGuidance({ simulate }) {
   S.camerasSaid = new Set();
   S.cameraPool = [];
   S.cameras = [];
+  S.averages = [];
+  S.averagePool = [];
+  S.averageEntry = null;
   S.cameraFetchedAt = 0;
   loadCameras(S.route);
   S.tollPool = [];
@@ -10351,8 +10888,10 @@ function onNavFix(fix, takenAt) {
   flushSpeech();
   if (!st.prompts.length) sayWeather(st);
   if (!st.prompts.length) sayFog(st);
+  if (!st.prompts.length) saySnow(st);
   if (!st.prompts.length) sayUnlit(st, fix);
   if (!st.prompts.length) sayJumaat(st);
+  if (!st.prompts.length) sayFuelGap(st);
   if (!st.prompts.length) sayTour(st);
   if (!st.prompts.length) sayHaze(st);
   if (!st.prompts.length) sayBorder(st);
@@ -10368,8 +10907,33 @@ function onNavFix(fix, takenAt) {
   if (st.stopReached != null) onStopReached();
 
   if (st.arrived) { finishTrip(); return; }
-  if (st.offRoute) reroute(fix);
-  else if (S.rerouteFailed) { S.rerouteFailed = false; S.rerouteGap = 12000; renderChips(); }
+  if (st.offRoute) {
+    if (S.rerouteFailed) showWayBack(fix);
+    reroute(fix);
+  } else if (S.rerouteFailed) {
+    // Back on the route found with no signal: said, and on as before.
+    if (S.wayBack?.said) speakText(t('wayBackOn'));
+    S.rerouteFailed = false;
+    S.wayBack = null;
+    S.rerouteGap = 12000;
+    renderChips();
+  }
+}
+
+// Off the route with no new one to be had (no signal): which way the planned
+// route is and how far, on the chip, and said once: "Tiada isyarat untuk
+// laluan baharu. Laluan asal 400 meter di sebelah kiri." See back-to-route.js.
+function showWayBack(fix) {
+  const back = wayBack(S.route, fix, S.lastDrivenS ?? 0);
+  if (!back) return;
+  const said = S.wayBack?.said || false;
+  S.wayBack = { ...back, said };
+  if (!said && back.distance >= 40) {
+    S.wayBack.said = true;
+    const where = back.side ? t(`wayBack_${back.side}`) : t('wayBackPoint', { dir: t(`dir${back.point}`) });
+    speakText(t('wayBackSay', { distance: sayDistance(back.distance, getLang()), where }));
+  }
+  renderChips();
 }
 
 function say(prompt) {
@@ -10702,14 +11266,36 @@ function renderSpeed(fix, st) {
   }
   const over = known && limit && fix.speed * 3.6 > limit + OVER_BY_KMH;
   $('speed').classList.toggle('is-over', !!over);
+  renderLimitDrop(fix, st, limit);
+}
+
+// A lower limit coming up: beside the sign, and said once if you're faster
+// than it. See limit-ahead.js.
+function renderLimitDrop(fix, st, limit) {
+  const box = $('limit-next');
+  const drop = limit ? lowerLimitAhead((s) => limitHere({ ...st, s }), st.s, fix.speed ?? 0) : null;
+  box.hidden = !drop;
+  if (!drop) return;
+  const shown = shownLimit(drop.limit);
+  const distance = fmtDistance(Math.max(drop.ahead, 10));
+  $('limit-next-sign').textContent = String(shown);
+  $('limit-next-distance').textContent = distance;
+  box.setAttribute('aria-label', t('limitDropAria', { limit: shown, distance }));
+  const key = `drop:${S.route?.id}:${Math.round(drop.at / 50)}`;
+  if (S.featuresSaid.has(key) || !worthSaying(drop, (fix.speed ?? 0) * 3.6)) return;
+  if (!st.prompts.length && voice.busy() && drop.ahead > 120) return;
+  S.featuresSaid.add(key);
+  if (S.settings.voiceLevel !== 'full' || (S.sim && S.sim.factor >= SIM_FAST)) return;
+  speakText(t('limitDropSay', { limit: `${shown}${usesMph(S.country) ? ' mph' : ''}`, distance: sayDistance(drop.ahead, getLang()) }), { wait: voice.WAIT_TURN_MS });
 }
 
 /* ---------- Speed cameras ---------- */
 
-// Cameras or toll booths near the route, from the copy kept with the app.
+// Cameras or toll booths near the route, from the copy kept with the app, and
+// for any part of it abroad (where the copy doesn't reach) from the map server.
 async function fromData(route, kind) {
-  const near = dataNear(await loadAlongData(), [route], { tolls: kind === 'tolls', cameras: kind === 'cameras', rests: false });
-  return near[kind];
+  const found = await findAlong([route], { tolls: kind === 'tolls', cameras: kind === 'cameras', rests: false });
+  return found[kind];
 }
 
 function loadCameras(route) {
@@ -10719,7 +11305,9 @@ function loadCameras(route) {
   S.cameraCtrl = ctrl;
   S.cameraFetchedAt = Date.now();
   const timer = setTimeout(() => ctrl.abort(), 30000);
-  fromData(route, 'cameras').catch(() => fetchCameras(route, { signal: ctrl.signal })).then((found) => {
+  const cameras = fromData(route, 'cameras').catch(() => fetchCameras(route, { signal: ctrl.signal }));
+  Promise.all([cameras, routeCountries(route)]).then(([found]) => {
+    if (S.route === route) loadAverages(route);
     S.cameraPool = found;
     if (S.view === 'nav' && S.route) S.cameras = placeCameras(S.route);
     renderMapCameras();
@@ -10877,31 +11465,88 @@ function loadTolls(route) {
 
 function renderCamera(st, fix) {
   const box = $('camera-alert');
-  const near = S.settings.speedCameras && st.onRoute && !onFoot() ? cameraAhead(S.cameras, st.s, fix.speed ?? 0) : null;
+  const on = S.settings.speedCameras && st.onRoute && !onFoot();
+  const near = on ? cameraAhead(S.cameras, st.s, fix.speed ?? 0) : null;
+  // An average speed check you're in or coming to, unless a camera is right ahead.
+  const avg = on ? averageAhead(S.averages, st.s, alertDistance(fix.speed ?? 0)) : null;
+  if (avg && !(near && near.ahead < 300 && !avg.inside)) { renderAverage(st, fix, avg); return; }
+  if (!avg) S.averageEntry = null;
   box.hidden = !near;
+  box.classList.remove('is-average', 'is-over');
   if (!near) return;
   S.cameraNear = near.camera;
   const lang = getLang();
-  const limit = near.camera.limit ?? currentLimit(st);
-  const distance = fmtDistance(Math.max(near.ahead, 10));
-  $('camera-distance').textContent = distance;
-  box.setAttribute('aria-label', t('cameraAria', { distance }));
+  const zone = !!near.camera.zone;
+  box.classList.toggle('is-zone', zone);
+  $('camera-icon').innerHTML = zone ? UI.hazard : UI.camera;
+  const limit = zone ? currentLimit(st) : near.camera.limit ?? currentLimit(st);
+  // A danger zone: how far it goes on once you're in it, never where a camera is.
+  const inZone = zone && near.ahead <= 0;
+  const distance = fmtDistance(Math.max(inZone ? near.camera.end - st.s : near.ahead, 10));
+  $('camera-distance').textContent = zone ? t(inZone ? 'zoneFor' : 'zoneIn', { distance }) : distance;
+  box.setAttribute('aria-label', t(zone ? (inZone ? 'zoneForAria' : 'zoneInAria') : 'cameraAria', { distance }));
   $('camera-limit').hidden = !limit;
   $('camera-limit').textContent = limit ? String(shownLimit(limit)) : '';
   if (S.camerasSaid.has(near.camera.id)) return;
+  // Already in a danger zone (a drive that starts in one): shown, not said.
+  if (zone && near.ahead <= 0) { S.camerasSaid.add(near.camera.id); return; }
   // Not over a direction that's being said, unless it's nearly too late.
   if (!st.prompts.length && voice.busy() && near.ahead > 150) return;
   S.camerasSaid.add(near.camera.id);
   if (S.settings.voiceLevel !== 'full' || (S.sim && S.sim.factor >= SIM_FAST)) return;
-  const words = { distance: sayDistance(near.ahead, lang), limit: limit ? `${shownLimit(limit)}${usesMph(S.country) ? ' mph' : ''}` : '' };
-  speakText(t(limit ? 'cameraSayLimit' : 'cameraSay', words), { wait: voice.WAIT_TURN_MS });
+  const words = { distance: sayDistance(near.ahead, lang), length: sayDistance(near.camera.length || 0, lang), limit: limit ? `${shownLimit(limit)}${usesMph(S.country) ? ' mph' : ''}` : '' };
+  const say = zone ? (limit ? 'zoneSayLimit' : 'zoneSay') : (limit ? 'cameraSayLimit' : 'cameraSay');
+  speakText(t(say, words), { wait: voice.WAIT_TURN_MS });
+}
+
+// An average speed check (average-speed.js): how far it goes on, and your
+// average since it started, against the limit.
+function renderAverage(st, fix, avg) {
+  const box = $('camera-alert');
+  const z = avg.zone;
+  box.hidden = false;
+  box.classList.add('is-average');
+  box.classList.remove('is-zone');
+  S.cameraNear = null;
+  $('camera-icon').innerHTML = UI.camera;
+  const limit = z.limit ?? currentLimit(st);
+  const now = fix.time ?? Date.now();
+  if (avg.inside && S.averageEntry?.id !== z.id) S.averageEntry = { id: z.id, s: Math.max(z.fromS, st.s), t: now };
+  const mean = avg.inside ? averageSoFar(S.averageEntry, st.s, now) : null;
+  const distance = fmtDistance(Math.max(avg.inside ? avg.left : avg.ahead, 10));
+  const length = fmtDistance(z.length);
+  $('camera-distance').textContent = avg.inside
+    ? (mean ? t('averageNow', { speed: shownLimit(Math.round(mean)), distance }) : t('averageLeft', { distance }))
+    : t('averageIn', { distance });
+  box.classList.toggle('is-over', !!(mean && limit && mean > limit + 2));
+  box.setAttribute('aria-label', avg.inside ? t('averageAriaIn', { distance }) : t('averageAria', { distance, length }));
+  $('camera-limit').hidden = !limit;
+  $('camera-limit').textContent = limit ? String(shownLimit(limit)) : '';
+  const key = `avg:${z.id}`;
+  if (S.camerasSaid.has(key)) return;
+  if (!st.prompts.length && voice.busy() && avg.ahead > 150) return;
+  S.camerasSaid.add(key);
+  if (S.settings.voiceLevel !== 'full' || (S.sim && S.sim.factor >= SIM_FAST)) return;
+  const lang = getLang();
+  const words = { distance: sayDistance(Math.max(avg.ahead, 0), lang), length: sayDistance(z.length, lang), limit: limit ? `${shownLimit(limit)}${usesMph(S.country) ? ' mph' : ''}` : '' };
+  speakText(t(limit ? 'averageSayLimit' : 'averageSay', words), { wait: voice.WAIT_TURN_MS });
+}
+
+// Average speed checks along the route, as the law where each is allows them.
+function loadAverages(route) {
+  if (!S.settings.speedCameras || onFoot()) return;
+  overpassAlong(route, averageQuery, { padM: AVG_PAD_M }).then(({ elements }) => {
+    if (S.view !== 'nav') return;
+    S.averagePool = parseAverage(elements).filter((z) => !cameraLaw(countryNow(z.from.lng, z.from.lat) || S.country));
+    if (S.route) S.averages = averageOnRoute(S.route, S.averagePool);
+  }).catch(() => { /* none known: nothing to say */ });
 }
 
 /* ---------- Traffic lights, bumps and railway crossings ---------- */
 
 const BUMP_SAY_KMH = 30;      // slower than this, you'll see it in time anyway
 const BUMP_QUIET_M = 150;     // a row of bumps is said once
-const ROAD_ICONS_AHEAD = { light: () => UI.signal, bump: () => UI.bump, rail: () => UI.railCross, school: () => UI.school };
+const ROAD_ICONS_AHEAD = { light: () => UI.signal, bump: () => UI.bump, rail: () => UI.railCross, school: () => UI.school, animal: (f) => (f?.animal === 'elephant' ? UI.elephant : UI.paw) };
 
 // Lights, bumps, crossings and places to rest, for a route the plan didn't ask about.
 function loadFeatures(route) {
@@ -10958,13 +11603,13 @@ function holidays() {
 }
 function rerenderPlan() {
   const route = S.routes[S.selected];
-  if (S.view === 'preview' && route && S.routeState === 'ready') { renderPlanHoliday(route); renderPlanOpen(route); }
+  if (S.view === 'preview' && route && S.routeState === 'ready') { renderPlanHoliday(route); renderPlanOpen(route); renderPlanCountry(route); }
 }
 
 function renderRoadFeature(st, fix) {
   const box = $('road-alert');
   const on = S.settings.roadWarnings && st.onRoute && !onFoot();
-  const near = on ? featureAhead(S.features, st.s, fix.speed ?? 0, { light: true, bump: true, rail: true, school: schoolHours(fix) }) : null;
+  const near = on ? featureAhead(S.features, st.s, fix.speed ?? 0, { light: true, bump: true, rail: true, school: schoolHours(fix), animal: true }) : null;
   box.hidden = !near;
   if (!near) {
     if (on && !renderWildAhead(st, fix) && !renderBendAhead(st, fix) && !renderNarrowAhead(st) && !renderHillAhead(st)) renderSunAhead(st);
@@ -10975,9 +11620,9 @@ function renderRoadFeature(st, fix) {
   const lang = getLang();
   const distance = fmtDistance(Math.max(ahead, 10));
   box.dataset.kind = feature.kind;
-  $('road-alert-icon').innerHTML = ROAD_ICONS_AHEAD[feature.kind]();
+  $('road-alert-icon').innerHTML = ROAD_ICONS_AHEAD[feature.kind](feature);
   $('road-alert-distance').textContent = distance;
-  box.setAttribute('aria-label', t(`roadAria_${feature.kind}`, { distance }));
+  box.setAttribute('aria-label', feature.kind === 'animal' ? t('animalAria', { animal: animalName(feature.animal), distance }) : t(`roadAria_${feature.kind}`, { distance }));
   if (S.featuresSaid.has(feature.id)) return;
   if (!st.prompts.length && voice.busy() && ahead > 80) return;
   S.featuresSaid.add(feature.id);
@@ -10987,13 +11632,30 @@ function renderRoadFeature(st, fix) {
     if ((fix.speed ?? 0) * 3.6 < BUMP_SAY_KMH || feature.along - S.bumpSaidAt < BUMP_QUIET_M) return;
     S.bumpSaidAt = feature.along;
   }
-  speakText(t(`roadSay_${feature.kind}`, { distance: sayDistance(ahead, lang) }), { wait: voice.WAIT_TURN_MS });
+  const words = { distance: sayDistance(ahead, lang), animal: animalName(feature.animal) };
+  speakText(t(feature.kind === 'animal' ? 'animalSay' : `roadSay_${feature.kind}`, words), { wait: voice.WAIT_TURN_MS });
 }
+
+// "Camels", "deer", or "animals" where the map doesn't say which.
+const animalName = (a) => t(a ? `animal_${a}` : 'animal_any');
 
 /* ---------- Fixing the map ---------- */
 
 const placeFeatures = (route) => featuresOnRoute(route, markFeatures(S.featurePool || [], S.marks || []));
-const placeCameras = (route) => camerasOnRoute(route, markCameras(S.cameraPool || [], S.marks || []));
+const placeCameras = (route) => toZones(camerasOnRoute(route, lawful(markCameras(S.cameraPool || [], S.marks || []))));
+
+// Cameras as the law where each one is allows (camera-law.js): none where it
+// doesn't, France's as danger zones.
+const lawful = (cameras) => lawfulCameras(cameras, countryNow, S.country, { passenger: !!S.passenger }).kept;
+
+// The countries each route goes through (world.js), asked once per route.
+function routeCountries(route) {
+  if (!route?.coords) return Promise.resolve([]);
+  if (!S.routeCountries.has(route.id)) {
+    S.routeCountries.set(route.id, countriesAlong(route).catch(() => []).then((list) => { route.countries = list; return list; }));
+  }
+  return S.routeCountries.get(route.id);
+}
 const MARK_ICONS = { light: () => UI.signal, bump: () => UI.bump, camera: () => UI.camera };
 
 // For a drive started before the plan had asked.
@@ -11357,6 +12019,69 @@ function renderSms(a, fix, words) {
   a.href = smsLink(`${words} ${fix.lat.toFixed(5)}, ${fix.lng.toFixed(5)} https://maps.google.com/?q=${at}`);
 }
 
+// Abroad: your own country's embassies and consulates nearest you (embassy.js).
+async function loadSosEmbassies(center) {
+  const box = $('sos-embassy');
+  const home = homeCc();
+  const abroad = !!center && !!S.country && S.country !== home;
+  box.hidden = !abroad;
+  if (!abroad) return;
+  const list = $('sos-embassies');
+  const status = $('sos-embassy-status');
+  $('sos-embassy-label').textContent = t('sosEmbassy', { country: countryName(home) });
+  const all = $('sos-embassy-all');
+  all.hidden = !MISSIONS[home];
+  if (MISSIONS[home]) { all.href = MISSIONS[home]; all.textContent = t('sosEmbassyAll'); }
+  const duty = $('sos-embassy-duty');
+  duty.hidden = !DUTY_PHONE[home];
+  if (DUTY_PHONE[home]) { duty.href = `tel:${DUTY_PHONE[home]}`; duty.textContent = t('sosEmbassyDuty'); }
+  status.hidden = false;
+  status.textContent = t('sosLooking');
+  list.replaceChildren();
+  const key = `${home}:${center.lat.toFixed(1)},${center.lng.toFixed(1)}`;
+  let found = S.embassies?.key === key ? S.embassies.list : null;
+  if (!found) {
+    const json = await overpass(embassyQuery(home, center.lat, center.lng)).catch(() => null);
+    found = json ? parseEmbassies(json, center) : null;
+    if (found) S.embassies = { key, list: found };
+  }
+  if (S.overlay !== 'sos') return;
+  status.hidden = !!found?.length;
+  status.textContent = found ? t('sosEmbassyNone', { country: countryName(home) }) : t('sosEmbassyFail');
+  list.replaceChildren(...(found || []).slice(0, 2).map((p) => {
+    const li = document.createElement('li');
+    const what = document.createElement('span');
+    what.className = 'sos-hosp';
+    const name = document.createElement('strong');
+    name.textContent = p.name || t(`embassy_${p.kind}`);
+    const far = document.createElement('span');
+    far.textContent = `${t(`embassy_${p.kind}`)} · ${fmtDistance(p.distance)}`;
+    what.append(name, far);
+    li.append(what);
+    if (p.phone) {
+      const call = document.createElement('a');
+      call.className = 'plate plate-btn plate-small plate-ghost';
+      call.href = `tel:${p.phone.replace(/[^\d+]/g, '')}`;
+      call.textContent = t('sosEmbassyCall');
+      li.append(call);
+    }
+    const go = document.createElement('button');
+    go.type = 'button';
+    go.className = 'plate plate-btn plate-small';
+    go.textContent = t('sosGo');
+    go.addEventListener('click', () => {
+      const place = { name: p.name || t(`embassy_${p.kind}`), detail: '', lng: p.lng, lat: p.lat, country: '' };
+      S.afterBack = () => {
+        if (S.view === 'nav') endTrip();
+        goTo(place);
+      };
+      history.back();
+    });
+    li.append(go);
+    return li;
+  }));
+}
+
 async function loadSosHospitals() {
   S.sosCtrl?.abort();
   const list = $('sos-hospitals');
@@ -11365,6 +12090,7 @@ async function loadSosHospitals() {
   if (S.overlay !== 'sos') return;
   renderSos();
   if (!center) { status.textContent = t('sosNoFix'); list.replaceChildren(); return; }
+  loadSosEmbassies(center);
   const ctrl = new AbortController();
   S.sosCtrl = ctrl;
   status.hidden = false;
@@ -11517,6 +12243,7 @@ function renderChips() {
   if (S.passenger) chips.push({ text: t('passengerChip'), quiet: true });
   if (S.rerouting) chips.push({ text: t('rerouting') });
   else if (S.rerouteFailed) chips.push({ text: t('rerouteFail') });
+  if (S.rerouteFailed && S.wayBack) chips.push({ text: t('wayBackChip', { distance: fmtDistance(S.wayBack.distance), dir: t(`dir${S.wayBack.point}`) }) });
   if (!S.sim) {
     if (S.gpsDenied) chips.push({ text: t('gpsDenied') });
     else if (Date.now() - S.lastFixAt > ((S.fix?.speed ?? 0) > 2 ? NO_GPS_MOVING : NO_GPS_STILL)) chips.push({ text: t('noGps') });
@@ -11600,6 +12327,7 @@ function useRoute(route) {
   motion.setRoute(route);
   startScene(route);
   S.cameras = placeCameras(route);
+  S.averages = averageOnRoute(route, S.averagePool || []);
   renderMapCameras();
   if (Date.now() - (S.cameraFetchedAt || 0) > CAMERA_REFETCH_MS) loadCameras(route);
   S.tolls = tollsOnRoute(route, S.tollPool || []);
@@ -11619,6 +12347,7 @@ function useRoute(route) {
   S.lastTrimS = null;
   S.lastSignKey = null;
   S.rerouteFailed = false;
+  S.wayBack = null;
   S.rerouteGap = 12000;
   mapView?.showRoutes([route], 0);
   S.rerouting = false;
@@ -11801,6 +12530,8 @@ function stopGuidance() {
   S.arriving = false;
   S.cameraCtrl?.abort();
   S.cameras = [];
+  S.averages = [];
+  S.averageEntry = null;
   S.featureCtrl?.abort();
   S.features = [];
   hideRest();
@@ -12273,6 +13004,11 @@ function renderPlanWarning(route) {
 function renderPlanWeather(route) {
   renderPlanWarning(route);
   renderPlanFog(route);
+  renderPlanSnow(route);
+  renderPlanQuake(route);
+  renderPlanDust(route);
+  renderPlanUnpaved(route);
+  renderPlanAlerts(route);
   renderPlanHeat(route);
   if (S.view === 'preview') renderMapWarnings();
   const row = $('plan-weather');
@@ -12339,6 +13075,163 @@ function sayFog(st) {
   if (S.fogSaid === key) return;
   S.fogSaid = key;
   speakText(t('fogSay', { distance: sayDistance(Math.max(ahead, 200), getLang()) }), { wait: voice.WAIT_NORMAL_MS });
+}
+
+/* ---------- Official warnings abroad ---------- */
+
+// The weather services' warnings in force on the way (alerts-world.js), asked
+// once per route that leaves Malaysia; MET Malaysia's own are in the rain row.
+function renderPlanAlerts(route) {
+  const row = $('plan-alerts');
+  if (!route?.coords || !route.countries || route.countries.every((c) => c.cc === 'MY')) { row.hidden = true; return; }
+  if (route.alerts === undefined) {
+    route.alerts = null;
+    const us = route.countries.some((c) => c.cc === 'US');
+    Promise.all([
+      worldAlerts(route).catch(() => []),
+      us ? usAlerts(route, (lng, lat) => countryNow(lng, lat) === 'US').catch(() => []) : [],
+    ]).then(([world, nws]) => {
+      route.alerts = [...nws, ...world].slice(0, 4);
+      if (route.alerts.length && S.view === 'preview' && S.routes[S.selected] === route) renderPlanAlerts(route);
+    });
+  }
+  const list = route.alerts || [];
+  row.hidden = !list.length;
+  if (row.hidden) return;
+  const lang = getLang();
+  $('plan-alerts-icon').innerHTML = UI.storm;
+  $('plan-alerts-title').textContent = t(list.length === 1 ? 'alertsOne' : 'alertsMany', { n: list.length });
+  const when = (ms) => new Intl.DateTimeFormat(localeOf(lang), { weekday: 'short', hour: 'numeric', minute: '2-digit' }).format(new Date(ms));
+  $('plan-alerts-list').replaceChildren(...list.map((a) => {
+    const li = document.createElement('li');
+    const what = document.createElement('b');
+    what.textContent = a.fire ? t('firesEvent') : `${a.event || a.headline}`;
+    const parts = a.fire ? [t('firesWhere', { km: a.fire.km }), 'NASA FIRMS'] : [a.area, a.expires ? t('alertUntil', { time: when(a.expires) }) : '', a.sender].filter(Boolean);
+    li.append(what, ` ${parts.join(' · ')}`);
+    if (a.severity === 'Extreme' || a.severity === 'Severe') li.classList.add('is-severe');
+    return li;
+  }));
+  $('plan-alerts-credit').textContent = t('alertsCredit');
+}
+
+/* ---------- Unpaved roads ---------- */
+
+// Where most roads are paved, unpaved ones aren't asked about.
+const PAVED = new Set(['MY', 'SG', 'BN', 'AT', 'BE', 'BG', 'HR', 'CY', 'CZ', 'DK', 'EE', 'FI', 'FR', 'DE', 'GR', 'HU', 'IE', 'IT', 'LV', 'LT', 'LU', 'MT', 'NL', 'PL', 'PT', 'RO', 'SK', 'SI', 'ES', 'SE', 'GB', 'NO', 'CH', 'JP', 'KR', 'TW', 'HK', 'MO', 'AE', 'QA', 'BH', 'IL']);
+
+// Unpaved stretches of the way (routing.js), asked once per route abroad, and
+// what rain does to them.
+function renderPlanUnpaved(route) {
+  const row = $('plan-unpaved');
+  const driving = S.mode === 'car' || S.mode === 'motorcycle';
+  if (!route?.coords || !driving || !route.countries) { row.hidden = true; return; }
+  if (route.unpaved === undefined) {
+    route.unpaved = null;
+    if (route.countries.some((c) => !PAVED.has(c.cc))) {
+      fetchUnpaved(route, { mode: S.mode }).then((list) => {
+        route.unpaved = list;
+        if (list.length && S.view === 'preview' && S.routes[S.selected] === route) renderPlanUnpaved(route);
+      }).catch(() => {});
+    }
+  }
+  const metres = (route.unpaved || []).reduce((sum, x) => sum + (x.to - x.from), 0);
+  row.hidden = metres < 2000;
+  if (row.hidden) return;
+  $('plan-unpaved-icon').innerHTML = UI.hazard;
+  $('plan-unpaved-title').textContent = t('unpavedTitle', { km: Math.round(metres / 1000) });
+  const rain = forecastFor(route)?.first;
+  $('plan-unpaved-detail').textContent = t(rain ? 'unpavedRain' : 'unpavedTip');
+}
+
+/* ---------- Dust and sand storms ---------- */
+
+// Asked once per route, only where dust storms happen (dust.js).
+function renderPlanDust(route) {
+  const row = $('plan-dust');
+  if (!route?.coords || onFoot() || !route.countries) { row.hidden = true; return; }
+  if (route.dust === undefined) {
+    route.dust = null;
+    if (route.countries.some((c) => DUST_BELT.has(c.cc))) {
+      const samples = routeSamples(route, 0);
+      fetch(dustUrl(samples)).then((res) => (res.ok ? res.json() : null)).then((json) => {
+        route.dust = json ? dustOn(json, samples) : null;
+        if (route.dust && S.view === 'preview' && S.routes[S.selected] === route) renderPlanDust(route);
+      }).catch(() => {});
+    }
+  }
+  const dust = route.dust;
+  row.hidden = !dust;
+  if (!dust) return;
+  const clock = fmtClock(new Date(dust.at), getLang());
+  const road = roadOver(route, Math.max(0, dust.s - 2000), Math.min(route.length, dust.s + 2000));
+  $('plan-dust-icon').innerHTML = UI.fog;
+  $('plan-dust-title').textContent = t(dust.kind === 'storm' ? 'dustStormTitle' : 'dustTitle');
+  const where = road ? t('snowWhere', { road, clock }) : t('snowWhereNoRoad', { distance: fmtDistance(dust.s), clock });
+  $('plan-dust-detail').textContent = `${where} ${t(dust.kind === 'storm' ? 'dustStormTip' : 'dustTip')}`;
+  $('plan-dust-credit').textContent = t('dustCredit');
+}
+
+/* ---------- Earthquakes ---------- */
+
+// Strong earthquakes near the way in the last two days (quakes.js), asked once
+// for the box around the routes, and again after ten minutes.
+function renderPlanQuake(route) {
+  const row = $('plan-quake');
+  if (!route?.coords || onFoot()) { row.hidden = true; return; }
+  const box = [Infinity, Infinity, -Infinity, -Infinity];
+  for (const r of S.routes) for (const [lng, lat] of r.coords) { box[0] = Math.min(box[0], lng); box[1] = Math.min(box[1], lat); box[2] = Math.max(box[2], lng); box[3] = Math.max(box[3], lat); }
+  const key = box.map((x) => Math.round(x)).join(',');
+  if (S.quakes?.key !== key || Date.now() - S.quakes.at > 600e3) {
+    S.quakes = { key, at: Date.now(), list: null };
+    fetch(quakeUrl(box)).then((res) => (res.ok ? res.json() : null)).then((json) => {
+      if (S.quakes?.key !== key) return;
+      S.quakes.list = json ? parseQuakes(json) : [];
+      if (S.view === 'preview' && S.routes[S.selected]) renderPlanQuake(S.routes[S.selected]);
+    }).catch(() => {});
+  }
+  const near = S.quakes.list ? quakeNear(S.quakes.list, route.coords) : null;
+  row.hidden = !near;
+  if (!near) return;
+  const lang = getLang();
+  const hours = Math.max(1, Math.round((Date.now() - near.quake.at) / 3600e3));
+  $('plan-quake-icon').innerHTML = UI.hazard;
+  $('plan-quake-title').textContent = t('quakeTitle', { mag: near.quake.mag.toFixed(1) });
+  $('plan-quake-detail').textContent = `${t('quakeWhere', { km: near.km, ago: fmtDuration(hours * 3600, lang) })} ${t('quakeTip')}`;
+  $('plan-quake-credit').textContent = t('quakeCredit');
+}
+
+/* ---------- Snow and ice ---------- */
+
+// Snow or ice forecast on the way (weather.js), when you'd be there, with the
+// winter tyre rule of the country it's in (road-rules.js).
+function renderPlanSnow(route) {
+  const row = $('plan-snow');
+  const snow = forecastFor(route)?.snow;
+  row.hidden = !snow;
+  if (!snow) return;
+  const lang = getLang();
+  const clock = fmtClock(new Date(snow.at), lang);
+  const road = roadOver(route, Math.max(0, snow.s - 2000), Math.min(route.length, snow.s + 2000));
+  const cc = countryAtS(route.countries, snow.s);
+  const winter = cc ? winterLine(cc, snow.at) : null;
+  $('plan-snow-icon').innerHTML = UI.storm;
+  $('plan-snow-title').textContent = t(snow.kind === 'snow' ? 'snowTitle' : 'iceTitle');
+  const where = road ? t('snowWhere', { road, clock }) : t('snowWhereNoRoad', { distance: fmtDistance(snow.s), clock });
+  $('plan-snow-detail').textContent = [where, t(snow.kind === 'snow' ? 'snowTip' : 'iceTip'), winter].filter(Boolean).join(' ');
+  $('plan-snow-credit').textContent = t('forecastBy');
+}
+
+// Said once, five kilometres before.
+function saySnow(st) {
+  if (S.settings.voiceLevel !== 'full' || S.simScrub || (S.sim && S.sim.factor >= SIM_FAST) || onFoot()) return;
+  const snow = S.weather?.routeId === S.route.id ? S.weather.rain?.snow : null;
+  if (!snow) return;
+  const ahead = snow.s - st.s;
+  if (ahead > 5000 || ahead < -1000 || st.distanceToNext < 400) return;
+  const key = `${S.route.id}:${Math.round(snow.s / 1000)}`;
+  if (S.snowSaid === key) return;
+  S.snowSaid = key;
+  speakText(t(snow.kind === 'snow' ? 'snowSay' : 'iceSay', { distance: sayDistance(Math.max(ahead, 200), getLang()) }), { wait: voice.WAIT_NORMAL_MS });
 }
 
 /* ---------- Heat ---------- */
@@ -13237,6 +14130,7 @@ function wire() {
   $('lights-say').addEventListener('change', (e) => setSetting('sayLights', e.target.checked));
   $('offline-on').addEventListener('change', (e) => setSetting('offlineMap', e.target.checked));
   $('roam-on').addEventListener('change', (e) => { setSetting('dataSaverAbroad', e.target.checked); onRoaming(); });
+  $('home-country').addEventListener('change', (e) => { setSetting('home', e.target.value); S.fxWorld = null; onRoaming(); });
   $('plan-savemap-go').addEventListener('click', saveMapNow);
   $('update-check').addEventListener('click', checkUpdateNow);
   $('welcome-ok').addEventListener('click', () => { $('welcome').hidden = true; clearTimeout(S.welcomeTimer); });
@@ -13249,6 +14143,8 @@ function wire() {
     }
   });
   $('report-btn').addEventListener('click', sendReport);
+  $('placecard-fuel-queue').addEventListener('click', () => sayFuelStation('fuelQueue'));
+  $('placecard-fuel-none').addEventListener('click', () => sayFuelStation('noFuel'));
   $('keep-trips').addEventListener('change', (e) => setSetting('keepTrips', e.target.checked));
   $('summary-open').addEventListener('click', openSummary);
   $('wrapped-close').addEventListener('click', () => history.back());
@@ -13334,12 +14230,14 @@ function wire() {
   $('plan-note-input').addEventListener('blur', saveNote);
   $('arrival-safe-send').addEventListener('click', sendArrivedSafe);
   $('simple-on').addEventListener('change', (e) => { setSetting('simple', e.target.checked); applySimple(); });
+  $('lite-on').addEventListener('change', (e) => setLite(e.target.checked));
   $('safe-name').addEventListener('change', (e) => setSetting('safeName', e.target.value.trim()));
   $('safe-phone').addEventListener('change', (e) => setSetting('safePhone', e.target.value.trim()));
   $('shelter-yes').addEventListener('click', takeShelter);
   $('shelter-no').addEventListener('click', hideShelter);
   $('road-alert').addEventListener('click', () => askNotHere(S.roadNear?.kind, S.roadNear));
-  $('camera-alert').addEventListener('click', () => askNotHere('camera', S.cameraNear));
+  // A danger zone has no camera to say isn't there.
+  $('camera-alert').addEventListener('click', () => { if (!S.cameraNear?.zone) askNotHere('camera', S.cameraNear); });
   $('mark-ask-yes').addEventListener('click', () => answerNotHere(true));
   $('mark-ask-no').addEventListener('click', () => answerNotHere(false));
   $('arrival-light-yes').addEventListener('click', () => answerLight(true));
@@ -13529,6 +14427,11 @@ function wire() {
     setSetting('radarMap', true);
     $('radar-map-on').checked = $('weather-radar-map').checked = true;
     renderRadarLayer();
+  });
+  $('plan-tollsabroad-avoid').addEventListener('click', () => {
+    const box = $('avoid-tolls');
+    box.checked = true;
+    box.dispatchEvent(new Event('change'));
   });
   $('avoid-tolls').addEventListener('change', (e) => {
     S.avoidTolls = e.target.checked;
@@ -16004,7 +16907,8 @@ async function main() {
   voice.setMuted(S.settings.muted);
   voice.setVoiceStyle(characterVoice(S.settings.voiceCharacter));
   voice.setVoiceCharacter(S.settings.voiceCharacter);
-  voice.checkHumanVoice();
+  voice.setVoiceLight(!!S.settings.lite);
+  if (!S.settings.lite) voice.checkHumanVoice();
   applyTheme();
   applyContrast();
   applySimple();

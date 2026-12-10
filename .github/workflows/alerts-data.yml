@@ -1,0 +1,42 @@
+# The official weather warnings in force around the world (scripts/alerts-data.mjs),
+# every hour, kept on the `alerts` branch as one commit that replaces the last,
+# so the history doesn't grow. The app reads them from there.
+name: Weather warnings
+
+on:
+  schedule:
+    - cron: '23 * * * *'    # every hour, at 23 minutes past
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/alerts-data.mjs'
+      - '.github/workflows/alerts-data.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: alerts-data
+  cancel-in-progress: true
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Gather the warnings
+        run: node scripts/alerts-data.mjs /tmp/out/alerts
+      - name: Replace the alerts branch
+        run: |
+          cd /tmp/out
+          git init -q -b alerts
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -qm "Weather warnings in force"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" alerts:alerts

@@ -1,5 +1,6 @@
 import { CONFIG } from './config.js';
 import { readableName } from './thai.js';
+import { parsePlusCode } from './pluscode.js';
 import { canBeInMall, mallAt, mallsNow, mallsWithin, sameAsMall, withMall } from './mall-data.js';
 
 const uniq = (list) => [...new Set(list.filter(Boolean))];
@@ -89,6 +90,9 @@ const MALLS_WAIT_MS = 1500;
 export async function searchPlaces(q, { near, signal, fetchImpl = (...a) => fetch(...a), malls = () => mallsWithin(MALLS_WAIT_MS) } = {}) {
   const coords = parseCoordinates(q);
   if (coords) return [coords];
+  // A Plus Code: "6PH57VP3+PR", or "7VP3+PR" near where you are.
+  const plus = parsePlusCode(q, near);
+  if (plus) return [plus];
   // Anywhere in the world: those nearer where you are (or the map is) first, and
   // the same asked without that, for a city or country far away (see mergeSearch).
   const params = new URLSearchParams({ q, limit: '10' });

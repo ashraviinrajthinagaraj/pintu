@@ -1,0 +1,45 @@
+# Builds data/carparks-sg.json: where each of Singapore's HDB car parks is, so
+# Pintu can show how many spaces each has free now. Car parks hardly move, so it
+# runs when its script does, by hand, and once a month.
+name: Singapore car parks
+
+on:
+  schedule:
+    - cron: '29 21 3 * *'    # the 4th of every month, 05:29 in Malaysia
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/carparks-data.mjs'
+      - '.github/workflows/carparks-data.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: carparks-data
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Build from data.gov.sg
+        run: node scripts/carparks-data.mjs
+      - name: Save if changed
+        run: |
+          git add data/carparks-sg.json
+          if git diff --cached --quiet; then
+            echo "No change."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update Singapore car parks from data.gov.sg"
+          git pull --rebase origin main
+          git push origin HEAD:main

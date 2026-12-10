@@ -37,6 +37,9 @@ let character = 'standard';
 let humanState = 'unknown';           // unknown, on, off, refused
 let stepBackUntil = 0;
 let restingUntil = 0;
+// Lite mode: the phone's own voice only, so nothing is downloaded to speak.
+let light = false;
+export const setVoiceLight = (on) => { light = !!on; };
 let ticket = 0;                       // the latest thing asked to be said
 let talking = 0;                      // how many lines are still being worked through
 let muteCount = 0;
@@ -154,7 +157,7 @@ const voiceServer = () => (CONFIG.humanVoices ? CONFIG.server : null);
 export const humanVoicesOffered = () => !!voiceServer();
 
 // The human voices speak Malay and English only.
-const humanPossible = () => !!voiceServer() && (lang === 'ms' || lang === 'en') && humanState !== 'off' && humanState !== 'refused' && Date.now() >= Math.max(stepBackUntil, restingUntil);
+const humanPossible = () => !light && !!voiceServer() && (lang === 'ms' || lang === 'en') && humanState !== 'off' && humanState !== 'refused' && Date.now() >= Math.max(stepBackUntil, restingUntil);
 
 function clipAddress(text, who = character, language = lang) {
   const q = new URLSearchParams({ v: SPEECH_VERSION, who, lang: language, text });
@@ -354,7 +357,7 @@ export function prepare(text, who = character) {
 /* ---------- Whether the human voice is available ---------- */
 
 export function humanVoice() {
-  if (!voiceServer() || (lang !== 'ms' && lang !== 'en')) return 'off';
+  if (light || !voiceServer() || (lang !== 'ms' && lang !== 'en')) return 'off';
   return Date.now() < restingUntil ? 'resting' : humanState;
 }
 

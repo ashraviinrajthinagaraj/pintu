@@ -46,6 +46,16 @@ countries (public domain), by `scripts/sides-data.mjs` through `.github/workflow
 Which countries keep left is listed in that script, checked against Wikipedia's "Left- and right-hand
 traffic".
 
+`countries/`: which country every point on land is in, in the same 10° squares: `index.json` lists
+the squares with land, and each square's file has every country's outline in it (its ISO code and
+rings, flat lists of longitude, latitude), cut to the square, simplified to about a kilometre from
+Natural Earth's 1:10m countries (public domain), islands under about 5 km² left out, by
+`scripts/countries-data.mjs` through `.github/workflows/countries-data.yml`.
+
+The weather warnings and fires aren't here: they change every hour, so they're on the `alerts`
+branch (`alerts/index.json` and a file for each 10° square with any), replaced each time by
+`.github/workflows/alerts-data.yml`, and read from raw.githubusercontent.com.
+
 `malls.json`: the outline of every mall in Malaysia, Singapore and Brunei that OpenStreetMap has as
 a building or an area (`shop=mall`), each as `[id, name, ring, …]`, a ring being whole numbers: the
 first point in hundred-thousandths of a degree (longitude, latitude), then each as the step from the

@@ -1,0 +1,42 @@
+# The bike and scooter share schemes of the world that publish GBFS
+# (scripts/gbfs-data.mjs), once a week, kept on the `gbfs` branch as one commit
+# that replaces the last, so the history doesn't grow. The app reads them from there.
+name: Bike share schemes
+
+on:
+  schedule:
+    - cron: '41 19 * * 0'    # Mondays, 03:41 in Malaysia
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/gbfs-data.mjs'
+      - '.github/workflows/gbfs-data.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: gbfs-data
+  cancel-in-progress: true
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Gather the schemes
+        run: node scripts/gbfs-data.mjs /tmp/out/gbfs
+      - name: Replace the gbfs branch
+        run: |
+          cd /tmp/out
+          git init -q -b gbfs
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -qm "Bike share schemes"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" gbfs:gbfs

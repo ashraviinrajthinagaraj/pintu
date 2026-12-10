@@ -7,6 +7,8 @@
 //   /speak?…       a line spoken by a character's human-sounding voice
 //   /transit?…     trips by bus, train and on foot, from Transitous (see transit.js)
 //   /departures?…  the next buses and trains from a stop, from Transitous (see departures.js)
+//   /gbfs?u=…      a bike share scheme's live counts, for the schemes whose feed a web
+//                  page can't read itself; only the sites in Pintu's own list (see gbfs.js)
 //   /photos?…      street-level photos of a place, from Mapillary (see photos.js)
 //   /ask?q=…       words the app's own lists didn't understand, as a search it can run,
 //                  from Gemini or else Workers AI (see ask.js)
@@ -34,6 +36,7 @@ import { fuelCheck, fuelRoute } from './fuel.js';
 import { allowedStart, followLink } from './links.js';
 import { transitRoute } from './transit.js';
 import { departuresRoute } from './departures.js';
+import { gbfsRoute } from './gbfs.js';
 import { photosCheck, photosRoute } from './photos.js';
 import { askCheck, askRoute } from './ask.js';
 
@@ -48,7 +51,7 @@ const HUB_MAX_BODY = 20000;
 const MOVE_MAX_BODY = 520000;     // a phone's things, moving to another phone
 const hubOf = (env) => env.HUB.get(env.HUB.idFromName('pintu'));
 
-const SERVER_VERSION = '2026-12-03.1';
+const SERVER_VERSION = '2026-12-10.1';
 
 // The page allowed to use this server.
 const ALLOWED_ORIGINS = ['https://ashraviinrajthinagaraj.github.io'];
@@ -754,6 +757,11 @@ async function handle(request, origin, env, ctx) {
   if (url.pathname === '/departures') {
     if (!allowed(request.headers.get('cf-connecting-ip') || 'unknown', 'departures')) return reply({ error: 'busy' }, origin, 429, { 'retry-after': '60' });
     return departuresRoute(url, origin, reply);
+  }
+
+  if (url.pathname === '/gbfs') {
+    if (!allowed(request.headers.get('cf-connecting-ip') || 'unknown', 'gbfs')) return reply({ error: 'busy' }, origin, 429, { 'retry-after': '60' });
+    return gbfsRoute(url, origin, reply);
   }
 
   if (url.pathname === '/ask') {

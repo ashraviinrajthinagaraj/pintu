@@ -129,6 +129,21 @@ export function fogOn(points) {
   return null;
 }
 
+// Snow and ice on the way (WMO weather codes, as Open-Meteo gives them): snow
+// (71–77, 85, 86), freezing drizzle or rain (56, 57, 66, 67), or wet at 0°C
+// or below. The first: { s, at, kind: 'snow' | 'ice', temp }, or null.
+const SNOW_CODES = new Set([71, 73, 75, 77, 85, 86]);
+const FREEZING_CODES = new Set([56, 57, 66, 67]);
+export function snowOn(points) {
+  for (const p of points) {
+    if (!p.known) continue;
+    const temp = Number.isFinite(p.temp) ? Math.round(p.temp) : null;
+    if (SNOW_CODES.has(p.code)) return { s: p.s, at: p.at, kind: 'snow', temp };
+    if (FREEZING_CODES.has(p.code) || (temp != null && temp <= 0 && p.mm > 0)) return { s: p.s, at: p.at, kind: 'ice', temp };
+  }
+  return null;
+}
+
 export function classify(p) {
   if (!p.known) return null;
   if (STORM_CODES.has(p.code) && p.chance >= 30) return 'storm';
@@ -158,7 +173,7 @@ export async function fetchRouteRain(route, fromS, { signal, fetchImpl = (...a) 
     return res.json();
   });
   const points = parseForecast(json, samples);
-  return { ...summariseRain(points), heat: heatOn(points), fog: fogOn(points) };
+  return { ...summariseRain(points), heat: heatOn(points), fog: fogOn(points), snow: snowOn(points) };
 }
 
 /* ---------- Official warnings ---------- */

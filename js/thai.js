@@ -8,6 +8,7 @@
 // rules of the script. A name read by the rules can be a letter or two from how
 // it's said, but is readable; the Thai is kept alongside.
 
+import { romanize } from './romanize.js';
 const CONSONANT = /[ก-รลว-ฮ]/;
 const LEAD = 'เแโใไ';
 const TONE = /[่-๋]/;
@@ -312,8 +313,12 @@ export const hasThai = (text) => THAI.test(String(text || ''));
 
 // A place's name to show and say: its own if it can be read here; for one in
 // Thai, its English name if it has one, else the Thai in English letters.
+// And names in other scripts (romanize.js): the English name where the map
+// has one, else spelt out in Latin letters where the script allows.
+const FOREIGN = /[^\u0000-\u024F\u1E00-\u1EFF\s\d\p{P}\p{S}]/u;
 export function readableName(name, english) {
-  if (!hasThai(name)) return name;
-  if (english && !hasThai(english)) return english;
-  return romanThai(name);
+  if (hasThai(name)) return english && !hasThai(english) && !FOREIGN.test(english) ? english : romanThai(name);
+  if (!name || !FOREIGN.test(name)) return name;
+  if (english && !FOREIGN.test(english)) return english;
+  return romanize(name) || name;
 }

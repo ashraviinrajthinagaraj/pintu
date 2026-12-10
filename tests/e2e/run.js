@@ -96,7 +96,7 @@ async function pickPlace(page, n = 0) {
   if (await page.locator('#placecard').isVisible()) await page.click('#placecard-go');
 }
 
-async function newApp(browser, { humanVoices = true, realAudio = false, tiles, hangAll = false, forecast, warnings, appServer, photonFeatures, url: startUrl, viewport = { width: 390, height: 844 }, stadia = 401, voices = [{ lang: 'ms-MY', name: 'Malay' }, { lang: 'en-GB', name: 'British' }], routeResponse, storage, mapFail, sw = 'block', scale = 1, locale = 'ms-MY', overpass = OVERPASS, alongData, solat, traffic, tomtom, fuel, init, hub, transit, terrain, radar, radarClock = () => Date.now(), haze, wiki, roads, roadways, corners, marine, sightsData, photonNear, photonWide, photonReverse, aladhan, driveThrus, air, malls } = {}) {
+async function newApp(browser, { humanVoices = true, realAudio = false, tiles, hangAll = false, forecast, warnings, appServer, photonFeatures, url: startUrl, viewport = { width: 390, height: 844 }, stadia = 401, voices = [{ lang: 'ms-MY', name: 'Malay' }, { lang: 'en-GB', name: 'British' }], routeResponse, storage, mapFail, sw = 'block', scale = 1, locale = 'ms-MY', overpass = OVERPASS, alongData, solat, traffic, tomtom, fuel, init, hub, transit, terrain, radar, radarClock = () => Date.now(), haze, wiki, roads, roadways, corners, marine, sightsData, photonNear, photonWide, photonReverse, aladhan, driveThrus, air, malls, daytime = false, advice, quakes, alerts, gbfs, prices, carparks } = {}) {
   const ctx = await browser.newContext({ viewport, deviceScaleFactor: scale, hasTouch: true, serviceWorkers: sw, locale, timezoneId: 'Asia/Kuala_Lumpur' });
   const log = { detours: [], roadways: [], corners: [], hours: [], dropoff: [], marine: [], sightsData: 0, wiki: [], haze: 0, sea: [], stadia: 0, alongData: 0, sgCameras: 0, transit: [], fossgis: [], matrix: [], compare: [], photon: [], photonWide: [], overpass: [], solat: [], aladhan: [], air: [], trace: [], tiles: [], forecast: [], warnings: 0, server: [], traffic: [], tomtom: [], fuel: [], hub: [], terrain: [], radar: [], errors: [], external: new Set() };
   // Never the real server: a stand-in if the test wants one, and otherwise as if there were none.
@@ -136,6 +136,8 @@ async function newApp(browser, { humanVoices = true, realAudio = false, tiles, h
     if (!malls) return route.fulfill({ status: 404, body: 'not found' });
     return route.fulfill({ contentType: 'application/json', body: serialiseMalls(compactMalls(malls, '2026-12-03')) });
   });
+  // Where Singapore's HDB car parks are: none unless a test gives them.
+  await ctx.route('**/data/carparks-sg.json', async (route) => (carparks ? route.fulfill({ json: carparks('lots') }) : route.fulfill({ status: 404, body: 'not found' })));
   // Land, ferries and airports for the way across the sea: the tests' rough world.
   await ctx.route('**/data/sea/**', async (route) => {
     const name = new URL(route.request().url()).pathname.split('/data/sea/')[1];
@@ -168,6 +170,16 @@ async function newApp(browser, { humanVoices = true, realAudio = false, tiles, h
       if (!answer) return route.fulfill({ status: tomtomPath.startsWith('/tiles/') ? 204 : 503, json: tomtomPath.startsWith('/tiles/') ? undefined : { error: 'no key' }, headers: CORS });
       if (answer.__status) return route.fulfill({ status: answer.__status, json: answer.__json || { error: 'refused' }, headers: CORS });
       return route.fulfill({ json: answer, headers: CORS });
+    }
+    if (host === 'api.data.gov.sg' && url.includes('/carpark-availability')) {
+      // HDB's car parks, how many spaces each has now, as the test says.
+      log.carparks = [...(log.carparks || []), url];
+      return carparks ? route.fulfill({ json: carparks('now'), headers: CORS }) : route.abort();
+    }
+    if (host === 'data.economie.gouv.fr' || host === 'api.e-control.at') {
+      // What each pump charges, in France and Austria.
+      log.prices = [...(log.prices || []), url];
+      return prices ? route.fulfill({ json: prices(new URL(url)), headers: CORS }) : route.abort();
     }
     if (host === 'api.data.gov.sg') {
       // Singapore's traffic cameras: the four at the two crossings, photos just taken.
@@ -251,6 +263,35 @@ async function newApp(browser, { humanVoices = true, realAudio = false, tiles, h
       const answer = transit ? await transit(url) : feedRT([]);
       if (answer.__status) return route.fulfill({ status: answer.__status, body: '', headers: CORS });
       return route.fulfill({ body: Buffer.from(answer), contentType: 'application/x-protobuf', headers: CORS });
+    }
+    if (host === 'www.seismicportal.eu') {
+      log.quakes = [...(log.quakes || []), url];
+      return quakes ? route.fulfill({ json: quakes(new URL(url)), headers: CORS }) : route.abort();
+    }
+    if ((host === 'raw.githubusercontent.com' && url.includes('/pintu/gbfs/gbfs/')) || host.endsWith('.gbfs.test')) {
+      // The bike share schemes by place, and each scheme's own feeds, as the test says.
+      log.gbfs = [...(log.gbfs || []), url];
+      const body = gbfs ? gbfs(url) : null;
+      return body ? route.fulfill({ json: body, headers: CORS }) : route.fulfill({ status: 404, body: '', headers: CORS });
+    }
+    if (host === 'raw.githubusercontent.com' && url.includes('/pintu/alerts/alerts/')) {
+      // The weather warnings in force: index.json and each square's, as the test says.
+      log.alerts = [...(log.alerts || []), url];
+      const name = url.split('/').pop();
+      const body = alerts ? alerts(name) : null;
+      return body ? route.fulfill({ json: body, headers: CORS }) : route.fulfill({ status: 404, body: '', headers: CORS });
+    }
+    if (host === 'www.gov.uk' && url.includes('/api/content/foreign-travel-advice/')) {
+      // The UK's travel advice, as the test says, or not answered.
+      log.advice = [...(log.advice || []), url];
+      return advice ? route.fulfill({ json: advice(url), headers: CORS }) : route.abort();
+    }
+    if (host === 'api.frankfurter.dev') {
+      // Frankfurter's rates for any base: so much of each for one of the base.
+      log.frankfurter = [...(log.frankfurter || []), url];
+      const base = new URL(url).searchParams.get('base');
+      const per = { EUR: { THB: 38.5, TRY: 49.1, MYR: 4.85 }, TRY: { THB: 0.784, EUR: 0.02037, MYR: 0.0988 } }[base] || {};
+      return route.fulfill({ json: Object.entries(per).map(([quote, rate]) => ({ date: '2026-12-09', base, quote, rate })), headers: CORS });
     }
     if (host === 'api.data.gov.my' && url.includes('exchangerates')) {
       // Bank Negara's noon rates: the baht and rupiah per 100, as some are given.
@@ -441,6 +482,9 @@ async function newApp(browser, { humanVoices = true, realAudio = false, tiles, h
   const page = await ctx.newPage();
   page.on('pageerror', (e) => log.errors.push(`pageerror: ${e.message}`));
   page.on('console', (m) => { if (m.type() === 'error' && !/Failed to load resource|net::ERR/.test(m.text())) log.errors.push(`console: ${m.text()}`); });
+  // Today at noon in Malaysia, the clock running on from there: for what
+  // depends on the time of day (which places are open, supper after 10 pm).
+  if (daytime) await page.clock.install({ time: new Date(`${new Date(Date.now() + 8 * 3600e3).toISOString().slice(0, 10)}T12:00:00+08:00`) });
   await page.goto(startUrl || ORIGIN);
   await page.waitForFunction(() => window.__map?.ready || document.querySelector('#map-problem:not([hidden])'));
   return { ctx, page, log };
@@ -908,10 +952,19 @@ await check('lost signal during a re-route keeps the trip going and keeps trying
   }, { t });
   await page.waitForFunction(() => /Masih mencuba/.test(document.getElementById('chips').textContent), null, { timeout: 45000 });
   assert.equal(await vis(page, '#nav-bar'), true);
+  // With no new route to be had, which way the planned one is: on the chip, and said once.
+  await page.evaluate(({ t }) => window.__gps.push(101.704, 3.15 + 275 / 111000, { speed: 10, heading: 0, time: t + 11000 }), { t });
+  await page.waitForFunction(() => /Laluan asal: \d+ m ke selatan/.test(document.getElementById('chips').textContent));
+  await page.waitForFunction(() => (window.__said || []).some((s) => /Laluan asal/.test(s.text)), null, { timeout: 5000 }).catch(() => {});
+  const all = (await said(page)).map((s) => s.text);
+  const told = all.filter((w) => /Laluan asal/.test(w));
+  assert.equal(told.length, 1, all.join(' | '));
+  assert.match(told[0], /^Laluan baharu belum dapat\. Laluan asal \d+ meter di belakang\.$/);
   // Back on the road, the warning clears without a new route.
   await page.evaluate(({ t }) => window.__gps.push(101.7045, 3.15, { speed: 10, heading: 90, time: t + 12000 }), { t });
   await page.waitForTimeout(100);
-  assert.doesNotMatch(await text(page, '#chips'), /Masih mencuba/);
+  assert.doesNotMatch(await text(page, '#chips'), /Masih mencuba|Laluan asal/);
+  assert.ok((await said(page)).some((s) => s.text === 'Kembali di laluan.'));
   assert.deepEqual(log.errors, []);
   await ctx.close();
 });
@@ -1614,6 +1667,53 @@ await check('saving an area: chosen in a frame on the map, too big said, every p
   await page.waitForFunction(() => document.querySelectorAll('#areas-list li').length === 0);
   await page.waitForFunction(async () => (await (await caches.open('pintu-areas-1')).keys()).length === 0);
   await page.waitForFunction(() => /dipadam$/.test(document.getElementById('toast')?.textContent || ''));
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
+await check('no signal: a search finds places and streets in an area saved for it', async () => {
+  const tiles = [{ id: 31, lng: 101.7012, lat: 3.1512, props: { name: 'Kedai Kopi Pak Ali', class: 'cafe', subclass: 'cafe' } }];
+  const { ctx, page, log } = await newApp(browser, { ...quiet, scale: 2, tiles });
+  await page.evaluate(() => { window.__map.sources.openmaptiles.tiles = ['https://tiles.openfreemap.org/planet/20251112_001001_pt/{z}/{x}/{y}.pbf']; });
+  await page.click('#btn-settings');
+  await page.waitForSelector('#settings:not([hidden])');
+  await page.locator('#area-new').scrollIntoViewIfNeeded();
+  await page.click('#area-new');
+  await page.waitForSelector('#area-frame', { state: 'visible' });
+  await page.evaluate(() => window.__map.jumpTo({ center: [101.7, 3.15], zoom: 14 }));
+  await page.waitForFunction(() => /^Lebih kurang \d+ MB$/.test(document.getElementById('area-size').textContent));
+  await page.click('#area-save');
+  await page.waitForSelector('#settings:not([hidden])');
+  await page.waitForFunction(() => /disimpan/.test(document.getElementById('toast')?.textContent || ''), null, { timeout: 20000 });
+  // Its names listed, kept with its pieces.
+  await page.waitForFunction(async () => (await (await caches.open('pintu-areas-1')).keys()).some((r) => r.url.includes('/area/names/')));
+  await page.click('#settings-back');
+  // No signal at all: the search server can't be reached.
+  await ctx.route(/photon\.komoot\.io/, (route) => route.abort('internetdisconnected'));
+  await page.click('#where');
+  await page.fill('#search-input', 'kopi ali');
+  await page.waitForFunction(() => /Tiada isyarat/.test(document.getElementById('search-status').textContent), null, { timeout: 20000 }).catch(async (e) => { throw new Error(`${e.message}; status ${await page.locator('#search-status').innerText()}`); });
+  assert.equal(await text(page, '#search-status'), 'Tiada isyarat. Daripada peta kawasan yang disimpan:');
+  assert.match(await text(page, '#search-results .place >> nth=0'), /^Kedai Kopi Pak Ali\s+Kafe, /);
+  void log;
+  await ctx.close();
+});
+
+await check('lite mode: lighter drawing, flat, no photos or tour guide, and everything put back when it\'s off', async () => {
+  const { ctx, page, log } = await newApp(browser, { ...quiet, storage: { 'pintu.safetySeen': 'true', 'pintu.settings': { photos: true, tour: true, view3d: true, saver: 'auto' } } });
+  await page.click('#btn-settings');
+  await page.waitForSelector('#settings:not([hidden])');
+  assert.equal(await text(page, '#set-lite-title'), 'Mod ringan');
+  await page.evaluate(() => { const b = document.getElementById('lite-on'); b.checked = true; b.dispatchEvent(new Event('change')); });
+  let set = await page.evaluate(() => JSON.parse(localStorage.getItem('pintu.settings')));
+  assert.deepEqual([set.lite, set.view3d, set.photos, set.tour, set.saver], [true, false, false, false, 'on']);
+  assert.equal(await page.isChecked('#photos-on'), false);
+  assert.equal(await page.isChecked('#tour-on'), false);
+  assert.equal(await text(page, '#btn-3d-idle'), '2D');
+  await page.evaluate(() => { const b = document.getElementById('lite-on'); b.checked = false; b.dispatchEvent(new Event('change')); });
+  set = await page.evaluate(() => JSON.parse(localStorage.getItem('pintu.settings')));
+  assert.deepEqual([!!set.lite, set.view3d, set.photos, set.tour, set.saver], [false, true, true, true, 'auto']);
+  assert.equal(await text(page, '#btn-3d-idle'), '3D');
   assert.deepEqual(log.errors, []);
   await ctx.close();
 });
@@ -3148,7 +3248,7 @@ await check('emergency abroad: in Hat Yai, Thailand\'s numbers on the SOS screen
   await page.waitForFunction(() => document.getElementById('sos-call').getAttribute('href') === 'tel:1669');
   assert.equal(await text(page, '#sos-call'), 'Telefon 1669');
   assert.equal(await text(page, '#sos-others'), 'Thailand: Polis 191 · Bomba 199');
-  assert.ok(log.photon.some((u) => u.includes('/reverse')), 'asked which country');
+  assert.ok(!log.photon.some((u) => u.includes('/reverse')), 'known from the countries\' outlines kept with the app, without asking');
   assert.deepEqual(log.errors, []);
   await ctx.close();
 });
@@ -3259,7 +3359,7 @@ await check('going to another country: on the plan, the clock there, who to call
   await planInThailand(page);
   await page.waitForSelector('#plan-country:not([hidden])');
   assert.equal(await text(page, '#plan-country-title'), 'Di Thailand');
-  assert.match(await text(page, '#plan-country-detail'), /^Jam di sana .+ lebih lewat daripada Malaysia\. Kecemasan: ambulans 1669, polis 191, bomba 199\. Had laju biasa, melainkan papan tanda kata lain: bandar 80, luar bandar 90, lebuh raya 120 km\/j\.$/);
+  assert.match(await text(page, '#plan-country-detail'), /^Jam di sana .+ lebih lewat daripada Malaysia\. Kecemasan: ambulans 1669, polis 191, bomba 199\. Had laju biasa, melainkan papan tanda kata lain: bandar 80, luar bandar 90, lebuh raya 120 km\/j\. Di pam, petrol ialah Gasohol 95 dan diesel ialah Diesel B7 \(ดีเซล\)\. E20 dan E85 .+ biasanya tidak menanggungnya\.$/);
   await page.waitForSelector('#plan-country-fx:not([hidden])');
   assert.match(await text(page, '#plan-country-fx'), /฿.*= RM\d+\.\d\d \(Bank Negara, 2026-11-24\)$/);
   await page.click('#plan-country-phrases-btn');
@@ -3328,11 +3428,12 @@ await check('over any border while driving: welcomed to Laos, with its side of t
 await check('halal abroad: a chain isn\'t taken as halal outside Malaysia, and the list says so', async () => {
   const food = (id, name, tags = {}, d = 0) => ({ type: 'node', id, lat: 7.0086 + d, lon: 100.4747 + d, tags: { amenity: 'restaurant', name, ...tags } });
   const overpass = { elements: [food(13, "McDonald's Hat Yai", { amenity: 'fast_food', brand: "McDonald's" }, 0.0015), food(15, 'Restoran Pak Din', { 'diet:halal': 'yes' }, 0.0025)] };
-  const { ctx, page, log } = await newApp(browser, { ...quiet, overpass, photonReverse: inCountry('TH') });
+  // At lunchtime: late at night, supper's picks come first by themselves.
+  const { ctx, page, log } = await newApp(browser, { ...quiet, overpass, photonReverse: inCountry('TH'), daytime: true });
   await page.click('#btn-locate');
   await page.evaluate(() => window.__gps.push(100.4747, 7.0086, { accuracy: 10 }));
   await page.click('.explore-chip[data-cat="food"]');
-  await page.waitForSelector('#explore-list .place');
+  await page.waitForSelector('#explore-list .place').catch(async (e) => { throw new Error(`${e.message}; status: ${await page.locator('#explore-status').innerText().catch(() => '?')}; overpass ${log.overpass.length}; photon ${log.photon.join(' ')}; errors ${log.errors.join(' ')}`); });
   await page.click('#explore-halal-btn');
   await page.waitForFunction(() => document.querySelector('#explore-list .halal-mark'));
   const names = await page.$$eval('#explore-list .place', (els) => els.map((b) => [b.querySelector('strong').textContent, b.querySelector('.halal-mark')?.textContent || '']));
@@ -5394,7 +5495,7 @@ await check('halal only: food marked halal first, then likely halal, none marked
     food(14, 'Warung Pak Abu', { cuisine: 'malay' }, 0.002),
     food(15, 'Restoran Seri Melayu', { 'diet:halal': 'yes' }, 0.0025),
   ] };
-  const { ctx, page, log } = await newApp(browser, { ...quiet, scale: 2, overpass });
+  const { ctx, page, log } = await newApp(browser, { daytime: true, ...quiet, scale: 2, overpass });
   await page.click('#btn-locate');
   await page.evaluate(([lng, lat]) => window.__gps.push(lng, lat, { accuracy: 10 }), P.a);
   await page.click('.explore-chip[data-cat="food"]');
@@ -5438,7 +5539,7 @@ await check('food: how sure each place is open, on the list and the map, and sup
     foodAt(23, 'Restoran Ali Maju', { cuisine: 'indian_muslim' }, 0.0015),
     foodAt(24, 'Kedai Senyap', {}, 0.002),
   ] };
-  const { ctx, page, log } = await newApp(browser, { ...quiet, overpass });
+  const { ctx, page, log } = await newApp(browser, { daytime: true, ...quiet, overpass });
   await openFood(page);
   await page.waitForFunction(() => document.querySelectorAll('#explore-list .place[data-open]').length === 4);
   const all = await rows(page);
@@ -5497,7 +5598,7 @@ await check('halal: "no pork, no lard" too, when asked for, after the halal ones
     foodAt(42, 'Restoran Seri Melayu', { 'diet:halal': 'yes' }, 0.001),
     foodAt(43, 'Kedai Kopi Lim', {}, 0.0015),
   ] };
-  const { ctx, page, log } = await newApp(browser, { ...quiet, overpass });
+  const { ctx, page, log } = await newApp(browser, { daytime: true, ...quiet, overpass });
   await openFood(page);
   await page.click('#explore-halal-btn');
   await page.waitForFunction(() => document.querySelector('#explore-list .halal-mark'));
@@ -5517,7 +5618,7 @@ await check('halal: "no pork, no lard" too, when asked for, after the halal ones
 await check('a food place\'s card: how sure it\'s open, "Dah buka?" there for a stamp and points, kept to try, back to the list', async () => {
   const fresh = standInHub();
   const overpass = { elements: [foodAt(51, 'Kopitiam Lama', { cuisine: 'coffee_shop', opening_hours: '24/7' }, 0.0004), foodAt(52, 'Restoran Jauh', { cuisine: 'malay' }, 0.004)] };
-  const { ctx, page, log } = await newApp(browser, { ...quiet, overpass, hub: fresh });
+  const { ctx, page, log } = await newApp(browser, { daytime: true, ...quiet, overpass, hub: fresh });
   await openFood(page);
   await page.waitForFunction(() => document.querySelectorAll('#explore-list .place[data-open]').length === 2);
   // The far one: not there, so no "Dah buka?" from here.
@@ -5565,7 +5666,7 @@ await check('makan apa?: picked from those open, spun again, and gone to', async
     foodAt(61, 'Restoran Satu', { opening_hours: '24/7' }, 0.0004), foodAt(62, 'Restoran Dua', { opening_hours: '24/7' }, 0.0008),
     foodAt(63, 'Restoran Tiga', { opening_hours: '24/7' }, 0.0012), foodAt(64, 'Kafe Tutup', { opening_hours: 'Mo-Su 00:00-00:01' }, 0.0016),
   ] };
-  const { ctx, page, log } = await newApp(browser, { ...quiet, overpass });
+  const { ctx, page, log } = await newApp(browser, { daytime: true, ...quiet, overpass });
   await openFood(page);
   await page.waitForFunction(() => document.querySelectorAll('#explore-list .place[data-open]').length === 4);
   if (await page.getAttribute('#food-supper', 'aria-pressed') === 'true') await page.click('#food-supper');
@@ -5593,7 +5694,7 @@ await check('makan apa?: picked from those open, spun again, and gone to', async
 await check('where we makan?: a room from the list, a friend votes by the link, the most wanted wins', async () => {
   const fresh = standInHub();
   const overpass = { elements: [foodAt(71, 'Nasi Kandar Pelita', { cuisine: 'nasi_kandar', 'diet:halal': 'yes' }, 0.0004), foodAt(72, 'Kedai Kopi Lim', {}, 0.0008), foodAt(73, 'Warung Pak Abu', { cuisine: 'malay' }, 0.0012)] };
-  const { ctx, page, log } = await newApp(browser, { ...quiet, overpass, hub: fresh });
+  const { ctx, page, log } = await newApp(browser, { daytime: true, ...quiet, overpass, hub: fresh });
   await openFood(page);
   await page.waitForFunction(() => document.querySelectorAll('#explore-list .place[data-open]').length === 3);
   await page.click('#food-room');
@@ -5614,7 +5715,7 @@ await check('where we makan?: a room from the list, a friend votes by the link, 
   await page.click('#foodroom-yes');
   await page.waitForSelector('#foodroom-tally:not([hidden])');
   // A friend opens the link and swipes: right for Warung Pak Abu.
-  const friend = await newApp(browser, { ...quiet, hub: fresh, url: `${ORIGIN}?makan=${code}` });
+  const friend = await newApp(browser, { daytime: true, ...quiet, hub: fresh, url: `${ORIGIN}?makan=${code}` });
   await friend.page.waitForSelector('#foodroom-card:not([hidden])');
   await friend.page.click('#foodroom-no');
   await friend.page.click('#foodroom-no');
@@ -5644,7 +5745,7 @@ await check('hidden gems and the places to try: their own lists, in place of wha
     foodAt(83, 'Kedai Tanpa Apa', {}, 0.0012),
   ] };
   const tryList = [{ key: 'node/99', id: 'node/99', name: 'Warung Nun Jauh', lng: P.a[0] + 0.01, lat: P.a[1] + 0.01, cuisine: 'malay', added: 1 }];
-  const { ctx, page, log } = await newApp(browser, { ...quiet, overpass, storage: { ...quiet.storage, 'pintu.nakCuba': tryList } });
+  const { ctx, page, log } = await newApp(browser, { daytime: true, ...quiet, overpass, storage: { ...quiet.storage, 'pintu.nakCuba': tryList } });
   await openFood(page);
   await page.waitForFunction(() => document.querySelectorAll('#explore-list .place[data-open]').length === 3);
   await page.click('#food-gems');
@@ -7523,6 +7624,480 @@ await check('speed cameras: none answered means no warnings, and no fuss', async
   await ctx.close();
 });
 
+/* ---------- The road ahead, anywhere ---------- */
+
+await check('a lower limit ahead: the next sign shown, and said once if you\'re faster than it', async () => {
+  const trip = prepareTrip(cityTrip());
+  const { ctx, page, log } = await newApp(browser, { ...quiet, scale: 2 });
+  log.laneCounts = { edges: [{ length: 1, lane_count: 2, speed_limit: 90 }, { length: 10, lane_count: 2, speed_limit: 60 }] };
+  await toNav(page);
+  await roll(page, trip, 0, 400, 12);
+  await page.waitForFunction(() => document.getElementById('speed-limit').textContent === '90');
+  assert.equal(await vis(page, '#limit-next'), false, 'nothing lower ahead yet');
+  await roll(page, trip, 400, 760, 25);
+  await page.waitForSelector('#limit-next:not([hidden])');
+  assert.equal(await text(page, '#limit-next-sign'), '60');
+  assert.match(await text(page, '#limit-next-distance'), /^\d+ m$/);
+  await page.screenshot({ path: `${shots}/57b-limit-next.png` });
+  await roll(page, trip, 760, 950, 25);
+  const words = (await said(page)).map((x) => x.text).filter((x) => /Had laju turun/.test(x));
+  assert.equal(words.length, 1, JSON.stringify(words));
+  assert.match(words[0], /^Had laju turun ke 60 dalam \d+ meter\.$/);
+  await roll(page, trip, 950, 1150, 16);
+  assert.equal(await vis(page, '#limit-next'), false, 'gone once it\'s the limit');
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
+await check('animals on the road: a crossing the map has, shown with the animal and said once', async () => {
+  const trip = prepareTrip(cityTrip());
+  const [lng, lat] = pointAt(trip, 700);
+  const overpass = (q) => (/animal_crossing/.test(q) ? { elements: [{ type: 'node', id: 77, lat, lon: lng, tags: { hazard: 'animal_crossing', 'hazard:animal': 'camel' } }] } : OVERPASS);
+  const { ctx, page, log } = await newApp(browser, { ...quiet, scale: 2, overpass });
+  await toNav(page);
+  for (let i = 0; i < 80 && !log.overpass.some((b) => decodeURIComponent(b).includes('animal_crossing')); i++) await page.waitForTimeout(50);
+  await page.waitForTimeout(300);
+  await roll(page, trip, 0, 150, 12);
+  assert.equal(await vis(page, '#road-alert'), false, 'not yet');
+  await roll(page, trip, 150, 520, 12);
+  await page.waitForSelector('#road-alert:not([hidden])');
+  assert.match(await page.getAttribute('#road-alert', 'aria-label'), /^Lintasan unta dalam \d+ m$/);
+  await roll(page, trip, 520, 650, 12);
+  const words = (await said(page)).map((x) => x.text).filter((x) => /unta/.test(x));
+  assert.equal(words.length, 1, JSON.stringify(words));
+  assert.match(words[0], /^Awas unta melintas dalam \d+ meter\.$/);
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
+await check('an average speed check: said before it, then your average and what\'s left, in red when over', async () => {
+  const trip = prepareTrip(cityTrip());
+  const [a, b] = [pointAt(trip, 600), pointAt(trip, 2600)];
+  const zone = { type: 'relation', id: 66, tags: { type: 'enforcement', enforcement: 'average_speed', maxspeed: '50' }, members: [
+    { type: 'node', ref: 1, role: 'from', lat: a[1], lon: a[0] }, { type: 'node', ref: 2, role: 'to', lat: b[1], lon: b[0] }] };
+  const overpass = (q) => (/average_speed/.test(q) ? { elements: [zone] } : OVERPASS);
+  const { ctx, page, log } = await newApp(browser, { ...quiet, scale: 2, overpass });
+  await toNav(page);
+  for (let i = 0; i < 100 && !log.overpass.some((x) => decodeURIComponent(x).includes('average_speed')); i++) await page.waitForTimeout(50);
+  await page.waitForTimeout(300);
+  await roll(page, trip, 0, 350, 12);
+  await page.waitForSelector('#camera-alert.is-average:not([hidden])');
+  assert.match(await text(page, '#camera-alert'), /^Semakan purata dalam \d+ m\s*50$/);
+  const words = (await said(page)).map((x) => x.text).filter((x) => /purata/.test(x));
+  assert.equal(words.length, 1, JSON.stringify(words));
+  assert.match(words[0], /^Semakan laju purata dalam \d+ meter, sepanjang 2 kilometer\. Kekalkan purata bawah 50 sepanjang jalan\.$/);
+  // In it at 72 km/h: over on average.
+  await roll(page, trip, 350, 1300, 20);
+  await page.waitForFunction(() => /Purata \d+/.test(document.getElementById('camera-alert').textContent));
+  assert.match(await text(page, '#camera-alert'), /^Purata 7\d, 1[.,]\d km lagi\s*50$/);
+  assert.equal(await page.locator('#camera-alert.is-over').count(), 1);
+  await page.screenshot({ path: `${shots}/57c-average.png` });
+  await roll(page, trip, 1300, 2700, 20);
+  assert.equal(await page.locator('#camera-alert.is-average:not([hidden])').count(), 0, 'over at its end');
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
+// Abroad: from a start there to a place there.
+async function planTo(page, from, q) {
+  await page.evaluate(([lng, lat]) => window.__gps.push(lng, lat, { accuracy: 10 }), from);
+  await page.click('#where');
+  await page.fill('#search-input', q);
+  await page.waitForSelector('#search-results .place');
+  await pickPlace(page);
+  await page.waitForSelector('.route-opt');
+}
+const placeAt = ([lng, lat], name, cc) => [{ type: 'Feature', geometry: { type: 'Point', coordinates: [lng, lat] }, properties: { name, osm_key: 'place', osm_value: 'town', countrycode: cc } }];
+
+await check('bikes in Paris: each dock with what is there now, scooters in the street, and a scheme read through the server', async () => {
+  const paris = [2.3522, 48.8566];
+  const scheme = (id, cors, extra = {}) => ({ id, name: id === 'velib' ? 'Vélib\' Métropole' : 'Lime', box: [2.2, 48.8, 2.5, 48.95], cors, ...extra });
+  const feeds = {
+    '18_13.json': { systems: [
+      scheme('velib', true, { info: 'https://velib.gbfs.test/info', status: 'https://velib.gbfs.test/status', types: 'https://velib.gbfs.test/types' }),
+      scheme('lime', false, { vehicles: 'https://lime.gbfs.test/vehicles', types: 'https://lime.gbfs.test/types' }),
+    ] },
+    'https://velib.gbfs.test/info': { data: { stations: [
+      { station_id: '1', name: 'Hôtel de Ville', lat: 48.8572, lon: 2.3527 },
+      { station_id: '2', name: 'Rivoli - Châtelet', lat: 48.8585, lon: 2.3472 },
+    ] } },
+    'https://velib.gbfs.test/status': { data: { stations: [
+      { station_id: '1', num_bikes_available: 6, num_docks_available: 11, is_renting: 1, vehicle_types_available: [{ vehicle_type_id: 'm', count: 4 }, { vehicle_type_id: 'e', count: 2 }] },
+      { station_id: '2', num_bikes_available: 0, num_docks_available: 25, is_renting: 1, vehicle_types_available: [] },
+    ] } },
+    'https://velib.gbfs.test/types': { data: { vehicle_types: [{ vehicle_type_id: 'm', form_factor: 'bicycle', propulsion_type: 'human' }, { vehicle_type_id: 'e', form_factor: 'bicycle', propulsion_type: 'electric_assist' }] } },
+    'https://lime.gbfs.test/types': { data: { vehicle_types: [{ vehicle_type_id: 's', form_factor: 'scooter_standing', propulsion_type: 'electric' }] } },
+    'https://lime.gbfs.test/vehicles': { data: { vehicles: [
+      { vehicle_id: 'a', lat: 48.8569, lon: 2.3524, vehicle_type_id: 's', current_range_meters: 14000 },
+      { vehicle_id: 'b', lat: 48.858, lon: 2.354, vehicle_type_id: 's', current_range_meters: 8000 },
+    ] } },
+  };
+  const gbfs = (url) => feeds[url.split('/pintu/gbfs/gbfs/')[1]] || feeds[url] || null;
+  // Lime doesn't let web pages read it: asked through Pintu's server.
+  const appServer = (url) => (url.pathname === '/gbfs' ? feeds[url.searchParams.get('u')] || null : null);
+  // A bike shop on the map too, and the Vélib' dock the map has as well, shown once.
+  const overpass = (q) => (/bicycle_rental/.test(q) ? { elements: [
+    { type: 'node', id: 901, lat: 48.85721, lon: 2.35271, tags: { amenity: 'bicycle_rental', name: 'Vélib\' 4010', network: 'Vélib\'' } },
+    { type: 'node', id: 902, lat: 48.8545, lon: 2.3555, tags: { amenity: 'bicycle_rental', name: 'Paris Bike Tour', rental: 'city_bike' } },
+  ] } : { elements: [] });
+  const { ctx, page, log } = await newApp(browser, { ...quiet, scale: 2, overpass, gbfs, appServer, photonReverse: inCountry('FR') });
+  await page.evaluate(([lng, lat]) => window.__gps.push(lng, lat, { accuracy: 10 }), paris);
+  await page.click('.explore-chip[data-cat="food"]');
+  await page.locator('#explore-cats .cat', { hasText: 'Basikal' }).click();
+  await page.waitForFunction(() => /Ruang untuk pulang/.test(document.getElementById('explore-list').textContent)).catch(async (e) => { throw new Error(`${e.message}; list ${await page.locator('#explore-list').innerText()}; status ${await page.locator('#explore-status').innerText()}; gbfs ${(log.gbfs || []).join(' ')}; server ${log.server.join(' ')}`); });
+  await page.waitForFunction(() => document.querySelectorAll('#explore-list .place').length === 4);
+  const rows = await page.$$eval('#explore-list .place', (b) => b.map((x) => [x.querySelector('strong').textContent, x.querySelector('span').textContent]));
+  assert.deepEqual(rows.map((r) => r[0]), ['Lime', 'Hôtel de Ville', 'Paris Bike Tour', 'Rivoli - Châtelet']);
+  assert.match(rows[0][1], /^\d+ m · Skuter: 2 dalam 500 m · boleh pergi kira-kira 14 km$/);
+  assert.match(rows[1][1], /^\d+ m · Vélib' Métropole · Basikal: 4 · Basikal elektrik: 2 · Ruang untuk pulang: 11$/);
+  assert.match(rows[2][1], /^\d+ m · Sewa basikal$/);
+  assert.match(rows[3][1], /· Tiada untuk diambil sekarang · Ruang untuk pulang: 25$/);
+  assert.match(await text(page, '#explore-ask'), /Kiraan semasa daripada Vélib' Métropole/);
+  assert.ok(log.server.some((u) => u.includes('/gbfs?u=') && u.includes('lime.gbfs.test')), log.server.join(' '));
+  assert.ok(!(log.gbfs || []).some((u) => u.startsWith('https://lime.gbfs.test')), 'never straight to a scheme that doesn\'t allow it');
+  await page.screenshot({ path: `${shots}/bikes-paris.png` });
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
+await check('pump prices in France: on the list of stations near you and on the station\'s card, from the government\'s own list', async () => {
+  const here = [2.3522, 48.8566];
+  const maj = new Date(Date.now() - 3 * 3600e3).toISOString();
+  const prices = () => ({ results: [{ id: 75004001, adresse: '12 quai de la Rapée', ville: 'Paris', geom: { lon: 2.3532, lat: 48.8572 }, gazole_prix: 2.125, gazole_maj: maj, e10_prix: 1.865, e10_maj: maj, sp98_prix: 1.965, sp98_maj: maj }] });
+  const overpass = (q) => (/"fuel"/.test(q) ? { elements: [
+    { type: 'node', id: 991, lat: 48.85721, lon: 2.35322, tags: { amenity: 'fuel', name: 'TotalEnergies Rapée', brand: 'TotalEnergies' } },
+    { type: 'node', id: 992, lat: 48.8620, lon: 2.3600, tags: { amenity: 'fuel', name: 'Esso Marais' } },
+  ] } : { elements: [] });
+  const station = [{ type: 'Feature', geometry: { type: 'Point', coordinates: [2.35322, 48.85721] }, properties: { name: 'TotalEnergies Rapée', osm_key: 'amenity', osm_value: 'fuel', city: 'Paris', countrycode: 'FR' } }];
+  const { ctx, page, log } = await newApp(browser, { ...quiet, scale: 2, overpass, prices, photonReverse: inCountry('FR'), photonFeatures: station });
+  await page.evaluate(([lng, lat]) => window.__gps.push(lng, lat, { accuracy: 10 }), here);
+  await page.click('.explore-chip[data-cat="food"]');
+  await page.locator('#explore-cats .cat', { hasText: 'Minyak' }).first().click();
+  await page.waitForFunction(() => /Gazole/.test(document.getElementById('explore-list').textContent)).catch(async (e) => { throw new Error(`${e.message}; list ${await page.locator('#explore-list').innerText()}; prices ${(log.prices || []).join(' ')}`); });
+  const rows = await page.$$eval('#explore-list .place', (b) => b.map((x) => x.textContent));
+  assert.match(rows[0], /^TotalEnergies Rapée\d+ m · Gazole €2\.125 · SP95-E10 €1\.865/);
+  assert.doesNotMatch(rows[1], /€/, 'no price for a station not on the list');
+  // Its card, found by searching.
+  await page.click('#explore-back');
+  await page.click('#where');
+  await page.fill('#search-input', 'total');
+  await page.waitForSelector('#search-results .place');
+  await page.locator('#search-results .place').first().click();
+  await page.waitForSelector('#placecard-fuel-prices:not([hidden])');
+  assert.equal(await text(page, '#placecard-fuel-prices'), 'Gazole €2.125 · SP95-E10 €1.865 · SP98 €1.965 (prix-carburants.gouv.fr, ditukar 3 j lalu)');
+  assert.equal(await vis(page, '#placecard-fuel-say'), false, 'no server, so no reports to send');
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
+await check('parking in Singapore: HDB\'s car parks by where you\'re going, with how many spaces each has now', async () => {
+  const from = [103.8400, 1.2900], to = [103.8547, 1.3015];
+  const route = () => ({ trip: buildTrip(from, [{ to, type: 1, street: 'Victoria Street', kph: 50 }]) });
+  const stamp = new Date(Date.now() + 8 * 3600e3 - 60e3).toISOString().slice(0, 19);
+  const carparks = (what) => (what === 'lots'
+    ? { lots: [['ACB', 1.30106, 103.85412, 'BLK 270/271 ALBERT CENTRE BASEMENT CAR PARK'], ['FAR', 1.35, 103.9, 'FAR AWAY']] }
+    : { items: [{ carpark_data: [{ carpark_number: 'ACB', update_datetime: stamp, carpark_info: [{ lot_type: 'C', lots_available: '103', total_lots: '105' }] }] }] });
+  const { ctx, page, log } = await newApp(browser, { ...quiet, scale: 2, overpass: { elements: [] }, alongData: () => ({ elements: [] }), routeResponse: route, photonFeatures: placeAt(to, 'Albert Centre', 'SG'), carparks });
+  await planTo(page, from, 'albert');
+  await page.waitForFunction(() => /berdekatan/.test(document.getElementById('plan-parking-detail')?.textContent || '') && !document.getElementById('plan-parking-wrap').hidden).catch(async (e) => { throw new Error(`${e.message}; detail ${await page.locator('#plan-parking-detail').innerText().catch(() => '?')}; carparks ${(log.carparks || []).length}`); });
+  await page.click('#plan-parking');
+  await page.waitForSelector('#parking-list:not([hidden])');
+  assert.match(await text(page, '#parking-list li >> nth=0'), /^Blk 270\/271 Albert Centre Basement Car Park\s+\d+ m dari destinasi · Petak kosong sekarang: 103 daripada 105$/);
+  assert.equal(await text(page, '#parking-list li >> nth=-1'), 'Petak kosong semasa daripada HDB, data.gov.sg');
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
+await check('camera laws: none in Switzerland, and the plan says why', async () => {
+  const from = [8.45, 47.37], to = [8.75, 47.37];
+  const trip = prepareTrip(buildTrip(from, [{ to, type: 1, street: 'A1', kph: 100 }]));
+  const cam = pointAt(trip, 3000);
+  const overpass = (q) => (/speed_camera/.test(q) ? { elements: [{ type: 'node', id: 41, lat: cam[1], lon: cam[0], tags: { highway: 'speed_camera', maxspeed: '100' } }] } : { elements: [] });
+  const { ctx, page, log } = await newApp(browser, { ...quiet, scale: 2, overpass, alongData: () => ({ elements: [] }), routeResponse: () => ({ trip: buildTrip(from, [{ to, type: 1, street: 'A1', kph: 100 }]) }), photonFeatures: placeAt(to, 'Winterthur', 'CH') });
+  await planTo(page, from, 'winterthur');
+  await page.waitForSelector('#plan-laws:not([hidden])', { timeout: 15000 });
+  assert.equal(await text(page, '#plan-laws-title'), 'Undang-undang di laluan');
+  const ch = await page.evaluate(() => new Intl.DisplayNames(['ms'], { type: 'region' }).of('CH'));
+  assert.ok((await text(page, '#plan-laws-list')).startsWith(`${ch}: Amaran kamera laju tidak dibenarkan di sini, jadi Pintu tidak memberinya. `));
+  await page.waitForTimeout(1500);
+  assert.equal(await page.locator('.route-opt .tag-cam').count(), 0, 'not counted');
+  await page.click('#start');
+  if (await page.locator('#safety').isVisible()) await page.click('#safety-ok');
+  await page.waitForSelector('#nav-bar');
+  await page.waitForTimeout(800);
+  await roll(page, trip, 0, 3200, 28, 2);
+  assert.equal(await vis(page, '#camera-alert'), false);
+  assert.ok(!(await said(page)).some((x) => /Kamera/.test(x.text)));
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
+await check('camera laws: France\'s danger zones, never a camera\'s place', async () => {
+  const from = [4.80, 45.70], to = [4.95, 45.70];
+  const route = () => ({ trip: buildTrip(from, [{ to, type: 1, street: 'D383', kph: 80 }]) });
+  const trip = prepareTrip(route().trip);
+  const cam = pointAt(trip, 2500);
+  const overpass = (q) => (/speed_camera/.test(q) ? { elements: [{ type: 'node', id: 42, lat: cam[1], lon: cam[0], tags: { highway: 'speed_camera', maxspeed: '80' } }] } : { elements: [] });
+  const { ctx, page, log } = await newApp(browser, { ...quiet, scale: 2, overpass, alongData: () => ({ elements: [] }), routeResponse: route, photonFeatures: placeAt(to, 'Meyzieu', 'FR') });
+  await planTo(page, from, 'meyzieu');
+  await page.waitForSelector('#plan-laws:not([hidden])', { timeout: 15000 });
+  assert.match(await text(page, '#plan-laws-list'), /: Hanya zon bahaya boleh ditunjukkan di sini/);
+  await page.click('#start');
+  if (await page.locator('#safety').isVisible()) await page.click('#safety-ok');
+  await page.waitForSelector('#nav-bar');
+  for (let i = 0; i < 100 && !log.overpass.some((x) => decodeURIComponent(x).includes('speed_camera')); i++) await page.waitForTimeout(50);
+  await page.waitForTimeout(800);
+  await roll(page, trip, 0, 1500, 25, 2);
+  await roll(page, trip, 1500, 1800, 20);
+  await page.waitForSelector('#camera-alert.is-zone:not([hidden])');
+  assert.match(await text(page, '#camera-alert'), /^Zon dalam \d+ m/);
+  const words = (await said(page)).map((x) => x.text).filter((x) => /Zon bahaya/.test(x));
+  assert.equal(words.length, 1, JSON.stringify(words));
+  assert.match(words[0], /^Zon bahaya dalam \d+ meter, sepanjang 2 kilometer\.$/, 'the zone\'s length, never where the camera is');
+  await roll(page, trip, 1800, 2300, 20);
+  assert.match(await text(page, '#camera-alert'), /^Zon, 1[.,]\d km lagi/);
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
+await check('the rules in Turkey: what must be in the car, alcohol, and tolls by HGS only, with a way round', async () => {
+  const from = [28.98, 41.04], to = [29.40, 40.80];
+  const route = () => ({ trip: buildTrip(from, [{ to, type: 1, street: 'O-4', kph: 110, toll: true }], { has_toll: true }) });
+  const { ctx, page, log } = await newApp(browser, { ...quiet, scale: 2, overpass: { elements: [] }, alongData: () => ({ elements: [] }), routeResponse: route, photonFeatures: placeAt(to, 'Gebze', 'TR') });
+  await planTo(page, from, 'gebze');
+  await page.waitForSelector('#plan-laws:not([hidden])', { timeout: 15000 });
+  const tr = await page.evaluate(() => new Intl.DisplayNames(['ms'], { type: 'region' }).of('TR'));
+  const laws = await text(page, '#plan-laws-list');
+  assert.ok(laws.startsWith(`${tr}: `), laws);
+  assert.match(laws, /Had alkohol 0\.05% /);
+  assert.match(laws, /Wajib ada dalam kereta: kit pertolongan cemas, alat pemadam api, dua segi tiga amaran\./);
+  await page.waitForSelector('#plan-tollsabroad:not([hidden])');
+  assert.equal(await text(page, '#plan-tollsabroad-title'), 'Bayaran jalan di sana');
+  assert.match(await text(page, '#plan-tollsabroad-list'), /: tol dibayar dengan pelekat HGS sahaja, tiada tunai atau kad di plaza\./);
+  await noOverflow(page, 'rules abroad');
+  await page.screenshot({ path: `${shots}/57d-rules-abroad.png` });
+  const before = log.fossgis.length;
+  await page.click('#plan-tollsabroad-avoid');
+  assert.equal(await page.isChecked('#avoid-tolls'), true, 'the way without tolls asked for');
+  for (let i = 0; i < 60 && log.fossgis.length === before; i++) await page.waitForTimeout(50);
+  assert.ok(log.fossgis.length > before);
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
+await check('vignettes: Austria\'s on the plan, whatever the tolls', async () => {
+  const from = [16.30, 48.20], to = [16.20, 47.90];
+  const route = () => ({ trip: buildTrip(from, [{ to, type: 1, street: 'A2', kph: 120 }]) });
+  const { ctx, page, log } = await newApp(browser, { ...quiet, scale: 2, overpass: { elements: [] }, alongData: () => ({ elements: [] }), routeResponse: route, photonFeatures: placeAt(to, 'Baden', 'AT') });
+  await planTo(page, from, 'baden');
+  await page.waitForSelector('#plan-tollsabroad:not([hidden])', { timeout: 15000 });
+  assert.match(await text(page, '#plan-tollsabroad-list'), /: lebuh raya dan jalan ekspres perlukan vignet, dibeli sebelum memandu di atasnya/);
+  assert.equal(await vis(page, '#plan-tollsabroad-avoid'), false, 'no tolls to avoid');
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
+await check('your own country: a Turk in Thailand sees baht in lira, clocks against Turkey\'s, and is welcomed back home', async () => {
+  const { ctx, page, log } = await newApp(browser, { ...quiet, storage: { 'pintu.safetySeen': 'true', 'pintu.settings': { home: 'TR', lang: 'en' } }, routeResponse: () => ({ trip: inThailand() }), photonReverse: inCountry('TH'), photonFeatures: toSongkhla });
+  await page.click('#btn-settings');
+  assert.equal(await page.locator('#home-country').inputValue(), 'TR');
+  assert.equal(await text(page, '#set-home-title'), 'Your country');
+  await page.click('#settings-back');
+  await planInThailand(page);
+  await page.waitForSelector('#plan-country:not([hidden])');
+  assert.match(await text(page, '#plan-country-detail'), /^Clocks there are 4 hr? ahead of Türkiye\.|^Clocks there are 4 hours? ahead of T/);
+  await page.waitForSelector('#plan-country-fx:not([hidden])');
+  assert.equal(await text(page, '#plan-country-fx'), '฿10 = ₺12.76 (Frankfurter, 2026-12-09)');
+  assert.ok((log.frankfurter || []).every((u) => u.includes('base=TRY')), 'against your own money');
+  assert.equal(log.fx || 0, 0, 'Bank Negara\'s ringgit rates aren\'t needed');
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
+await check('Saudi Arabia: Makkah\'s rule, the weekend, the Hijri date, prayer times, travel advice and words in Arabic', async () => {
+  const from = [39.20, 21.55], to = [39.83, 21.42];
+  const route = () => ({ trip: buildTrip(from, [{ to, type: 1, street: '40', kph: 110 }]) });
+  const advice = () => ({ details: { alert_status: ['avoid_all_travel_to_parts'] }, public_updated_at: '2026-11-18T16:36:28+00:00' });
+  const { ctx, page, log } = await newApp(browser, { ...quiet, scale: 2, overpass: { elements: [] }, alongData: () => ({ elements: [] }), routeResponse: route, photonFeatures: placeAt(to, 'Makkah', 'SA'), advice });
+  await planTo(page, from, 'makkah');
+  await page.waitForSelector('#plan-country:not([hidden])');
+  const detail = await text(page, '#plan-country-detail');
+  assert.match(detail, /Hujung minggu di sini ialah Jumaat dan Sabtu\./);
+  assert.match(detail, /Hari ini di sana: .+ 14\d\d/);
+  assert.match(detail, /Banyak kedai tutup kira-kira 15 hingga 30 minit setiap waktu solat\./);
+  await page.waitForSelector('#plan-country-advice:not([hidden])');
+  assert.equal(await text(page, '#plan-country-advice'), 'Nasihat perjalanan kerajaan UK: elak semua perjalanan ke sebahagian kawasannya (dikemas kini 18 Nov 2026).');
+  assert.equal(await page.getAttribute('#plan-country-advice-link', 'href'), 'https://www.gov.uk/foreign-travel-advice/saudi-arabia');
+  assert.ok(log.advice.every((u) => u.endsWith('/foreign-travel-advice/saudi-arabia')));
+  await page.waitForSelector('#plan-laws:not([hidden])', { timeout: 15000 });
+  assert.match(await text(page, '#plan-laws-list'), /Makkah: hanya orang Islam boleh masuk; sekatan di jalan masuk mengarahkan yang lain ke jalan berasingan\./);
+  assert.match(await text(page, '#plan-laws-list'), /Alkohol diharamkan\./);
+  assert.equal(await text(page, '#plan-country-rides'), 'Aplikasi e-hailing di sini: Careem, Uber, Jeeny.');
+  assert.match(await page.getAttribute('#plan-country-uber', 'href'), /^https:\/\/m\.uber\.com\/ul\/\?action=setPickup&pickup=my_location&dropoff%5Blatitude%5D=21\.42/);
+  await page.click('#plan-country-phrases-btn');
+  await page.waitForSelector('#plan-country-phrases:not([hidden])');
+  assert.match(await text(page, '#plan-country-phrases-btn'), /^Sembunyi|^Tutup|^Hide/);
+  assert.ok((await text(page, '#plan-country-phrase-list')).includes('shukran'));
+  await noOverflow(page, 'saudi plan');
+  await page.screenshot({ path: `${shots}/57e-saudi-plan.png` });
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
+await check('number-plate days in Jakarta, and a low-emission zone in Paris with the sticker France asks for', async () => {
+  const jkt = () => ({ trip: buildTrip([106.70, -6.30], [{ to: [106.83, -6.20], kph: 50 }]) });
+  const a = await newApp(browser, { ...quiet, overpass: { elements: [] }, alongData: () => ({ elements: [] }), routeResponse: jkt, photonFeatures: placeAt([106.83, -6.20], 'Monas', 'ID') });
+  await planTo(a.page, [106.70, -6.30], 'monas');
+  await a.page.waitForSelector('#plan-laws:not([hidden])', { timeout: 15000 });
+  assert.match(await text(a.page, '#plan-laws-list'), /Jakarta: nombor plat ganjil-genap di sesetengah jalan utama, hari bekerja 6 hingga 10 pagi dan 4 hingga 9 malam/);
+  assert.deepEqual(a.log.errors, []);
+  await a.ctx.close();
+
+  const paris = () => ({ trip: buildTrip([2.20, 48.85], [{ to: [2.45, 48.85], kph: 50 }]) });
+  const zone = { type: 'relation', id: 9, tags: { boundary: 'low_emission_zone', name: 'ZFE-m Grand Paris' }, members: [
+    { type: 'way', role: 'outer', geometry: [{ lat: 48.80, lon: 2.30 }, { lat: 48.80, lon: 2.40 }, { lat: 48.90, lon: 2.40 }, { lat: 48.90, lon: 2.30 }, { lat: 48.80, lon: 2.30 }] }] };
+  const overpass = (q) => (/low_emission_zone/.test(q) ? { elements: [zone] } : { elements: [] });
+  const b = await newApp(browser, { ...quiet, overpass, alongData: () => ({ elements: [] }), routeResponse: paris, photonFeatures: placeAt([2.45, 48.85], 'Vincennes', 'FR') });
+  await planTo(b.page, [2.20, 48.85], 'vincennes');
+  await b.page.waitForFunction(() => /ZFE-m Grand Paris/.test(document.getElementById('plan-laws-list').textContent), null, { timeout: 15000 });
+  assert.match(await text(b.page, '#plan-laws-list'), /Zon pelepasan rendah: ZFE-m Grand Paris\. Kereta perlukan pelekat Crit'Air untuk masuk\./);
+  assert.deepEqual(b.log.errors, []);
+  await b.ctx.close();
+});
+
+await check('snow on the way: on the plan when you\'d be there, with Austria\'s winter tyre rule in its season', async () => {
+  const from = [16.30, 48.20], to = [16.20, 47.90];
+  const route = () => ({ trip: buildTrip(from, [{ to, type: 1, street: 'A2', kph: 120 }]) });
+  const snowy = (url) => {
+    const q = new URL(url).searchParams;
+    if (q.get('daily')) return { daily: { time: [], precipitation_sum: [] } };
+    const lats = q.get('latitude').split(',');
+    const hour = Math.floor(Date.now() / 3600000) * 3600;
+    const time = Array.from({ length: 72 }, (_, i) => hour - 3600 + i * 3600);
+    const all = (v) => time.map(() => v);
+    const one = (i) => ({ hourly: { time, precipitation: all(i ? 1.2 : 0), precipitation_probability: all(i ? 80 : 5), weather_code: all(i ? 73 : 3), temperature_2m: all(i ? -2 : 3), apparent_temperature: all(-4), visibility: all(8000) } });
+    return lats.length === 1 ? one(1) : lats.map((_, i) => one(i));
+  };
+  const { ctx, page, log } = await newApp(browser, { ...quiet, scale: 2, forecast: snowy, warnings: () => [], overpass: { elements: [] }, alongData: () => ({ elements: [] }), routeResponse: route, photonFeatures: placeAt(to, 'Baden', 'AT') });
+  await page.clock.install({ time: new Date('2026-12-10T09:00:00+01:00') });
+  await planTo(page, from, 'baden');
+  await page.waitForSelector('#plan-snow:not([hidden])', { timeout: 15000 });
+  assert.equal(await text(page, '#plan-snow-title'), 'Salji di laluan');
+  assert.match(await text(page, '#plan-snow-detail'), /Perlahan, jaga jarak, dan brek perlahan-lahan\. Tayar musim sejuk dari 1 Nov hingga 15 Apr bila ada salji, lecak atau ais\.$/);
+  assert.equal(await text(page, '#plan-snow-credit'), 'Ramalan Open-Meteo');
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
+await check('your embassy on the SOS screen abroad: the nearest, to call or go to, and Wisma Putra\'s number', async () => {
+  const overpass = (q) => (/"country"="MY"/.test(q) ? { elements: [
+    { type: 'node', id: 1, lat: 6.99, lon: 100.47, tags: { office: 'diplomatic', diplomatic: 'consulate', country: 'MY', name: 'Konsulat Jeneral Malaysia, Songkhla', phone: '+66 74 311 062' } },
+    { type: 'node', id: 2, lat: 13.72, lon: 100.54, tags: { office: 'diplomatic', diplomatic: 'embassy', country: 'MY', name: 'Kedutaan Besar Malaysia, Bangkok' } },
+  ] } : OVERPASS);
+  const { ctx, page, log } = await newApp(browser, { ...quiet, overpass, photonReverse: inCountry('TH') });
+  await page.click('#btn-sos');
+  await page.waitForSelector('#sos:not([hidden])');
+  assert.equal(await vis(page, '#sos-embassy'), false, 'not at home');
+  await page.evaluate(() => window.__gps.push(100.4747, 7.0086, { accuracy: 10 }));
+  await page.waitForFunction(() => document.getElementById('sos-call').getAttribute('href') === 'tel:1669');
+  await page.waitForSelector('#sos-embassy:not([hidden])', { timeout: 10000 });
+  assert.equal(await text(page, '#sos-embassy-label'), 'Kedutaan dan konsulat Malaysia');
+  await page.waitForSelector('#sos-embassies li');
+  const first = await text(page, '#sos-embassies li:first-child');
+  assert.match(first, /^Konsulat Jeneral Malaysia, Songkhla\s*Konsulat · [\d.,]+ km/);
+  assert.equal(await page.getAttribute('#sos-embassies li:first-child a', 'href'), 'tel:+6674311062');
+  assert.equal(await page.locator('#sos-embassies li').count(), 2);
+  assert.equal(await page.getAttribute('#sos-embassy-duty', 'href'), 'tel:+60388874570');
+  assert.match(await page.getAttribute('#sos-embassy-all', 'href'), /kln\.gov\.my/);
+  await noOverflow(page, 'embassy');
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
+await check('hazards on the way abroad: an official warning, fires, a strong earthquake, a sand storm and unpaved road', async () => {
+  const from = [46.70, 24.70], to = [47.30, 24.70];
+  const route = () => ({ trip: buildTrip(from, [{ to, type: 1, street: '10', kph: 110 }]) });
+  const trip = prepareTrip(route().trip);
+  const mid = pointAt(trip, 20000);
+  const sq = `${Math.floor((mid[0] + 180) / 10)}_${Math.floor((mid[1] + 90) / 10)}`;
+  const alerts = (name) => (name === 'index.json' ? { squares: [sq] } : name === `${sq}.json` ? {
+    alerts: [{ id: 'sa1', event: 'Dust storm warning', severity: 'Severe', sender: 'National Center for Meteorology', area: 'Riyadh', expires: Date.now() + 6 * 3600e3, polygons: [[46.8, 24.6, 47.0, 24.6, 47.0, 24.8, 46.8, 24.8, 46.8, 24.6]], circles: [] }],
+    fires: [[mid[0] + 0.02, mid[1], 5]],
+  } : null);
+  const quakes = () => ({ features: [{ id: 'q1', properties: { mag: 5.6, lat: 24.9, lon: 47.0, time: new Date(Date.now() - 5 * 3600e3).toISOString(), flynn_region: 'SAUDI ARABIA' } }] });
+  const air = (url) => {
+    const lats = url.searchParams.get('latitude').split(',');
+    const hour = Math.floor(Date.now() / 3600000) * 3600;
+    const time = Array.from({ length: 72 }, (_, i) => hour - 3600 + i * 3600);
+    const one = (i) => ({ hourly: { time, dust: time.map(() => (i === 1 ? 1400 : 80)) } });
+    return lats.length === 1 ? one(1) : lats.map((_, i) => one(i));
+  };
+  const { ctx, page, log } = await newApp(browser, { ...quiet, scale: 2, overpass: { elements: [] }, alongData: () => ({ elements: [] }), routeResponse: route, photonFeatures: placeAt(to, 'Al Muzahimiyah', 'SA'), alerts, quakes, air });
+  log.laneCounts = { edges: [{ length: 30, surface: 'paved_smooth', unpaved: false }, { length: 6, surface: 'dirt', unpaved: true }, { length: 30, surface: 'paved' }] };
+  await planTo(page, from, 'muzahimiyah');
+  await page.waitForSelector('#plan-alerts:not([hidden])', { timeout: 15000 });
+  assert.equal(await text(page, '#plan-alerts-title'), '2 amaran cuaca rasmi di laluan');
+  const list = await text(page, '#plan-alerts-list');
+  assert.match(list, /^Dust storm warning Riyadh · hingga .+ · National Center for Meteorology/);
+  assert.match(list, /Kebakaran dikesan satelit dalam sehari lalu [\d.]+ km dari jalan; asap boleh mengurangkan jarak pandangan, dan jalan mungkin ditutup · NASA FIRMS/);
+  await page.waitForSelector('#plan-quake:not([hidden])');
+  assert.equal(await text(page, '#plan-quake-title'), 'Gempa bumi magnitud 5.6 berhampiran laluan');
+  assert.match(await text(page, '#plan-quake-detail'), /^\d+ km dari jalan, 5 j lalu\. Jalan, jambatan dan terowong/);
+  await page.waitForSelector('#plan-dust:not([hidden])');
+  assert.equal(await text(page, '#plan-dust-title'), 'Ribut pasir di laluan');
+  assert.match(await text(page, '#plan-dust-detail'), /Jika tak nampak, berhenti jauh dari jalan, matikan lampu dan tunggu\.$/);
+  await page.waitForSelector('#plan-unpaved:not([hidden])');
+  assert.equal(await text(page, '#plan-unpaved-title'), '6 km jalan tak berturap di laluan');
+  await noOverflow(page, 'hazards abroad');
+  await page.screenshot({ path: `${shots}/57f-hazards-abroad.png` });
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
+await check('places abroad: a Plus Code found, a Saudi short address opened in Google Maps, a Russian name readable, ride apps and Uber', async () => {
+  const photonFeatures = [{ type: 'Feature', geometry: { type: 'Point', coordinates: [37.6208, 55.7539] }, properties: { name: 'Красная площадь', osm_key: 'place', osm_value: 'square', city: 'Москва', countrycode: 'RU' } }];
+  const { ctx, page, log } = await newApp(browser, { ...quiet, photonFeatures });
+  await page.evaluate(() => window.__gps.push(101.6869, 3.1390, { accuracy: 10 }));
+  await page.click('#where');
+  await page.fill('#search-input', '6PM35P56+5J');
+  await page.waitForSelector('#search-results .place');
+  assert.match(await text(page, '#search-results .place'), /6PM35P56\+5J\s*Plus Code/);
+  await page.fill('#search-input', 'RRRD2929');
+  await page.waitForFunction(() => /Saudi/.test(document.getElementById('search-status').textContent));
+  assert.equal(await page.getAttribute('#search-status a', 'href'), 'https://www.google.com/maps/search/?api=1&query=RRRD2929');
+  await page.fill('#search-input', 'красная площадь');
+  await page.waitForFunction(() => /Krasnaya ploshchad/.test(document.getElementById('search-results').textContent));
+  assert.match(await text(page, '#search-results .place'), /^Krasnaya ploshchad\s*Красная площадь/);
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
+await check('a long way with no fuel mapped: on the plan, and said at the last station before it', async () => {
+  const from = [46.70, 24.70], to = [48.30, 24.70];
+  const route = () => ({ trip: buildTrip(from, [{ to, type: 1, street: '10', kph: 110 }]) });
+  const trip = prepareTrip(route().trip);
+  const st = pointAt(trip, 6000);
+  const overpass = (q) => (/"amenity"="fuel"/.test(q) ? { elements: [{ type: 'node', id: 51, lat: st[1], lon: st[0], tags: { amenity: 'fuel', brand: 'Aldrees' } }] } : { elements: [] });
+  const { ctx, page, log } = await newApp(browser, { ...quiet, scale: 2, overpass, alongData: () => ({ elements: [] }), routeResponse: route, photonFeatures: placeAt(to, 'Hofuf', 'SA') });
+  await planTo(page, from, 'hofuf');
+  await page.waitForSelector('#plan-fuelgap:not([hidden])', { timeout: 20000 });
+  const km = Math.round((trip.length - 6000) / 1000);
+  assert.equal(await text(page, '#plan-fuelgap-title'), `Tiada stesen minyak dipetakan sehingga ${km} km`);
+  assert.equal(await text(page, '#plan-fuelgap-list'), `Tiada untuk ${km} km terakhir, selepas Aldrees (di 6 km): isi minyak di situ untuk perjalanan pulang.`);
+  await noOverflow(page, 'fuel gap');
+  await page.click('#start');
+  if (await page.locator('#safety').isVisible()) await page.click('#safety-ok');
+  await page.waitForSelector('#nav-bar');
+  await page.waitForTimeout(500);
+  await roll(page, trip, 0, 1500, 30, 2);
+  await page.waitForFunction(() => window.__said.some((x) => /Stesen minyak terakhir/.test(x.text)), null, { timeout: 8000 });
+  const words = (await said(page)).map((x) => x.text).filter((x) => /Stesen minyak terakhir/.test(x));
+  assert.equal(words.length, 1, JSON.stringify(words));
+  assert.match(words[0], new RegExp(`^Stesen minyak terakhir untuk ${km} km: Aldrees, dalam \\d+([.,]\\d)? (meter|kilometer)\\.$`));
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
 /* ---------- Traffic ---------- */
 
 const minutesIn = (s) => {
@@ -8790,7 +9365,7 @@ const nearbyTiles = [
 ];
 
 await check('nearby: food near you, closest first, on the map too, one tap to go', async () => {
-  const { ctx, page, log } = await newApp(browser, { ...quiet, tiles: nearbyTiles, scale: 2 });
+  const { ctx, page, log } = await newApp(browser, { daytime: true, ...quiet, tiles: nearbyTiles, scale: 2 });
   assert.match(await text(page, '#explore-row'), /Tempat menarik\s*Makan\s*Minyak\s*Cas EV\s*Hotel/);
   await noOverflow(page, 'chips');
   await page.screenshot({ path: `${shots}/63-chips.png` });
@@ -8827,7 +9402,7 @@ await check('nearby: a chain in a mall called by it on the list, the map and its
     foodAt(32, 'Oriental Kopi', { amenity: 'cafe' }, 0.01),
     foodAt(33, 'Restoran Sunway Pyramid', {}, 0.0006),
   ] };
-  const { ctx, page } = await newApp(browser, { ...quiet, tiles: [], overpass, malls: { elements: [mallAround(1, 'Sunway Pyramid', [P.a[0] + 0.0005, P.a[1] + 0.0005], 0.0004)] } });
+  const { ctx, page } = await newApp(browser, { daytime: true, ...quiet, tiles: [], overpass, malls: { elements: [mallAround(1, 'Sunway Pyramid', [P.a[0] + 0.0005, P.a[1] + 0.0005], 0.0004)] } });
   await openFood(page);
   await page.waitForFunction(() => /@ Sunway Pyramid/.test(document.querySelector('#explore-list')?.textContent || ''));
   const names = await page.locator('#explore-list .place strong').allInnerTexts();

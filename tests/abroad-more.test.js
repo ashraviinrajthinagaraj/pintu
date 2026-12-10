@@ -19,7 +19,7 @@ test('money for more countries: Bank Negara\'s rates, per unit or per hundred, a
   assert.equal(rates.eur, 4.81);
   assert.equal(CURRENCY.VN, 'vnd');
   assert.equal(CURRENCY.FR, 'eur');
-  assert.equal(CURRENCY.LA, undefined, 'the kip isn\'t one of Bank Negara\'s');
+  assert.equal(CURRENCY.LA, 'lak', 'every country has its money, Bank Negara\'s or not');
   assert.equal(roundUnit(0.1305), 100);
   assert.equal(roundUnit(0.000172), 100000);
   assert.equal(roundUnit(4.81), 10);

@@ -68,8 +68,11 @@ export const NEARBY = {
     radius: 60000,
     photon: ['osm.tourism.viewpoint', 'osm.natural.beach'],
   },
+  // Bikes and scooters to hire: the docks and shops on the map, with how many
+  // are there right now where the scheme says (see bikes.js).
+  bikes: { tile: () => false, query: '["amenity"~"^(bicycle_rental|kick-scooter_rental)$"]', radius: 3000, overpassOnly: true, photon: ['osm.amenity.bicycle_rental'] },
 };
-export const NEARBY_ORDER = ['sights', 'food', 'market', 'ideas', 'sunset', 'toilets', 'playground', 'drivethru', 'fuel', 'ev', 'hotel', 'hospital'];
+export const NEARBY_ORDER = ['sights', 'food', 'market', 'ideas', 'sunset', 'toilets', 'playground', 'drivethru', 'fuel', 'ev', 'bikes', 'hotel', 'hospital'];
 
 const TILE_RADIUS = 2500;
 const TILE_WAIT_MS = 6000;
