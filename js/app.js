@@ -2197,7 +2197,7 @@ function renderPlanLaws(route) {
   if (route.zones === undefined && !onFoot()) {
     route.zones = [];
     overpassAlong(route, lezQuery, { padM: 300 }).then(({ elements }) => {
-      route.zones = lezOnRoute(route, parseZones(elements));
+      route.zones = lezOnRoute(route, parseZones({ elements }));
       if (route.zones.length && S.view === 'preview' && S.routes[S.selected] === route) renderPlanLaws(route);
     }).catch(() => {});
   }

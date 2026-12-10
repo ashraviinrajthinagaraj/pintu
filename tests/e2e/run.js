@@ -7818,7 +7818,7 @@ await check('your embassy on the SOS screen abroad: the nearest, to call or go t
   assert.equal(await text(page, '#sos-embassy-label'), 'Kedutaan dan konsulat Malaysia');
   await page.waitForSelector('#sos-embassies li');
   const first = await text(page, '#sos-embassies li:first-child');
-  assert.match(first, /^Konsulat Jeneral Malaysia, Songkhla\s*Konsulat · \d+ km/);
+  assert.match(first, /^Konsulat Jeneral Malaysia, Songkhla\s*Konsulat · [\d.,]+ km/);
   assert.equal(await page.getAttribute('#sos-embassies li:first-child a', 'href'), 'tel:+6674311062');
   assert.equal(await page.locator('#sos-embassies li').count(), 2);
   assert.equal(await page.getAttribute('#sos-embassy-duty', 'href'), 'tel:+60388874570');
