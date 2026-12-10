@@ -10,11 +10,9 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - run: time node scripts/alerts-data.mjs /tmp/alerts && du -sh /tmp/alerts && ls -S -l /tmp/alerts | head -8 && cat /tmp/alerts/index.json | head -c 600
+      - run: node -e "const fs=require('fs');for(const f of fs.readdirSync('/tmp/alerts').filter(f=>f!=='index.json').slice(0,3)){const j=JSON.parse(fs.readFileSync('/tmp/alerts/'+f));console.log(f, j.alerts.length, JSON.stringify(j.alerts[0]).slice(0,600));}"
       - run: |
-          for s in https://overpass-api.de/api/interpreter https://overpass.private.coffee/api/interpreter https://overpass.kumi.systems/api/interpreter; do
-            curl -s -m 60 -A 'Pintu check (https://github.com/ashraviinrajthinagaraj/pintu)' -o /dev/null -w "$s %{http_code} %{time_total}s\n" --data-urlencode 'data=[out:json];node(1);out;' "$s" || true
-          done
-      - run: node tests/live/world.mjs
-      - run: |
-          for c in turkey saudi-arabia; do curl -s -m 30 -D - -o /tmp/a.json "https://www.gov.uk/api/content/foreign-travel-advice/$c" | grep -i 'access-control\|^HTTP'; node -e "const j=require('/tmp/a.json');console.log(j.details.alert_status, j.public_updated_at)"; done
-          curl -s -m 30 -D - -o /tmp/f.json -H 'Origin: https://ashraviinrajthinagaraj.github.io' 'https://api.frankfurter.dev/v2/rates?base=TRY' | grep -i 'access-control\|^HTTP\|^vary'; node -e "const j=require('/tmp/f.json');console.log(j.length, JSON.stringify(j.filter(r=>['MYR','THB','EUR'].includes(r.quote))))"
+          curl -s -m 30 -D - -o /dev/null 'https://www.seismicportal.eu/fdsnws/event/1/query?minlat=0&maxlat=10&minlon=95&maxlon=110&minmag=5&format=json&limit=5' -H 'Origin: https://ashraviinrajthinagaraj.github.io' | grep -i 'access-control\|^HTTP'
+          curl -s -m 30 -D - -o /dev/null 'https://air-quality-api.open-meteo.com/v1/air-quality?latitude=24.7,25.0&longitude=46.7,47.0&hourly=dust&forecast_days=3&timeformat=unixtime&timezone=GMT' | grep -i 'access-control\|^HTTP'
+          curl -s -m 30 'https://valhalla1.openstreetmap.de/trace_attributes' -H 'content-type: application/json' -d '{"shape":[{"lat":0.3476,"lon":32.5825},{"lat":0.3600,"lon":32.6500},{"lat":0.40,"lon":32.75}],"costing":"auto","shape_match":"map_snap","filters":{"attributes":["edge.length","edge.unpaved","edge.surface"],"action":"include"},"directions_options":{"units":"kilometers"}}' | head -c 800
