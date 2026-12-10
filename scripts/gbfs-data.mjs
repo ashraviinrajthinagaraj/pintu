@@ -51,6 +51,9 @@ export function feedsOf(gbfs) {
   return Object.fromEntries(list.filter((f) => f?.name && f?.url).map((f) => [f.name, f.url]));
 }
 
+// The kinds of vehicle a scheme lends, from its vehicle_types feed: ['bicycle', 'scooter_standing', …].
+export const kindsOf = (json) => [...new Set((json?.data?.vehicle_types || []).map((t) => t.form_factor).filter(Boolean))].sort();
+
 // The box around a list of points, or null.
 export function boxOf(points) {
   let w = 180, s = 90, e = -180, n = -90, k = 0;
@@ -84,11 +87,14 @@ async function main() {
     const info = feeds.station_information, status = feeds.station_status;
     const vehicles = feeds.vehicle_status || feeds.free_bike_status;
     const types = feeds.vehicle_types;
+    // What it lends: a scheme of cars only isn't bikes or scooters to hire, and is left out.
+    const kinds = types ? kindsOf((await get(types).catch(() => null))?.json) : [];
+    if (kinds.length && kinds.every((k) => k === 'car')) return null;
     let box = null;
     if (info) box = boxOf((await get(info, 30000)).json?.data?.stations || []);
     if (!box && vehicles) { const v = (await get(vehicles, 30000)).json?.data; box = boxOf(v?.vehicles || v?.bikes || []); }
     if (!box) return null;
-    return { id: r[iId], name: r[iName], cc: r[iCc], city: r[iLoc], box, cors, ...(info && status ? { info, status } : {}), ...(vehicles ? { vehicles } : {}), ...(types ? { types } : {}) };
+    return { id: r[iId], name: r[iName], cc: r[iCc], city: r[iLoc], box, cors, ...(info && status ? { info, status } : {}), ...(vehicles ? { vehicles } : {}), ...(types ? { types } : {}), ...(kinds.length ? { kinds } : {}) };
   });
   const kept = systems.filter(Boolean);
   const out = process.argv[2] || 'gbfs';
