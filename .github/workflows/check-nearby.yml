@@ -9,13 +9,9 @@ jobs:
       - run: |
           O='Origin: https://ashraviinrajthinagaraj.github.io'
           show() { echo "=== $1"; curl -s -m 40 -D /tmp/h -o /tmp/x -H "$O" "$1" || echo "fail $?"; grep -i '^HTTP\|access-control-allow-origin\|content-type\|cache-control' /tmp/h; head -c ${2:-1500} /tmp/x; echo; }
-          show "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/prix-des-carburants-en-france-flux-instantane-v2/records?where=within_distance(geom%2C%20geom%27POINT(2.3522%2048.8566)%27%2C%203km)&limit=2" 3000
-          show "https://api.e-control.at/sprit/1.0/search/gas-stations/by-address?latitude=48.2082&longitude=16.3738&fuelType=DIE&includeClosed=false" 2000
-          show "https://sedeaplicaciones.minetur.gob.es/ServiciosRESTCarburantes/PreciosCarburantes/Listados/Municipios/" 600
-          show "https://sedeaplicaciones.minetur.gob.es/ServiciosRESTCarburantes/PreciosCarburantes/EstacionesTerrestres/FiltroMunicipio/4354" 1500
-          show "https://www.fuel-finder.service.gov.uk/" 300
-          show "https://api.parkendd.de/" 800
-          show "https://api.parkendd.de/Dresden" 800
-          show "https://api.data.gov.sg/v1/transport/carpark-availability" 400
-          show "https://data.stadt-zuerich.ch/dataset/parkleitsystem" 100
-          show "https://goriva.si/api/v1/search/?position=46.05,14.5&radius=5000" 800
+          show "https://data.gov.sg/api/action/datastore_search?resource_id=d_23f946fa557947f93a8043bbef41dd09&limit=2" 1500
+          curl -s -m 40 "https://data.gov.sg/api/action/datastore_search?resource_id=d_23f946fa557947f93a8043bbef41dd09&limit=5000" -o /tmp/all; python3 -c "import json;j=json.load(open('/tmp/all'));r=j['result'];print(r.get('total'),len(r['records']))"
+          show "https://api.parkendd.de/Basel" 1200
+          show "https://api.parkendd.de/Zuerich" 1200
+          curl -s -m 40 https://api.parkendd.de/ -o /tmp/c; python3 -c "import json;j=json.load(open('/tmp/c'));c=j['cities'];print(len(c));print(sorted(c.keys()))"
+          for c in Aarhus Dresden Freiburg Hamburg Ingolstadt Karlsruhe Koeln Luebeck Muenster Oldenburg Wiesbaden Heidelberg Bonn Magdeburg Kiel Nuernberg Ulm Mannheim; do printf "%s " $c; curl -s -m 20 -o /tmp/y -w "%{http_code} " https://api.parkendd.de/$c; python3 -c "import json;j=json.load(open('/tmp/y'));l=j.get('lots',[]);print(len(l), j.get('last_updated'), sum(1 for x in l if x.get('coords')))" 2>/dev/null || echo bad; done
