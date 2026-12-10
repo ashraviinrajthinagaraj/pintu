@@ -17,4 +17,4 @@ jobs:
       - run: node tests/live/world.mjs
       - run: |
           for c in turkey saudi-arabia; do curl -s -m 30 -D - -o /tmp/a.json "https://www.gov.uk/api/content/foreign-travel-advice/$c" | grep -i 'access-control\|^HTTP'; node -e "const j=require('/tmp/a.json');console.log(j.details.alert_status, j.public_updated_at)"; done
-          curl -s -m 30 -D - -o /tmp/f.json 'https://api.frankfurter.dev/v2/rates?base=TRY' | grep -i 'access-control\|^HTTP'; node -e "const j=require('/tmp/f.json');console.log(j.length, JSON.stringify(j.filter(r=>['MYR','THB','EUR'].includes(r.quote))))"
+          curl -s -m 30 -D - -o /tmp/f.json -H 'Origin: https://ashraviinrajthinagaraj.github.io' 'https://api.frankfurter.dev/v2/rates?base=TRY' | grep -i 'access-control\|^HTTP\|^vary'; node -e "const j=require('/tmp/f.json');console.log(j.length, JSON.stringify(j.filter(r=>['MYR','THB','EUR'].includes(r.quote))))"

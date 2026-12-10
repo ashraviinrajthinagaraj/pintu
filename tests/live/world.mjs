@@ -45,6 +45,7 @@ for (const [name, p] of Object.entries({ 'Kuala Lumpur': [101.69, 3.14], Istanbu
 console.log('\n== Average speed checks on the O-1 and O-2 in Istanbul');
 try {
   const json = await overpass(averageQuery([40.95, 28.75, 41.15, 29.20]), { waits });
+  if (!json) throw new Error('no server answered');
   const zones = parseAverage(json?.elements);
   console.log(`${zones.length} with a start and an end; ${json?.elements?.length ?? 0} relations`);
   for (const z of zones.slice(0, 8)) console.log(`  ${z.id} limit ${z.limit ?? '?'}`);
@@ -73,6 +74,7 @@ console.log('\n== Animal crossings');
 for (const [name, b] of Object.entries({ 'Saudi Arabia, Riyadh–Hofuf': [24.5, 46.6, 25.5, 49.7], 'Sweden, around Umeå': [63.5, 19.5, 64.2, 20.8], 'Australia, the Stuart Highway': [-25.5, 130.8, -23.5, 134.0] })) {
   try {
     const json = await overpass(`[out:json][timeout:60];nwr["hazard"="animal_crossing"](${b.join(',')});out center tags 300;`, { waits });
+    if (!json) throw new Error('no server answered');
     const found = (json?.elements || []).map(parseFeature).filter(Boolean);
     const kinds = {};
     for (const f of found) kinds[f.animal || 'not said'] = (kinds[f.animal || 'not said'] || 0) + 1;
@@ -83,7 +85,8 @@ for (const [name, b] of Object.entries({ 'Saudi Arabia, Riyadh–Hofuf': [24.5, 
 console.log('\n== Cameras where the law says no');
 for (const [name, b] of Object.entries({ 'Zürich': [47.3, 8.4, 47.45, 8.65], 'Strasbourg and Kehl': [48.5, 7.65, 48.65, 7.9], 'Istanbul': [41.0, 28.9, 41.1, 29.1] })) {
   try {
-    const json = await overpass(`[out:json][timeout:60];node["highway"="speed_camera"](${b.join(',')});out tags 300;`, { waits });
+    const json = await overpass(`[out:json][timeout:60];node["highway"="speed_camera"](${b.join(',')});out body 300;`, { waits });
+    if (!json) throw new Error('no server answered');
     const cams = parseCameras(json || {});
     await prepare(cams.map((c) => [c.lng, c.lat]));
     const { kept, held } = lawfulCameras(cams, countryNow, null);
