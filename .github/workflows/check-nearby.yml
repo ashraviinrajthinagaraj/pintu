@@ -4,14 +4,14 @@ on:
 jobs:
   check:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 25
     steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: time node scripts/gbfs-data.mjs && ls -l data/gbfs.json && node -e "const j=require('./data/gbfs.json');const by={};for(const s of j.systems){by[s.cc]=(by[s.cc]||0)+1;}console.log(JSON.stringify(by));console.log(JSON.stringify(j.systems.filter(s=>['TR','MY','SG','DE','FR','US'].includes(s.cc)).slice(0,8)))"
       - run: |
           O='Origin: https://ashraviinrajthinagaraj.github.io'
-          echo FR; curl -s -m 60 -D /tmp/h -o /tmp/fr.json -H "$O" "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/prix-des-carburants-en-france-flux-instantane-v2/records?where=within_distance(geom%2C%20geom%27POINT(2.35%2048.85)%27%2C%203km)&limit=3"; grep -i '^HTTP\|access-control' /tmp/h; head -c 1500 /tmp/fr.json; echo
-          echo AT; curl -s -m 60 -D /tmp/h -o /tmp/at.json -H "$O" "https://api.e-control.at/sprit/1.0/search/gas-stations/by-address?latitude=48.2&longitude=16.37&fuelType=DIE&includeClosed=false"; grep -i '^HTTP\|access-control' /tmp/h; head -c 800 /tmp/at.json; echo
-          echo ES; curl -s -m 60 -D /tmp/h -o /tmp/es.json -H "$O" "https://sedeaplicaciones.minetur.gob.es/ServiciosRESTCarburantes/PreciosCarburantes/EstacionesTerrestres/FiltroMunicipio/4354"; grep -i '^HTTP\|access-control' /tmp/h; head -c 800 /tmp/es.json; echo
-          echo GBFS; curl -s -m 60 -D /tmp/h -o /tmp/g.json -H "$O" "https://gbfs.lyft.com/gbfs/2.3/bkn/gbfs.json"; grep -i '^HTTP\|access-control' /tmp/h; head -c 300 /tmp/g.json; echo
-          echo ISPARK; curl -s -m 60 -D /tmp/h -o /tmp/i.json -H "$O" "https://api.ibb.gov.tr/ispark/Park"; grep -i '^HTTP\|access-control' /tmp/h; head -c 600 /tmp/i.json; echo
-          echo ISBIKE; curl -s -m 60 -D /tmp/h -o /tmp/b.json -H "$O" "https://api.ibb.gov.tr/ispark-bike/GetAllStationStatus"; grep -i '^HTTP\|access-control' /tmp/h; head -c 600 /tmp/b.json; echo
-          echo SYSTEMS; curl -s -m 60 https://raw.githubusercontent.com/MobilityData/gbfs/master/systems.csv | head -3
+          for u in https://api.ibb.gov.tr/ispark/Park https://api.ibb.gov.tr/ispark-bike/GetAllStationStatus; do curl -s -m 30 -D /tmp/h -o /tmp/x -H "$O" "$u" || echo "fail $?"; grep -i '^HTTP\|access-control' /tmp/h; head -c 500 /tmp/x; echo; done
+          curl -s -m 30 -D /tmp/h -o /tmp/x -H "$O" 'https://api.data.gov.sg/v1/transport/carpark-availability'; grep -i '^HTTP\|access-control' /tmp/h; head -c 300 /tmp/x; echo
