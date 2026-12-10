@@ -8,10 +8,12 @@ jobs:
     steps:
       - run: |
           O='Origin: https://ashraviinrajthinagaraj.github.io'
-          show() { echo "=== $1"; curl -s -m 40 -D /tmp/h -o /tmp/x -H "$O" "$1" || echo "fail $?"; grep -i '^HTTP\|access-control-allow-origin\|content-type\|cache-control' /tmp/h; head -c ${2:-1500} /tmp/x; echo; }
-          show "https://data.gov.sg/api/action/datastore_search?resource_id=d_23f946fa557947f93a8043bbef41dd09&limit=2" 1500
-          curl -s -m 40 "https://data.gov.sg/api/action/datastore_search?resource_id=d_23f946fa557947f93a8043bbef41dd09&limit=5000" -o /tmp/all; python3 -c "import json;j=json.load(open('/tmp/all'));r=j['result'];print(r.get('total'),len(r['records']))"
-          show "https://api.parkendd.de/Basel" 1200
-          show "https://api.parkendd.de/Zuerich" 1200
-          curl -s -m 40 https://api.parkendd.de/ -o /tmp/c; python3 -c "import json;j=json.load(open('/tmp/c'));c=j['cities'];print(len(c));print(sorted(c.keys()))"
-          for c in Aarhus Dresden Freiburg Hamburg Ingolstadt Karlsruhe Koeln Luebeck Muenster Oldenburg Wiesbaden Heidelberg Bonn Magdeburg Kiel Nuernberg Ulm Mannheim; do printf "%s " $c; curl -s -m 20 -o /tmp/y -w "%{http_code} " https://api.parkendd.de/$c; python3 -c "import json;j=json.load(open('/tmp/y'));l=j.get('lots',[]);print(len(l), j.get('last_updated'), sum(1 for x in l if x.get('coords')))" 2>/dev/null || echo bad; done
+          S=https://pintu.ashraviinrajthinagaraj.workers.dev
+          echo "== site"; curl -s https://ashraviinrajthinagaraj.github.io/pintu/js/config.js | sed -n 3p; curl -s -o /dev/null -w "%{http_code} bikes.js\n" https://ashraviinrajthinagaraj.github.io/pintu/js/bikes.js; curl -s https://ashraviinrajthinagaraj.github.io/pintu/data/carparks-sg.json | head -c 200; echo
+          echo "== server"; curl -s "$S/"; echo
+          echo "== gbfs branch"; B=https://raw.githubusercontent.com/ashraviinrajthinagaraj/pintu/gbfs/gbfs; curl -s $B/index.json | head -c 400; echo; curl -s $B/hosts.json | head -c 300; echo
+          curl -s $B/18_13.json -o /tmp/p.json; python3 -c "import json;j=json.load(open('/tmp/p.json'));s=[x for x in j['systems'] if x['box'][0]<2.35<x['box'][2] and x['box'][1]<48.86<x['box'][3]];print(len(j['systems']),'in square;',[(x['name'],x['cors']) for x in s][:12])"
+          H=$(python3 -c "import json;j=json.load(open('/tmp/p.json'));s=[x for x in j['systems'] if not x['cors'] and x.get('status')];print(s[0]['status'] if s else '')"); echo "non-cors feed: $H"
+          echo "== /gbfs through the server"; curl -s -D /tmp/h -H "$O" "$S/gbfs?u=$(python3 -c "import urllib.parse,sys;print(urllib.parse.quote(sys.argv[1],safe=''))" "$H")" | head -c 300; echo; grep -i "^HTTP\|access-control" /tmp/h
+          echo "== /gbfs refuses others"; curl -s -o /dev/null -w "%{http_code}\n" -H "$O" "$S/gbfs?u=https%3A%2F%2Fexample.com%2Fx.json"
+          echo "== alerts branch"; curl -s https://raw.githubusercontent.com/ashraviinrajthinagaraj/pintu/alerts/alerts/index.json | head -c 300; echo
