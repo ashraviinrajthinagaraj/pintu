@@ -7,7 +7,11 @@ jobs:
     timeout-minutes: 10
     steps:
       - run: |
-          curl -s -m 60 -D /tmp/h -o /tmp/e.json -H 'Origin: https://ashraviinrajthinagaraj.github.io' 'https://eonet.gsfc.nasa.gov/api/v3/events?category=wildfires&status=open&days=5&limit=20'; grep -i 'access-control\|^HTTP' /tmp/h; head -c 1500 /tmp/e.json; echo
-          curl -s -m 60 -D /tmp/h2 -o /tmp/f.csv 'https://firms.modaps.eosdis.nasa.gov/data/active_fire/noaa-20-viirs-c2/csv/J1_VIIRS_C2_Global_24h.csv'; grep -i '^HTTP\|access-control\|location' /tmp/h2; head -c 300 /tmp/f.csv; echo
-          curl -s -m 30 -D - -o /dev/null -H 'Origin: https://ashraviinrajthinagaraj.github.io' 'https://raw.githubusercontent.com/ashraviinrajthinagaraj/pintu/main/README.md' | grep -i 'access-control\|^HTTP\|cache-control'
-          curl -s -m 30 -D - -o /tmp/n.json -H 'Origin: https://ashraviinrajthinagaraj.github.io' 'https://api.weather.gov/alerts/active?point=39.74,-104.99' | grep -i 'access-control\|^HTTP'; head -c 300 /tmp/n.json
+          O='Origin: https://ashraviinrajthinagaraj.github.io'
+          echo FR; curl -s -m 60 -D /tmp/h -o /tmp/fr.json -H "$O" "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/prix-des-carburants-en-france-flux-instantane-v2/records?where=within_distance(geom%2C%20geom%27POINT(2.35%2048.85)%27%2C%203km)&limit=3"; grep -i '^HTTP\|access-control' /tmp/h; head -c 1500 /tmp/fr.json; echo
+          echo AT; curl -s -m 60 -D /tmp/h -o /tmp/at.json -H "$O" "https://api.e-control.at/sprit/1.0/search/gas-stations/by-address?latitude=48.2&longitude=16.37&fuelType=DIE&includeClosed=false"; grep -i '^HTTP\|access-control' /tmp/h; head -c 800 /tmp/at.json; echo
+          echo ES; curl -s -m 60 -D /tmp/h -o /tmp/es.json -H "$O" "https://sedeaplicaciones.minetur.gob.es/ServiciosRESTCarburantes/PreciosCarburantes/EstacionesTerrestres/FiltroMunicipio/4354"; grep -i '^HTTP\|access-control' /tmp/h; head -c 800 /tmp/es.json; echo
+          echo GBFS; curl -s -m 60 -D /tmp/h -o /tmp/g.json -H "$O" "https://gbfs.lyft.com/gbfs/2.3/bkn/gbfs.json"; grep -i '^HTTP\|access-control' /tmp/h; head -c 300 /tmp/g.json; echo
+          echo ISPARK; curl -s -m 60 -D /tmp/h -o /tmp/i.json -H "$O" "https://api.ibb.gov.tr/ispark/Park"; grep -i '^HTTP\|access-control' /tmp/h; head -c 600 /tmp/i.json; echo
+          echo ISBIKE; curl -s -m 60 -D /tmp/h -o /tmp/b.json -H "$O" "https://api.ibb.gov.tr/ispark-bike/GetAllStationStatus"; grep -i '^HTTP\|access-control' /tmp/h; head -c 600 /tmp/b.json; echo
+          echo SYSTEMS; curl -s -m 60 https://raw.githubusercontent.com/MobilityData/gbfs/master/systems.csv | head -3
