@@ -2593,3 +2593,5 @@ body.simple #btn-3d, body.simple #btn-dashcam, body.simple #btn-report, body.sim
 /* Under Explore's list: the next thirty, and how many out to 38 km. */
 .nearby-more { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 8px 12px; padding: 12px 0 4px; text-align: center; }
 .nearby-more span { color: var(--mute); font-size: 14px; }
+/* The UK's travel advice, when it warns against going: not to be missed. */
+.plan-credit.is-warn { color: var(--ink); font-weight: 600; }

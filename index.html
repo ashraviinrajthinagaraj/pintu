@@ -371,7 +371,8 @@
       <div class="plan-main">
         <strong id="plan-country-title"></strong><span id="plan-country-detail"></span>
         <span id="plan-country-fx" class="plan-credit" hidden></span>
-        <span class="plan-actions"><button id="plan-country-phrases-btn" class="link-btn" type="button" aria-expanded="false" aria-controls="plan-country-phrases" hidden></button></span>
+        <span id="plan-country-advice" class="plan-credit" hidden></span>
+        <span class="plan-actions"><button id="plan-country-phrases-btn" class="link-btn" type="button" aria-expanded="false" aria-controls="plan-country-phrases" hidden></button><a id="plan-country-advice-link" class="link-btn" target="_blank" rel="noopener" hidden></a></span>
         <div id="plan-country-phrases" class="phrases" hidden>
           <p id="plan-country-phrases-note" class="plan-credit"></p>
           <ol id="plan-country-phrase-list" class="phrase-list"></ol>
@@ -445,6 +446,11 @@
     <div id="plan-fog" class="plan-row plan-other plan-fog" hidden>
       <span id="plan-fog-icon" class="plan-icon"></span>
       <div class="plan-main"><strong id="plan-fog-title"></strong><span id="plan-fog-detail"></span><span id="plan-fog-credit" class="plan-credit"></span></div>
+    </div>
+    <!-- Snow or ice on the way, and the winter tyres the law there asks for -->
+    <div id="plan-snow" class="plan-row plan-other" role="note" hidden>
+      <span id="plan-snow-icon" class="plan-icon"></span>
+      <div class="plan-main"><strong id="plan-snow-title"></strong><span id="plan-snow-detail"></span><span id="plan-snow-credit" class="plan-credit"></span></div>
     </div>
     <!-- Hot on the way, or where you get to -->
     <div id="plan-heat" class="plan-row plan-other plan-heat" hidden>
@@ -1114,6 +1120,13 @@
   <button id="sos-breakdown" class="plate plate-btn plate-ghost sheet-action" type="button"></button>
   <p id="sos-told" class="sos-told" hidden></p>
   <button id="sos-ok" class="link-btn" type="button" hidden></button>
+  <div id="sos-embassy" class="sos-embassy" hidden>
+    <p id="sos-embassy-label" class="field-label"></p>
+    <p id="sos-embassy-status" class="tip"></p>
+    <ol id="sos-embassies" class="sos-hospitals"></ol>
+    <a id="sos-embassy-all" class="link-btn" target="_blank" rel="noopener" hidden></a>
+    <a id="sos-embassy-duty" class="link-btn" hidden></a>
+  </div>
   <p id="sos-hosp-label" class="field-label"></p>
   <p id="sos-hosp-status" class="tip"></p>
   <ol id="sos-hospitals" class="sos-hospitals"></ol>

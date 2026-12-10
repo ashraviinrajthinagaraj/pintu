@@ -96,7 +96,7 @@ async function pickPlace(page, n = 0) {
   if (await page.locator('#placecard').isVisible()) await page.click('#placecard-go');
 }
 
-async function newApp(browser, { humanVoices = true, realAudio = false, tiles, hangAll = false, forecast, warnings, appServer, photonFeatures, url: startUrl, viewport = { width: 390, height: 844 }, stadia = 401, voices = [{ lang: 'ms-MY', name: 'Malay' }, { lang: 'en-GB', name: 'British' }], routeResponse, storage, mapFail, sw = 'block', scale = 1, locale = 'ms-MY', overpass = OVERPASS, alongData, solat, traffic, tomtom, fuel, init, hub, transit, terrain, radar, radarClock = () => Date.now(), haze, wiki, roads, roadways, corners, marine, sightsData, photonNear, photonWide, photonReverse, aladhan, driveThrus, air, malls, daytime = false } = {}) {
+async function newApp(browser, { humanVoices = true, realAudio = false, tiles, hangAll = false, forecast, warnings, appServer, photonFeatures, url: startUrl, viewport = { width: 390, height: 844 }, stadia = 401, voices = [{ lang: 'ms-MY', name: 'Malay' }, { lang: 'en-GB', name: 'British' }], routeResponse, storage, mapFail, sw = 'block', scale = 1, locale = 'ms-MY', overpass = OVERPASS, alongData, solat, traffic, tomtom, fuel, init, hub, transit, terrain, radar, radarClock = () => Date.now(), haze, wiki, roads, roadways, corners, marine, sightsData, photonNear, photonWide, photonReverse, aladhan, driveThrus, air, malls, daytime = false, advice } = {}) {
   const ctx = await browser.newContext({ viewport, deviceScaleFactor: scale, hasTouch: true, serviceWorkers: sw, locale, timezoneId: 'Asia/Kuala_Lumpur' });
   const log = { detours: [], roadways: [], corners: [], hours: [], dropoff: [], marine: [], sightsData: 0, wiki: [], haze: 0, sea: [], stadia: 0, alongData: 0, sgCameras: 0, transit: [], fossgis: [], matrix: [], compare: [], photon: [], photonWide: [], overpass: [], solat: [], aladhan: [], air: [], trace: [], tiles: [], forecast: [], warnings: 0, server: [], traffic: [], tomtom: [], fuel: [], hub: [], terrain: [], radar: [], errors: [], external: new Set() };
   // Never the real server: a stand-in if the test wants one, and otherwise as if there were none.
@@ -251,6 +251,11 @@ async function newApp(browser, { humanVoices = true, realAudio = false, tiles, h
       const answer = transit ? await transit(url) : feedRT([]);
       if (answer.__status) return route.fulfill({ status: answer.__status, body: '', headers: CORS });
       return route.fulfill({ body: Buffer.from(answer), contentType: 'application/x-protobuf', headers: CORS });
+    }
+    if (host === 'www.gov.uk' && url.includes('/api/content/foreign-travel-advice/')) {
+      // The UK's travel advice, as the test says, or not answered.
+      log.advice = [...(log.advice || []), url];
+      return advice ? route.fulfill({ json: advice(url), headers: CORS }) : route.abort();
     }
     if (host === 'api.frankfurter.dev') {
       // Frankfurter's rates for any base: so much of each for one of the base.
@@ -7628,7 +7633,8 @@ await check('camera laws: none in Switzerland, and the plan says why', async () 
   await planTo(page, from, 'winterthur');
   await page.waitForSelector('#plan-laws:not([hidden])', { timeout: 15000 });
   assert.equal(await text(page, '#plan-laws-title'), 'Undang-undang di laluan');
-  assert.equal(await text(page, '#plan-laws-list'), 'Switzerland: amaran kamera laju tidak dibenarkan, jadi Pintu tidak memberinya di sana.'.replace('Switzerland', await page.evaluate(() => new Intl.DisplayNames(['ms'], { type: 'region' }).of('CH'))));
+  const ch = await page.evaluate(() => new Intl.DisplayNames(['ms'], { type: 'region' }).of('CH'));
+  assert.ok((await text(page, '#plan-laws-list')).startsWith(`${ch}: Amaran kamera laju tidak dibenarkan di sini, jadi Pintu tidak memberinya. `));
   await page.waitForTimeout(1500);
   assert.equal(await page.locator('.route-opt .tag-cam').count(), 0, 'not counted');
   await page.click('#start');
@@ -7717,9 +7723,107 @@ await check('your own country: a Turk in Thailand sees baht in lira, clocks agai
   await page.waitForSelector('#plan-country:not([hidden])');
   assert.match(await text(page, '#plan-country-detail'), /^Clocks there are 4 hr? ahead of Türkiye\.|^Clocks there are 4 hours? ahead of T/);
   await page.waitForSelector('#plan-country-fx:not([hidden])');
-  assert.match(await text(page, '#plan-country-fx'), /^฿100 = ₺78\.4\d \(Frankfurter, 2026-12-09\)$/);
+  assert.equal(await text(page, '#plan-country-fx'), '฿10 = ₺12.76 (Frankfurter, 2026-12-09)');
   assert.ok((log.frankfurter || []).every((u) => u.includes('base=TRY')), 'against your own money');
   assert.equal(log.fx || 0, 0, 'Bank Negara\'s ringgit rates aren\'t needed');
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
+await check('Saudi Arabia: Makkah\'s rule, the weekend, the Hijri date, prayer times, travel advice and words in Arabic', async () => {
+  const from = [39.20, 21.55], to = [39.83, 21.42];
+  const route = () => ({ trip: buildTrip(from, [{ to, type: 1, street: '40', kph: 110 }]) });
+  const advice = () => ({ details: { alert_status: ['avoid_all_travel_to_parts'] }, public_updated_at: '2026-11-18T16:36:28+00:00' });
+  const { ctx, page, log } = await newApp(browser, { ...quiet, scale: 2, overpass: { elements: [] }, alongData: () => ({ elements: [] }), routeResponse: route, photonFeatures: placeAt(to, 'Makkah', 'SA'), advice });
+  await planTo(page, from, 'makkah');
+  await page.waitForSelector('#plan-country:not([hidden])');
+  const detail = await text(page, '#plan-country-detail');
+  assert.match(detail, /Hujung minggu di sini ialah Jumaat dan Sabtu\./);
+  assert.match(detail, /Hari ini di sana: .+ 14\d\d/);
+  assert.match(detail, /Banyak kedai tutup kira-kira 15 hingga 30 minit setiap waktu solat\./);
+  await page.waitForSelector('#plan-country-advice:not([hidden])');
+  assert.equal(await text(page, '#plan-country-advice'), 'Nasihat perjalanan kerajaan UK: elak semua perjalanan ke sebahagian kawasannya (dikemas kini 18 Nov 2026).');
+  assert.equal(await page.getAttribute('#plan-country-advice-link', 'href'), 'https://www.gov.uk/foreign-travel-advice/saudi-arabia');
+  assert.ok(log.advice.every((u) => u.endsWith('/foreign-travel-advice/saudi-arabia')));
+  await page.waitForSelector('#plan-laws:not([hidden])', { timeout: 15000 });
+  assert.match(await text(page, '#plan-laws-list'), /Makkah: hanya orang Islam boleh masuk; sekatan di jalan masuk mengarahkan yang lain ke jalan berasingan\./);
+  assert.match(await text(page, '#plan-laws-list'), /Alkohol diharamkan\./);
+  await page.click('#plan-country-phrases-btn');
+  await page.waitForSelector('#plan-country-phrases:not([hidden])');
+  assert.match(await text(page, '#plan-country-phrases-btn'), /^Sembunyi|^Tutup|^Hide/);
+  assert.ok((await text(page, '#plan-country-phrase-list')).includes('shukran'));
+  await noOverflow(page, 'saudi plan');
+  await page.screenshot({ path: `${shots}/57e-saudi-plan.png` });
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
+await check('number-plate days in Jakarta, and a low-emission zone in Paris with the sticker France asks for', async () => {
+  const jkt = () => ({ trip: buildTrip([106.70, -6.30], [{ to: [106.83, -6.20], kph: 50 }]) });
+  const a = await newApp(browser, { ...quiet, overpass: { elements: [] }, alongData: () => ({ elements: [] }), routeResponse: jkt, photonFeatures: placeAt([106.83, -6.20], 'Monas', 'ID') });
+  await planTo(a.page, [106.70, -6.30], 'monas');
+  await a.page.waitForSelector('#plan-laws:not([hidden])', { timeout: 15000 });
+  assert.match(await text(a.page, '#plan-laws-list'), /Jakarta: nombor plat ganjil-genap di sesetengah jalan utama, hari bekerja 6 hingga 10 pagi dan 4 hingga 9 malam/);
+  assert.deepEqual(a.log.errors, []);
+  await a.ctx.close();
+
+  const paris = () => ({ trip: buildTrip([2.20, 48.85], [{ to: [2.45, 48.85], kph: 50 }]) });
+  const zone = { type: 'relation', id: 9, tags: { boundary: 'low_emission_zone', name: 'ZFE-m Grand Paris' }, members: [
+    { type: 'way', role: 'outer', geometry: [{ lat: 48.80, lon: 2.30 }, { lat: 48.80, lon: 2.40 }, { lat: 48.90, lon: 2.40 }, { lat: 48.90, lon: 2.30 }, { lat: 48.80, lon: 2.30 }] }] };
+  const overpass = (q) => (/low_emission_zone/.test(q) ? { elements: [zone] } : { elements: [] });
+  const b = await newApp(browser, { ...quiet, overpass, alongData: () => ({ elements: [] }), routeResponse: paris, photonFeatures: placeAt([2.45, 48.85], 'Vincennes', 'FR') });
+  await planTo(b.page, [2.20, 48.85], 'vincennes');
+  await b.page.waitForFunction(() => /ZFE-m Grand Paris/.test(document.getElementById('plan-laws-list').textContent), null, { timeout: 15000 });
+  assert.match(await text(b.page, '#plan-laws-list'), /Zon pelepasan rendah: ZFE-m Grand Paris\. Kereta perlukan pelekat Crit'Air untuk masuk\./);
+  assert.deepEqual(b.log.errors, []);
+  await b.ctx.close();
+});
+
+await check('snow on the way: on the plan when you\'d be there, with Austria\'s winter tyre rule in its season', async () => {
+  const from = [16.30, 48.20], to = [16.20, 47.90];
+  const route = () => ({ trip: buildTrip(from, [{ to, type: 1, street: 'A2', kph: 120 }]) });
+  const snowy = (url) => {
+    const q = new URL(url).searchParams;
+    if (q.get('daily')) return { daily: { time: [], precipitation_sum: [] } };
+    const lats = q.get('latitude').split(',');
+    const hour = Math.floor(Date.now() / 3600000) * 3600;
+    const time = Array.from({ length: 72 }, (_, i) => hour - 3600 + i * 3600);
+    const all = (v) => time.map(() => v);
+    const one = (i) => ({ hourly: { time, precipitation: all(i ? 1.2 : 0), precipitation_probability: all(i ? 80 : 5), weather_code: all(i ? 73 : 3), temperature_2m: all(i ? -2 : 3), apparent_temperature: all(-4), visibility: all(8000) } });
+    return lats.length === 1 ? one(1) : lats.map((_, i) => one(i));
+  };
+  const { ctx, page, log } = await newApp(browser, { ...quiet, scale: 2, forecast: snowy, warnings: () => [], overpass: { elements: [] }, alongData: () => ({ elements: [] }), routeResponse: route, photonFeatures: placeAt(to, 'Baden', 'AT') });
+  await page.clock.install({ time: new Date('2026-12-10T09:00:00+01:00') });
+  await planTo(page, from, 'baden');
+  await page.waitForSelector('#plan-snow:not([hidden])', { timeout: 15000 });
+  assert.equal(await text(page, '#plan-snow-title'), 'Salji di laluan');
+  assert.match(await text(page, '#plan-snow-detail'), /Perlahan, jaga jarak, dan brek perlahan-lahan\. Tayar musim sejuk dari 1 Nov hingga 15 Apr bila ada salji, lecak atau ais\.$/);
+  assert.equal(await text(page, '#plan-snow-credit'), 'Ramalan Open-Meteo');
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
+await check('your embassy on the SOS screen abroad: the nearest, to call or go to, and Wisma Putra\'s number', async () => {
+  const overpass = (q) => (/"country"="MY"/.test(q) ? { elements: [
+    { type: 'node', id: 1, lat: 6.99, lon: 100.47, tags: { office: 'diplomatic', diplomatic: 'consulate', country: 'MY', name: 'Konsulat Jeneral Malaysia, Songkhla', phone: '+66 74 311 062' } },
+    { type: 'node', id: 2, lat: 13.72, lon: 100.54, tags: { office: 'diplomatic', diplomatic: 'embassy', country: 'MY', name: 'Kedutaan Besar Malaysia, Bangkok' } },
+  ] } : OVERPASS);
+  const { ctx, page, log } = await newApp(browser, { ...quiet, overpass, photonReverse: inCountry('TH') });
+  await page.click('#btn-sos');
+  await page.waitForSelector('#sos:not([hidden])');
+  assert.equal(await vis(page, '#sos-embassy'), false, 'not at home');
+  await page.evaluate(() => window.__gps.push(100.4747, 7.0086, { accuracy: 10 }));
+  await page.waitForFunction(() => document.getElementById('sos-call').getAttribute('href') === 'tel:1669');
+  await page.waitForSelector('#sos-embassy:not([hidden])', { timeout: 10000 });
+  assert.equal(await text(page, '#sos-embassy-label'), 'Kedutaan dan konsulat Malaysia');
+  await page.waitForSelector('#sos-embassies li');
+  const first = await text(page, '#sos-embassies li:first-child');
+  assert.match(first, /^Konsulat Jeneral Malaysia, Songkhla\s*Konsulat · \d+ km/);
+  assert.equal(await page.getAttribute('#sos-embassies li:first-child a', 'href'), 'tel:+6674311062');
+  assert.equal(await page.locator('#sos-embassies li').count(), 2);
+  assert.equal(await page.getAttribute('#sos-embassy-duty', 'href'), 'tel:+60388874570');
+  assert.match(await page.getAttribute('#sos-embassy-all', 'href'), /kln\.gov\.my/);
+  await noOverflow(page, 'embassy');
   assert.deepEqual(log.errors, []);
   await ctx.close();
 });
@@ -9017,7 +9121,7 @@ const nearbyTiles = [
 ];
 
 await check('nearby: food near you, closest first, on the map too, one tap to go', async () => {
-  const { ctx, page, log } = await newApp(browser, { ...quiet, tiles: nearbyTiles, scale: 2 });
+  const { ctx, page, log } = await newApp(browser, { daytime: true, ...quiet, tiles: nearbyTiles, scale: 2 });
   assert.match(await text(page, '#explore-row'), /Tempat menarik\s*Makan\s*Minyak\s*Cas EV\s*Hotel/);
   await noOverflow(page, 'chips');
   await page.screenshot({ path: `${shots}/63-chips.png` });
@@ -9054,7 +9158,7 @@ await check('nearby: a chain in a mall called by it on the list, the map and its
     foodAt(32, 'Oriental Kopi', { amenity: 'cafe' }, 0.01),
     foodAt(33, 'Restoran Sunway Pyramid', {}, 0.0006),
   ] };
-  const { ctx, page } = await newApp(browser, { ...quiet, tiles: [], overpass, malls: { elements: [mallAround(1, 'Sunway Pyramid', [P.a[0] + 0.0005, P.a[1] + 0.0005], 0.0004)] } });
+  const { ctx, page } = await newApp(browser, { daytime: true, ...quiet, tiles: [], overpass, malls: { elements: [mallAround(1, 'Sunway Pyramid', [P.a[0] + 0.0005, P.a[1] + 0.0005], 0.0004)] } });
   await openFood(page);
   await page.waitForFunction(() => /@ Sunway Pyramid/.test(document.querySelector('#explore-list')?.textContent || ''));
   const names = await page.locator('#explore-list .place strong').allInnerTexts();

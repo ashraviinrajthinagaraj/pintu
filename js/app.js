@@ -15,12 +15,16 @@ import { noteFor, withNote } from './notes.js';
 import { pickupDue, sendMessage, smsLink } from './message.js';
 import { bendAhead, bendSeries, bendsOn } from './bends.js';
 import { lowerLimitAhead, worthSaying } from './limit-ahead.js';
-import { countriesAlong, countryNow } from './world.js';
+import { countriesAlong, countryAtS, countryNow } from './world.js';
 import { cameraLaw, lawfulCameras, shownCameras, toZones } from './camera-law.js';
 import { FROM_M as FUEL_GAP_FROM_M, PAD_M as FUEL_PAD_M, fuelGaps, fuelOnRoute, fuelQuery, gapAhead, parseFuel } from './fuel-gaps.js';
 import { pumpAdvice } from './pump-names.js';
 import { alcoholFor, kitFor, roadLimitsFor, winterNow } from './road-rules.js';
 import { payAhead } from './tolls-abroad.js';
+import { advicePage, loadAdvice } from './travel-advice.js';
+import { DUTY_PHONE, MISSIONS, embassyQuery, parseEmbassies } from './embassy.js';
+import { LEZ_NEEDS, lezQuery, parseZones, platesOnRoute, zonesOnRoute as lezOnRoute } from './zones.js';
+import { PRAYER_SHUT, calendarOf, hajjSeason, holyOnRoute, weekendOf } from './local-ways.js';
 import { WrongWayWatch, againstTraffic, roadsAround, toSegment, tunnelsOn } from './roadlines.js';
 import { QUIET_KINDS, QUIET_SHARE, TripCells, knownAt, knownShare, withTrip } from './familiar.js';
 import { GLARE_SAY_M, betterLeave, glareAlong, glareMetres, sunPosition } from './glare.js';
@@ -122,7 +126,7 @@ import { PACKING, ticksFor, withTick } from './packing.js';
 import { LockTurns, roughMetres } from './lockturn.js';
 import { PLATES, PLATES_SOURCE, platesFound, withPlate } from './plates.js';
 import { halalFirst } from './halal.js';
-import { phrasesFor } from './phrases.js';
+import { phraseLang, phrasesFor } from './phrases.js';
 import { JB_SENTRAL, KTMB_URL, SRT_URL, trainToThailand } from './trains.js';
 import { MEET_ASKED, MEET_ENOUGH, MEET_MAX_M, MEET_MIN_S, dedupe, fairest, middles } from './halfway.js';
 import { fetchFrame, RADAR_CREDIT, RADAR_EVERY_MS, RadarReader, radarTiles, rainOnRoute } from './radar.js';
@@ -1659,11 +1663,15 @@ function renderPhrases(country, at = 'plan-border') {
   const open = !!set && S.phrasesOpen === `${at}:${country}`;
   box.hidden = !open;
   if (!set) return;
-  btn.textContent = t(open ? 'phrasesHide' : `phrases_${country}`);
+  // Malaysia's neighbours have their own words; elsewhere, the language's.
+  const own = t(`phrases_${country}`) !== `phrases_${country}`;
+  const lang = phraseLang(country);
+  const langName = own ? '' : (() => { try { return new Intl.DisplayNames([localeOf(getLang())], { type: 'language' }).of(lang) || lang; } catch { return lang; } })();
+  btn.textContent = open ? t('phrasesHide') : own ? t(`phrases_${country}`) : t('phrasesIn', { language: langName });
   btn.setAttribute('aria-expanded', String(open));
   if (!open) return;
   const heard = voice.canSpeakIn(set.tag);
-  $(`${at}-phrases-note`).textContent = [t(`phrasesNote_${country}`), t(heard ? 'phrasesTap' : 'phrasesShow')].join(' ');
+  $(`${at}-phrases-note`).textContent = [own ? t(`phrasesNote_${country}`) : t('phrasesNoteWorld'), t(heard ? 'phrasesTap' : 'phrasesShow')].join(' ');
   $(`${at}-phrase-list`).replaceChildren(...set.list.map((p) => {
     const li = document.createElement('li');
     const b = document.createElement('button');
@@ -1845,7 +1853,7 @@ function onCountry(was, cc) {
   welcome(was, cc);
   renderCallButtons();
   if (!$('explore-halal').hidden) renderHalalBar('explore', S.exploreCat);
-  if (S.overlay === 'sos') renderSos();
+  if (S.overlay === 'sos') { renderSos(); if (S.fix) loadSosEmbassies(S.fix); }
   onRoaming();
 }
 
@@ -2086,25 +2094,84 @@ function winterLine(cc, ms = Date.now()) {
 // the usual limits, and a few words.
 function renderPlanCountry(route) {
   const row = $('plan-country');
-  const cc = S.dest?.country && /^[A-Z]{2}$/.test(S.dest.country) && S.dest.country !== 'MY' ? S.dest.country : null;
+  const cc = S.dest?.country && /^[A-Z]{2}$/.test(S.dest.country) && S.dest.country !== homeCc() ? S.dest.country : null;
   const viaOwnBorder = cc && S.borders?.routeId === route?.id && (S.borders.list || []).some((x) => x.into === cc);
   if (!route || onFoot() || !cc || viaOwnBorder) { row.hidden = true; return; }
   row.hidden = false;
   S.planCountry = cc;
   $('plan-country-icon').innerHTML = UI.flag;
   $('plan-country-title').textContent = t('countryTitle', { country: countryName(cc) });
-  $('plan-country-detail').textContent = [clockLine(cc, S.dest.lng), sosLine(cc), limitsLine(cc), pumpLine(cc, { wrong: true })].filter(Boolean).join(' ');
+  $('plan-country-detail').textContent = [clockLine(cc, S.dest.lng), weekLine(cc), sosLine(cc), limitsLine(cc), pumpLine(cc, { wrong: true })].filter(Boolean).join(' ');
   const fx = moneyLine(cc);
   $('plan-country-fx').hidden = !fx;
   $('plan-country-fx').textContent = fx || '';
+  renderAdvice(cc);
   renderPhrases(cc, 'plan-country');
+}
+
+// Its weekend where it isn't Saturday and Sunday, today in its own calendar,
+// and shops shutting at prayer times (local-ways.js).
+function weekLine(cc) {
+  const lang = getLang();
+  const parts = [];
+  const days = weekendOf(cc);
+  if (days) {
+    const day = (d) => new Intl.DateTimeFormat(localeOf(lang), { weekday: 'long', timeZone: 'UTC' }).format(new Date(Date.UTC(2026, 10, 1 + d)));
+    parts.push(t(days.length === 1 ? 'weekendOne' : 'weekendTwo', { a: day(days[0]), b: day(days[1] ?? days[0]) }));
+  }
+  const cal = calendarOf(cc);
+  if (cal) {
+    try {
+      const date = new Intl.DateTimeFormat(`${localeOf(lang)}-u-ca-${cal}`, { day: 'numeric', month: 'long', year: 'numeric' }).format(new Date());
+      parts.push(t('calendarToday', { date }));
+    } catch { /* the phone doesn't have that calendar */ }
+  }
+  if (PRAYER_SHUT.has(cc)) parts.push(t('prayerShut'));
+  return parts.join(' ') || null;
+}
+
+// The UK government's travel advice for there (travel-advice.js): how strongly
+// it warns, when it changed, and a link to read it all.
+function renderAdvice(cc) {
+  const line = $('plan-country-advice');
+  const link = $('plan-country-advice-link');
+  const page = advicePage(cc);
+  const got = S.advice?.cc === cc ? S.advice : null;
+  if (page && !got) {
+    S.advice = { cc, state: 'loading' };
+    loadAdvice(cc).then((advice) => { S.advice = { cc, state: 'ready', advice }; }).catch(() => { S.advice = { cc, state: 'error' }; })
+      .finally(() => { if (S.view === 'preview' && S.planCountry === cc) renderAdvice(cc); });
+  }
+  const advice = got?.advice;
+  line.hidden = !advice;
+  link.hidden = !page;
+  if (page) { link.href = page; link.textContent = t('adviceRead'); }
+  if (!advice) return;
+  const date = new Intl.DateTimeFormat(localeOf(getLang()), { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' }).format(new Date(`${advice.updated}T00:00:00Z`));
+  line.textContent = t('adviceLine', { level: t(`advice_${advice.level}`), date });
+  line.classList.toggle('is-warn', advice.level !== 'none');
 }
 
 // What the law in a country changes for you, as lines: camera warnings
 // (camera-law.js), what must be in the car, alcohol, winter tyres
 // (road-rules.js), and with `limits` the usual speed limits.
-function lawLines(cc, { limits = false } = {}) {
+function lawLines(cc, { limits = false, route = null } = {}) {
   const lines = [];
+  // Makkah: who may go in, and the permit in the weeks of Hajj.
+  if (route?.coords && holyOnRoute(route.coords).some((h) => h.cc === cc)) {
+    lines.push(t('makkahWho'));
+    if (hajjSeason()) lines.push(t('makkahHajj'));
+  }
+  // Low-emission zones and number-plate days on the way (zones.js), and
+  // Italy's camera-watched town centres.
+  if (route && !onFoot() && S.mode !== 'bicycle') {
+    for (const { zone, s } of route.zones || []) {
+      if (countryAtS(route.countries, s) !== cc) continue;
+      lines.push(t('lezLine', { name: zone.name || t('lezUnnamed') }) + (LEZ_NEEDS[cc] ? ` ${t(`lezNeed_${LEZ_NEEDS[cc]}`)}` : ''));
+    }
+    for (const city of platesOnRoute(route)) if (city.cc === cc) lines.push(t(`plates_${city.rule}`, { city: city.name }));
+    if (cc === 'IT') lines.push(t('ztlLine'));
+  }
   const cams = cameraLaw(cc);
   if (cams && S.settings.speedCameras && !(cams === 'driver' && S.passenger)) lines.push(t(`camLaw_${cams}`));
   if (onFoot() || S.mode === 'transit') return lines;
@@ -2127,9 +2194,16 @@ function renderPlanLaws(route) {
     });
     return;
   }
+  if (route.zones === undefined && !onFoot()) {
+    route.zones = [];
+    overpassAlong(route, lezQuery, { padM: 300 }).then(({ elements }) => {
+      route.zones = lezOnRoute(route, parseZones(elements));
+      if (route.zones.length && S.view === 'preview' && S.routes[S.selected] === route) renderPlanLaws(route);
+    }).catch(() => {});
+  }
   const own = homeCc();
   const each = [...new Set(route.countries.map((c) => c.cc))]
-    .map((cc) => [cc, lawLines(cc, { limits: cc !== own && !(!$('plan-country').hidden && S.planCountry === cc) })])
+    .map((cc) => [cc, lawLines(cc, { route, limits: cc !== own && !(!$('plan-country').hidden && S.planCountry === cc) })])
     .filter(([cc, lines]) => lines.length && (cc !== own || cameraLaw(cc)));
   row.hidden = !each.length;
   if (row.hidden) return;
@@ -10573,6 +10647,7 @@ function onNavFix(fix, takenAt) {
   flushSpeech();
   if (!st.prompts.length) sayWeather(st);
   if (!st.prompts.length) sayFog(st);
+  if (!st.prompts.length) saySnow(st);
   if (!st.prompts.length) sayUnlit(st, fix);
   if (!st.prompts.length) sayJumaat(st);
   if (!st.prompts.length) sayFuelGap(st);
@@ -11678,6 +11753,69 @@ function renderSms(a, fix, words) {
   a.href = smsLink(`${words} ${fix.lat.toFixed(5)}, ${fix.lng.toFixed(5)} https://maps.google.com/?q=${at}`);
 }
 
+// Abroad: your own country's embassies and consulates nearest you (embassy.js).
+async function loadSosEmbassies(center) {
+  const box = $('sos-embassy');
+  const home = homeCc();
+  const abroad = !!center && !!S.country && S.country !== home;
+  box.hidden = !abroad;
+  if (!abroad) return;
+  const list = $('sos-embassies');
+  const status = $('sos-embassy-status');
+  $('sos-embassy-label').textContent = t('sosEmbassy', { country: countryName(home) });
+  const all = $('sos-embassy-all');
+  all.hidden = !MISSIONS[home];
+  if (MISSIONS[home]) { all.href = MISSIONS[home]; all.textContent = t('sosEmbassyAll'); }
+  const duty = $('sos-embassy-duty');
+  duty.hidden = !DUTY_PHONE[home];
+  if (DUTY_PHONE[home]) { duty.href = `tel:${DUTY_PHONE[home]}`; duty.textContent = t('sosEmbassyDuty'); }
+  status.hidden = false;
+  status.textContent = t('sosLooking');
+  list.replaceChildren();
+  const key = `${home}:${center.lat.toFixed(1)},${center.lng.toFixed(1)}`;
+  let found = S.embassies?.key === key ? S.embassies.list : null;
+  if (!found) {
+    const json = await overpass(embassyQuery(home, center.lat, center.lng)).catch(() => null);
+    found = json ? parseEmbassies(json, center) : null;
+    if (found) S.embassies = { key, list: found };
+  }
+  if (S.overlay !== 'sos') return;
+  status.hidden = !!found?.length;
+  status.textContent = found ? t('sosEmbassyNone', { country: countryName(home) }) : t('sosEmbassyFail');
+  list.replaceChildren(...(found || []).slice(0, 2).map((p) => {
+    const li = document.createElement('li');
+    const what = document.createElement('span');
+    what.className = 'sos-hosp';
+    const name = document.createElement('strong');
+    name.textContent = p.name || t(`embassy_${p.kind}`);
+    const far = document.createElement('span');
+    far.textContent = `${t(`embassy_${p.kind}`)} · ${fmtDistance(p.distance)}`;
+    what.append(name, far);
+    li.append(what);
+    if (p.phone) {
+      const call = document.createElement('a');
+      call.className = 'plate plate-btn plate-small plate-ghost';
+      call.href = `tel:${p.phone.replace(/[^\d+]/g, '')}`;
+      call.textContent = t('sosEmbassyCall');
+      li.append(call);
+    }
+    const go = document.createElement('button');
+    go.type = 'button';
+    go.className = 'plate plate-btn plate-small';
+    go.textContent = t('sosGo');
+    go.addEventListener('click', () => {
+      const place = { name: p.name || t(`embassy_${p.kind}`), detail: '', lng: p.lng, lat: p.lat, country: '' };
+      S.afterBack = () => {
+        if (S.view === 'nav') endTrip();
+        goTo(place);
+      };
+      history.back();
+    });
+    li.append(go);
+    return li;
+  }));
+}
+
 async function loadSosHospitals() {
   S.sosCtrl?.abort();
   const list = $('sos-hospitals');
@@ -11686,6 +11824,7 @@ async function loadSosHospitals() {
   if (S.overlay !== 'sos') return;
   renderSos();
   if (!center) { status.textContent = t('sosNoFix'); list.replaceChildren(); return; }
+  loadSosEmbassies(center);
   const ctrl = new AbortController();
   S.sosCtrl = ctrl;
   status.hidden = false;
@@ -12597,6 +12736,7 @@ function renderPlanWarning(route) {
 function renderPlanWeather(route) {
   renderPlanWarning(route);
   renderPlanFog(route);
+  renderPlanSnow(route);
   renderPlanHeat(route);
   if (S.view === 'preview') renderMapWarnings();
   const row = $('plan-weather');
@@ -12663,6 +12803,40 @@ function sayFog(st) {
   if (S.fogSaid === key) return;
   S.fogSaid = key;
   speakText(t('fogSay', { distance: sayDistance(Math.max(ahead, 200), getLang()) }), { wait: voice.WAIT_NORMAL_MS });
+}
+
+/* ---------- Snow and ice ---------- */
+
+// Snow or ice forecast on the way (weather.js), when you'd be there, with the
+// winter tyre rule of the country it's in (road-rules.js).
+function renderPlanSnow(route) {
+  const row = $('plan-snow');
+  const snow = forecastFor(route)?.snow;
+  row.hidden = !snow;
+  if (!snow) return;
+  const lang = getLang();
+  const clock = fmtClock(new Date(snow.at), lang);
+  const road = roadOver(route, Math.max(0, snow.s - 2000), Math.min(route.length, snow.s + 2000));
+  const cc = countryAtS(route.countries, snow.s);
+  const winter = cc ? winterLine(cc, snow.at) : null;
+  $('plan-snow-icon').innerHTML = UI.storm;
+  $('plan-snow-title').textContent = t(snow.kind === 'snow' ? 'snowTitle' : 'iceTitle');
+  const where = road ? t('snowWhere', { road, clock }) : t('snowWhereNoRoad', { distance: fmtDistance(snow.s), clock });
+  $('plan-snow-detail').textContent = [where, t(snow.kind === 'snow' ? 'snowTip' : 'iceTip'), winter].filter(Boolean).join(' ');
+  $('plan-snow-credit').textContent = t('forecastBy');
+}
+
+// Said once, five kilometres before.
+function saySnow(st) {
+  if (S.settings.voiceLevel !== 'full' || S.simScrub || (S.sim && S.sim.factor >= SIM_FAST) || onFoot()) return;
+  const snow = S.weather?.routeId === S.route.id ? S.weather.rain?.snow : null;
+  if (!snow) return;
+  const ahead = snow.s - st.s;
+  if (ahead > 5000 || ahead < -1000 || st.distanceToNext < 400) return;
+  const key = `${S.route.id}:${Math.round(snow.s / 1000)}`;
+  if (S.snowSaid === key) return;
+  S.snowSaid = key;
+  speakText(t(snow.kind === 'snow' ? 'snowSay' : 'iceSay', { distance: sayDistance(Math.max(ahead, 200), getLang()) }), { wait: voice.WAIT_NORMAL_MS });
 }
 
 /* ---------- Heat ---------- */
