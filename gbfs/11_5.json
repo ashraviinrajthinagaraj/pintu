@@ -1,0 +1,1 @@
+{"at":"2026-12-10","systems":[{"id":"biketobike","name":"MiBiciTuBici","cc":"AR","city":"Rosario","box":[-60.713,-33.008,-60.624,-32.874],"cors":false,"info":"http://www.mibicitubici.gob.ar/opendata/station_information.json","status":"http://www.mibicitubici.gob.ar/opendata/station_status.json","vehicles":"http://www.mibicitubici.gob.ar/opendata/free_bike_status.json"}]}

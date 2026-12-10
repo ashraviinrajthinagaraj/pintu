@@ -1,0 +1,1 @@
+{"at":"2026-12-10","systems":[{"id":"zeus_kuala lumpur","name":"Zeus Kuala Lumpur","cc":"MY","city":"Kuala Lumpur","box":[101.605,3.076,101.73,3.167],"cors":false,"vehicles":"https://zeus.city/api/v1/mds/gbfs/kuala%20lumpur/free_bike_status.json","types":"https://zeus.city/api/v1/mds/gbfs/kuala%20lumpur/vehicle_types.json","kinds":["scooter"]}]}
