@@ -4,14 +4,18 @@ on:
 jobs:
   check:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with:
-          node-version: 22
-      - run: time node scripts/gbfs-data.mjs && ls -l data/gbfs.json && node -e "const j=require('./data/gbfs.json');const by={};for(const s of j.systems){by[s.cc]=(by[s.cc]||0)+1;}console.log(JSON.stringify(by));console.log(JSON.stringify(j.systems.filter(s=>['TR','MY','SG','DE','FR','US'].includes(s.cc)).slice(0,8)))"
       - run: |
           O='Origin: https://ashraviinrajthinagaraj.github.io'
-          for u in https://api.ibb.gov.tr/ispark/Park https://api.ibb.gov.tr/ispark-bike/GetAllStationStatus; do curl -s -m 30 -D /tmp/h -o /tmp/x -H "$O" "$u" || echo "fail $?"; grep -i '^HTTP\|access-control' /tmp/h; head -c 500 /tmp/x; echo; done
-          curl -s -m 30 -D /tmp/h -o /tmp/x -H "$O" 'https://api.data.gov.sg/v1/transport/carpark-availability'; grep -i '^HTTP\|access-control' /tmp/h; head -c 300 /tmp/x; echo
+          show() { echo "=== $1"; curl -s -m 40 -D /tmp/h -o /tmp/x -H "$O" "$1" || echo "fail $?"; grep -i '^HTTP\|access-control-allow-origin\|content-type\|cache-control' /tmp/h; head -c ${2:-1500} /tmp/x; echo; }
+          show "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/prix-des-carburants-en-france-flux-instantane-v2/records?where=within_distance(geom%2C%20geom%27POINT(2.3522%2048.8566)%27%2C%203km)&limit=2" 3000
+          show "https://api.e-control.at/sprit/1.0/search/gas-stations/by-address?latitude=48.2082&longitude=16.3738&fuelType=DIE&includeClosed=false" 2000
+          show "https://sedeaplicaciones.minetur.gob.es/ServiciosRESTCarburantes/PreciosCarburantes/Listados/Municipios/" 600
+          show "https://sedeaplicaciones.minetur.gob.es/ServiciosRESTCarburantes/PreciosCarburantes/EstacionesTerrestres/FiltroMunicipio/4354" 1500
+          show "https://www.fuel-finder.service.gov.uk/" 300
+          show "https://api.parkendd.de/" 800
+          show "https://api.parkendd.de/Dresden" 800
+          show "https://api.data.gov.sg/v1/transport/carpark-availability" 400
+          show "https://data.stadt-zuerich.ch/dataset/parkleitsystem" 100
+          show "https://goriva.si/api/v1/search/?position=46.05,14.5&radius=5000" 800
