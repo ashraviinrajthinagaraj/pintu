@@ -8,6 +8,11 @@ const ORD = {
   en: ['first', 'second', 'third', 'fourth', 'fifth', 'sixth', 'seventh', 'eighth', 'ninth', 'tenth'],
   zh: ['一', '二', '三', '四', '五', '六', '七', '八', '九', '十'],
   ta: ['முதல்', 'இரண்டாவது', 'மூன்றாவது', 'நான்காவது', 'ஐந்தாவது', 'ஆறாவது', 'ஏழாவது', 'எட்டாவது', 'ஒன்பதாவது', 'பத்தாவது'],
+  tr: ['birinci', 'ikinci', 'üçüncü', 'dördüncü', 'beşinci', 'altıncı', 'yedinci', 'sekizinci', 'dokuzuncu', 'onuncu'],
+  // "la primera salida": salida is feminine.
+  es: ['primera', 'segunda', 'tercera', 'cuarta', 'quinta', 'sexta', 'séptima', 'octava', 'novena', 'décima'],
+  ru: ['первый', 'второй', 'третий', 'четвёртый', 'пятый', 'шестой', 'седьмой', 'восьмой', 'девятый', 'десятый'],
+  ar: ['الأول', 'الثاني', 'الثالث', 'الرابع', 'الخامس', 'السادس', 'السابع', 'الثامن', 'التاسع', 'العاشر'],
 };
 const known = (lang) => (ORD[lang] ? lang : 'en');
 
@@ -108,6 +113,86 @@ const ACTIONS = {
     lift: 'மின்தூக்கியைப் பயன்படுத்துங்கள்', stairs: 'படிக்கட்டைப் பயன்படுத்துங்கள்', escalator: 'நகரும் படிக்கட்டைப் பயன்படுத்துங்கள்', enter: 'கட்டடத்திற்குள் நுழையுங்கள்', leave: 'கட்டடத்திலிருந்து வெளியேறுங்கள்',
     onto: '', toward: 'நோக்கி',
   },
+  tr: {
+    start: 'Yola çıkın',
+    dest: 'Hedefiniz', destR: 'Hedefiniz sağda', destL: 'Hedefiniz solda',
+    cont: 'Düz devam edin',
+    slightR: 'Hafif sağa yönelin', right: 'Sağa dönün', sharpR: 'Keskin sağa dönün',
+    slightL: 'Hafif sola yönelin', left: 'Sola dönün', sharpL: 'Keskin sola dönün',
+    uturn: 'U dönüşü yapın',
+    rampS: 'İlerideki rampaya girin', rampR: 'Sağdaki rampaya girin', rampL: 'Soldaki rampaya girin',
+    exitR: 'Sağdan çıkın', exitL: 'Soldan çıkın',
+    stayS: 'Düz ilerleyin', stayR: 'Sağdan devam edin', stayL: 'Soldan devam edin',
+    merge: 'Trafiğe katılın', mergeR: 'Sağdan trafiğe katılın', mergeL: 'Soldan trafiğe katılın',
+    rbExit: 'Dönel kavşaktan çıkın',
+    ferryIn: 'Feribota binin', ferryOut: 'Feribottan inin',
+    rbEnter: 'Dönel kavşağa girin',
+    rbNth: (n) => `Dönel kavşaktan ${n} çıkışı alın`,
+    exitNo: (n) => `${n} numaralı çıkıştan çıkın`,
+    stop: 'Durağınız', stopR: 'Durağınız sağda', stopL: 'Durağınız solda',
+    lift: 'Asansöre binin', stairs: 'Merdivenleri kullanın', escalator: 'Yürüyen merdiveni kullanın', enter: 'Binaya girin', leave: 'Binadan çıkın',
+    onto: '', toward: 'yönü',
+  },
+  es: {
+    start: 'Ponte en marcha',
+    dest: 'Tu destino', destR: 'Tu destino está a la derecha', destL: 'Tu destino está a la izquierda',
+    cont: 'Sigue recto',
+    slightR: 'Gira ligeramente a la derecha', right: 'Gira a la derecha', sharpR: 'Gira bruscamente a la derecha',
+    slightL: 'Gira ligeramente a la izquierda', left: 'Gira a la izquierda', sharpL: 'Gira bruscamente a la izquierda',
+    uturn: 'Cambia de sentido',
+    rampS: 'Toma el ramal de enfrente', rampR: 'Toma el ramal de la derecha', rampL: 'Toma el ramal de la izquierda',
+    exitR: 'Sal por la derecha', exitL: 'Sal por la izquierda',
+    stayS: 'Continúa recto', stayR: 'Mantente a la derecha', stayL: 'Mantente a la izquierda',
+    merge: 'Incorpórate', mergeR: 'Incorpórate por la derecha', mergeL: 'Incorpórate por la izquierda',
+    rbExit: 'Sal de la rotonda',
+    ferryIn: 'Sube al ferri', ferryOut: 'Baja del ferri',
+    rbEnter: 'Entra en la rotonda',
+    rbNth: (n) => `En la rotonda, toma la ${n} salida`,
+    exitNo: (n) => `Toma la salida ${n}`,
+    stop: 'Tu parada', stopR: 'Tu parada está a la derecha', stopL: 'Tu parada está a la izquierda',
+    lift: 'Toma el ascensor', stairs: 'Toma las escaleras', escalator: 'Toma la escalera mecánica', enter: 'Entra en el edificio', leave: 'Sal del edificio',
+    onto: 'hacia', toward: 'en dirección a',
+  },
+  ru: {
+    start: 'Начните движение',
+    dest: 'Пункт назначения', destR: 'Пункт назначения справа', destL: 'Пункт назначения слева',
+    cont: 'Продолжайте движение прямо',
+    slightR: 'Плавно поверните направо', right: 'Поверните направо', sharpR: 'Резко поверните направо',
+    slightL: 'Плавно поверните налево', left: 'Поверните налево', sharpL: 'Резко поверните налево',
+    uturn: 'Развернитесь',
+    rampS: 'Езжайте по съезду впереди', rampR: 'Съезжайте направо', rampL: 'Съезжайте налево',
+    exitR: 'Съезд справа', exitL: 'Съезд слева',
+    stayS: 'Держитесь прямо', stayR: 'Держитесь правее', stayL: 'Держитесь левее',
+    merge: 'Перестройтесь в поток', mergeR: 'Перестройтесь вправо', mergeL: 'Перестройтесь влево',
+    rbExit: 'Съезжайте с круга',
+    ferryIn: 'Заезжайте на паром', ferryOut: 'Съезжайте с парома',
+    rbEnter: 'Въезжайте на круг',
+    rbNth: (n) => `На круге сверните на ${n} съезд`,
+    exitNo: (n) => `Сверните на съезд ${n}`,
+    stop: 'Ваша остановка', stopR: 'Ваша остановка справа', stopL: 'Ваша остановка слева',
+    lift: 'Воспользуйтесь лифтом', stairs: 'Воспользуйтесь лестницей', escalator: 'Воспользуйтесь эскалатором', enter: 'Войдите в здание', leave: 'Выйдите из здания',
+    onto: 'на', toward: 'в направлении',
+  },
+  ar: {
+    start: 'انطلق',
+    dest: 'وجهتك', destR: 'وجهتك على اليمين', destL: 'وجهتك على اليسار',
+    cont: 'تابع إلى الأمام',
+    slightR: 'انعطف قليلًا إلى اليمين', right: 'انعطف يمينًا', sharpR: 'انعطف بحدة إلى اليمين',
+    slightL: 'انعطف قليلًا إلى اليسار', left: 'انعطف يسارًا', sharpL: 'انعطف بحدة إلى اليسار',
+    uturn: 'قم بالالتفاف للخلف',
+    rampS: 'اسلك المنحدر أمامك', rampR: 'اسلك المنحدر على اليمين', rampL: 'اسلك المنحدر على اليسار',
+    exitR: 'اخرج من اليمين', exitL: 'اخرج من اليسار',
+    stayS: 'استمر مستقيمًا', stayR: 'الزم اليمين', stayL: 'الزم اليسار',
+    merge: 'اندمج في الطريق', mergeR: 'اندمج إلى اليمين', mergeL: 'اندمج إلى اليسار',
+    rbExit: 'اخرج من الدوار',
+    ferryIn: 'اصعد إلى العبّارة', ferryOut: 'انزل من العبّارة',
+    rbEnter: 'ادخل الدوار',
+    rbNth: (n) => `عند الدوار، اسلك المخرج ${n}`,
+    exitNo: (n) => `اسلك المخرج ${n}`,
+    stop: 'محطتك', stopR: 'محطتك على اليمين', stopL: 'محطتك على اليسار',
+    lift: 'استخدم المصعد', stairs: 'استخدم الدرج', escalator: 'استخدم السلم المتحرك', enter: 'ادخل المبنى', leave: 'اخرج من المبنى',
+    onto: 'إلى', toward: 'باتجاه',
+  },
 };
 
 const BY_TYPE = {
@@ -150,7 +235,10 @@ export function describe(m, lang) {
 }
 
 // "at Petronas": a landmark at the corner of a turn (see corners.js).
-const AT = { ms: (x) => `di ${x}`, en: (x) => `at ${x}`, zh: (x) => `在${x}`, ta: (x) => `${x} அருகில்` };
+const AT = {
+  ms: (x) => `di ${x}`, en: (x) => `at ${x}`, zh: (x) => `在${x}`, ta: (x) => `${x} அருகில்`,
+  tr: (x) => `${x} hizasında`, es: (x) => `en ${x}`, ru: (x) => `у ${x}`, ar: (x) => `عند ${x}`,
+};
 const LANDMARK_TYPES = new Set([9, 10, 11, 14, 15, 16]);
 
 // One spoken phrase, starting with a capital.
@@ -170,6 +258,21 @@ export function phrase(m, lang) {
     let text = road ? `${road}-இல் ${d.action}` : d.action;
     if (mark) text = `${mark}, ${text}`;
     if (d.toward) text += `, ${d.toward} ${a.toward}`;
+    return text;
+  }
+  if (lang === 'tr') {
+    // Turkish puts the place first and has no plain word for "onto", so the
+    // road follows the turn: "Petronas hizasında sağa dönün: Jalan Ampang".
+    let text = mark ? `${mark} ${lower(d.action)}` : d.action;
+    if (road) text += `: ${road}`;
+    if (d.toward) text += `, ${d.toward} ${a.toward}`;
+    return text;
+  }
+  if (lang === 'ar') {
+    let text = d.action;
+    if (mark) text += ` ${mark}`;
+    if (road) text += ` ${a.onto} ${road}`;
+    if (d.toward) text += `، ${a.toward} ${d.toward}`;
     return text;
   }
   let text = d.action;
@@ -203,6 +306,26 @@ const SAY = {
     inD: (d, p) => `${d} தூரத்தில், ${p}.`, cont: (d) => `${d} நேராகச் செல்லுங்கள்.`,
     contThen: (d, p) => `${d} நேராகச் சென்று, பிறகு ${p}.`, then: (p, next) => `${p}, பிறகு ${next}`,
   },
+  tr: {
+    arrive: 'Hedefinize ulaştınız.', stop: 'Durağınıza ulaştınız.', end: '.',
+    inD: (d, p) => `${d} sonra ${lower(p)}.`, cont: (d) => `${d} boyunca düz devam edin.`,
+    contThen: (d, p) => `${d} boyunca düz devam edin, sonra ${lower(p)}.`, then: (p, next) => `${p}, sonra ${lower(next)}`,
+  },
+  es: {
+    arrive: 'Has llegado a tu destino.', stop: 'Has llegado a tu parada.', end: '.',
+    inD: (d, p) => `En ${d}, ${lower(p)}.`, cont: (d) => `Sigue recto durante ${d}.`,
+    contThen: (d, p) => `Sigue recto durante ${d} y luego ${lower(p)}.`, then: (p, next) => `${p} y luego ${lower(next)}`,
+  },
+  ru: {
+    arrive: 'Вы прибыли.', stop: 'Вы прибыли на свою остановку.', end: '.',
+    inD: (d, p) => `Через ${d} ${lower(p)}.`, cont: (d) => `Продолжайте движение прямо ${d}.`,
+    contThen: (d, p) => `Продолжайте движение прямо ${d}, затем ${lower(p)}.`, then: (p, next) => `${p}, затем ${lower(next)}`,
+  },
+  ar: {
+    arrive: 'لقد وصلت.', stop: 'لقد وصلت إلى محطتك.', end: '.',
+    inD: (d, p) => `بعد ${d}، ${p}.`, cont: (d) => `تابع إلى الأمام لمسافة ${d}.`,
+    contThen: (d, p) => `تابع إلى الأمام لمسافة ${d}، ثم ${p}.`, then: (p, next) => `${p}، ثم ${next}`,
+  },
 };
 
 // For a new driver, a word after the direction at the moments that need one
@@ -227,6 +350,26 @@ const TIPS = {
     laneRight: 'முன்கூட்டியே வலது வழித்தடத்திற்கு மாறுங்கள்.', laneLeft: 'முன்கூட்டியே இடது வழித்தடத்திற்கு மாறுங்கள்.',
     giveWay: 'வலதுபுறத்திலிருந்து வரும் வாகனங்களுக்கு வழிவிடுங்கள்.', giveWayLeft: 'இடதுபுறத்திலிருந்து வரும் வாகனங்களுக்கு வழிவிடுங்கள்.', oncoming: 'எதிரே வரும் வாகனங்களைக் கவனியுங்கள்.',
     mirror: 'கண்ணாடியையும் பார்வை மறைவுப் பகுதியையும் பாருங்கள்.',
+  },
+  tr: {
+    laneRight: 'Erkenden sağ şeride geçin.', laneLeft: 'Erkenden sol şeride geçin.',
+    giveWay: 'Sağdan gelen araçlara yol verin.', giveWayLeft: 'Soldan gelen araçlara yol verin.', oncoming: 'Karşıdan gelen trafiğe dikkat edin.',
+    mirror: 'Aynanızı ve kör noktanızı kontrol edin.',
+  },
+  es: {
+    laneRight: 'Cámbiate pronto al carril derecho.', laneLeft: 'Cámbiate pronto al carril izquierdo.',
+    giveWay: 'Cede el paso a los que vienen por la derecha.', giveWayLeft: 'Cede el paso a los que vienen por la izquierda.', oncoming: 'Cuidado con el tráfico que viene de frente.',
+    mirror: 'Mira el retrovisor y el ángulo muerto.',
+  },
+  ru: {
+    laneRight: 'Заранее перестройтесь в правый ряд.', laneLeft: 'Заранее перестройтесь в левый ряд.',
+    giveWay: 'Уступите дорогу транспорту справа.', giveWayLeft: 'Уступите дорогу транспорту слева.', oncoming: 'Следите за встречным транспортом.',
+    mirror: 'Проверьте зеркало и слепую зону.',
+  },
+  ar: {
+    laneRight: 'انتقل إلى المسار الأيمن مبكرًا.', laneLeft: 'انتقل إلى المسار الأيسر مبكرًا.',
+    giveWay: 'أعطِ الأولوية للمركبات القادمة من اليمين.', giveWayLeft: 'أعطِ الأولوية للمركبات القادمة من اليسار.', oncoming: 'انتبه إلى المركبات القادمة من الأمام.',
+    mirror: 'تحقق من المرآة والنقطة العمياء.',
   },
 };
 
@@ -330,4 +473,8 @@ const LANES_SAID = {
   en: { left: 'left', right: 'right', counts: ['', 'one', 'two', 'three', 'four'], one: (w) => `Use the ${w} lane.`, many: (n, w) => `Use the ${n} ${w} lanes.`, middle: 'Use the middle lane.' },
   zh: { left: '左', right: '右', counts: ['', '一', '两', '三', '四'], one: (w) => `走最${w}边的车道。`, many: (n, w) => `走${w}边${n}条车道。`, middle: '走中间的车道。' },
   ta: { left: 'இடது', right: 'வலது', counts: ['', 'ஒரு', 'இரண்டு', 'மூன்று', 'நான்கு'], one: (w) => `மிக ${w} வழித்தடத்தைப் பயன்படுத்துங்கள்.`, many: (n, w) => `${w}புற ${n} வழித்தடங்களில் ஒன்றைப் பயன்படுத்துங்கள்.`, middle: 'நடு வழித்தடத்தைப் பயன்படுத்துங்கள்.' },
+  tr: { left: 'sol', right: 'sağ', counts: ['', 'bir', 'iki', 'üç', 'dört'], one: (w) => `En ${w} şeridi kullanın.`, many: (n, w) => `${w === 'sağ' ? 'Sağdaki' : 'Soldaki'} ${n} şeritten birini kullanın.`, middle: 'Orta şeridi kullanın.' },
+  es: { left: 'izquierda', right: 'derecha', counts: ['', 'un', 'dos', 'tres', 'cuatro'], one: (w) => `Usa el carril de más a la ${w}.`, many: (n, w) => `Usa uno de los ${n} carriles de la ${w}.`, middle: 'Usa el carril central.' },
+  ru: { left: 'левый', right: 'правый', counts: ['', 'одного', 'двух', 'трёх', 'четырёх'], one: (w) => `Займите крайний ${w} ряд.`, many: (n, w) => `Займите один из ${n} ${w === 'правый' ? 'правых' : 'левых'} рядов.`, middle: 'Займите средний ряд.' },
+  ar: { left: 'الأيسر', right: 'الأيمن', counts: ['', '', '', '', ''], one: (w) => `استخدم المسار ${w}.`, many: (n, w) => `استخدم أحد المسارات ${w === 'الأيمن' ? 'اليمنى' : 'اليسرى'}.`, middle: 'استخدم المسار الأوسط.' },
 };

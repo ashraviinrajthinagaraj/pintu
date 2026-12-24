@@ -23,7 +23,7 @@ const MAX_WORDS = 200;
 // The kinds of place Pintu can find. The last three only on the way, with a route.
 export const ASK_KINDS = ['food', 'fuel', 'ev', 'hotel', 'hospital', 'sights', 'market', 'ideas', 'sunset', 'toilets', 'playground', 'drivethru', 'rest', 'surau', 'night'];
 
-export const ASK_PROMPT = `You read what someone typed or said into a navigation app in Malaysia, and say what they want to find, as JSON. It may be in Malay, English, Manglish, Chinese or Tamil, and may have spelling mistakes or words from speech recognition.
+export const ASK_PROMPT = `You read what someone typed or said into a navigation app in Malaysia, and say what they want to find, as JSON. It may be in Malay, English, Manglish, Chinese, Tamil, Turkish, Spanish, Russian or Arabic, and may have spelling mistakes or words from speech recognition.
 
 Answer with one JSON object, and nothing else:
 {"kind": "...", "food": "...", "where": "...", "place": "...", "open": false, "halal": false, "search": "..."}

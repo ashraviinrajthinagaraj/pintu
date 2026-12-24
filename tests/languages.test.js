@@ -2,7 +2,9 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { describe as describeTurn, laneAdvice, speech } from '../js/instructions.js';
-import { fmtClock, fmtDuration, sayDistance, sayDuration } from '../js/format.js';
+import { fmtClock, fmtDistance, fmtDuration, sayDistance, sayDuration, setUnitLang } from '../js/format.js';
+import { phrasesFor } from '../js/phrases.js';
+import { readableName, setNameLang } from '../js/thai.js';
 import { kindLabel } from '../js/kinds.js';
 import { dress, pick, sample } from '../js/characters.js';
 import { chooseVoice } from '../js/voice.js';
@@ -10,7 +12,9 @@ import { understand } from '../js/voice-search.js';
 import { commuteMessage } from '../server/hub.js';
 import { prepareTrip } from '../js/routing.js';
 import { cityTrip } from './helpers/fixtures.js';
-import { STRINGS_FOR_TEST as STRINGS } from '../js/i18n.js';
+import { LANGS, STRINGS_FOR_TEST as STRINGS, loadAllLangs } from '../js/i18n.js';
+
+await loadAllLangs();
 
 const route = prepareTrip(cityTrip());
 
@@ -93,4 +97,63 @@ test('every screen word exists in Chinese and Tamil, and none was left in Englis
   const same = (l) => Object.keys(STRINGS.en).filter((k) => STRINGS[l][k] === STRINGS.en[k] && /[a-z]{4,}/.test(STRINGS.en[k]) && !/^(RON|SUV|MPV|R&R|HUD|km\/h|Auto|\{|\+)/.test(STRINGS.en[k]));
   assert.deepEqual(same('zh'), []);
   assert.deepEqual(same('ta'), []);
+});
+
+test('directions in Turkish, Spanish, Russian and Arabic', () => {
+  const far = (l) => speech({ kind: 'far', index: 1, distance: 500 }, route.maneuvers, l);
+  assert.equal(far('tr'), '500 metre sonra sağa dönün: Jalan Tun Razak.');
+  assert.equal(far('es'), 'En 500 metros, gira a la derecha hacia Jalan Tun Razak.');
+  assert.equal(far('ru'), 'Через 500 метров поверните направо на Jalan Tun Razak.');
+  assert.equal(far('ar'), 'بعد 500 متر، انعطف يمينًا إلى Jalan Tun Razak.');
+  assert.equal(describeTurn({ type: 26, roundabout_exit_count: 2 }, 'es').action, 'En la rotonda, toma la segunda salida');
+  const lanes = [{ directions: 8, active: 8 }, { directions: 2 }, { directions: 2 }];
+  assert.equal(laneAdvice(lanes, 'ru'), 'Займите крайний левый ряд.');
+});
+
+test('numbers agree with their words in Russian and Arabic', () => {
+  assert.deepEqual([1000, 2000, 5000, 11000, 21000, 1500].map((m) => sayDistance(m, 'ru')),
+    ['1 километр', '2 километра', '5 километров', '11 километров', '21 километр', '1,5 километра']);
+  assert.deepEqual([1000, 2000, 5000, 11000].map((m) => sayDistance(m, 'ar')), ['كيلومتر واحد', 'كيلومتران', '5 كيلومترات', '11 كيلومتر']);
+  assert.equal(sayDuration(3660, 'es'), '1 hora y 1 minuto');
+  assert.equal(sayDuration(3720, 'ru'), '1 час 2 минуты');
+});
+
+test('units and names are written as the language in use writes them', () => {
+  setUnitLang('ru'); setNameLang('ru');
+  assert.equal(fmtDistance(1500), '1,5 км');
+  assert.equal(readableName('Тверская улица', 'Tverskaya Street'), 'Тверская улица');
+  assert.equal(readableName('شارع الحمرا', 'Hamra Street'), 'Hamra Street');
+  setUnitLang('ar'); setNameLang('ar');
+  assert.equal(fmtDistance(300), '300 م');
+  assert.equal(readableName('شارع الحمرا', 'Hamra Street'), 'شارع الحمرا');
+  setUnitLang('ms'); setNameLang('ms');
+  assert.equal(fmtDistance(1500), '1.5 km');
+  assert.equal(readableName('Тверская улица', 'Tverskaya Street'), 'Tverskaya Street');
+});
+
+test('voices and voice search in the four', () => {
+  const list = [{ lang: 'es-MX' }, { lang: 'ru_RU' }, { lang: 'en-US' }];
+  assert.equal(chooseVoice(list, 'es').tag, 'es-MX');
+  assert.equal(chooseVoice(list, 'ru').match, 'exact');
+  assert.deepEqual(chooseVoice(list, 'ar'), { voice: null, tag: 'ar-SA', match: 'none' });
+  assert.equal(understand("Beni Taksim'e götür").query, 'Taksim');
+  assert.deepEqual(understand('llévame a casa'), { kind: 'saved', which: 'home' });
+  assert.deepEqual(understand('ближайшая заправка'), { kind: 'nearby', category: 'fuel' });
+  assert.deepEqual(understand('أقرب محطة وقود'), { kind: 'nearby', category: 'fuel' });
+  assert.deepEqual(understand('ev charger'), { kind: 'nearby', category: 'ev' });
+});
+
+test('phrases mean something in every language, hints too', () => {
+  for (const l of LANGS) for (const cc of ['TH', 'VN', 'ID', 'JP', 'TR']) {
+    for (const p of phrasesFor(cc, l).list) assert.ok(p.mean, `${cc} ${l} ${p.text}`);
+  }
+  const en = phrasesFor('ID', 'en').list, ru = phrasesFor('ID', 'ru').list;
+  en.forEach((p, i) => { assert.notEqual(ru[i].mean, p.mean); assert.equal(!!ru[i].hint, !!p.hint); });
+});
+
+test('the morning alert in the four', () => {
+  const now = Date.parse('2026-11-09T00:00:00Z');
+  assert.equal(commuteMessage({ travel: 2700, usual: 1800 }, now, 'tr').title, 'İşe: 45 dk');
+  assert.equal(commuteMessage({ travel: 2700, usual: 1800 }, now, 'es').body, '15 min más de lo habitual. Si sales ahora, llegarás hacia las 8:45.');
+  assert.match(commuteMessage({ travel: 2700, usual: 1800 }, now, 'ar').body, /8:45 ص/);
 });

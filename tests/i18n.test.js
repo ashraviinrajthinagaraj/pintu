@@ -2,7 +2,9 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, readdirSync } from 'node:fs';
-import { STRINGS_FOR_TEST as STRINGS } from '../js/i18n.js';
+import { STRINGS_FOR_TEST as STRINGS, loadAllLangs } from '../js/i18n.js';
+
+await loadAllLangs();
 
 const langs = Object.keys(STRINGS);
 

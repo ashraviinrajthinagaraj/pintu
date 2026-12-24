@@ -137,6 +137,14 @@ function feed(system, url, ms, opts) {
   return value;
 }
 
+// Which schemes to ask first, at most a few: those with docks, then the most
+// local (a scheme whose area is a whole region says less about this street).
+export function rankSchemes(systems) {
+  const area = (s) => Math.max(1e-6, (s.box[2] - s.box[0]) * (s.box[3] - s.box[1]));
+  return [...systems].filter((s) => !(s.kinds?.length && s.kinds.every((k) => k === 'car')))
+    .sort((a, b) => (b.info && b.status ? 1 : 0) - (a.info && a.status ? 1 : 0) || area(a) - area(b));
+}
+
 export async function schemesNear(center, { signal, fetchImpl = (...a) => fetch(...a) } = {}) {
   const key = tileKey(center.lng, center.lat);
   if (!tiles.has(key)) {
@@ -156,7 +164,7 @@ export async function bikesNear(center, { signal, server, fetchImpl = (...a) => 
   const opts = { signal, server, fetchImpl };
   const stations = [];
   const groups = [];
-  await Promise.all(systems.slice(0, 6).map(async (sys) => {
+  await Promise.all(rankSchemes(systems).slice(0, 8).map(async (sys) => {
     try {
       const types = sys.types ? typesOf(await feed(sys, sys.types, INFO_MS, opts).catch(() => null)) : new Map();
       if (sys.info && sys.status) {

@@ -315,10 +315,15 @@ export const hasThai = (text) => THAI.test(String(text || ''));
 // Thai, its English name if it has one, else the Thai in English letters.
 // And names in other scripts (romanize.js): the English name where the map
 // has one, else spelt out in Latin letters where the script allows.
+// Someone reading Pintu in Russian, Arabic or Chinese can read those names as
+// they are, so they're left in their own letters (set with the language).
+const OWN_LETTERS = { ru: /[\u0400-\u04FF]/, ar: /[\u0600-\u06FF]/, zh: /[\u4E00-\u9FFF\u3400-\u4DBF]/ };
+let ownLetters = null;
+export const setNameLang = (lang) => { ownLetters = OWN_LETTERS[lang] || null; };
 const FOREIGN = /[^\u0000-\u024F\u1E00-\u1EFF\s\d\p{P}\p{S}]/u;
 export function readableName(name, english) {
   if (hasThai(name)) return english && !hasThai(english) && !FOREIGN.test(english) ? english : romanThai(name);
-  if (!name || !FOREIGN.test(name)) return name;
+  if (!name || !FOREIGN.test(name) || ownLetters?.test(name)) return name;
   if (english && !FOREIGN.test(english)) return english;
   return romanize(name) || name;
 }

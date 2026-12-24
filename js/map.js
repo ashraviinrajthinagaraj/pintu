@@ -23,6 +23,9 @@ export async function loadMapLibre() {
     try {
       await load('script', { src: `${base}maplibre-gl.js`, crossOrigin: 'anonymous' });
       if (!window.maplibregl) continue;
+      // Arabic and Hebrew names on the map, joined up and from the right: a
+      // part of the map library fetched only once there's such a name to draw.
+      try { window.maplibregl.setRTLTextPlugin?.(CONFIG.maplibre.rtlPlugin, true)?.catch?.(() => {}); } catch { /* names stay unjoined */ }
       load('link', { rel: 'stylesheet', href: `${base}maplibre-gl.css`, crossOrigin: 'anonymous' }).catch(() => {});
       return window.maplibregl;
     } catch { /* try the next one */ }

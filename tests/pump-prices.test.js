@@ -31,7 +31,10 @@ test('Austria: petrol and diesel asked separately, one station each', () => {
 test('only where the country publishes them, and matched to the station on the map', async () => {
   forgetPrices();
   const asked = [];
-  const fetchImpl = async (url) => { asked.push(url); return { ok: true, json: async () => fr }; };
+  // Priced today, whenever the test runs.
+  const today = new Date().toISOString();
+  const fresh = { results: fr.results.map((r) => ({ ...r, gazole_maj: today, e10_maj: today })) };
+  const fetchImpl = async (url) => { asked.push(url); return { ok: true, json: async () => fresh }; };
   assert.deepEqual(await pricesNear('MY', { lat: 3.15, lng: 101.7 }, { fetchImpl }), []);
   assert.deepEqual(await pricesNear('DE', { lat: 52.5, lng: 13.4 }, { fetchImpl }), [], 'no guessing where there is no list');
   assert.equal(asked.length, 0);

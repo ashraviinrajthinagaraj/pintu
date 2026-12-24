@@ -64,7 +64,7 @@ const line = (inner) =>
   `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${inner}</svg>`;
 
 export const UI = {
-  back: line('<path d="M15 5l-7 7 7 7"/>'),
+  back: line('<path d="M15 5l-7 7 7 7"/>').replace('<svg', '<svg class="icon-back"'),
   close: line('<path d="M6 6l12 12M18 6 6 18"/>'),
   settings: line('<path d="M4 7h10M18 7h2M4 17h2M10 17h10"/><circle cx="16" cy="7" r="2.2"/><circle cx="8" cy="17" r="2.2"/>'),
   locate: line('<circle cx="12" cy="12" r="6.5"/><circle cx="12" cy="12" r="1.6" fill="currentColor"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/>'),

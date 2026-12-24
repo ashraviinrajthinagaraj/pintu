@@ -66,6 +66,16 @@ export const motifSvg = (name) => (MOTIFS[name] ? `<svg viewBox="0 0 24 24" aria
 
 // What's new, said once when Pintu opens after updating itself to that version.
 export const WHATS_NEW = {
+  '0.10.86': {
+    ms: 'Pintu kini juga dalam bahasa Turki, Sepanyol, Rusia dan Arab, termasuk arahan suara dan carian suara. Nama Arab dan Ibrani di peta kini ditulis dengan betul, dan basikal sewa meninggalkan syarikat kereta sewa.',
+    en: 'Pintu now also speaks Turkish, Spanish, Russian and Arabic, spoken directions and voice search included. Arabic and Hebrew names on the map are now written properly, and hire bikes leave out car-sharing firms.',
+    zh: 'Pintu 现在也有土耳其语、西班牙语、俄语和阿拉伯语，包括语音导航和语音搜索。地图上的阿拉伯文和希伯来文地名现在显示正确，共享单车不再混入租车公司。',
+    ta: 'Pintu இப்போது துருக்கியம், ஸ்பானியம், ரஷ்யன், அரபு மொழிகளிலும் உள்ளது, குரல் வழிகாட்டலும் குரல் தேடலும் உட்பட. வரைபடத்தில் அரபு, ஹீப்ரு பெயர்கள் இப்போது சரியாக எழுதப்படும்; வாடகை சைக்கிள்களில் கார் பகிர்வு நிறுவனங்கள் வராது.',
+    tr: 'Pintu artık Türkçe, İspanyolca, Rusça ve Arapça da konuşuyor; sesli yol tarifi ve sesli arama dahil. Haritadaki Arapça ve İbranice adlar artık doğru yazılıyor.',
+    es: 'Pintu ahora también habla turco, español, ruso y árabe, con indicaciones y búsqueda por voz. Los nombres en árabe y hebreo del mapa ya se escriben bien.',
+    ru: 'Pintu теперь говорит и по-турецки, по-испански, по-русски и по-арабски, включая голосовые подсказки и голосовой поиск. Арабские и ивритские названия на карте теперь пишутся правильно.',
+    ar: 'أصبح Pintu يتحدث التركية والإسبانية والروسية والعربية أيضًا، بما في ذلك الإرشادات الصوتية والبحث الصوتي. وتُكتب الأسماء العربية والعبرية على الخريطة الآن بشكل صحيح.',
+  },
   '0.10.85': {
     ms: 'Untuk memandu di mana-mana negara: nombor kecemasan, undang-undang jalan (kit wajib, alkohol, tayar musim sejuk), tol tanpa plaza dan vignet, zon pelepasan rendah, nama minyak di pam, salji dan ais, kedutaan anda di skrin SOS, nasihat perjalanan, wang dalam mata wang negara anda, dan perkataan dalam 11 bahasa lagi. Juga: had laju lebih rendah di hadapan, haiwan melintas, semakan laju purata, jarak jauh tanpa stesen minyak, amaran cuaca rasmi, kebakaran, gempa bumi, ribut debu, jalan tak berturap, Plus Code, nama dalam huruf Rumi, aras dalam mall, aplikasi teksi setiap negara, harga minyak setiap stesen di Perancis dan Austria, basikal sewa dengan kiraan semasa, petak kosong di tempat letak kereta, carian tanpa isyarat dalam kawasan yang disimpan, arah balik ke laluan tanpa isyarat, dan mod ringan untuk telefon lama atau data perlahan.',
     en: 'For driving in any country: emergency numbers, the road rules (compulsory kit, alcohol, winter tyres), tolls with no booth and vignettes, low-emission zones, your fuel\'s name at the pump, snow and ice, your embassy on the SOS screen, travel advice, money in your own currency, and words in 11 more languages. Also: a lower limit ahead, animals crossing, average speed checks, long ways with no fuel, official weather warnings, fires, earthquakes, dust storms, unpaved roads, Plus Codes, names in Latin letters, mall floors, each country\'s ride apps, every station\'s fuel price in France and Austria, bikes to hire with live counts, free spaces in car parks, search with no signal in saved areas, the way back to the route with no signal, and Lite mode for older phones or slow data.',

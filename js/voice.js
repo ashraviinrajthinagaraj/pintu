@@ -92,6 +92,13 @@ export function chooseVoice(list, language) {
     const ta = find('ta');
     return ta ? { voice: ta, tag: ta.lang, match: 'exact' } : { voice: null, tag: 'ta-IN', match: 'none' };
   }
+  // Turkish, Spanish, Russian, Arabic: the phone's voice for that language,
+  // whichever country's it is.
+  const OWN = { tr: 'tr-TR', es: 'es-ES', ru: 'ru-RU', ar: 'ar-SA' };
+  if (OWN[language]) {
+    const own = find(OWN[language].toLowerCase()) || find(language);
+    return own ? { voice: own, tag: own.lang, match: 'exact' } : { voice: null, tag: OWN[language], match: 'none' };
+  }
   const en = find('en-my') || find('en-sg') || find('en-gb') || find('en');
   return en ? { voice: en, tag: en.lang, match: 'exact' } : { voice: null, tag: 'en-GB', match: 'none' };
 }

@@ -3,7 +3,9 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { FLAG_BAR, MOTIFS, WHATS_NEW, festivalOn, greetingAt, justUpdated, motifSvg, newer, waitingFor } from '../js/splash.js';
 import { CONFIG } from '../js/config.js';
-import { STRINGS_FOR_TEST as STRINGS } from '../js/i18n.js';
+import { STRINGS_FOR_TEST as STRINGS, loadAllLangs } from '../js/i18n.js';
+
+await loadAllLangs();
 
 const at = (h, m = 0) => new Date(2026, 10, 29, h, m);
 
@@ -41,7 +43,7 @@ test('every greeting and drawing is there, in every language', () => {
   for (const name of Object.keys(MOTIFS)) assert.match(motifSvg(name), /^<svg viewBox="0 0 24 24" aria-hidden="true">.+<\/svg>$/);
   assert.equal(motifSvg(null), '');
   // What's new in this version, in every language.
-  for (const lang of ['ms', 'en', 'zh', 'ta']) assert.ok(WHATS_NEW[CONFIG.version]?.[lang], `what's new in ${CONFIG.version}, ${lang}`);
+  for (const lang of ['ms', 'en', 'zh', 'ta', 'tr', 'es', 'ru', 'ar']) assert.ok(WHATS_NEW[CONFIG.version]?.[lang], `what's new in ${CONFIG.version}, ${lang}`);
 });
 
 test('just updated: from an older version, or from before Pintu kept which', () => {

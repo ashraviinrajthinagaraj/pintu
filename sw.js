@@ -7,7 +7,7 @@
 // only looking at the map (see watchUpdates in js/app.js). The data files,
 // rebuilt each week without a new version, come from here at once and are
 // checked with the site behind. Searches, routes and stops are never stored here.
-const VERSION = 'pintu-0.10.85';
+const VERSION = 'pintu-0.10.86';
 const SHELL = `${VERSION}-shell`;
 const LIBS = `${VERSION}-libs`;
 const TILES = 'pintu-tiles-1';
@@ -29,8 +29,21 @@ const FILES = [
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/maskable-512.png', 'icons/apple-touch-icon.png',
 ];
 
+const LANG_FILE = /\/js\/lang\/[a-z]{2}\.js$/;
+
 self.addEventListener('install', (e) => {
-  e.waitUntil(caches.open(SHELL).then((c) => c.addAll(FILES.map((f) => new Request(f, { cache: 'reload' })))).then(() => self.skipWaiting()));
+  e.waitUntil((async () => {
+    // The language in use (js/lang/) comes along to the new version too; the
+    // others are never fetched.
+    const langs = [];
+    for (const name of await caches.keys()) {
+      if (!name.endsWith('-shell')) continue;
+      for (const r of await (await caches.open(name)).keys()) if (LANG_FILE.test(r.url)) langs.push(r.url);
+    }
+    const shell = await caches.open(SHELL);
+    await shell.addAll([...new Set([...FILES, ...langs])].map((f) => new Request(f, { cache: 'reload' })));
+    await self.skipWaiting();
+  })());
 });
 
 self.addEventListener('activate', (e) => {
@@ -136,6 +149,7 @@ self.addEventListener('fetch', (e) => {
     // The countries' outlines (data/countries/) too, each square as it's first needed.
     if (/\/data\/(?:countries\/)?[^/]+\.json$/.test(url.pathname)) e.respondWith(keptThenChecked(request));
     else if (name) e.respondWith(kept(request, name));
+    else if (LANG_FILE.test(url.pathname)) e.respondWith(kept(request, url.pathname.replace(/^.*\/(js\/lang\/)/, '$1')));
     else e.respondWith(networkFirst(request));
   } else if (/\/maplibre-gl@/.test(url.pathname)) {
     e.respondWith(cacheFirst(LIBS, request));

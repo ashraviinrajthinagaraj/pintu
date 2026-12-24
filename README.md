@@ -3,7 +3,8 @@
 A private navigation web app for a small group: a 3D map with your own vehicle on it,
 place search, routes, stops along the way, fuel and charge planning, solat times, a
 lane-by-lane road view and spoken
-turn-by-turn directions in Bahasa Melayu, English, Chinese and Tamil. No accounts and no install file;
+turn-by-turn directions in Bahasa Melayu, English, Chinese, Tamil, Turkish, Spanish, Russian and
+Arabic. No accounts and no install file;
 open the link and add it to the home screen.
 
 It's plain HTML, CSS and JavaScript with no build step, so GitHub Pages can serve this
@@ -111,11 +112,14 @@ is off. Ending the drive returns to the route screen with the plan unchanged.
 
 ## Languages
 
-Settings has Bahasa Melayu, English, 中文 (Simplified Chinese) and தமிழ் (Tamil). Everything on
-screen and every spoken direction is in the chosen language (`js/i18n.js`, `js/instructions.js`),
-with distances, times and clocks written the way each is in Malaysia (`js/format.js`). Road and
-place names stay as the map has them. The characters' jokes and the human voices are Malay and
-English only: in Chinese and Tamil Pintu speaks plainly with the phone's own voice, still at each
+Settings has Bahasa Melayu, English, 中文 (Simplified Chinese), தமிழ் (Tamil), Türkçe, Español,
+Русский and العربية. Everything on screen and every spoken direction is in the chosen language
+(`js/i18n.js`, `js/instructions.js`), with distances, times and clocks written the way each is
+(`js/format.js`). Malay and English come with the app; each of the others is a file in `js/lang/`,
+fetched only by those who use it and kept for no signal. Arabic runs from right to left; the map,
+the lanes and the turn arrows stay as they are on the road. Road and place names stay as the map
+has them: in Russian, Arabic and Chinese, names in those letters aren't spelt out in Latin ones. The characters' jokes and the human voices are Malay and
+English only: in the others Pintu speaks plainly with the phone's own voice, still at each
 character's pitch and pace. Voice search and the morning alert follow the chosen language too.
 
 ## Voices

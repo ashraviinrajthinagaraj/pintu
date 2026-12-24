@@ -2,9 +2,9 @@
 // with how to say them), Vietnamese, and the Indonesian words a Malaysian is
 // likely to get wrong. Each can be
 // heard in the phone's voice for that language, or shown to someone.
-// Meanings in Pintu's four languages: [ms, en, zh, ta].
+// Meanings are written as [ms, en, zh, ta]; the rest of Pintu's languages take
+// theirs from OTHERS below, by the English.
 
-const LANGS = ['ms', 'en', 'zh', 'ta'];
 const m = (ms, en, zh, ta) => ({ ms, en, zh, ta });
 
 export const PHRASES = {
@@ -149,10 +149,40 @@ const WORLD = Object.fromEntries(Object.entries(SAID).map(([lang, [tag, lines]])
 // one of the world's, by its code ('tr', 'ar', ...).
 export const phraseLang = (country) => (PHRASES[country] ? country : COUNTRY_LANG[country] || null);
 
+// The same meanings in Turkish, Spanish, Russian and Arabic, by the English.
+const OTHER_LANGS = ['tr', 'es', 'ru', 'ar'];
+const OTHERS = {
+  "Hello": ["Merhaba", "Hola", "Здравствуйте", "مرحبًا"],
+  "Thank you": ["Teşekkür ederim", "Gracias", "Спасибо", "شكرًا"],
+  "Sorry, excuse me": ["Pardon, affedersiniz", "Perdón, disculpe", "Извините", "عذرًا، لو سمحت"],
+  "How much?": ["Ne kadar?", "¿Cuánto cuesta?", "Сколько стоит?", "بكم؟"],
+  "Fill the tank, please": ["Depoyu doldurun, lütfen", "Lleno, por favor", "Полный бак, пожалуйста", "املأ الخزان من فضلك"],
+  "Where is a petrol station?": ["Benzin istasyonu nerede?", "¿Dónde hay una gasolinera?", "Где заправка?", "أين توجد محطة وقود؟"],
+  "Where is the toilet?": ["Tuvalet nerede?", "¿Dónde está el baño?", "Где туалет?", "أين دورة المياه؟"],
+  "Is there halal food?": ["Helal yemek var mı?", "¿Hay comida halal?", "Есть халяльная еда?", "هل يوجد طعام حلال؟"],
+  "Not spicy": ["Acısız", "Sin picante", "Не острое", "غير حار"],
+  "Do you speak English?": ["İngilizce biliyor musunuz?", "¿Habla inglés?", "Вы говорите по-английски?", "هل تتكلم الإنجليزية؟"],
+  "I don't understand": ["Anlamıyorum", "No entiendo", "Я не понимаю", "لا أفهم"],
+  "Help!": ["İmdat!", "¡Socorro!", "Помогите!", "النجدة!"],
+  "Where is the hospital?": ["Hastane nerede?", "¿Dónde está el hospital?", "Где больница?", "أين المستشفى؟"],
+  "How much is it?": ["Bu ne kadar?", "¿Cuánto cuesta esto?", "Сколько это стоит?", "كم ثمن هذا؟"],
+  "Can I pay by card?": ["Kartla ödeyebilir miyim?", "¿Puedo pagar con tarjeta?", "Можно оплатить картой?", "هل يمكنني الدفع بالبطاقة؟"],
+  "My car": ["Arabam", "Mi coche", "Моя машина", "سيارتي"],
+  "Please call the police": ["Lütfen polisi arayın", "Llame a la policía, por favor", "Вызовите полицию, пожалуйста", "اتصل بالشرطة من فضلك"],
+  "Petrol is 'bensin'.": ["Benzin orada 'bensin'dir.", "La gasolina es 'bensin'.", "Бензин там — 'bensin'.", "البنزين هناك اسمه bensin."],
+  "'Tandas' is rarely understood.": ["'Tandas' pek anlaşılmaz.", "'Tandas' casi nadie lo entiende.", "'Tandas' там редко понимают.", "كلمة tandas نادرًا ما تُفهم."],
+  "'Bisa' means can.": ["'Bisa' -ebilmek demektir.", "'Bisa' significa poder.", "'Bisa' значит «можно».", "كلمة bisa تعني «يمكن»."],
+  "There, 'kereta' means a train.": ["Orada 'kereta' tren demektir.", "Allí 'kereta' significa tren.", "Там 'kereta' — это поезд.", "هناك تعني kereta القطار."],
+  "A hospital is 'rumah sakit'.": ["Hastane 'rumah sakit'tir.", "Un hospital es 'rumah sakit'.", "Больница — 'rumah sakit'.", "المستشفى هو rumah sakit."],
+};
+const meaning = (words, lang) => {
+  const i = OTHER_LANGS.indexOf(lang);
+  return words?.[lang] ?? (i >= 0 ? OTHERS[words?.en]?.[i] : null) ?? words?.en ?? '';
+};
+
 // The phrases for a country, with the meanings (and hints) in `lang`.
 export function phrasesFor(country, lang) {
   const set = PHRASES[country] || WORLD[COUNTRY_LANG[country]];
   if (!set) return null;
-  const l = LANGS.includes(lang) ? lang : 'en';
-  return { tag: set.tag, list: set.list.map((p) => ({ text: p.text, say: p.say || '', mean: p.mean[l], hint: p.hint?.[l] || '' })) };
+  return { tag: set.tag, list: set.list.map((p) => ({ text: p.text, say: p.say || '', mean: meaning(p.mean, lang), hint: meaning(p.hint, lang) })) };
 }

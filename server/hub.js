@@ -216,7 +216,8 @@ export function commuteDue(c, now) {
 /* ---------- The morning message ---------- */
 
 const mins = (s) => Math.max(1, Math.round(s / 60));
-const UNITS = { ms: ['j', 'min'], en: ['hr', 'min'], zh: ['小时', '分钟'], ta: ['மணி', 'நிமி'] };
+const UNITS = { ms: ['j', 'min'], en: ['hr', 'min'], zh: ['小时', '分钟'], ta: ['மணி', 'நிமி'],
+  tr: ['sa', 'dk'], es: ['h', 'min'], ru: ['ч', 'мин'], ar: ['س', 'د'] };
 function duration(seconds, lang) {
   const m = mins(seconds);
   const [hour, min] = UNITS[lang] || UNITS.ms;
@@ -235,6 +236,8 @@ function clock(ms, lang) {
   }
   if (lang === 'zh') return `${h < 12 ? '上午' : '下午'}${h % 12 || 12}:${m}`;
   if (lang === 'ta') return `${h < 12 ? 'காலை' : h < 15 ? 'மதியம்' : h < 19 ? 'மாலை' : 'இரவு'} ${h % 12 || 12}:${m}`;
+  if (lang === 'tr' || lang === 'es' || lang === 'ru') return `${String(h).padStart(lang === 'es' ? 1 : 2, '0')}:${m}`;
+  if (lang === 'ar') return `${h % 12 || 12}:${m} ${h < 12 ? 'ص' : 'م'}`;
   const part = h < 12 ? 'pg' : h < 14 ? 'tgh' : h < 19 ? 'ptg' : 'mlm';
   return `${h % 12 || 12}:${m} ${part}`;
 }
@@ -260,6 +263,26 @@ const MORNING = {
     slow: (x) => `வழக்கத்தைவிட ${x} அதிகம்.`, fast: () => 'வழக்கத்தைவிட விரைவாக உள்ளது.', usual: () => 'வழக்கம் போலவே.',
     leave: (a) => `இப்போது புறப்பட்டால் சுமார் ${a} மணிக்குச் சேர்வீர்கள்.`,
   },
+  tr: {
+    title: (t) => `İşe: ${t}`,
+    slow: (x) => `Her zamankinden ${x} uzun.`, fast: () => 'Her zamankinden hızlı.', usual: () => 'Her zamanki gibi.',
+    leave: (a) => `Şimdi çıkarsanız varış yaklaşık ${a}.`,
+  },
+  es: {
+    title: (t) => `Al trabajo: ${t}`,
+    slow: (x) => `${x} más de lo habitual.`, fast: () => 'Más rápido de lo habitual.', usual: () => 'Más o menos como siempre.',
+    leave: (a) => `Si sales ahora, llegarás hacia las ${a}.`,
+  },
+  ru: {
+    title: (t) => `На работу: ${t}`,
+    slow: (x) => `На ${x} дольше обычного.`, fast: () => 'Быстрее обычного.', usual: () => 'Примерно как обычно.',
+    leave: (a) => `Если выехать сейчас, прибытие около ${a}.`,
+  },
+  ar: {
+    title: (t) => `إلى العمل: ${t}`,
+    slow: (x) => `أطول من المعتاد بـ ${x}.`, fast: () => 'أسرع من المعتاد.', usual: () => 'كالمعتاد تقريبًا.',
+    leave: (a) => `انطلق الآن لتصل نحو ${a}.`,
+  },
 };
 export const MORNING_LANGS = Object.keys(MORNING);
 
@@ -268,6 +291,10 @@ const PARKING = {
   en: { title: 'Parking nearly up', body: (n, c) => `Your parking ends in ${n} minutes, at ${c}.`, over: (c) => `Your parking ended at ${c}.` },
   zh: { title: '停车时间快到了', body: (n, c) => `您的停车时间将在 ${n} 分钟后（${c}）结束。`, over: (c) => `您的停车时间已在 ${c} 结束。` },
   ta: { title: 'பார்க்கிங் நேரம் முடியப்போகிறது', body: (n, c) => `உங்கள் பார்க்கிங் ${n} நிமிடங்களில், ${c} மணிக்கு முடியும்.`, over: (c) => `உங்கள் பார்க்கிங் ${c} மணிக்கு முடிந்தது.` },
+  tr: { title: 'Park süresi bitiyor', body: (n, c) => `Park süreniz ${n} dakika sonra, saat ${c} itibarıyla bitiyor.`, over: (c) => `Park süreniz saat ${c} itibarıyla bitti.` },
+  es: { title: 'El aparcamiento está por terminar', body: (n, c) => `Tu aparcamiento termina en ${n} min, a las ${c}.`, over: (c) => `Tu aparcamiento terminó a las ${c}.` },
+  ru: { title: 'Парковка скоро закончится', body: (n, c) => `Парковка закончится через ${n} мин, в ${c}.`, over: (c) => `Парковка закончилась в ${c}.` },
+  ar: { title: 'وقت الموقف يوشك على الانتهاء', body: (n, c) => `ينتهي وقت موقفك بعد ${n} د، عند ${c}.`, over: (c) => `انتهى وقت موقفك عند ${c}.` },
 };
 
 const LEAVE = {
@@ -275,6 +302,10 @@ const LEAVE = {
   en: { title: 'Time to leave', body: (c) => `Leave now to be there by ${c}. Open Pintu for the way.` },
   zh: { title: '该出发了', body: (c) => `现在出发，可在 ${c} 前到达。打开 Pintu 查看路线。` },
   ta: { title: 'புறப்படும் நேரம்', body: (c) => `${c} மணிக்குள் சேர இப்போதே புறப்படுங்கள். வழிக்கு Pintu-வைத் திறக்கவும்.` },
+  tr: { title: 'Çıkma vakti', body: (c) => `Saat ${c} için orada olmak üzere şimdi çıkın. Yol için Pintu'yu açın.` },
+  es: { title: 'Hora de salir', body: (c) => `Sal ahora para llegar a las ${c}. Abre Pintu para ver el camino.` },
+  ru: { title: 'Пора выезжать', body: (c) => `Выезжайте сейчас, чтобы быть на месте к ${c}. Откройте Pintu, чтобы увидеть маршрут.` },
+  ar: { title: 'حان وقت الانطلاق', body: (c) => `انطلق الآن لتصل قبل ${c}. افتح Pintu لرؤية الطريق.` },
 };
 
 // What a reminder to leave says: when you wanted to be there. No place is kept.
@@ -329,6 +360,42 @@ const HIKE = {
     back: (n) => `${n} திரும்பிவிட்டார்`,
     backBody: (at) => `${at}-க்கு மலையேற்றத்தை முடித்தார்.`,
   },
+  tr: {
+    someone: 'Biri',
+    late: (n) => `${n} yürüyüşten dönmedi`,
+    lateBody: (by, seen) => `Beklenen dönüş: ${by}. Son görülme: ${seen}. Bilinen son yeri için açın.`,
+    still: (n) => `${n} hâlâ dönmedi`,
+    stillBody: () => "Bir saat geçti. Ulaşamıyorsanız 999'u arayın ve bilinen son yerini bildirin.",
+    back: (n) => `${n} döndü`,
+    backBody: (at) => `Yürüyüşün bitişi: ${at}.`,
+  },
+  es: {
+    someone: 'Alguien',
+    late: (n) => `${n} no ha vuelto de su caminata`,
+    lateBody: (by, seen) => `Debía volver antes de las ${by}. Visto por última vez a las ${seen}. Abre para ver su último lugar conocido.`,
+    still: (n) => `${n} sigue sin volver`,
+    stillBody: () => 'Ya ha pasado una hora. Si no consigues contactar, llama al 999 y da su último lugar conocido.',
+    back: (n) => `${n} ha vuelto`,
+    backBody: (at) => `Terminó la caminata a las ${at}.`,
+  },
+  ru: {
+    someone: 'Кто-то',
+    late: (n) => `${n}: ещё нет возвращения из похода`,
+    lateBody: (by, seen) => `Возвращение ожидалось до ${by}. Последний сигнал в ${seen}. Откройте, чтобы увидеть последнее известное место.`,
+    still: (n) => `${n}: возвращения всё ещё нет`,
+    stillBody: () => 'Прошёл уже час. Если связаться не удаётся, позвоните 999 и сообщите последнее известное место.',
+    back: (n) => `${n}: поход окончен`,
+    backBody: (at) => `Поход завершён в ${at}.`,
+  },
+  ar: {
+    someone: 'شخص ما',
+    late: (n) => `${n}: لم يُسجَّل الرجوع من المشي الجبلي`,
+    lateBody: (by, seen) => `كان الرجوع متوقعًا قبل ${by}. آخر ظهور ${seen}. افتح لرؤية آخر موقع معروف.`,
+    still: (n) => `${n}: لا رجوع حتى الآن`,
+    stillBody: () => 'مرّت ساعة. إن تعذّر الاتصال، فاتصل بـ 999 وأعطِ آخر موقع معروف.',
+    back: (n) => `${n}: تم الرجوع`,
+    backBody: (at) => `انتهى المشي عند ${at}.`,
+  },
 };
 
 const GUARD = {
@@ -367,6 +434,42 @@ const GUARD = {
     okBody: (at) => `${at}-க்குப் பதிலளித்தார்.`,
     test: (n) => `${n} அனுப்பிய சோதனை`,
     testBody: () => 'Pintu விபத்தை உணர்ந்தால் இப்படித்தான் உங்களுக்குத் தெரிவிக்கப்படும். எதுவும் நடக்கவில்லை.',
+  },
+  tr: {
+    someone: 'Biri',
+    crash: (n) => `${n} kaza geçirmiş olabilir`,
+    crashBody: (at) => `Pintu saat ${at} sularında sert bir darbe algıladı ve yanıt alamadı. Yeri için açın. Ulaşamıyorsanız 999'u arayın.`,
+    ok: (n) => `${n} iyi olduğunu söylüyor`,
+    okBody: (at) => `Yanıt saati: ${at}.`,
+    test: (n) => `Deneme bildirimi: ${n}`,
+    testBody: () => 'Pintu bir kaza algılarsa size böyle haber verilir. Hiçbir şey olmadı.',
+  },
+  es: {
+    someone: 'Alguien',
+    crash: (n) => `${n} puede haber tenido un accidente`,
+    crashBody: (at) => `Pintu notó un golpe fuerte a las ${at} y nadie respondió. Abre para ver dónde. Si no consigues contactar, llama al 999.`,
+    ok: (n) => `${n} dice que está bien`,
+    okBody: (at) => `Respondió a las ${at}.`,
+    test: (n) => `Una prueba de ${n}`,
+    testBody: () => 'Así te avisaríamos si Pintu detectara un accidente. No ha pasado nada.',
+  },
+  ru: {
+    someone: 'Кто-то',
+    crash: (n) => `${n}: возможна авария`,
+    crashBody: (at) => `В ${at} Pintu заметил сильный удар, ответа нет. Откройте, чтобы увидеть место. Если связаться не удаётся, позвоните 999.`,
+    ok: (n) => `${n}: всё в порядке`,
+    okBody: (at) => `Ответ получен в ${at}.`,
+    test: (n) => `${n}: проверка`,
+    testBody: () => 'Так вы узнаете, если Pintu заметит аварию. Ничего не случилось.',
+  },
+  ar: {
+    someone: 'شخص ما',
+    crash: (n) => `${n}: احتمال وقوع حادث`,
+    crashBody: (at) => `شعر Pintu بصدمة قوية عند ${at} ولم يتلقَّ ردًا. افتح لرؤية المكان. إن تعذّر الاتصال، فاتصل بـ 999.`,
+    ok: (n) => `${n}: كل شيء بخير`,
+    okBody: (at) => `وصل الرد عند ${at}.`,
+    test: (n) => `اختبار من ${n}`,
+    testBody: () => 'هكذا سيصلك التنبيه إن رصد Pintu حادثًا. لم يحدث شيء.',
   },
 };
 

@@ -1794,6 +1794,7 @@ await check('English throughout, and the choice sticks', async () => {
   await noOverflow(page, 'settings');
   await page.screenshot({ path: `${shots}/9-settings.png` });
   await page.click('#lang-en');
+  await page.waitForFunction(() => document.documentElement.lang === 'en');
   assert.equal(await text(page, '#settings-title'), 'Settings');
   await page.click('#voice-test');
   await page.waitForTimeout(80);
@@ -7972,7 +7973,7 @@ await check('snow on the way: on the plan when you\'d be there, with Austria\'s 
     const q = new URL(url).searchParams;
     if (q.get('daily')) return { daily: { time: [], precipitation_sum: [] } };
     const lats = q.get('latitude').split(',');
-    const hour = Math.floor(Date.now() / 3600000) * 3600;
+    const hour = Date.parse('2026-12-10T08:00:00Z') / 1000;   // the test's clock, below
     const time = Array.from({ length: 72 }, (_, i) => hour - 3600 + i * 3600);
     const all = (v) => time.map(() => v);
     const one = (i) => ({ hourly: { time, precipitation: all(i ? 1.2 : 0), precipitation_probability: all(i ? 80 : 5), weather_code: all(i ? 73 : 3), temperature_2m: all(i ? -2 : 3), apparent_temperature: all(-4), visibility: all(8000) } });
@@ -10856,6 +10857,7 @@ await check('Chinese: the whole app, spoken directions, and nothing off the scre
   const { ctx, page, log } = await newApp(browser, { ...withCast('uncle'), scale: 2, voices: [{ lang: 'ms-MY', name: 'Malay' }, { lang: 'zh-CN', name: 'Chinese' }] });
   await page.click('#btn-settings');
   await page.click('#lang-zh');
+  await page.waitForFunction(() => document.documentElement.lang === 'zh');
   assert.equal(await text(page, '#settings-title'), '设置');
   assert.equal(await page.evaluate(() => document.documentElement.lang), 'zh');
   assert.equal(await page.getAttribute('#lang-zh', 'aria-checked'), 'true');
@@ -10882,6 +10884,7 @@ await check('Tamil: the whole app, spoken directions, and long words still fit',
   const { ctx, page, log } = await newApp(browser, { ...quiet, scale: 2, viewport: { width: 360, height: 740 }, voices: [{ lang: 'ta-IN', name: 'Tamil' }, { lang: 'en-GB', name: 'British' }] });
   await page.click('#btn-settings');
   await page.click('#lang-ta');
+  await page.waitForFunction(() => document.documentElement.lang === 'ta');
   assert.equal(await text(page, '#settings-title'), 'அமைப்புகள்');
   await noOverflow(page, 'settings in Tamil');
   await page.click('#settings-back');
@@ -10899,6 +10902,82 @@ await check('Tamil: the whole app, spoken directions, and long words still fit',
   await noOverflow(page, 'driving in Tamil');
   await page.screenshot({ path: `${shots}/72-tamil-nav.png` });
   assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
+for (const [lang, tag, title, turn, script] of [
+  ['tr', 'tr-TR', 'Ayarlar', 'Sağa dönün', /metre|dönün/],
+  ['es', 'es-ES', 'Ajustes', 'Gira a la derecha', /metros|gira/i],
+  ['ru', 'ru-RU', 'Настройки', 'Поверните направо', /[а-я]/],
+  ['ar', 'ar-SA', 'الإعدادات', 'انعطف يمينًا', /[\u0600-\u06FF]/],
+]) {
+  await check(`${tag}: the whole app, spoken directions, and everything on the screen`, async () => {
+    const { ctx, page, log } = await newApp(browser, { ...quiet, scale: 2, viewport: { width: 360, height: 740 }, voices: [{ lang: tag, name: 'Own' }, { lang: 'en-GB', name: 'British' }] });
+    await page.waitForFunction(() => !document.getElementById('splash'));
+    await page.click('#btn-settings');
+    await page.click(`#lang-${lang}`);
+    await page.waitForFunction((l) => document.documentElement.lang === l, lang);
+    assert.equal(await page.evaluate(() => document.documentElement.dir), lang === 'ar' ? 'rtl' : 'ltr');
+    assert.equal(await text(page, '#settings-title'), title);
+    await noOverflow(page, `settings in ${lang}`);
+    await page.screenshot({ path: `${shots}/80-${lang}-settings.png` });
+    await page.click('#settings-back');
+    await noOverflow(page, `home screen in ${lang}`);
+    await page.screenshot({ path: `${shots}/80-${lang}-home.png` });
+    await page.click('#where');
+    await page.fill('#search-input', 'suria');
+    await page.waitForSelector('#search-results .place');
+    await noOverflow(page, `search in ${lang}`);
+    await page.screenshot({ path: `${shots}/80-${lang}-search.png` });
+    await page.click('#search-back');
+    await toPreview(page);
+    await noOverflow(page, `route choices in ${lang}`);
+    await page.screenshot({ path: `${shots}/80-${lang}-preview.png` });
+    await page.click('#start');
+    if (await page.locator('#safety').isVisible()) await page.click('#safety-ok');
+    await page.waitForSelector('#nav-bar');
+    assert.equal(await text(page, '#sign-action'), turn);
+    await page.waitForFunction(() => window.__said.length);
+    const words = await said(page);
+    assert.ok(words.every((s) => s.lang === tag && s.voice === 'Own'), JSON.stringify(words));
+    assert.ok(words.some((s) => script.test(s.text)), JSON.stringify(words));
+    await noOverflow(page, `driving in ${lang}`);
+    await page.screenshot({ path: `${shots}/80-${lang}-nav.png` });
+    // Opened again: straight into it, from the right in Arabic.
+    await page.reload();
+    await page.waitForFunction((l) => document.documentElement.lang === l, lang);
+    assert.equal(await page.evaluate(() => document.documentElement.dir), lang === 'ar' ? 'rtl' : 'ltr');
+    assert.deepEqual(log.errors, []);
+    await ctx.close();
+  });
+}
+
+await check('a language is fetched only by those who use it, and kept for no signal', async () => {
+  const { ctx, page, log } = await newApp(browser, { ...quiet, sw: 'allow' });
+  await page.waitForFunction(() => navigator.serviceWorker.controller);
+  const kept = () => page.evaluate(async () => {
+    const out = [];
+    for (const n of await caches.keys()) for (const r of await (await caches.open(n)).keys()) if (r.url.includes('/js/lang/')) out.push(r.url.split('/').pop());
+    return out;
+  });
+  assert.deepEqual(await kept(), [], 'none for Malay');
+  await page.click('#btn-settings');
+  await page.click('#lang-tr');
+  await page.waitForFunction(() => document.documentElement.lang === 'tr');
+  assert.deepEqual(await kept(), ['tr.js']);
+  await ctx.route('**/js/lang/**', (route) => route.abort('internetdisconnected'));
+  await page.reload();
+  await page.waitForFunction(() => document.documentElement.lang === 'tr' && document.getElementById('where-text').textContent);
+  assert.equal(await text(page, '#where-text'), 'Nereye?');
+  // One that isn't here yet, with no signal: English until there is, not half a page.
+  await page.waitForFunction(() => !document.getElementById('splash'));
+  await page.click('#btn-settings');
+  await page.click('#lang-es');
+  await page.waitForFunction(() => document.documentElement.lang === 'en');
+  await ctx.unroute('**/js/lang/**');
+  await page.evaluate(() => dispatchEvent(new Event('online')));
+  await page.waitForFunction(() => document.documentElement.lang === 'es');
+  assert.deepEqual(log.errors.filter((e) => !/js\/lang|ERR_/.test(e)), []);
   await ctx.close();
 });
 
@@ -11201,7 +11280,9 @@ await check('balik kampung: a long drive planned with a rest every two hours at 
   assert.match(rows[2], /^2:\d\d PTG Sampai di Suria KLCC 31\d km$/);
   assert.match(await text(page, '#kampung-note'), /^1 hentian, 30 min semuanya/);
   assert.ok(log.solat.some((u) => /\?year=\d{4}&month=\d{1,2}$/.test(u)), 'the month you leave');
-  assert.equal(await vis(page, '#kampung-festive'), false, 'not near a festival');
+  // Today: the rush only if there's a festival about.
+  const { festivalNear } = await import('../../js/kampung.js');
+  assert.equal(await vis(page, '#kampung-festive'), !!festivalNear(today(11)), 'only near a festival');
   assert.equal(await vis(page, '#kampung-fast-wrap'), false);
   // The checklist is kept.
   await page.locator('.kampung-tick').first().click();

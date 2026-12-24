@@ -3,7 +3,7 @@
 // short phrases go straight where you mean: home, work, your car, or the
 // nearest petrol station. Anything else is searched for like typed words.
 
-const SPEECH_LANG = { ms: 'ms-MY', en: 'en-MY', zh: 'zh-CN', ta: 'ta-IN' };
+const SPEECH_LANG = { ms: 'ms-MY', en: 'en-MY', zh: 'zh-CN', ta: 'ta-IN', tr: 'tr-TR', es: 'es-ES', ru: 'ru-RU', ar: 'ar-SA' };
 export const speechLang = (lang) => SPEECH_LANG[lang] || SPEECH_LANG.ms;
 
 const Recognition = () => globalThis.SpeechRecognition || globalThis.webkitSpeechRecognition || null;
@@ -17,24 +17,40 @@ const LEADING = [
   'get me to', 'show me', 'find me', 'find', 'search for', 'search', 'go', 'drive', 'navigate', 'head', 'jom pergi', 'jom',
   'to', 'please', 'hey pintu', 'pintu',
   'என்னை', 'தயவுசெய்து',
+  'beni', 'lütfen', 'hadi', 'yol tarifi', 'navigasyon',
+  'llévame al', 'llévame a', 'llévame', 'quiero ir al', 'quiero ir a', 'quiero ir', 'vamos al', 'vamos a', 'ir al', 'ir a',
+  'cómo llego al', 'cómo llego a', 'como llego a', 'ruta a', 'navegar a', 'busca', 'buscar', 'por favor',
+  'отвези меня в', 'отвези меня на', 'отвези меня к', 'отвези меня', 'отвези в', 'отвези на', 'поехали в', 'поехали на',
+  'поехали к', 'поехали', 'едем в', 'едем на', 'проложи маршрут до', 'маршрут до', 'как доехать до', 'найди', 'найти', 'пожалуйста', 'до',
+  'خذني إلى', 'خذني الى', 'خذني', 'أريد الذهاب إلى', 'اريد الذهاب الى', 'أريد أن أذهب إلى', 'اذهب إلى', 'اذهب الى',
+  'وجهني إلى', 'الطريق إلى', 'الطريق الى', 'ابحث عن', 'من فضلك', 'لو سمحت', 'إلى', 'الى',
 ];
 const TRAILING = ['please', 'tolong', 'sekarang', 'now', 'sila', 'boleh', 'ya', 'lah',
-  'கூட்டிட்டு போ', 'போகணும்', 'போங்க', 'போ', 'செல்', 'போக வேண்டும்'];
+  'கூட்டிட்டு போ', 'போகணும்', 'போங்க', 'போ', 'செல்', 'போக வேண்டும்',
+  'götür', 'git', 'gidelim', 'gitmek istiyorum', 'gitmem lazım', 'lütfen', 'nasıl giderim', 'yol tarifi',
+  'por favor', 'ahora', 'пожалуйста', 'сейчас', 'من فضلك', 'لو سمحت', 'الآن'];
 
-const HOME = ['rumah', 'rumah saya', 'rumah aku', 'home', 'my home', 'my house', 'house', 'வீடு', 'வீட்டுக்கு', 'என் வீடு', 'என் வீட்டுக்கு'];
+const HOME = ['rumah', 'rumah saya', 'rumah aku', 'home', 'my home', 'my house', 'house', 'வீடு', 'வீட்டுக்கு', 'என் வீடு', 'என் வீட்டுக்கு',
+  'ev', 'eve', 'evim', 'evime', 'casa', 'a casa', 'mi casa', 'a mi casa', 'домой', 'дом', 'мой дом', 'ко мне домой',
+  'البيت', 'المنزل', 'بيتي', 'منزلي'];
 const WORK = ['kerja', 'tempat kerja', 'pejabat', 'ofis', 'opis', 'office', 'the office', 'my office', 'work', 'my work',
-  'வேலை', 'வேலைக்கு', 'அலுவலகம்', 'அலுவலகத்துக்கு', 'ஆபீஸ்', 'ஆபீசுக்கு'];
+  'வேலை', 'வேலைக்கு', 'அலுவலகம்', 'அலுவலகத்துக்கு', 'ஆபீஸ்', 'ஆபீசுக்கு',
+  'iş', 'işe', 'işyeri', 'işyerine', 'iş yeri', 'iş yerine', 'ofis', 'ofise', 'trabajo', 'mi trabajo', 'oficina', 'mi oficina',
+  'работа', 'работу', 'на работу', 'офис', 'в офис', 'мой офис', 'العمل', 'عملي', 'المكتب', 'مكتبي', 'الدوام'];
 const CAR = ['kereta saya', 'kereta aku', 'kereta', 'mana kereta saya', 'mana kereta', 'motor saya', 'my car', 'the car', 'car', 'where is my car', 'where did i park', 'my bike',
-  'என் கார்', 'கார்'];
+  'என் கார்', 'கார்',
+  'arabam', 'arabama', 'araba', 'arabam nerede', 'mi coche', 'coche', 'mi carro', 'carro', 'mi auto', 'auto',
+  'dónde está mi coche', 'donde está mi coche', 'dónde aparqué', 'моя машина', 'машина', 'к машине', 'к моей машине',
+  'где моя машина', 'где я припарковался', 'سيارتي', 'السيارة', 'أين سيارتي', 'اين سيارتي'];
 
 // Asking for the nearest of something, in either language.
 const NEAR = [
-  ['fuel', /^(stesen minyak|minyak|isi minyak|pam minyak|stesen petrol|petrol|petrol station|petrol pump|gas station|gas|fuel|fuel station|petronas|shell|petron|caltex|bhp|பெட்ரோல் நிலையம்|பெட்ரோல்|பெட்ரோல் பங்க்)$/],
-  ['ev', /^(pengecas|stesen cas|cas|cas kereta|tempat cas|charger|charging|charging station|ev charger|ev charging|ev|சார்ஜிங் நிலையம்|சார்ஜர்)$/],
-  ['food', /^(makan|tempat makan|kedai makan|restoran|kedai|food|restaurant|restaurants|something to eat|eat|lunch|dinner|breakfast|சாப்பாடு|உணவகம்|உணவு)$/],
-  ['hotel', /^(hotel|penginapan|tempat tidur|hotels|a hotel|somewhere to stay|ஹோட்டல்|தங்குமிடம்)$/],
+  ['fuel', /^(stesen minyak|minyak|isi minyak|pam minyak|stesen petrol|petrol|petrol station|petrol pump|gas station|gas|fuel|fuel station|petronas|shell|petron|caltex|bhp|பெட்ரோல் நிலையம்|பெட்ரோல்|பெட்ரோல் பங்க்|benzinlik|benzin istasyonu|akaryakıt istasyonu|benzin|gasolinera|estación de servicio|gasolina|заправка|заправку|азс|бензоколонка|бензоколонку|محطة وقود|محطة الوقود|محطة بنزين|محطة البنزين|بنزين|وقود)$/],
+  ['ev', /^(pengecas|stesen cas|cas|cas kereta|tempat cas|charger|charging|charging station|ev charger|ev charging|ev|சார்ஜிங் நிலையம்|சார்ஜர்|şarj istasyonu|şarj|cargador|punto de carga|estación de carga|electrolinera|зарядка|зарядку|зарядная станция|зарядную станцию|электрозаправка|электрозаправку|شاحن|محطة شحن|محطة الشحن)$/],
+  ['food', /^(makan|tempat makan|kedai makan|restoran|kedai|food|restaurant|restaurants|something to eat|eat|lunch|dinner|breakfast|சாப்பாடு|உணவகம்|உணவு|restoran|lokanta|yemek|restaurante|restaurantes|comida|algo de comer|comer|ресторан|кафе|поесть|где поесть|еда|столовая|столовую|مطعم|مطاعم|أكل|طعام)$/],
+  ['hotel', /^(hotel|penginapan|tempat tidur|hotels|a hotel|somewhere to stay|ஹோட்டல்|தங்குமிடம்|otel|konaklama|pansiyon|hoteles|alojamiento|hostal|гостиница|гостиницу|отель|хостел|где переночевать|فندق|فنادق|سكن)$/],
 ];
-const NEAREST = /(^|\s)(yang\s+)?(terdekat|paling dekat|dekat sini|berdekatan|nearest|nearby|near me|close by|around here|closest|அருகிலுள்ள|அருகில் உள்ள|பக்கத்தில் உள்ள|பக்கத்தில்)(?=\s|$)/;
+const NEAREST = /(^|\s)(yang\s+)?(terdekat|paling dekat|dekat sini|berdekatan|nearest|nearby|near me|close by|around here|closest|அருகிலுள்ள|அருகில் உள்ள|பக்கத்தில் உள்ள|பக்கத்தில்|en yakın|yakındaki|yakınımdaki|más cercana|más cercano|cerca de mí|cerca de aquí|cercana|cercano|cerca|por aquí|ближайшая|ближайшую|ближайший|ближайшее|рядом со мной|рядом|поблизости|неподалёку|أقرب|القريبة|القريب|قريبة مني|بالقرب مني|قريب|قريبة)(?=\s|$)/;
 
 // Chinese is written without spaces, so it's understood on its own.
 const HAN = /[\u3400-\u9fff]/;
@@ -94,10 +110,12 @@ export function understand(said) {
   const all = wordsOf(said);
   if (!all.length) return null;
   const place = strip(strip(all, LEADING, false), TRAILING, true);
+  // Turkish adds "to" to the name itself: "Taksim'e", "Ankara'ya".
+  if (place.length) place[place.length - 1] = place[place.length - 1].replace(/^(.{2,})['’](?:y?[ae]|n[ae])$/i, '$1');
   const text = lower(place);
   // "the nearest petrol station" and "stesen minyak terdekat" are the same ask.
   const nearest = NEAREST.test(text);
-  const bare = lower(strip(wordsOf(text.replace(NEAREST_ALL, ' ')), ['the', 'a', 'an', 'satu', 'mana'], false));
+  const bare = lower(strip(wordsOf(text.replace(NEAREST_ALL, ' ')), ['the', 'a', 'an', 'satu', 'mana', 'bir', 'el', 'la', 'un', 'una'], false));
   if (HOME.includes(bare)) return { kind: 'saved', which: 'home' };
   if (WORK.includes(bare)) return { kind: 'saved', which: 'work' };
   if (CAR.includes(bare)) return { kind: 'car' };

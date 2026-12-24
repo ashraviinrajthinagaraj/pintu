@@ -117,7 +117,9 @@ console.log('\n== Bikes to hire, live (from the gbfs branch, once it is built)')
   const { bikesNear } = await import('../../js/bikes.js');
   for (const [name, p] of Object.entries({ Paris: { lat: 48.8566, lng: 2.3522 }, 'New York': { lat: 40.758, lng: -73.9855 }, Dubai: { lat: 25.2048, lng: 55.2708 } })) {
     try {
-      const got = await bikesNear(p, { fetchImpl: net, server: 'https://pintu.ashraviinrajthinagaraj.workers.dev' });
+      const server = 'https://pintu.ashraviinrajthinagaraj.workers.dev';
+      const asPage = (u, init) => net(u, String(u).startsWith(server) ? { ...init, headers: { origin: 'https://ashraviinrajthinagaraj.github.io' } } : init);
+      const got = await bikesNear(p, { fetchImpl: asPage, server });
       console.log(`${name}: schemes ${got.schemes.join(', ') || 'none'}; ${got.stations.length} docks within 1.5 km (nearest: ${got.stations[0] ? `${got.stations[0].name}, ${got.stations[0].bikes} bikes, ${got.stations[0].ebikes} e-bikes` : '-'}); in the street: ${got.floating.map((f) => `${f.system} ${f.count} ${f.kind}`).join(', ') || 'none'}`);
     } catch (e) { console.log(name, 'failed:', e.message); }
   }
@@ -132,4 +134,12 @@ console.log('\n== Free spaces in car parks (Singapore, ParkAPI)');
       console.log(`${name}: ${got ? `${got.lots.length} car parks counted by ${got.source}; e.g. ${got.lots[0].name}: ${got.lots[0].free} of ${got.lots[0].total}` : 'none counted now'}`);
     } catch (e) { console.log(name, 'failed:', e.message); }
   }
+}
+
+console.log('\n== Arabic names on the map: the part of the map library that joins them');
+{
+  const { CONFIG } = await import('../../js/config.js');
+  const res = await fetch(CONFIG.maplibre.rtlPlugin);
+  const body = await res.text();
+  console.log(res.status, `${Math.round(body.length / 1024)} KB`, `CORS ${res.headers.get('access-control-allow-origin')}`, /registerRTLTextPlugin/.test(body) ? 'registers itself' : 'NOT the plugin');
 }

@@ -1,11 +1,12 @@
 // Everything Pintu depends on outside its own files lives here.
 export const CONFIG = {
-  version: '0.10.85',
+  version: '0.10.86',
 
   maplibre: {
     version: '5.24.0',
     // Tried in order, so one CDN being down doesn't take the map with it.
     cdns: ['https://cdn.jsdelivr.net/npm/maplibre-gl@', 'https://unpkg.com/maplibre-gl@'],
+    rtlPlugin: 'https://cdn.jsdelivr.net/npm/@mapbox/mapbox-gl-rtl-text@0.3.0/dist/mapbox-gl-rtl-text.js',
   },
 
   mapStyles: {

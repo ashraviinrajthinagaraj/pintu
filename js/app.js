@@ -1,8 +1,8 @@
 import { CONFIG } from './config.js';
-import { sayDuration, fmtClock, fmtDistance, fmtDuration, localeOf, sayDistance } from './format.js';
+import { sayDuration, fmtClock, fmtDistance, fmtDuration, localeOf, sayDistance, setUnitLang } from './format.js';
 import { bearing, clamp, haversine } from './geo.js';
 import { Guidance } from './guidance.js';
-import { getLang, setLang, t, tIn } from './i18n.js';
+import { LANGS, RTL, getLang, loadLang, setLang, t, tIn } from './i18n.js';
 import { CATEGORY_ICONS, UI, doorSvg, laneIcon, turnIcon } from './icons.js';
 import { describe, laneView, phrase, roadNames, speech } from './instructions.js';
 import { LaneScene, NO_LANES } from './lanes.js';
@@ -104,6 +104,7 @@ import { fetchShops, mallFor, searchShops } from './malls.js';
 import { canBeInMall, loadMalls, mallAt, mallsNow, withMall } from './mall-data.js';
 import { parseCoordinates, reversePlace, searchPlaces } from './search.js';
 import { load, remove, save } from './store.js';
+import { setNameLang } from './thai.js';
 import { FLAG_BAR, WHATS_NEW, festivalOn, greetingAt, justUpdated, motifSvg, waitingFor } from './splash.js';
 import {
   BADGES, STAMP_NEAR_M, emptyPass, eveningOf, gems, lawanOf, longestStreak, makanYear, newBadges, openSureness, passStats, roomPlaces, roomResult,
@@ -174,9 +175,7 @@ import { JourneyError, journeyCoords, journeyFeatures, mergeTrips, planTrips, pr
 import { LiveTransit, MIN_ZOOM as TRANSIT_MIN_ZOOM, lineFeatures, loadTransit, routeOf, stationFeatures, vehicleFeatures } from './transit.js';
 
 const $ = (id) => document.getElementById(id);
-// Bahasa Melayu, English, Chinese and Tamil. The characters' jokes and the human
-// voices are in the first two only.
-const LANGS = ['ms', 'en', 'zh', 'ta'];
+// The characters' jokes and the human voices are in Malay and English only.
 const castSpeaks = () => getLang() === 'ms' || getLang() === 'en';
 
 const RECENT_LIMIT = 8;
@@ -356,6 +355,7 @@ function saveVehicles() { save('vehicles', S.vehicles); }
 
 function applyStaticText() {
   document.documentElement.lang = getLang();
+  document.documentElement.dir = RTL.has(getLang()) ? 'rtl' : 'ltr';
   $('map').setAttribute('aria-label', t('mapLabel'));
   $('where-text').textContent = t('where');
   $('where-glyph').innerHTML = doorSvg('style="--knob:#00794A"');
@@ -2147,7 +2147,7 @@ function weekLine(cc) {
   const cal = calendarOf(cc);
   if (cal) {
     try {
-      const date = new Intl.DateTimeFormat(`${localeOf(lang)}-u-ca-${cal}`, { day: 'numeric', month: 'long', year: 'numeric' }).format(new Date());
+      const date = new Intl.DateTimeFormat(localeOf(lang), { calendar: cal, day: 'numeric', month: 'long', year: 'numeric' }).format(new Date());
       parts.push(t('calendarToday', { date }));
     } catch { /* the phone doesn't have that calendar */ }
   }
@@ -3302,10 +3302,12 @@ function placeButton(place, onPick) {
   btn.type = 'button';
   btn.className = 'place';
   const strong = document.createElement('strong');
+  strong.dir = 'auto';
   strong.textContent = place.name;
   btn.append(strong);
   if (place.detail) {
     const span = document.createElement('span');
+    span.dir = 'auto';
     span.textContent = place.detail;
     btn.append(span);
   }
@@ -14028,7 +14030,8 @@ function carGo(id) {
 function renderCar() {
   if (!onCarScreen()) return;
   const lang = getLang();
-  const state = { mode: 'idle', lang, muted: !!S.settings.muted };
+  // The car screen's own few buttons are in four languages: English for the rest.
+  const state = { mode: 'idle', lang: CAR_LANGS.has(lang) ? lang : 'en', muted: !!S.settings.muted };
   if (S.view === 'nav' && S.route && S.lastState) {
     const st = S.lastState;
     state.mode = 'nav';
@@ -14052,6 +14055,7 @@ function renderCar() {
   sendState(state);
 }
 
+const CAR_LANGS = new Set(['ms', 'en', 'zh', 'ta']);
 function carIcon(m) {
   const key = m.type === 26 ? `t26-${m.roundabout_exit_count || 0}` : `t${m.type}`;
   sendIcon(key, turnIcon(m));
@@ -14065,10 +14069,25 @@ function setSetting(key, value) {
   save('settings', S.settings);
 }
 
-function changeLanguage(lang) {
-  setSetting('lang', lang);
+// Words, units and names in `lang`, or in English if its words can't be had yet.
+async function useLanguage(lang) {
+  await loadLang(lang);
   setLang(lang);
-  voice.setVoiceLang(lang);
+  const got = getLang() === lang ? lang : 'en';
+  setLang(got);
+  setUnitLang(got);
+  setNameLang(got);
+  voice.setVoiceLang(got);
+  return got === lang;
+}
+
+async function changeLanguage(lang) {
+  setSetting('lang', lang);
+  const ready = await useLanguage(lang);
+  // Another was tapped while this one's words were on the way.
+  if (S.settings.lang !== lang) return;
+  // No signal for its words: they come as soon as there is.
+  if (!ready) addEventListener('online', () => { if (S.settings.lang === lang) changeLanguage(lang); }, { once: true });
   applyStaticText();
   renderSegments();
   renderRoutes();
@@ -16901,9 +16920,9 @@ function onUserMove() {
 }
 
 async function main() {
-  setLang(S.settings.lang);
+  if (!await useLanguage(S.settings.lang)) addEventListener('online', () => changeLanguage(S.settings.lang), { once: true });
+  document.documentElement.dir = RTL.has(getLang()) ? 'rtl' : 'ltr';
   fillSplash();
-  voice.setVoiceLang(S.settings.lang);
   voice.setMuted(S.settings.muted);
   voice.setVoiceStyle(characterVoice(S.settings.voiceCharacter));
   voice.setVoiceCharacter(S.settings.voiceCharacter);

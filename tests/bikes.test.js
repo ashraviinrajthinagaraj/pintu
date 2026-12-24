@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { bikesNear, floatingNear, forgetBikes, kindOf, mergeBikes, stationsOf, systemsAt, textOf, vehiclesOf, GBFS_BASE } from '../js/bikes.js';
-import { boxOf, csvRow, feedsOf, tilesOf } from '../scripts/gbfs-data.mjs';
+import { bikesNear, floatingNear, forgetBikes, kindOf, mergeBikes, rankSchemes, stationsOf, systemsAt, textOf, vehiclesOf, GBFS_BASE } from '../js/bikes.js';
+import { boxOf, csvRow, feedsOf, kindsOf, tilesOf } from '../scripts/gbfs-data.mjs';
 import { gbfsAsk, gbfsRoute, forgetHosts, HOSTS_URL } from '../server/gbfs.js';
 
 const paris = { lat: 48.8566, lng: 2.3522 };
@@ -133,4 +133,17 @@ test('the server passes on only the feeds in Pintu\'s own list', async () => {
   const no = await gbfsRoute(new URL(`https://w.test/gbfs?u=${encodeURIComponent('https://evil.test/s.json')}`), origin, reply, { fetchImpl });
   assert.equal(no.status, 403);
   assert.deepEqual(asked, [HOSTS_URL, 'https://gbfs.example.com/s.json'], 'the list is fetched once, and the other site never');
+});
+
+test('which schemes to ask: docks first, the most local next, never cars only', () => {
+  const s = (id, box, extra = {}) => ({ id, box, ...extra });
+  const ranked = rankSchemes([
+    s('region', [1, 48, 4, 50], { vehicles: 'v' }),
+    s('cars', [2.2, 48.8, 2.5, 48.95], { vehicles: 'v', kinds: ['car'] }),
+    s('scooters', [2.2, 48.8, 2.5, 48.95], { vehicles: 'v', kinds: ['scooter_standing'] }),
+    s('velib', [2.1, 48.7, 2.6, 49], { info: 'i', status: 's' }),
+  ]);
+  assert.deepEqual(ranked.map((x) => x.id), ['velib', 'scooters', 'region']);
+  assert.deepEqual(kindsOf({ data: { vehicle_types: [{ form_factor: 'car' }, { form_factor: 'bicycle' }, { form_factor: 'car' }] } }), ['bicycle', 'car']);
+  assert.deepEqual(kindsOf(null), []);
 });

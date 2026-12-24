@@ -13,7 +13,7 @@ export const PLAN_URL = 'https://api.transitous.org/api/v6/plan';
 // Who's asking: the app, the version of it on the phone, and where to find its makers.
 export const agent = (version) => `Pintu/${/^\d{1,3}\.\d{1,3}\.\d{1,3}$/.test(version || '') ? version : 'web'} (+https://github.com/ashraviinrajthinagaraj/pintu)`;
 export const DAILY_LIMIT = 600;
-export const LANGS = ['ms', 'en', 'zh', 'ta'];
+export const LANGS = ['ms', 'en', 'zh', 'ta', 'tr', 'es', 'ru', 'ar'];
 
 const point = (s) => {
   const m = /^(-?\d{1,2}(?:\.\d+)?),(-?\d{1,3}(?:\.\d+)?)$/.exec(String(s || '').trim());
