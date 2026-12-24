@@ -1383,7 +1383,7 @@ test('addresses: from TomTom, named the way people say them', async () => {
     { name: 'Subang Jaya', detail: 'Selangor', lng: 101.6, lat: 3.07, type: 'Geography', country: 'MY' },
   ]);
   const q = new URL(calls[0].url);
-  assert.match(q.pathname, /^\/search\/2\/geocode\/12%20jalan%20ss2%2F24\.json$/);
+  assert.match(q.pathname, /^\/search\/2\/search\/12%20jalan%20ss2%2F24\.json$/);
   assert.equal(q.searchParams.get('countrySet'), null, 'anywhere in the world');
   assert.equal(q.searchParams.get('lat'), '3.1000');
   assert.equal((await askPintu('/geocode?q=ab')).status, 400);

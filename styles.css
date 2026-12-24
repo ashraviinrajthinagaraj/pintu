@@ -277,6 +277,7 @@ a { color: inherit; }
 }
 .place strong { display: block; font-size: 18px; font-weight: 600; overflow-wrap: anywhere; }
 .place span { display: block; font-size: 15px; color: var(--mute); overflow-wrap: anywhere; }
+.place .place-far { margin-top: 1px; font-weight: 600; font-variant-numeric: tabular-nums; }
 .tip { color: var(--mute); font-size: 15px; max-width: 34em; }
 .tip-pad { padding: 16px 18px; }
 .tip-note { margin: 2px 2px 10px; }
@@ -946,6 +947,15 @@ a { color: inherit; }
 .door-knob { position: absolute; right: 14px; top: 56%; width: 13px; height: 13px; border-radius: 50%; background: var(--green); }
 @keyframes door-open { to { transform: rotateY(68deg); } }
 
+/* What's new, just after an update. A tap puts it away. */
+.news {
+  position: fixed; z-index: 60; left: calc(14px + var(--safe-l)); right: calc(14px + var(--safe-r)); top: calc(14px + var(--safe-t));
+  max-width: 460px; margin: 0 auto; padding: 14px 16px; border: 0; border-radius: 16px; text-align: start;
+  background: #0E1416; color: rgba(255, 255, 255, .82); font: 500 15px/1.4 Barlow, sans-serif;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, .28);
+}
+.news strong { display: block; margin-bottom: 2px; color: #fff; font-weight: 700; }
+.news[hidden] { display: none; }
 .toast-top { top: calc(232px + var(--safe-t)); bottom: auto !important; }
 .toast {
   position: fixed;

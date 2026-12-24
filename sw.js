@@ -1,15 +1,15 @@
 // Keeps Pintu opening quickly, and with poor signal. The app's own files, kept
-// when this version was installed, come straight from here: asking the site for
-// each of 150 of them, one after another as they import each other, made every
-// opening wait seconds on the network. A new version is a new worker (its
+// when this version was installed, come straight from here (its scripts as one
+// file, js/app.min.js, made by scripts/bundle.mjs). A new version is a new worker (its
 // VERSION changes), which keeps the new files before it takes over, so updates
 // still arrive by themselves; the app opens itself again with them if you're
 // only looking at the map (see watchUpdates in js/app.js). The data files,
 // rebuilt each week without a new version, come from here at once and are
 // checked with the site behind. Searches, routes and stops are never stored here.
-const VERSION = 'pintu-0.10.87';
+const VERSION = 'pintu-0.11.0';
 const SHELL = `${VERSION}-shell`;
-const LIBS = `${VERSION}-libs`;
+const LIBS = 'pintu-libs-1';     // the map library, under its own version's address: an update of Pintu keeps it
+const STYLES = 'pintu-styles-1';
 const TILES = 'pintu-tiles-1';
 const VOICE = 'pintu-voice-2';   // recordings of spoken lines, kept by voice.js
 const AREAS = 'pintu-areas-1';   // whole areas saved for no signal, by js/areas.js
@@ -18,11 +18,8 @@ const MAX_TILES = 4000;   // room for a long trip's map, kept for when there's n
 
 const FILES = [
   './', 'index.html', 'styles.css', 'manifest.webmanifest',
-  'js/app.js', 'js/car-gl.js', 'js/car-mesh.js', 'js/config.js', 'js/format.js', 'js/geo.js', 'js/guidance.js', 'js/i18n.js',
-  'js/icons.js', 'js/instructions.js', 'js/lanes.js', 'js/location.js', 'js/map.js', 'js/motion.js', 'js/places.js',
-  'js/prayer.js', 'js/routing.js', 'js/search.js', 'js/store.js', 'js/tiles.js', 'js/vehicle.js', 'js/characters.js', 'js/audio.js', 'js/cameras.js', 'js/delivery.js', 'js/junction.js', 'js/kinds.js', 'js/leaveby.js', 'js/nearby.js', 'js/parking.js', 'js/drive-watch.js', 'js/tolls.js', 'js/traffic.js', 'js/traffic-map.js', 'js/tomtom.js', 'js/offline.js', 'js/usage.js', 'js/report.js', 'js/fuel-price.js', 'js/voice-search.js', 'js/trips.js', 'js/battery.js', 'js/hub.js', 'js/road-reports.js', 'js/together.js', 'js/commute.js', 'js/native.js', 'js/along.js', 'js/toll-fares.js', 'js/car-art.js', 'js/road-features.js', 'js/rest-stop.js', 'js/tng.js', 'js/parking-timer.js', 'js/budi.js', 'js/car-care.js', 'js/worklog.js', 'js/marks.js', 'js/stop-learn.js', 'js/route-labels.js', 'js/states.js', 'js/along-data.js', 'js/turn-arrow.js', 'js/errands.js', 'js/drive-report.js', 'js/wildlife.js', 'js/crossings.js', 'js/ferries.js', 'js/transit.js', 'js/journeys.js', 'js/eco.js', 'js/leave-times.js', 'js/areas.js', 'js/photos.js', 'js/hike.js', 'js/terrain.js', 'js/compass.js', 'js/trails.js', 'js/gpx.js', 'js/storm.js', 'js/hikeshare.js', 'js/school.js', 'js/ride.js', 'js/departures.js', 'js/car.js', 'js/move.js', 'js/radar.js', 'js/halal.js', 'js/calm.js', 'js/wrapped.js', 'js/crash.js', 'js/kampung.js', 'js/dashcam.js', 'js/nearbus.js', 'js/shelter.js', 'js/sea.js', 'js/haze.js', 'js/grab.js', 'js/borders.js', 'js/roadtrip.js', 'js/sgcost.js', 'js/fillup.js', 'js/fx.js', 'js/halfway.js', 'js/hours.js', 'js/glare.js', 'js/hills.js', 'js/parkride.js', 'js/sights.js', 'js/holidays.js', 'js/notes.js', 'js/message.js', 'js/bends.js', 'js/roadlines.js', 'js/familiar.js', 'js/wash.js', 'js/roadways.js', 'js/corners.js', 'js/avoid.js', 'js/shade.js', 'js/rail.js', 'js/breakdown.js', 'js/quiz.js', 'js/tour.js', 'js/diary.js', 'js/sunset.js', 'js/profile.js', 'js/rnr.js', 'js/exits.js', 'js/dropoff.js', 'js/osmnote.js', 'js/marine.js', 'js/seasons.js', 'js/leave-remind.js', 'js/packing.js', 'js/lockturn.js', 'js/plates.js', 'js/sights-data.js', 'js/detour.js', 'js/drivethru-data.js', 'js/ask-ai.js', 'js/kept-area.js', 'js/abroad.js', 'js/thai.js', 'js/sides.js', 'js/holidays-abroad.js', 'js/countries.js', 'js/air-abroad.js', 'js/splash.js', 'js/food.js', 'js/phrases.js', 'js/trains.js', 'js/long-trip.js', 'js/landmarks.js', 'js/landmark-mesh.js',
-  'js/cast/adik.js', 'js/cast/agent.js', 'js/cast/captain.js', 'js/cast/cikgu.js', 'js/cast/commentator.js', 'js/cast/makcik.js', 'js/cast/trailer.js', 'js/cast/uncle.js', 'js/links.js', 'js/malls.js', 'js/mall-data.js', 'js/limit-ahead.js', 'js/world.js', 'js/camera-law.js', 'js/pump-names.js', 'js/fuel-gaps.js', 'js/average-speed.js', 'js/emergency-world.js', 'js/road-rules.js', 'js/tolls-abroad.js', 'js/travel-advice.js', 'js/local-ways.js', 'js/embassy.js', 'js/zones.js', 'js/quakes.js', 'js/dust.js', 'js/alerts-world.js', 'js/romanize.js', 'js/pluscode.js', 'js/rides-world.js', 'js/bikes.js', 'js/pump-prices.js', 'js/carpark-live.js', 'js/back-to-route.js', 'js/offline-search.js', 'js/net.js', 'js/weather.js', 'js/vehicle-ui.js',
-  'js/voice.js', 'data/states.json', 'data/along.json', 'data/wildlife.json', 'data/transit.json', 'data/countries/index.json',
+  'js/app.min.js', 'js/config.js',
+  'data/states.json', 'data/along.json', 'data/wildlife.json', 'data/transit.json', 'data/countries/index.json',
   'fonts/Barlow-Medium.woff', 'fonts/Barlow-SemiBold.woff', 'fonts/Barlow-Bold.woff',
   'fonts/BarlowSemiCondensed-SemiBold.woff', 'fonts/BarlowSemiCondensed-Bold.woff',
   'fonts/BarlowSemiCondensed-ExtraBold.woff',
@@ -48,7 +45,7 @@ self.addEventListener('install', (e) => {
 
 self.addEventListener('activate', (e) => {
   e.waitUntil((async () => {
-    const keep = new Set([SHELL, LIBS, TILES, VOICE, AREAS, DATA]);
+    const keep = new Set([SHELL, LIBS, STYLES, TILES, VOICE, AREAS, DATA]);
     for (const name of await caches.keys()) if (!keep.has(name)) await caches.delete(name);
     await self.clients.claim();
   })());
@@ -102,6 +99,19 @@ async function keptThenChecked(request) {
     return hit;
   }
   return fresh;
+}
+
+// The map's style: kept across versions, so an update doesn't open slowly either.
+async function lookThenCheck(request) {
+  const cache = await caches.open(STYLES);
+  const fresh = fetch(request).then((res) => {
+    if (res.ok) cache.put(request, res.clone());
+    return res;
+  });
+  const hit = await cache.match(request);
+  if (!hit) return fresh;
+  fresh.catch(() => {});
+  return hit;
 }
 
 async function cacheFirst(cacheName, request) {
@@ -158,15 +168,10 @@ self.addEventListener('fetch', (e) => {
     e.respondWith(caches.open(AREAS).then((c) => c.match(request.url)).then((hit) => hit || fetch(request)));
   } else if (url.hostname === 'tiles.openfreemap.org') {
     // Styles can change; tiles, fonts and sprites sit under versioned paths.
-    if (url.pathname.startsWith('/styles/')) {
-      e.respondWith(fetch(request).then(async (res) => {
-        if (res.ok) (await caches.open(LIBS)).put(request, res.clone());
-        return res;
-      }).catch(async () => {
-        const hit = await caches.match(request);
-        if (hit) return hit;
-        throw new Error('style unavailable');
-      }));
+    // They, and the list of where the tiles are, come from here at once and are
+    // checked behind for next time: the map shouldn't wait for them to open.
+    if (url.pathname.startsWith('/styles/') || url.pathname === '/planet') {
+      e.respondWith(lookThenCheck(request));
     } else {
       e.respondWith(tileOrArea(request));
     }

@@ -66,6 +66,16 @@ export const motifSvg = (name) => (MOTIFS[name] ? `<svg viewBox="0 0 24 24" aria
 
 // What's new, said once when Pintu opens after updating itself to that version.
 export const WHATS_NEW = {
+  '0.11.0': {
+    ms: 'Pintu kini dibuka jauh lebih pantas. Carian memberi hasil sebaik anda menaip, dengan lebih 800,000 lagi kedai, klinik dan pejabat di Malaysia, Singapura dan Brunei, dan jaraknya. Tersalah eja sedikit pun tak apa.',
+    en: 'Pintu now opens much faster. Search answers as you type, with over 800,000 more shops, clinics and offices in Malaysia, Singapore and Brunei, and how far each is. A small spelling slip is fine too.',
+    zh: 'Pintu 现在打开快得多。边输入边出结果，新增马来西亚、新加坡和文莱超过 80 万家商店、诊所和办公室，并显示距离。打错一个字母也没关系。',
+    ta: 'Pintu இப்போது மிக வேகமாகத் திறக்கும். தட்டச்சு செய்யும்போதே தேடல் முடிவுகள் வரும்; மலேசியா, சிங்கப்பூர், புருணையில் மேலும் 800,000-க்கும் மேற்பட்ட கடைகள், மருந்தகங்கள், அலுவலகங்கள், அவற்றின் தூரத்துடன். சிறு எழுத்துப்பிழையும் பரவாயில்லை.',
+    tr: 'Pintu artık çok daha hızlı açılıyor. Arama siz yazarken sonuç veriyor; Türkiye\'de yaklaşık bir milyon yer daha eklendi, uzaklıklarıyla birlikte. Küçük yazım hataları da sorun değil.',
+    es: 'Pintu ahora se abre mucho más rápido. La búsqueda responde mientras escribes, con muchos más lugares en Malasia, Turquía y los Balcanes, y a qué distancia están. También perdona pequeños errores.',
+    ru: 'Pintu теперь открывается гораздо быстрее. Поиск отвечает, пока вы печатаете: намного больше мест в Малайзии, Турции и на Балканах, с расстоянием до каждого. Небольшая опечатка не помеха.',
+    ar: 'يفتح Pintu الآن أسرع بكثير. يجيب البحث أثناء الكتابة، مع أماكن أكثر بكثير في ماليزيا وتركيا والبلقان وبُعد كل منها. ولا بأس بخطأ إملائي صغير.',
+  },
   '0.10.87': {
     ms: 'Pintu kini juga dalam bahasa Turki, Sepanyol, Rusia dan Arab, termasuk arahan suara dan carian suara. Nama Arab dan Ibrani di peta kini ditulis dengan betul, dan basikal sewa meninggalkan syarikat kereta sewa.',
     en: 'Pintu now also speaks Turkish, Spanish, Russian and Arabic, spoken directions and voice search included. Arabic and Hebrew names on the map are now written properly, and hire bikes leave out car-sharing firms.',

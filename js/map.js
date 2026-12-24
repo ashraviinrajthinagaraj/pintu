@@ -15,7 +15,13 @@ const load = (tag, attrs) => new Promise((resolve, reject) => {
   document.head.append(el);
 });
 
-export async function loadMapLibre() {
+let libComing = null;
+export function loadMapLibre() {
+  libComing ||= fetchMapLibre().catch((e) => { libComing = null; throw e; });
+  return libComing;
+}
+
+async function fetchMapLibre() {
   if (window.maplibregl) return window.maplibregl;
   const { version, cdns } = CONFIG.maplibre;
   for (const cdn of cdns) {
@@ -307,8 +313,9 @@ export function tapZoom(sourceLayer, kind) {
 }
 
 export class MapView {
-  constructor(el, { theme, view3d, onLongPress, onUserMove, onAltTap, onOtherTap, onPlaceTap, onPuckTap, onTransitTap, trafficTiles = null, satelliteTiles = null, satellite = false }) {
+  constructor(el, { at = null, theme, view3d, onLongPress, onUserMove, onAltTap, onOtherTap, onPlaceTap, onPuckTap, onTransitTap, trafficTiles = null, satelliteTiles = null, satellite = false }) {
     this.el = el;
+    this.at = Number.isFinite(at?.lng) && Number.isFinite(at?.lat) ? at : null;   // where to open, if you've been here before
     this.trafficTiles = trafficTiles;   // where TomTom's traffic tiles come from, if anywhere
     this.satelliteTiles = satelliteTiles; // where the photos from above come from, if anywhere
     this.satellite = !!satellite && !!satelliteTiles;
@@ -355,8 +362,8 @@ export class MapView {
     this.map = new lib.Map({
       container: this.el,
       style: CONFIG.mapStyles[this.theme],
-      center: CONFIG.home.center,
-      zoom: CONFIG.home.zoom,
+      center: this.at ? [this.at.lng, this.at.lat] : CONFIG.home.center,
+      zoom: this.at ? 15 : CONFIG.home.zoom,
       attributionControl: { compact: true, customAttribution: 'Traffic © TomTom' },
       fadeDuration: 120,
       maxPitch: 70,
@@ -377,9 +384,19 @@ export class MapView {
     this.map.on('click', (e) => this._placeTap(e));
   }
 
-  // Resolves once the map has drawn itself the first time.
-  whenDrawn() {
-    return new Promise((resolve) => { if (this.map?.loaded()) resolve(); else this.map?.once('load', () => resolve()); });
+  // Where the map's looking, if it's close enough to mean somewhere: searches go around it.
+  centre() {
+    const c = this.map?.getCenter?.();
+    return c && (this.map.getZoom?.() ?? 0) >= 9 ? { lng: c.lng, lat: c.lat } : null;
+  }
+
+  // The style's in and the first of the map is on the screen; the rest fills in.
+  whenShown() {
+    return new Promise((resolve) => {
+      const shown = () => { if (this.map?.once) this.map.once('render', () => resolve()); else resolve(); this.map?.triggerRepaint?.(); };
+      if (this.map?.isStyleLoaded?.() || this.map?.loaded?.()) shown();
+      else this.map?.once('style.load', shown);
+    });
   }
 
   // A tap on a named place on the map, as in other map apps. A little leeway around

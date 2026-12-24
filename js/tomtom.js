@@ -52,7 +52,7 @@ export async function searchAddresses(q, near, { signal, fetchImpl, server } = {
     params.set('lon', near.lng.toFixed(4));
   }
   const json = await askServer(`/geocode?${params}`, { signal, fetchImpl, server });
-  return (json?.places || []).map((p) => ({ name: p.name, detail: p.detail || '', lng: p.lng, lat: p.lat, country: p.country || '', address: true }));
+  return (json?.places || []).map((p) => ({ name: p.name, detail: p.detail || '', lng: p.lng, lat: p.lat, country: p.country || '', ...(p.type === 'POI' ? (p.kind ? { kind: p.kind } : {}) : { address: true }) }));
 }
 
 // Pintu's usual search finds places by name; TomTom is better at street
@@ -63,7 +63,7 @@ export function mergeResults(named, addresses, q) {
   const spot = (a, b, d) => Math.abs(a.lng - b.lng) < d && Math.abs(a.lat - b.lat) < d;
   const near = (a, b) => spot(a, b, 0.00015);
   const extra = addresses.filter((a) => !named.some((n) => near(n, a) || (n.name.toLowerCase() === a.name.toLowerCase() && spot(n, a, 0.01))));
-  return looksLikeAddress ? [...extra, ...named] : [...named, ...extra];
+  return looksLikeAddress ? [...extra.filter((a) => !a.kind), ...named, ...extra.filter((a) => a.kind)] : [...named, ...extra];
 }
 
 /* ---------- Charging an electric car ---------- */

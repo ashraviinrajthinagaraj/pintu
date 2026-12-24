@@ -1,18 +1,19 @@
 // The service worker's own copies of what lives elsewhere, kept in step.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { readFileSync, readdirSync } from 'node:fs';
+import { readFileSync } from 'node:fs';
 import { CONFIG } from '../js/config.js';
 
 const sw = readFileSync(new URL('../sw.js', import.meta.url), 'utf8');
 
-test('every script is kept for opening without signal', () => {
+test('the scripts are kept for opening without signal, in one file, made from what is in js/', async () => {
   const listed = new Set([...sw.matchAll(/'(js\/[^']+\.js)'/g)].map((m) => m[1]));
-  const files = [
-    ...readdirSync(new URL('../js/', import.meta.url)).filter((f) => f.endsWith('.js')).map((f) => `js/${f}`),
-    ...readdirSync(new URL('../js/cast/', import.meta.url)).filter((f) => f.endsWith('.js')).map((f) => `js/cast/${f}`),
-  ];
-  assert.deepEqual(files.filter((f) => !listed.has(f)), []);
+  assert.deepEqual([...listed], ['js/app.min.js', 'js/config.js']);
+  const { fingerprint, madeFrom } = await import('../scripts/bundle.mjs');
+  assert.equal(await madeFrom(), await fingerprint(), 'js/ has changed: node scripts/bundle.mjs');
+  const page = readFileSync(new URL('../index.html', import.meta.url), 'utf8');
+  assert.match(page, /<script type="module" src="js\/app\.min\.js"><\/script>/);
+  assert.match(page, /<link rel="modulepreload" href="js\/app\.min\.js">/);
 });
 
 test('the version matches the app\'s, so updates reach phones', () => {
@@ -125,9 +126,9 @@ const body = async (res) => new TextDecoder().decode(await res.arrayBuffer());
 test('the app\'s own files come straight from the copy kept with this version, the site not asked', async () => {
   const { caches, ask, fetched } = runWorker({ online: true, href: `${SITE}sw.js` });
   const shell = await caches.open(SHELL);
-  await shell.put(`${SITE}js/app.js`, new Response('kept app'));
+  await shell.put(`${SITE}js/app.min.js`, new Response('kept app'));
   await shell.put(SITE, new Response('kept page'));
-  assert.equal(await body(await ask(`${SITE}js/app.js`)), 'kept app');
+  assert.equal(await body(await ask(`${SITE}js/app.min.js`)), 'kept app');
   // Opened from a notification or a shared link: the same page.
   assert.equal(await body(await ask(`${SITE}?go=work`)), 'kept page');
   assert.deepEqual(fetched, []);
@@ -153,7 +154,7 @@ test('the map library asked for early in the page is the one the app loads, from
   const href = /<link rel="preload" as="script" crossorigin="anonymous" href="([^"]+)">/.exec(page)?.[1];
   assert.equal(href, `${CONFIG.maplibre.cdns[0]}${CONFIG.maplibre.version}/dist/maplibre-gl.js`);
   // Before the app's own script, so the two come together.
-  assert.ok(page.indexOf(href) < page.indexOf('js/app.js'));
+  assert.ok(page.indexOf(href) < page.indexOf('<script type="module"'));
   // The opening screen is in the page itself, and its fallback never leaves it up.
   assert.match(page, /<div id="splash" class="splash"/);
   assert.match(page, /setTimeout\(function \(\) \{ var s = document\.getElementById\('splash'\)/);

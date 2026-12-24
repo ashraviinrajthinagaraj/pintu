@@ -224,14 +224,25 @@ export async function askLimits(points, key, fetchImpl = fetch) {
 
 /* ---------- Addresses ---------- */
 
+// What kind of place, in OpenStreetMap's words, for its icon.
+const POI_KIND = {
+  RESTAURANT: ['restaurant', 'amenity'], CAFE_PUB: ['cafe', 'amenity'], HOTEL_MOTEL: ['hotel', 'tourism'], PETROL_STATION: ['fuel', 'amenity'],
+  ELECTRIC_VEHICLE_STATION: ['charging_station', 'amenity'], HOSPITAL_POLYCLINIC: ['hospital', 'amenity'], DOCTOR: ['clinic', 'amenity'], DENTIST: ['clinic', 'amenity'],
+  PHARMACY: ['pharmacy', 'amenity'], BANK: ['bank', 'amenity'], CASH_DISPENSER: ['atm', 'amenity'], SCHOOL: ['school', 'amenity'], COLLEGE_UNIVERSITY: ['university', 'amenity'],
+  PLACE_OF_WORSHIP: ['place_of_worship', 'amenity'], SHOPPING_CENTER: ['mall', 'shop'], SHOP: ['shop', 'shop'], MARKET: ['supermarket', 'shop'], AIRPORT: ['aerodrome', 'aeroway'],
+  RAILROAD_STATION: ['station', 'railway'], OPEN_PARKING_AREA: ['parking', 'amenity'], PARKING_GARAGE: ['parking', 'amenity'], POLICE_STATION: ['police', 'amenity'],
+  POST_OFFICE: ['post_office', 'amenity'], MUSEUM: ['museum', 'tourism'], PARK_RECREATION_AREA: ['park', 'leisure'], IMPORTANT_TOURIST_ATTRACTION: ['attraction', 'tourism'],
+};
+
 export async function askGeocode(q, near, key, fetchImpl = fetch) {
-  // Anywhere in the world, those near you first.
-  const query = new URLSearchParams({ key, limit: '6', language: 'en-GB' });
+  // Anywhere in the world, those near you first: shops and offices by name as
+  // well as addresses, and what's typed may not be finished.
+  const query = new URLSearchParams({ key, limit: '10', language: 'en-GB', typeahead: 'true', idxSet: 'POI,PAD,Addr,Str,Xstr,Geo' });
   if (near) {
     query.set('lat', near.lat.toFixed(4));
     query.set('lon', near.lng.toFixed(4));
   }
-  const { json, fail } = await ask(`${TT}/search/2/geocode/${encodeURIComponent(q)}.json?${query}`, { method: 'GET' }, fetchImpl, 'not found');
+  const { json, fail } = await ask(`${TT}/search/2/search/${encodeURIComponent(q)}.json?${query}`, { method: 'GET' }, fetchImpl, 'not found');
   if (fail) return fail;
   const places = [];
   for (const r of json.results || []) {
@@ -239,10 +250,11 @@ export async function askGeocode(q, near, key, fetchImpl = fetch) {
     const lat = r.position?.lat, lng = r.position?.lon;
     if (!Number.isFinite(lat) || !Number.isFinite(lng)) continue;
     const street = [a.streetNumber, a.streetName].filter(Boolean).join(' ');
-    const name = street || a.municipalitySubdivision || a.municipality || a.freeformAddress || q;
-    const area = [a.municipalitySubdivision !== name ? a.municipalitySubdivision : null, a.municipality !== name ? a.municipality : null, a.countrySubdivision]
+    const poi = r.type === 'POI' ? r.poi?.name : null;
+    const name = poi || street || a.municipalitySubdivision || a.municipality || a.freeformAddress || q;
+    const area = [poi && street ? street : null, a.municipalitySubdivision !== name ? a.municipalitySubdivision : null, a.municipality !== name ? a.municipality : null, a.countrySubdivision]
       .filter(Boolean).filter((v, i, all) => all.indexOf(v) === i).join(', ');
-    places.push({ name, detail: area || a.freeformAddress || '', lng: round5(lng), lat: round5(lat), type: r.type || null, country: a.countryCode || null });
+    places.push({ name, detail: area || a.freeformAddress || '', lng: round5(lng), lat: round5(lat), type: r.type || null, country: a.countryCode || null, ...(poi ? { kind: POI_KIND[r.poi.classifications?.[0]?.code] || null } : {}) });
   }
   return { status: 200, body: { places } };
 }

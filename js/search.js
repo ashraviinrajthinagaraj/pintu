@@ -36,6 +36,8 @@ const HOME = ['MY', 'SG', 'BN'];
 // A city, a country, an island, an airport: somewhere a whole name finds anywhere.
 const BIG = new Set(['city', 'town', 'state', 'province', 'country', 'island', 'region', 'county', 'municipality', 'archipelago', 'aerodrome', 'administrative']);
 
+export const isBig = (p, q) => (p.kind || []).some((k) => BIG.has(k)) && p.name.toLowerCase().startsWith(q.trim().toLowerCase());
+
 // The search near you, with the same search anywhere in the world (in English):
 // "Bangkok" is the city, not a Bangkok Bank down the road, while "Tesco" is the
 // one nearby. Places abroad keep their English names, which are readable here
@@ -44,10 +46,9 @@ export function mergeSearch(near, wide, q) {
   const english = new Map(wide.filter((p) => p.osm).map((p) => [p.osm, p]));
   const out = near.map((p) => (p.osm && english.has(p.osm) && !HOME.includes(p.country) ? { ...p, name: english.get(p.osm).name, detail: english.get(p.osm).detail } : p));
   const same = (p) => (x) => (p.osm && x.osm === p.osm) || (x.name === p.name && x.detail === p.detail);
-  const words = q.trim().toLowerCase();
   // Only towns, countries and the like from far away; a shop abroad isn't put
   // among the ones nearby.
-  const big = (p) => (p.kind || []).some((k) => BIG.has(k)) && p.name.toLowerCase().startsWith(words);
+  const big = (p) => isBig(p, q);
   const [top, ...rest] = wide;
   if (top && big(top)) {
     const at = out.findIndex(same(top));
@@ -85,7 +86,10 @@ export function parseCoordinates(text) {
 
 // How long a search waits for the malls' outlines the first time (they're
 // asked for as the search box opens, so usually they're there already).
-const MALLS_WAIT_MS = 1500;
+const MALLS_WAIT_MS = 250;
+
+const ANSWER_MS = 10 * 60000;
+const answers = new Map();
 
 export async function searchPlaces(q, { near, signal, fetchImpl = (...a) => fetch(...a), malls = () => mallsWithin(MALLS_WAIT_MS) } = {}) {
   const coords = parseCoordinates(q);
@@ -93,6 +97,10 @@ export async function searchPlaces(q, { near, signal, fetchImpl = (...a) => fetc
   // A Plus Code: "6PH57VP3+PR", or "7VP3+PR" near where you are.
   const plus = parsePlusCode(q, near);
   if (plus) return [plus];
+  // Typed a moment ago, and rubbed out back to: the same answer.
+  const said = `${q.trim().toLowerCase()}|${near ? `${near.lat.toFixed(2)},${near.lng.toFixed(2)}` : ''}`;
+  const before = answers.get(said);
+  if (before && Date.now() - before.at < ANSWER_MS) return before.list;
   // Anywhere in the world: those nearer where you are (or the map is) first, and
   // the same asked without that, for a city or country far away (see mergeSearch).
   const params = new URLSearchParams({ q, limit: '10' });
@@ -108,8 +116,12 @@ export async function searchPlaces(q, { near, signal, fetchImpl = (...a) => fetc
     Promise.resolve().then(malls).catch(() => null),
   ]);
   if (!res.ok) throw new Error(`search ${res.status}`);
-  return mergeSearch(parseResults(await res.json(), { malls: outlines }), far ? parseResults(far, { malls: outlines }) : [], q);
+  const list = mergeSearch(parseResults(await res.json(), { malls: outlines }), far ? parseResults(far, { malls: outlines }) : [], q);
+  answers.set(said, { at: Date.now(), list });
+  if (answers.size > 40) answers.delete(answers.keys().next().value);
+  return list;
 }
+export const forgetAnswers = () => answers.clear();
 
 export async function reversePlace(lng, lat, { signal, fetchImpl = (...a) => fetch(...a) } = {}) {
   const params = new URLSearchParams({ lat: lat.toFixed(6), lon: lng.toFixed(6), limit: '1' });

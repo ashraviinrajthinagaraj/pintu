@@ -7,7 +7,7 @@ import { CATEGORY_ICONS, UI, doorSvg, laneIcon, turnIcon } from './icons.js';
 import { describe, laneView, phrase, roadNames, speech } from './instructions.js';
 import { LaneScene, NO_LANES } from './lanes.js';
 import { Gps, SimulatedDrive } from './location.js';
-import { MapView } from './map.js';
+import { MapView, loadMapLibre } from './map.js';
 import { Motion, pointAt } from './motion.js';
 import { findAlongRoute, placeOnRoute, thinAlong, overpass, overpassAlong } from './places.js';
 import { hoursQuery, pickHours, atArrival, othersQuery, parseOthers, openOnes, parseHours, isOpenAt } from './hours.js';
@@ -88,7 +88,7 @@ import { countLights, featureAhead, featuresOnRoute } from './road-features.js';
 import { driverFare, fareAt, priceTolls, tollTotal } from './toll-fares.js';
 import { vehiclePicture } from './car-art.js';
 import { ALWAYS_SAY, JAM_SAY_M, TRAFFIC_EVERY_MS, delayAhead, fasterSaving, fetchTraffic, jamAhead, throughPoints } from './traffic.js';
-import { evCar, fetchLimits, mergeResults, planCharging, searchAddresses } from './tomtom.js';
+import { evCar, fetchLimits, planCharging } from './tomtom.js';
 import { canSaveMap, saveRouteMap } from './offline.js';
 import { DAILY_CAP, usage } from './usage.js';
 import { DriveLog, forgetDrive, lastDrive, recentErrors, rememberError, reportText, shareReport } from './report.js';
@@ -102,7 +102,9 @@ import { bikesNear, mergeBikes } from './bikes.js';
 import { parseLocationText, readResolved, resolveShortLink } from './links.js';
 import { fetchShops, mallFor, searchShops } from './malls.js';
 import { canBeInMall, loadMalls, mallAt, mallsNow, withMall } from './mall-data.js';
-import { parseCoordinates, reversePlace, searchPlaces } from './search.js';
+import { reversePlace, searchPlaces } from './search.js';
+import { find, settle } from './find.js';
+import { warmPlaces } from './place-index.js';
 import { load, remove, save } from './store.js';
 import { setNameLang } from './thai.js';
 import { FLAG_BAR, WHATS_NEW, festivalOn, greetingAt, justUpdated, motifSvg, waitingFor } from './splash.js';
@@ -187,9 +189,9 @@ const NO_GPS_STILL = 60000;
 const LANDSCAPE = '(orientation: landscape) and (max-height: 520px)';
 const LANE_RANGE_HIGHWAY = 2000;
 const LANE_RANGE_ROAD = 600;
-const SPLASH_MAX_MS = 5000;      // the opening screen gives way by then, map drawn or not
+const SPLASH_MAX_MS = 350;       // the opening screen gives way this long after the app's ready, map drawn or not
 const SPLASH_WAIT_MS = 2200;     // still opening by then: it says what it's waiting for
-const SPLASH_NEWS_MS = 3000;     // just updated: up at least this long, to read what's new
+const NEWS_MS = 12000;           // just updated: what's new, this long on the main screen
 const LANE_CHUNK_M = 30000;
 const LANE_FIRST_M = 6000;       // the first stretch small, so the lanes show soon after you set off
 const LANE_RETRY_MS = 60000;
@@ -2993,6 +2995,10 @@ function onGpsError(err) {
 function receiveFix(fix) {
   S.gpsDenied = false;
   S.fix = fix;
+  if (!S.sim && Date.now() - (S.lastAtSaved || 0) > 60000) {
+    S.lastAtSaved = Date.now();
+    save('lastAt', { lng: +fix.lng.toFixed(4), lat: +fix.lat.toFixed(4) });
+  }
   noteCountry(fix);
   if (!S.rainNear && S.view === 'idle') renderRainNear();
   // When the fix was taken, which is a little before it got here.
@@ -3256,7 +3262,7 @@ function toggle3D() {
 
 // The malls' outlines, for a shop or restaurant found inside one to be called
 // by it ("Oriental Kopi @ IOI City Mall"): asked for as soon as they might be wanted.
-const wantMalls = () => { loadMalls().catch(() => {}); };
+const wantMalls = () => { loadMalls().catch(() => {}); warmPlaces(S.fix); };
 
 function openSearch() {
   gps.start();
@@ -3311,15 +3317,36 @@ function placeButton(place, onPick) {
     span.textContent = place.detail;
     btn.append(span);
   }
+  // How far, to tell one branch from another.
+  const far = carFar(place);
+  if (far) btn.append(Object.assign(document.createElement('span'), { className: 'place-far', textContent: far }));
   btn.addEventListener('click', () => onPick(place));
   li.append(btn);
   return li;
 }
 
+// The rows for these places, leaving alone those already there and unchanged:
+// more answers come in while a finger may be on one of them.
+function keepRows(list, places, pick) {
+  const old = list.rowsPick === pick && list.rowsLang === getLang() ? new Map([...list.children].map((li) => [li.dataset.key, li])) : new Map();
+  const far = (p) => carFar(p);
+  const rows = places.map((p) => {
+    const key = [p.name, p.detail, p.lng, p.lat, far(p)].join('|');
+    const li = old.get(key) || placeButton(p, pick);
+    old.delete(key);
+    li.dataset.key = key;
+    return li;
+  });
+  [...list.children].forEach((li) => { if (!rows.includes(li)) li.remove(); });
+  rows.forEach((li, i) => { if (list.children[i] !== li) list.insertBefore(li, list.children[i] || null); });
+  list.rowsPick = pick;
+  list.rowsLang = getLang();
+}
+
 function renderSearch(results) {
   S.lastResults = results;
   const pick = { stop: chooseStopFromSearch, start: chooseStartFromSearch, to: chooseToFromSearch, home: chooseSavedFromSearch, work: chooseSavedFromSearch }[S.searchFor] || chooseFromSearch;
-  $('search-results').replaceChildren(...results.map((p) => placeButton(p, pick)));
+  keepRows($('search-results'), results, pick);
   const empty = !$('search-input').value.trim();
   const recents = load('recents', []);
   $('recents-wrap').hidden = !empty || !recents.length;
@@ -3470,7 +3497,7 @@ function onSearchInput(raw) {
   $('search-status').textContent = t('searching');
   renderAskRow();
   maybeAskAi(q);
-  S.searchTimer = setTimeout(() => runSearch(q), 350);
+  runSearch(q);
 }
 
 // A link or coordinates someone sent, ready to go to.
@@ -3611,19 +3638,21 @@ async function runSearch(q, { near = null } = {}) {
     renderSearch([]);
     return;
   }
-  try {
-    // Places by name from the usual search, street addresses from TomTom.
-    let failed = null;
-    const named = searchPlaces(q, { near: around, signal: ctrl.signal }).catch((e) => { failed = e; return []; });
-    const addresses = CONFIG.server && q.length >= 4 && !parseCoordinates(q)
-      ? searchAddresses(q, around, { signal: ctrl.signal }).catch(() => [])
-      : Promise.resolve([]);
-    const [a, b] = await Promise.all([named, addresses]);
+  // Shown as each answers: what's on the phone at once, the slowest last.
+  let shownAt = 0, shown = [];
+  const on = (list, { done }) => {
     if (ctrl.signal.aborted) return;
-    if (failed && !b.length) throw failed;
-    const results = mergeResults(a, b, q);
-    $('search-status').textContent = results.length ? '' : t('noResults', { q });
-    renderSearch(results);
+    if (!list.length && !done) return;
+    const next = settle(shown, list, shownAt ? performance.now() - shownAt : 0);
+    if (!shownAt && next.length) shownAt = performance.now();
+    shown = next;
+    $('search-status').textContent = next.length ? '' : t('noResults', { q });
+    renderSearch(next);
+  };
+  try {
+    const kept = [...Object.values(savedPlaces()), ...load('recents', [])].filter((p) => p && Number.isFinite(p.lat));
+    const results = await find(q, { near: around || mapView?.centre?.() || load('lastAt', null), signal: ctrl.signal, kept, on, server: CONFIG.server });
+    if (!results.length && !ctrl.signal.aborted && navigator.onLine === false) throw new Error('no signal');
   } catch {
     if (ctrl.signal.aborted) return;
     // No signal: what the areas saved for it have by that name.
@@ -9368,12 +9397,14 @@ function foodYearCards(w, plate) {
 // are as on a working day. See holidays.js.
 function renderPlanHoliday(route) {
   const row = $('plan-holiday');
+  // Another country's first: it's the one you'd know less about.
+  if (renderHolidayAbroad(route)) { row.hidden = false; return; }
   const data = route && !onFoot() ? holidays() : null;
   const from = data ? stateOf(S.routeFrom) : null;
   const to = data ? stateOf(S.dest) : null;
   const times = data && (from || to) ? tripTimes(route) : null;
   const h = times ? holidayOnTrip(data, { leave: times.leave, arrive: times.arrive, from, to }) : null;
-  if (!h) { row.hidden = !renderHolidayAbroad(route); return; }
+  if (!h) { row.hidden = true; return; }
   row.hidden = false;
   const lang = getLang();
   const name = holidayName(h.holiday, lang);
@@ -13997,12 +14028,7 @@ async function carSearch(q) {
   const near = S.fix;
   let list = [];
   try {
-    const named = searchPlaces(q, { near, signal: ctrl.signal }).catch(() => []);
-    const addresses = CONFIG.server && q.length >= 4 && !parseCoordinates(q)
-      ? searchAddresses(q, near, { signal: ctrl.signal }).catch(() => [])
-      : Promise.resolve([]);
-    const [a, b] = await Promise.all([named, addresses]);
-    list = mergeResults(a, b, q).slice(0, 8);
+    list = (await find(q, { near, signal: ctrl.signal, wait: false, server: CONFIG.server })).slice(0, 8);
   } catch { list = []; }
   if (ctrl.signal.aborted) return;
   S.carFound = list;
@@ -16781,6 +16807,8 @@ async function startMap() {
     mapView = new MapView($('map'), {
       theme: currentTheme(),
       view3d: S.settings.view3d,
+      // Where you were last, whose map this phone already has, rather than the whole country first.
+      at: load('lastAt', null),
       onLongPress,
       onUserMove,
       onAltTap: (i) => selectRoute(i),
@@ -16793,7 +16821,7 @@ async function startMap() {
       satellite: S.settings.satellite,
     });
     await mapView.init();
-    mapView.whenDrawn().then(() => { S.mapDrawn = true; openSplash(); });
+    mapView.whenShown().then(() => { S.mapDrawn = true; openSplash(); });
     mapView.setSaver(S.saving);
     mapView.setCarOn(S.settings.view3d);
     syncTrafficMap();
@@ -16807,19 +16835,33 @@ async function startMap() {
   }
 }
 
-// The opening screen gives way: when the map is drawn, or after a few seconds
-// whatever it's doing (the app works before the map does). See index.html.
-// Just after an update it stays a moment longer, to read what's new.
+// The opening screen gives way: when the map first shows, or a moment after the
+// app's ready whatever the map's doing (the app works before the map does, and
+// its tiles fill in as they come). See index.html.
 function openSplash() {
   const el = document.getElementById('splash');
   if (!el || el.classList.contains('is-open')) return;
-  const hold = (S.splashHold || 0) - performance.now();
-  if (hold > 0) { setTimeout(openSplash, hold); return; }
   // Through the doorway: it moves a little below the middle as it grows, so it soon fills the screen.
   const sign = el.querySelector('.splash-sign')?.getBoundingClientRect();
   if (sign?.height) el.style.setProperty('--splash-dy', `${Math.round(innerHeight * 0.58 - (sign.top + sign.height * 0.625))}px`);
   el.classList.add('is-open');
-  setTimeout(() => el.remove(), 950);
+  setTimeout(() => el.remove(), 480);
+  showNews();
+}
+
+// Just updated: which version and what's new in it, on the main screen, gone at a
+// tap. Nobody waits at the door for it.
+function showNews() {
+  const news = S.news;
+  S.news = null;
+  if (!news || S.view !== 'idle') return;
+  const el = $('news');
+  $('news-title').textContent = news.title;
+  $('news-text').textContent = news.text;
+  el.hidden = false;
+  const done = () => { el.hidden = true; };
+  el.addEventListener('click', done, { once: true });
+  setTimeout(done, NEWS_MS);
 }
 
 // What the opening screen says (js/splash.js): good morning, or a festival's
@@ -16844,16 +16886,11 @@ function fillSplash() {
   save('seenVersion', CONFIG.version);
   if (justUpdated({ seen, current: CONFIG.version, usedBefore })) {
     const news = WHATS_NEW[CONFIG.version]?.[S.settings.lang] || WHATS_NEW[CONFIG.version]?.en;
-    const note = $('splash-note');
-    note.replaceChildren(Object.assign(document.createElement('strong'), { textContent: t('splashUpdated', { v: CONFIG.version }) }));
-    if (news) note.append(news);
-    S.splashHold = SPLASH_NEWS_MS;
-    // Read already: a tap lets you in.
-    $('splash').addEventListener('pointerdown', () => { S.splashHold = 0; if (S.mapDrawn) openSplash(); }, { once: true });
+    if (news) S.news = { title: t('splashUpdated', { v: CONFIG.version }), text: news };
   }
   // Still opening after a moment: why.
   const waiting = () => {
-    if (S.mapDrawn || !document.getElementById('splash') || S.splashHold) return;
+    if (S.mapDrawn || !document.getElementById('splash')) return;
     $('splash-note').textContent = t(waitingFor({ online: navigator.onLine, connection: navigator.connection }));
   };
   setTimeout(() => {
@@ -16920,6 +16957,8 @@ function onUserMove() {
 }
 
 async function main() {
+  // The map library is on its way already (index.html): started while the rest gets ready.
+  loadMapLibre().catch(() => {});
   if (!await useLanguage(S.settings.lang)) addEventListener('online', () => changeLanguage(S.settings.lang), { once: true });
   document.documentElement.dir = RTL.has(getLang()) ? 'rtl' : 'ltr';
   fillSplash();
@@ -16980,3 +17019,6 @@ async function main() {
 }
 
 main();
+
+// The one voice in use, for the browser tests to listen to.
+export { voice };

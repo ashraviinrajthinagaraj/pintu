@@ -16,6 +16,7 @@ folder as it is.
 | --- | --- | --- |
 | Map display | [MapLibre GL JS](https://maplibre.org/), loaded from a CDN | Version set in `js/config.js` |
 | Map tiles | [OpenFreeMap](https://openfreemap.org/) | No key. No guarantee of uptime |
+| Places by name | [Overture Maps](https://overturemaps.org) (from Meta, Foursquare, Microsoft and others), about 810,000 for Malaysia, Singapore and Brunei, 1 million for Türkiye and 130,000 for Albania, Kosovo, North Macedonia, Montenegro and Bosnia; made into small files each month on the `places` branch | CDLA Permissive 2.0, and Apache 2.0 for Foursquare's; credited in the settings |
 | Place search | [Photon](https://photon.komoot.io/) public server, anywhere in the world | Fair use. Heavy use is throttled |
 | Routing, lane arrows and lane counts | [Stadia Maps](https://stadiamaps.com/), then the [FOSSGIS Valhalla](https://valhalla.openstreetmap.de/) public server | See below |
 | Rain, heat, fog and car wash forecast | [Open-Meteo](https://open-meteo.com/) | Free for non-commercial use, with credit |
@@ -206,7 +207,7 @@ the server so the key stays there (`server/tomtom.js`). The app side is `js/traf
   how traffic usually is at that hour.
 - **Speed limits.** Once per trip (at most three times, with new routes), TomTom's speed limits
   along the route fill in wherever OpenStreetMap has none.
-- **Addresses.** Search also asks TomTom, which knows more street addresses, anywhere. When the
+- **Addresses and shops.** Search also asks TomTom (its Fuzzy Search), which knows more street addresses, anywhere. When the
   search looks like an address (a number, "Jalan", "Taman" and so on), its answers come first.
 - **Charging an electric car.** On a trip an electric car can't make in one go, "Rancang hentian
   cas" asks TomTom where to charge, for how long, and to what level, arriving everywhere with at
@@ -900,6 +901,24 @@ The microphone beside "Nak ke mana?" and in the search box uses the phone's own 
 "pergi kerja", "kereta saya" and "stesen minyak terdekat" (and the English for each) go straight
 there; anything else is searched for without the "bawa saya ke". When choosing a stop or a start,
 what you say is only ever searched for.
+
+
+### Results as you type
+
+Each source's answers are shown as they come, rather than when the slowest has answered
+(`js/find.js`): where you've been before at once; Pintu's own list of places next; OpenStreetMap's
+by Photon after a 160 ms pause; and shops and street addresses from TomTom after 450 ms. What's
+been on the screen for most of a second stays where it is, with later answers below it, so nothing
+moves under a finger. Each result says how far it is.
+
+Pintu's own list (`js/place-index.js`) comes from Overture Maps, taken each month by
+`.github/workflows/places-data.yml` and sorted into files by the first three letters of each word
+(five, and then squares of the map, for beginnings as common as "res"). "ori" fetches one file of a
+few dozen KB; "oriental k", "oriental kopi ioi" and "orientel" are then found in it on the phone,
+with nothing asked. GitHub sees which file was fetched, so the first letters and roughly where, not
+the search. Left out: the less certain ones, the permanently closed, pages people made for their
+own homes, and those pinned on a town's name with no street, which would take you to the wrong
+place.
 
 ## Pump prices
 
@@ -2266,8 +2285,10 @@ The models in the "my car" panel are starting points, not measurements of anyone
 ## Opening quickly
 
 `sw.js` keeps every one of the app's own files when a version is installed, and Pintu then opens
-from those copies without asking the site: asking for each of its 150 or so files, one after
-another as they import each other, kept every opening waiting on the network. A new version is a
+from those copies without asking the site. The scripts in `js/` go out as one small file,
+`js/app.min.js` (`node scripts/bundle.mjs`, after any change to `js/`; a test fails if it's
+forgotten): a phone would otherwise fetch 180-odd files one after another as they import each
+other. `js/config.js` and each language in `js/lang/` stay files of their own. A new version is a
 new service worker (its `VERSION` changes), which keeps the new files before it takes over; when
 it does in the first minute and you're only looking at the map, Pintu opens itself again with
 it; otherwise the next time you come back to Pintu and it's on the map with nothing open, so a
@@ -2276,11 +2297,13 @@ without opening it afresh, and a browser only looks for a new version when a pag
 coming back to Pintu is also when it looks (at most every ten minutes; `watchUpdates` in
 `js/app.js`). The data files rebuilt each week (`data/*.json`) come
 from the last copy at once, with the site asked behind it for next time. The map library is
-asked for in the page's head, alongside the app's files, rather than once they've run.
+asked for in the page's head, alongside the app's files, rather than once they've run, and kept
+across versions, as is the map's style. The map opens where you last were, whose tiles the phone
+already has, rather than on the whole country first.
 
-Measured with the real map library, a phone network (150 ms each way) and the CPU slowed four
-times (`BENCH=1 BENCH_RTT=150 node tests/e2e/real-map.js`): opening again went from about 4.8
-seconds to the words on screen and 6.6 to the map, to about 0.8 and 1.9.
+Measured in a browser with the real map library, a phone network (150 ms each way) and the CPU
+slowed four times, on Christmas 2026: the first visit went from 8.4 seconds to 1.7, and every
+opening after it from 3.1 to 1.4 (the door starts to open at 0.6).
 
 An opening screen covers the start: the green sign with its door, and a bar while it loads (in
 `index.html`, so it's there from the first paint). Under the name, a greeting for the time of day
@@ -2288,10 +2311,11 @@ An opening screen covers the start: the green sign with its door, and a bar whil
 ketupat for Hari Raya, a clay lamp for Deepavali, a lantern for Chinese New Year, a star for
 Christmas, the flag's colours on Merdeka and Malaysia Day, and others (`js/splash.js`, from the
 public holidays' list, for everyone whichever state it's a holiday in). The first time Pintu
-opens after updating itself, it says so, "Dikemas kini ke 0.10.79", with a line on what's new,
-and stays up three seconds to read it. If it's still opening after a couple of seconds, it says
+opens after updating itself, the main screen says so, "Dikemas kini ke 0.10.79", with a line on
+what's new, until it's tapped or twelve seconds have gone. If it's still opening after a couple of seconds, it says
 what it's waiting for: the map, a weak signal, or no connection (when it opens with the saved
-map). When the map has drawn itself, or after 5 seconds whatever it's doing, the door swings
+map). When the map first shows, or a third of a second after the app is ready whatever the map is
+doing, the door swings
 open, the map shows through the doorway, and you go through it onto the map (just a fade with
 reduced motion). Taps go through to the app at once.
 

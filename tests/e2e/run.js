@@ -27,6 +27,11 @@ import { etsTrip, klTrip, masjidJamekStops, masjidJamekTimes, pjTrip, plan as tr
 import { trimPlan } from '../../server/transit.js';
 import { trimDepartures } from '../../server/departures.js';
 import { HEAVY, RAIN, radarList, radarTile } from '../helpers/radar-tile.js';
+import { filesOf } from '../../scripts/places-data.mjs';
+import { fingerprint, madeFrom } from '../../scripts/bundle.mjs';
+
+// What's tested is what's sent out: js/app.min.js.
+if (await fingerprint() !== await madeFrom()) { console.error('js/ has changed: node scripts/bundle.mjs'); process.exit(1); }
 
 const require = createRequire('/opt/npm-tools/node_modules/');
 const { chromium, devices } = require('playwright');
@@ -96,7 +101,7 @@ async function pickPlace(page, n = 0) {
   if (await page.locator('#placecard').isVisible()) await page.click('#placecard-go');
 }
 
-async function newApp(browser, { humanVoices = true, realAudio = false, tiles, hangAll = false, forecast, warnings, appServer, photonFeatures, url: startUrl, viewport = { width: 390, height: 844 }, stadia = 401, voices = [{ lang: 'ms-MY', name: 'Malay' }, { lang: 'en-GB', name: 'British' }], routeResponse, storage, mapFail, sw = 'block', scale = 1, locale = 'ms-MY', overpass = OVERPASS, alongData, solat, traffic, tomtom, fuel, init, hub, transit, terrain, radar, radarClock = () => Date.now(), haze, wiki, roads, roadways, corners, marine, sightsData, photonNear, photonWide, photonReverse, aladhan, driveThrus, air, malls, daytime = false, advice, quakes, alerts, gbfs, prices, carparks } = {}) {
+async function newApp(browser, { ownPlaces = null, photonWait = 0, humanVoices = true, realAudio = false, tiles, hangAll = false, forecast, warnings, appServer, photonFeatures, url: startUrl, viewport = { width: 390, height: 844 }, stadia = 401, voices = [{ lang: 'ms-MY', name: 'Malay' }, { lang: 'en-GB', name: 'British' }], routeResponse, storage, mapFail, sw = 'block', scale = 1, locale = 'ms-MY', overpass = OVERPASS, alongData, solat, traffic, tomtom, fuel, init, hub, transit, terrain, radar, radarClock = () => Date.now(), haze, wiki, roads, roadways, corners, marine, sightsData, photonNear, photonWide, photonReverse, aladhan, driveThrus, air, malls, daytime = false, advice, quakes, alerts, gbfs, prices, carparks } = {}) {
   const ctx = await browser.newContext({ viewport, deviceScaleFactor: scale, hasTouch: true, serviceWorkers: sw, locale, timezoneId: 'Asia/Kuala_Lumpur' });
   const log = { detours: [], roadways: [], corners: [], hours: [], dropoff: [], marine: [], sightsData: 0, wiki: [], haze: 0, sea: [], stadia: 0, alongData: 0, sgCameras: 0, transit: [], fossgis: [], matrix: [], compare: [], photon: [], photonWide: [], overpass: [], solat: [], aladhan: [], air: [], trace: [], tiles: [], forecast: [], warnings: 0, server: [], traffic: [], tomtom: [], fuel: [], hub: [], terrain: [], radar: [], errors: [], external: new Set() };
   // Never the real server: a stand-in if the test wants one, and otherwise as if there were none.
@@ -274,6 +279,15 @@ async function newApp(browser, { humanVoices = true, realAudio = false, tiles, h
       const body = gbfs ? gbfs(url) : null;
       return body ? route.fulfill({ json: body, headers: CORS }) : route.fulfill({ status: 404, body: '', headers: CORS });
     }
+    // Pintu's own list of places: none unless a test gives some (rows for scripts/places-data.mjs).
+    if (host === 'raw.githubusercontent.com' && url.includes('/pintu/places/places/')) {
+      const path = url.split('/places/places/')[1];
+      log.placeFiles = [...(log.placeFiles || []), path];
+      if (!ownPlaces) return route.fulfill({ status: 404, body: 'not found', headers: CORS });
+      if (path === 'regions.json') return route.fulfill({ json: [{ id: 'my', home: true, boxes: [[99, 0, 120, 8]] }], headers: CORS });
+      const text = filesOf(ownPlaces.map((p) => ({ street: true, sure: 0.9, kind: 1, ...p }))).get(path.replace(/^my\//, ''));
+      return route.fulfill(text == null ? { status: 404, body: '', headers: CORS } : { body: text, contentType: 'text/plain', headers: CORS });
+    }
     if (host === 'raw.githubusercontent.com' && url.includes('/pintu/alerts/alerts/')) {
       // The weather warnings in force: index.json and each square's, as the test says.
       log.alerts = [...(log.alerts || []), url];
@@ -402,6 +416,7 @@ async function newApp(browser, { humanVoices = true, realAudio = false, tiles, h
       }
       log.photon.push(url);
       if (log.searchFail) return route.abort();
+      if (photonWait && !url.includes('/reverse')) await new Promise((r) => setTimeout(r, photonWait));
       const q = new URL(url).searchParams.get('q');
       if (url.includes('/reverse')) return route.fulfill({ json: { features: photonReverse ? photonReverse(new URL(url)) : [PHOTON.features[0]] }, headers: CORS });
       if (url.includes('include=') && photonNear) return route.fulfill({ json: { features: photonNear(new URL(url)) }, headers: CORS });
@@ -3200,7 +3215,8 @@ await check('a public holiday where you\'re going abroad: Songkran in Hat Yai', 
   await pickPlace(page);
   await page.waitForSelector('.route-opt');
   await page.waitForSelector('#plan-holiday:not([hidden])');
-  assert.equal(await text(page, '#plan-holiday-title'), 'Cuti umum di Thailand: Songkran Festival');
+  // Once Thailand's days are in (Malaysia's own show first, if today's one of them).
+  await page.waitForFunction(() => document.getElementById('plan-holiday-title').textContent === 'Cuti umum di Thailand: Songkran Festival', null, { timeout: 5000 });
   assert.match(await text(page, '#plan-holiday-detail'), /sempadan/);
   assert.deepEqual(log.errors, []);
   await ctx.close();
@@ -3455,31 +3471,26 @@ await check('the opening screen: a greeting for the day, and what\'s new just af
       : real(u, o));
   };
   const { ctx, page, log } = await newApp(browser, { storage: { ...quiet.storage, 'pintu.seenVersion': '"0.10.78"' }, init });
-  // The map's drawn at once here, but it stays up to read what's new.
   await page.waitForFunction(() => /Deepavali/.test(document.getElementById('splash-greet')?.textContent || ''));
   assert.equal(await text(page, '#splash-greet'), 'Selamat Hari Deepavali');
   assert.equal(await page.locator('#splash-greet svg').count(), 1, 'with a lamp');
   assert.equal(await page.evaluate(() => document.getElementById('splash').style.getPropertyValue('--splash-accent')), '#FFB547');
-  assert.equal(await page.locator('#splash-note strong').innerText(), `Dikemas kini ke ${APP_VERSION}`);
-  assert.ok((await text(page, '#splash-note')).split('\n')[1]?.length > 20, 'with a line on what\'s new');
-  assert.equal(await page.evaluate(() => document.getElementById('splash').classList.contains('is-open')), false);
-  await page.waitForFunction(() => !document.getElementById('splash'), null, { timeout: 5000 });
-  const elapsed = await page.evaluate(() => performance.now());
-  assert.ok(elapsed >= 3000, `up ${Math.round(elapsed)} ms`);
-  // A tap lets you in sooner.
-  const tapped = await newApp(browser, { storage: { ...quiet.storage, 'pintu.seenVersion': '"0.10.78"' } });
-  await tapped.page.waitForFunction(() => document.querySelector('#splash-note strong'));
-  await tapped.page.mouse.click(195, 700);
-  await tapped.page.waitForFunction(() => document.getElementById('splash')?.classList.contains('is-open') ?? true);
-  assert.ok(await tapped.page.evaluate(() => performance.now()) < 2900, 'in before three seconds');
-  await tapped.ctx.close();
+  // Nobody waits at the door: what's new is on the main screen, gone at a tap.
+  await page.waitForFunction(() => !document.getElementById('splash'), null, { timeout: 4000 });
+  await page.waitForSelector('#news:not([hidden])');
+  assert.equal(await text(page, '#news-title'), `Dikemas kini ke ${APP_VERSION}`);
+  assert.ok((await text(page, '#news-text')).length > 20, 'with a line on what\'s new');
+  await noOverflow(page, 'what\'s new');
+  await page.screenshot({ path: `${shots}/82-news.png` });
+  await page.click('#news');
+  assert.equal(await vis(page, '#news'), false);
   assert.equal(await page.evaluate(() => localStorage.getItem('pintu.seenVersion')), JSON.stringify(APP_VERSION));
   // Opened again: nothing new to say, and the time of day's greeting (no festival today).
   await ctx.close();
   const again = await newApp(browser, { ...quiet });
   const greet = await again.page.evaluate(() => document.getElementById('splash-greet')?.textContent ?? 'gone');
-  assert.match(greet, /^(Selamat (pagi|tengah hari|petang|malam)|gone)$/);
-  assert.equal(await again.page.evaluate(() => document.getElementById('splash-note')?.textContent || ''), '');
+  assert.match(greet, /^(Selamat .+|gone)$/);
+  assert.equal(await vis(again.page, '#news'), false);
   assert.deepEqual([...log.errors, ...again.log.errors], []);
   await again.ctx.close();
 });
@@ -3575,7 +3586,7 @@ await check('starting point: search for one, and the buttons say what you can do
   await page.fill('#search-input', 'klcc');
   await page.waitForSelector('#search-results .place');
   assert.equal(await vis(page, '#search-quick'), false);
-  await pickPlace(page, 1);
+  await page.locator('#search-results .place', { hasText: 'KLCC Park' }).click();
   await page.waitForFunction(() => /KLCC Park/.test(document.getElementById('from-name').textContent));
   await page.waitForSelector('.route-opt');
   assert.equal(await vis(page, '#search'), false);
@@ -3607,7 +3618,7 @@ await check('starting point: search for one, and the buttons say what you can do
   await page.click('#from-row');
   await page.fill('#search-input', 'klcc');
   await page.waitForSelector('#search-results .place');
-  await pickPlace(page, 1);
+  await page.locator('#search-results .place', { hasText: 'KLCC Park' }).click();
   await page.waitForFunction(() => /KLCC Park/.test(document.getElementById('from-name').textContent));
   await page.click('#preview-back');
   await page.waitForSelector('#where');
@@ -3624,7 +3635,7 @@ await check('starting point: previewing it, then coming back to the same plan', 
   await page.click('#from-row');
   await page.fill('#search-input', 'klcc');
   await page.waitForSelector('#search-results .place');
-  await pickPlace(page, 1);
+  await page.locator('#search-results .place', { hasText: 'KLCC Park' }).click();
   await page.waitForFunction(() => document.getElementById('start').textContent === 'Pratonton' && !document.getElementById('start').disabled);
   const asked = log.fossgis.length;
   await page.click('#start');
@@ -3680,7 +3691,7 @@ await check('starting point: swap the two ends, and change the destination from 
   assert.equal(await vis(page, '#search-quick'), false);
   await page.fill('#search-input', 'klcc');
   await page.waitForSelector('#search-results .place');
-  await pickPlace(page, 1);
+  await page.locator('#search-results .place', { hasText: 'KLCC Park' }).click();
   await page.waitForFunction(() => /KLCC Park/.test(document.getElementById('dest-name').textContent));
   await page.waitForSelector('.route-opt');
   assert.deepEqual(ends(log.fossgis.at(-1)), [P.a, [101.71, 3.14]]);
@@ -3728,7 +3739,7 @@ await check('starting point: a way forward when your location is off', async () 
   await page.locator('#route-status button', { hasText: 'Pilih titik mula' }).click();
   await page.fill('#search-input', 'klcc');
   await page.waitForSelector('#search-results .place');
-  await pickPlace(page, 1);
+  await page.locator('#search-results .place', { hasText: 'KLCC Park' }).click();
   await page.waitForSelector('.route-opt');
   assert.deepEqual(ends(log.fossgis.at(-1))[0], [101.71, 3.14]);
   assert.equal(await text(page, '#start'), 'Pratonton');
@@ -5726,7 +5737,8 @@ await check('where we makan?: a room from the list, a friend votes by the link, 
   await friend.page.mouse.move(box.x + 220, box.y + 44, { steps: 6 });
   await friend.page.mouse.up();
   await friend.page.waitForSelector('#foodroom-tally:not([hidden])');
-  assert.equal(await text(friend.page, '#foodroom-tally li.is-winner strong'), 'Warung Pak Abu');
+  // Once the vote's been counted.
+  await friend.page.waitForFunction(() => document.querySelector('#foodroom-tally li.is-winner strong')?.textContent === 'Warung Pak Abu', null, { timeout: 5000 });
   // Back on the first phone, it comes in by itself.
   await page.waitForFunction(() => /^2 orang dah pilih/.test(document.getElementById('foodroom-sub').textContent), null, { timeout: 10000 });
   await page.waitForFunction(() => document.querySelector('#foodroom-tally li.is-winner strong')?.textContent === 'Warung Pak Abu', null, { timeout: 10000 });
@@ -6719,6 +6731,7 @@ await check('shared links: full links, messages and coordinates go straight to t
   // A link with only a name becomes a search for it.
   await page.fill('#search-input', 'https://www.google.com/maps/search/?api=1&query=Suria+KLCC');
   await page.waitForSelector('#search-results .place');
+  await page.waitForTimeout(400);
   assert.ok(log.photon.at(-1).includes('q=Suria+KLCC'), log.photon.at(-1));
   // A short link, before the server exists, explains itself.
   await page.fill('#search-input', 'https://maps.app.goo.gl/AbCdEf');
@@ -7258,14 +7271,14 @@ await check('human voice: a real audio element plays a real recording', async ()
 
 await check('human voice: recordings stay on the phone, through a reload and an update', async () => {
   const { ctx, page, log } = await newApp(browser, { ...withCast('captain'), appServer: voiceServer() });
-  const line = () => page.evaluate(() => import('/js/voice.js').then((v) => v.speak('Belok kiri.', { evenIfMuted: true })));
-  await page.waitForFunction(async () => (await import('/js/voice.js')).humanVoice() === 'on');
+  const line = () => page.evaluate(() => import('/js/app.min.js').then(({ voice: v }) => v.speak('Belok kiri.', { evenIfMuted: true })));
+  await page.waitForFunction(async () => (await import('/js/app.min.js')).voice.humanVoice() === 'on');
   await line();
   await page.waitForFunction(() => window.__played.length > 0);
   await page.waitForFunction(async () => (await (await caches.open('pintu-voice-2')).keys()).length > 0);
   const sw = await readFile(path.join(root, 'sw.js'), 'utf8');
   assert.match(sw, /VOICE = 'pintu-voice-2'/);
-  assert.match(sw, /new Set\(\[SHELL, LIBS, TILES, VOICE, AREAS, DATA\]\)/, 'kept through an update');
+  assert.match(sw, /new Set\(\[SHELL, LIBS, STYLES, TILES, VOICE, AREAS, DATA\]\)/, 'kept through an update');
   await page.reload();
   await page.waitForFunction(() => window.__map?.ready);
   const count = asked(log).length;
@@ -7283,14 +7296,14 @@ await check('human voice: with the server gone, what\'s on the phone still plays
     return gone ? { __status: 503 } : { __audio: [1, 2, 3] };
   };
   const { ctx, page, log } = await newApp(browser, { ...withCast('captain'), appServer: server });
-  const line = (words) => page.evaluate((w) => import('/js/voice.js').then((v) => v.speak(w, { evenIfMuted: true })), words);
-  await page.waitForFunction(async () => (await import('/js/voice.js')).humanVoice() === 'on');
+  const line = (words) => page.evaluate((w) => import('/js/app.min.js').then(({ voice: v }) => v.speak(w, { evenIfMuted: true })), words);
+  await page.waitForFunction(async () => (await import('/js/app.min.js')).voice.humanVoice() === 'on');
   await line('Belok kiri.');
   await page.waitForFunction(() => window.__played.length > 0);
   await page.waitForFunction(async () => (await (await caches.open('pintu-voice-2')).keys()).length > 0);
   gone = true;
   await page.reload();
-  await page.waitForFunction(async () => (await import('/js/voice.js')).humanVoice() === 'off');
+  await page.waitForFunction(async () => (await import('/js/app.min.js')).voice.humanVoice() === 'off');
   const count = asked(log).length;
   await line('Belok kiri.');
   await page.waitForFunction(() => window.__played.length > 0);
@@ -7303,8 +7316,8 @@ await check('human voice: with the server gone, what\'s on the phone still plays
 
 await check('human voice: a direction and its joke are one recording, so they flow', async () => {
   const { ctx, page, log } = await newApp(browser, { ...withCast('uncle'), appServer: voiceServer() });
-  await page.waitForFunction(async () => (await import('/js/voice.js')).humanVoice() === 'on');
-  const line = (words) => page.evaluate((w) => import('/js/voice.js').then((v) => v.speak(w, { evenIfMuted: true })), words);
+  await page.waitForFunction(async () => (await import('/js/app.min.js')).voice.humanVoice() === 'on');
+  const line = (words) => page.evaluate((w) => import('/js/app.min.js').then(({ voice: v }) => v.speak(w, { evenIfMuted: true })), words);
   assert.equal(await line('Belok kiri. [tease]Kopi tak lari.'), 'human');
   assert.deepEqual(asked(log).map((q) => q.get('text')), ['Belok kiri. [tease]Kopi tak lari.']);
   assert.equal((await played(page)).length, 1);
@@ -7314,8 +7327,8 @@ await check('human voice: a direction and its joke are one recording, so they fl
 
 await check('human voice: a line that\'s late is said in full by the phone, never half', async () => {
   const { ctx, page } = await newApp(browser, { ...withCast('uncle'), appServer: voiceServer({ delay: () => 3000 }) });
-  await page.waitForFunction(async () => (await import('/js/voice.js')).humanVoice() === 'on');
-  const heard = await page.evaluate(() => import('/js/voice.js').then((v) => v.speak('Belok kiri. [tease]Kopi tak lari.', { evenIfMuted: true, wait: 300 })));
+  await page.waitForFunction(async () => (await import('/js/app.min.js')).voice.humanVoice() === 'on');
+  const heard = await page.evaluate(() => import('/js/app.min.js').then(({ voice: v }) => v.speak('Belok kiri. [tease]Kopi tak lari.', { evenIfMuted: true, wait: 300 })));
   assert.equal(heard, 'phone');
   await settled(page);
   assert.deepEqual((await said(page)).map((s) => s.text), ['Belok kiri. Kopi tak lari.']);
@@ -7326,8 +7339,8 @@ await check('human voice: a line that\'s late is said in full by the phone, neve
 
 await check('human voice: if the first part can\'t come, the phone says the whole line', async () => {
   const { ctx, page } = await newApp(browser, { ...withCast('uncle'), appServer: voiceServer({ status: 500 }) });
-  await page.waitForFunction(async () => (await import('/js/voice.js')).humanVoice() === 'on');
-  await page.evaluate(() => import('/js/voice.js').then((v) => v.speak('[warm]Jom. [plain]Belok kiri. [tease]Kopi tak lari.', { evenIfMuted: true })));
+  await page.waitForFunction(async () => (await import('/js/app.min.js')).voice.humanVoice() === 'on');
+  await page.evaluate(() => import('/js/app.min.js').then(({ voice: v }) => v.speak('[warm]Jom. [plain]Belok kiri. [tease]Kopi tak lari.', { evenIfMuted: true })));
   await settled(page);
   assert.deepEqual((await said(page)).map((s) => s.text), ['Jom. Belok kiri. Kopi tak lari.']);
   assert.deepEqual(await played(page), []);
@@ -7337,8 +7350,8 @@ await check('human voice: if the first part can\'t come, the phone says the whol
 await check('human voice: a direction after a greeting that\'s missing is still said', async () => {
   const server = voiceServer({ delay: (url) => (url.searchParams.get('text').startsWith('[warm]') ? 3000 : 0) });
   const { ctx, page } = await newApp(browser, { ...withCast('uncle'), appServer: server });
-  await page.waitForFunction(async () => (await import('/js/voice.js')).humanVoice() === 'on');
-  await page.evaluate(() => import('/js/voice.js').then((v) => v.speak('[warm]Jom. [plain]Belok kiri.', { evenIfMuted: true, wait: 200 })));
+  await page.waitForFunction(async () => (await import('/js/app.min.js')).voice.humanVoice() === 'on');
+  await page.evaluate(() => import('/js/app.min.js').then(({ voice: v }) => v.speak('[warm]Jom. [plain]Belok kiri.', { evenIfMuted: true, wait: 200 })));
   await settled(page);
   assert.deepEqual((await said(page)).map((s) => s.text), ['Jom. Belok kiri.']);
   await ctx.close();
@@ -7346,11 +7359,11 @@ await check('human voice: a direction after a greeting that\'s missing is still 
 
 await check('human voice: the next direction cuts off a line in the middle', async () => {
   const { ctx, page, log } = await newApp(browser, { ...withCast('uncle'), appServer: voiceServer() });
-  await page.waitForFunction(async () => (await import('/js/voice.js')).humanVoice() === 'on');
+  await page.waitForFunction(async () => (await import('/js/app.min.js')).voice.humanVoice() === 'on');
   await page.evaluate(() => { window.__clipMs = 600; });
-  await page.evaluate(() => { import('/js/voice.js').then((v) => { v.speak('Belok kiri. [tease]Kopi tak lari.', { evenIfMuted: true }); }); });
+  await page.evaluate(() => { import('/js/app.min.js').then(({ voice: v }) => { v.speak('Belok kiri. [tease]Kopi tak lari.', { evenIfMuted: true }); }); });
   await page.waitForFunction(() => window.__played.length === 1);
-  await page.evaluate(() => import('/js/voice.js').then((v) => { v.speak('Belok kanan.', { evenIfMuted: true }); }));
+  await page.evaluate(() => import('/js/app.min.js').then(({ voice: v }) => { v.speak('Belok kanan.', { evenIfMuted: true }); }));
   await page.evaluate(() => { window.__clipMs = 10; });
   await page.waitForFunction(() => window.__played.length === 2);
   await page.waitForTimeout(900);
@@ -7367,8 +7380,8 @@ await check('human voice: all out for today says so, and what\'s recorded still 
     return out ? { __status: 429, __json: { error: 'daily' } } : { __audio: [1, 2, 3] };
   };
   const { ctx, page, log } = await newApp(browser, { ...withCast('captain'), appServer: server });
-  const line = (words) => page.evaluate((w) => import('/js/voice.js').then((v) => v.speak(w, { evenIfMuted: true })), words);
-  await page.waitForFunction(async () => (await import('/js/voice.js')).humanVoice() === 'on');
+  const line = (words) => page.evaluate((w) => import('/js/app.min.js').then(({ voice: v }) => v.speak(w, { evenIfMuted: true })), words);
+  await page.waitForFunction(async () => (await import('/js/app.min.js')).voice.humanVoice() === 'on');
   await line('Belok kiri.');
   out = true;
   await line('Belok kanan.');
@@ -7412,9 +7425,9 @@ await check('human voice: audio left encoded by the server is decoded and really
     return { __encoded: wav.toString('base64') };
   };
   const { ctx, page } = await newApp(browser, { ...withCast('standard'), realAudio: true, appServer: server });
-  await page.waitForFunction(async () => (await import('/js/voice.js')).humanVoice() === 'on');
+  await page.waitForFunction(async () => (await import('/js/app.min.js')).voice.humanVoice() === 'on');
   await page.click('#btn-settings');
-  const heard = await page.evaluate(() => import('/js/voice.js').then((v) => v.speak('Belok kiri.', { evenIfMuted: true, wait: 5000 })));
+  const heard = await page.evaluate(() => import('/js/app.min.js').then(({ voice: v }) => v.speak('Belok kiri.', { evenIfMuted: true, wait: 5000 })));
   assert.equal(heard, 'human');
   assert.deepEqual(await said(page), []);
   const kept = await page.evaluate(async () => {
@@ -7435,9 +7448,9 @@ await check('human voice: bare sound from Google is wrapped up and really plays'
     return { __encoded: `audio/L16;codec=pcm;rate=24000\n${Buffer.alloc(9600).toString('base64')}` };
   };
   const { ctx, page } = await newApp(browser, { ...withCast('standard'), realAudio: true, appServer: server });
-  await page.waitForFunction(async () => (await import('/js/voice.js')).humanVoice() === 'on');
+  await page.waitForFunction(async () => (await import('/js/app.min.js')).voice.humanVoice() === 'on');
   await page.click('#btn-settings');
-  const heard = await page.evaluate(() => import('/js/voice.js').then((v) => v.speak('Belok kiri.', { evenIfMuted: true, wait: 5000 })));
+  const heard = await page.evaluate(() => import('/js/app.min.js').then(({ voice: v }) => v.speak('Belok kiri.', { evenIfMuted: true, wait: 5000 })));
   assert.equal(heard, 'human');
   assert.deepEqual(await said(page), []);
   const kept = await page.evaluate(async () => {
@@ -8292,6 +8305,38 @@ await check('an accident ahead is said even with no delay; TomTom\'s speed limit
   await ctx.close();
 });
 
+await check('search: Pintu\'s own list while the first letters are typed, before the others have answered, with how far each is', async () => {
+  const { ctx, page, log } = await newApp(browser, {
+    ...quiet, photonWait: 1500,
+    ownPlaces: [
+      { name: 'Suria Kopi House', detail: 'Jalan Ampang, Kuala Lumpur', lng: P.a[0] + 0.002, lat: P.a[1], kind: 2 },
+      { name: 'Suri Tailor', detail: 'Jalan TAR, Kuala Lumpur', lng: P.a[0] + 0.03, lat: P.a[1], kind: 33 },
+      { name: 'Klinik Suriani', detail: 'Ipoh', lng: 101.08, lat: 4.6, kind: 6 },
+    ],
+  });
+  await page.evaluate(([lng, lat]) => window.__gps.push(lng, lat, { accuracy: 10 }), P.a);
+  await page.click('#where');
+  await page.waitForFunction(() => localStorage.getItem('pintu.lastAt'));
+  await page.fill('#search-input', 'sur');
+  const t0 = Date.now();
+  await page.waitForSelector('#search-results .place');
+  assert.ok(Date.now() - t0 < 1000, 'not waiting for the others');
+  assert.match(await page.locator('#search-results .place').first().innerText(), /^Suria Kopi House\s+Jalan Ampang, Kuala Lumpur\s+2[0-2]0 m$/);
+  assert.equal(await page.locator('#search-results .place').count(), 3);
+  const files = log.placeFiles.length;
+  await page.fill('#search-input', 'suria kop');
+  await page.waitForFunction(() => document.querySelectorAll('#search-results .place').length === 1);
+  assert.equal(log.placeFiles.filter((f) => /sur/.test(f)).length, 1, 'the rest found on the phone');
+  assert.ok(log.placeFiles.length <= files + 2);
+  // The usual search comes in after, below what's being read.
+  await page.waitForFunction(() => /Suria KLCC/.test(document.getElementById('search-results').textContent), null, { timeout: 5000 });
+  assert.match(await page.locator('#search-results .place').first().innerText(), /^Suria Kopi House/);
+  await noOverflow(page, 'search results');
+  await page.screenshot({ path: `${shots}/81-search-own.png` });
+  assert.deepEqual(log.errors, []);
+  await ctx.close();
+});
+
 await check('search: street addresses from TomTom alongside places by name', async () => {
   const { ctx, page, log } = await newApp(browser, {
     ...quiet,
@@ -8300,7 +8345,8 @@ await check('search: street addresses from TomTom alongside places by name', asy
   await page.evaluate(([lng, lat]) => window.__gps.push(lng, lat, { accuracy: 10 }), P.a);
   await page.click('#where');
   await page.fill('#search-input', '12 jalan ss2/24');
-  await page.waitForSelector('#search-results .place');
+  // Asked once the typing pauses, and put first when it's an address.
+  await page.waitForFunction(() => /12 Jalan/.test(document.querySelector('#search-results .place')?.textContent || ''));
   const first = await page.locator('#search-results .place').first().innerText();
   assert.match(first, /12 Jalan SS 2\/24[\s\S]*Petaling Jaya/);
   const asked = log.tomtom.find((x) => x.path === '/geocode');

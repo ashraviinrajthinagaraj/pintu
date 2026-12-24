@@ -1,0 +1,50 @@
+# Shops, offices, clinics and the like by name, from Overture Maps
+# (scripts/places-extract.py, scripts/places-data.mjs), once a month, kept on the
+# `places` branch as one commit that replaces the last. The app reads them from
+# there (js/place-index.js).
+name: Places by name
+
+on:
+  schedule:
+    - cron: '23 18 24 * *'    # the 25th, 02:23 in Malaysia: Overture's release is mid-month
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/places-data.mjs'
+      - 'scripts/places-extract.py'
+      - '.github/workflows/places-data.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: places-data
+  cancel-in-progress: true
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Take the places out of Overture's release
+        run: |
+          pip install -q duckdb
+          python3 scripts/places-extract.py /tmp/places.tsv
+      - name: Sort them into files
+        run: node --max-old-space-size=12000 scripts/places-data.mjs /tmp/places.tsv /tmp/out/places
+      - name: Replace the places branch
+        run: |
+          cd /tmp/out
+          du -sh places
+          git init -q -b places
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -qm "Places by name"
+          du -sh .git
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" places:places

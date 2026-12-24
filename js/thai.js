@@ -62,7 +62,7 @@ const WORDS = Object.entries({
   อีเลฟเว่น: 'Eleven', ปตท: 'PTT', พนัญเชิง: 'Phanan Choeng', เมรุ: 'Men', ดารา: 'Dara', วัฒนา: 'Watthana',
   ไชย: 'Chai', ไชยวัฒนาราม: 'Chaiwatthanaram', ชล: 'Chon', ธาร: 'Than', นาง: 'Nang', หอม: 'Hom', ชี้: 'Chi',
   ฟ้า: 'Fa', หมอก: 'Mok', รัก: 'Rak', ประเทศ: 'Prathet', โพธิ์: 'Pho', ไทร: 'Sai', เทพ: 'Thep', ทิพย์: 'Thip',
-  ถาวร: 'Thawon', ญาติ: 'Yat', การาม: 'Karam', เทพ: 'Thep', เทพา: 'Thepha', ราม: 'Ram',
+  ถาวร: 'Thawon', ญาติ: 'Yat', การาม: 'Karam', เทพา: 'Thepha',
   ราชา: 'Racha', บุรี: 'Buri', ธานี: 'Thani', สถาน: 'Sathan', ประชา: 'Pracha', อนุรักษ์: 'Anurak',
   // Short forms: จ. for จังหวัด (province), อ. district, ต. subdistrict, ถ. road.
   'จ.': 'Changwat', 'อ.': 'Amphoe', 'ต.': 'Tambon', 'ถ.': 'Thanon',
