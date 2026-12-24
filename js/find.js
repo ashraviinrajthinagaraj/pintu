@@ -23,12 +23,38 @@ const plain = (s) => wordsOf(String(s).split(' @ ')[0]).join(' ');
 // a short walk apart, or the very same spot and the same first word.
 export function sameOne(a, b) {
   const d = haversine([a.lng, a.lat], [b.lng, b.lat]);
-  if (d > 250) return false;
   const x = plain(a.name), y = plain(b.name);
+  // A mall is a big place: its pin can be at any of its doors.
+  const mall = a.kind?.[0] === 'mall' || b.kind?.[0] === 'mall';
+  if (mall && x === y && d < 700) return true;
+  if (d > 250) return false;
   if (!x || !y) return false;
   if (x === y) return true;
   if (d < 120 && (x.startsWith(`${y} `) || y.startsWith(`${x} `))) return true;
   return d < 30 && x.split(' ')[0] === y.split(' ')[0];
+}
+
+// The malls by what's typed, at the building itself: "mid valley", "ioi city".
+function mallsFor(typed, near, malls) {
+  if (!malls?.list || typed.whole.length < 3) return [];
+  const out = [];
+  for (const m of malls.list) {
+    const well = howWell(m, typed);
+    if (well < 62) continue;
+    const p = { name: m.name, detail: '', lng: (m.box[0] + m.box[2]) / 2, lat: (m.box[1] + m.box[3]) / 2, country: '', kind: ['mall', 'shop'] };
+    // The bigger, the more it's likely meant (a square of 0.002 degrees is about 5 hectares).
+    out.push({ p, score: well - awayCost(metresOf(near, p)) * 0.7 + 14 + Math.min(8, (m.area / 4e-6) * 4) });
+  }
+  return out.sort((a, b) => b.score - a.score).slice(0, 4);
+}
+
+// A page called by a mall's whole name but pinned somewhere else altogether:
+// it isn't there. (One whose name goes on, "KFC", say, is a place of its own.)
+function misplaced(p, malls) {
+  if (!malls?.list) return false;
+  const name = plain(p.name);
+  const called = malls.list.filter((m) => { const w = (m.plain ??= plain(m.name)); return w.includes(' ') && (name === w || name.startsWith(`${w} `)); });
+  return called.length > 0 && called.every((m) => haversine([p.lng, p.lat], [(m.box[0] + m.box[2]) / 2, (m.box[1] + m.box[3]) / 2]) > 1500);
 }
 
 // Everything found so far in one list, the likeliest first.
@@ -43,11 +69,17 @@ export function putTogether(q, near, { kept = [], listed = [], named = [], addre
   const scored = base.map((p, i) => {
     const well = howWell({ name: p.name.split(' @ ')[0], detail: `${p.detail || ''} ${p.name.split(' @ ')[1] || ''}` }, typed) || 40;
     const at = named.indexOf(p);
-    return { p, score: well - awayCost(metresOf(near, p)) + (at >= 0 ? [16, 11, 7, 4][at] ?? 2 : 0) + (i === 0 && isBig(p, q) ? 60 : 0) + (p.address && street ? 45 : 0) };
+    return { p, score: well - awayCost(metresOf(near, p)) + (at >= 0 ? [16, 11, 7, 4][at] ?? 2 : 0) + (i === 0 && (p.big || isBig(p, q)) ? 100 : 0) + (p.address && street ? 45 : 0) };
   });
   // Their own order stands: each is worth at least what comes after it.
   for (let i = scored.length - 2; i >= 0; i--) scored[i].score = Math.max(scored[i].score, scored[i + 1].score);
+  for (const m of mallsFor(typed, near, malls)) {
+    const twin = scored.find((s) => sameOne(s.p, m.p) || (plain(s.p.name) === plain(m.p.name) && haversine([s.p.lng, s.p.lat], [m.p.lng, m.p.lat]) < 700));
+    if (twin) twin.score = Math.max(twin.score, m.score);
+    else scored.push(m);
+  }
   for (const { p, score } of listed) {
+    if (misplaced(p, malls)) continue;
     const twin = scored.find((s) => sameOne(s.p, p));
     if (twin) {
       twin.score = Math.max(twin.score, score);

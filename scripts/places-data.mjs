@@ -85,7 +85,7 @@ export function once(places) {
   return out;
 }
 
-const line = (p) => `${p.name}\t${p.detail}\t${Math.round(p.lng * 1e5)}\t${Math.round(p.lat * 1e5)}\t${p.kind || ''}\t${Math.round(p.sure * (p.unsure ? 0.6 : 1) * 9)}`;
+const line = (p) => `${p.name}\t${p.detail}\t${Math.round(p.lng * 1e5)}\t${Math.round(p.lat * 1e5)}\t${p.kind || ''}\t${Math.round(p.sure * (p.unsure ? 0.4 : 1) * 9)}`;
 const fileText = (places) => `${places.map(line).join('\n')}\n`;
 
 // { path: text } for one region.
@@ -141,6 +141,8 @@ async function main([from, to]) {
   for await (const row of createInterface({ input: createReadStream(from), crlfDelay: Infinity })) {
     const [region, name, street, town, lng, lat, cat, sure] = row.split('\t');
     if (!wanted(name)) continue;
+    // Airports are on the map already, where they are; people's pages for them are pinned all over town.
+    if (/airport|aerodrome/.test(cat)) continue;
     const list = regions.get(region) || regions.set(region, []).get(region);
     list.push({ name: name.replace(/#/g, ' ').trim(), detail: detailOf(street, town), street: /\p{L}{3}/u.test(street) && fold(street) !== fold(town), lng: Number(lng), lat: Number(lat), kind: kindIndex(cat), sure: Number(sure) });
     const last = list[list.length - 1];

@@ -116,6 +116,20 @@ test('everything in one list: one place once, the well known first, addresses fi
   assert.equal(sameOne({ name: 'KFC', lng: 101.7, lat: 3.1 }, { name: 'KFC', lng: 101.71, lat: 3.1 }), false);
 });
 
+test('a mall by its name is the building, before a page of that name pinned in another town', () => {
+  const malls = { grid: new Map(), list: [{ name: 'IOI City Mall', box: [101.711, 2.967, 101.716, 2.972], area: 2e-5, rings: [] }, { name: 'Mid Valley Megamall', box: [101.675, 3.116, 101.679, 3.119], area: 8e-6, rings: [] }] };
+  const listed = [
+    { p: { name: 'IOI City Mall', detail: 'Ulu Bernam', lng: 101.4, lat: 3.7, kind: ['mall', 'shop'] }, score: 90 },
+    { p: { name: 'KFC', detail: 'IOI City Mall', lng: 101.713, lat: 2.97, kind: ['fast_food', 'amenity'] }, score: 50 },
+  ];
+  assert.deepEqual(putTogether('ioi city mall', KL, { listed }, malls).map((p) => p.name), ['IOI City Mall', 'KFC']);
+  assert.ok(Math.abs(putTogether('ioi city mall', KL, { listed }, malls)[0].lat - 2.9695) < 0.001);
+  assert.equal(putTogether('mid valley', KL, { listed: [{ p: { name: 'Mid Valley', detail: 'Petaling Jaya', lng: 101.64, lat: 3.1, kind: null }, score: 60 }] }, malls)[0].name, 'Mid Valley Megamall');
+  // A state or a city searched for comes before the restaurants called after it.
+  const named = [{ name: 'Pulau Pinang', detail: 'Malaysia', lng: 100.25, lat: 5.4, kind: ['state', 'place'], big: true }];
+  assert.equal(putTogether('penang', KL, { named, listed: [{ p: { name: 'Penang Hotwok KL', detail: '', lng: 101.696, lat: 3.147 }, score: 82 }] })[0].name, 'Pulau Pinang');
+});
+
 test('each answer shown as it comes, and what\'s been up a while stays put', async () => {
   const p = (name, lng = 101.7) => ({ name, detail: '', lng, lat: 3.15 });
   const wait = (ms, v) => new Promise((r) => setTimeout(() => r(v), ms));

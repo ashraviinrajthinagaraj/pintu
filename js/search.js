@@ -55,7 +55,7 @@ export function mergeSearch(near, wide, q) {
     // Here, by the name it has here (Pulau Pinang, not "Penang Island").
     const mine = at >= 0 && HOME.includes(out[at].country) ? out[at] : null;
     if (at >= 0) out.splice(at, 1);
-    out.unshift(mine || top);
+    out.unshift({ ...(mine || top), big: true });
   }
   for (const p of rest) if (big(p) && !out.some(same(p))) out.push(p);
   return out.slice(0, 10);
@@ -88,6 +88,11 @@ export function parseCoordinates(text) {
 // asked for as the search box opens, so usually they're there already).
 const MALLS_WAIT_MS = 250;
 
+const SLOW_MS = 9000;
+const inTime = (asked, ms) => new Promise((yes, no) => {
+  const id = setTimeout(() => no(new Error('search too slow')), ms);
+  asked.then(yes, no).finally(() => clearTimeout(id));
+});
 const ANSWER_MS = 10 * 60000;
 const answers = new Map();
 
@@ -111,7 +116,8 @@ export async function searchPlaces(q, { near, signal, fetchImpl = (...a) => fetc
   }
   const wide = new URLSearchParams({ q, limit: '5', lang: 'en' });
   const [res, far, outlines] = await Promise.all([
-    fetchImpl(`${CONFIG.search.url}?${params}`, { signal }),
+    // Busy now and then: nobody waits longer than this for it.
+    inTime(fetchImpl(`${CONFIG.search.url}?${params}`, { signal }), SLOW_MS),
     fetchImpl(`${CONFIG.search.url}?${wide}`, { signal }).then((r) => (r.ok ? r.json() : null)).catch(() => null),
     Promise.resolve().then(malls).catch(() => null),
   ]);

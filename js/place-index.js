@@ -117,6 +117,12 @@ export function howWell(place, typed) {
 // place 300 km away isn't much worse than one 150 km away.
 export const awayCost = (metres) => (metres == null ? 0 : Math.min(48, 8 * Math.log2(1 + metres / 2000)));
 
+// How sure it is that it's there: a little for the surest, a lot off for one
+// that doesn't say its street, which may only be somewhere in that town.
+const trust = (p) => { const d = (p.sure ?? 0.7) - 0.7; return d > 0 ? d * 12 : d * 45; };
+// Places many people look for, before a shop with their name in its own.
+const KNOWN = new Set(['mall', 'hospital', 'university', 'aerodrome', 'station', 'attraction', 'museum']);
+
 export function typedOf(q) { const words = wordsOf(q); return { words, whole: words.join(' ') }; }
 
 export function rankPlaces(places, typed, near, max = 12) {
@@ -125,7 +131,7 @@ export function rankPlaces(places, typed, near, max = 12) {
     const well = howWell(p, typed);
     if (!well) continue;
     const metres = near ? haversine([near.lng, near.lat], [p.lng, p.lat]) : null;
-    hits.push({ p, metres, score: well - awayCost(metres) + ((p.sure ?? 0.7) - 0.7) * 12 });
+    hits.push({ p, metres, score: well - awayCost(metres) + trust(p) + (KNOWN.has(p.kind?.[0]) ? 5 : 0) });
   }
   hits.sort((a, b) => b.score - a.score);
   const out = [];

@@ -66,7 +66,7 @@ export const motifSvg = (name) => (MOTIFS[name] ? `<svg viewBox="0 0 24 24" aria
 
 // What's new, said once when Pintu opens after updating itself to that version.
 export const WHATS_NEW = {
-  '0.11.0': {
+  '0.11.1': {
     ms: 'Pintu kini dibuka jauh lebih pantas. Carian memberi hasil sebaik anda menaip, dengan lebih 800,000 lagi kedai, klinik dan pejabat di Malaysia, Singapura dan Brunei, dan jaraknya. Tersalah eja sedikit pun tak apa.',
     en: 'Pintu now opens much faster. Search answers as you type, with over 800,000 more shops, clinics and offices in Malaysia, Singapore and Brunei, and how far each is. A small spelling slip is fine too.',
     zh: 'Pintu 现在打开快得多。边输入边出结果，新增马来西亚、新加坡和文莱超过 80 万家商店、诊所和办公室，并显示距离。打错一个字母也没关系。',

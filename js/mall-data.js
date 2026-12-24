@@ -24,6 +24,7 @@ const cellKey = (cx, cy) => `${cx},${cy}`;
 export function indexMalls(json) {
   if (!Array.isArray(json?.malls)) throw new Error('not mall data');
   const grid = new Map();
+  const list = [];
   for (const [, name, ...encoded] of json.malls) {
     const rings = encoded.map(decodeRing).filter((r) => r.length >= 3);
     if (!name || !rings.length) continue;
@@ -35,6 +36,7 @@ export function indexMalls(json) {
       area += Math.abs(a / 2);
     }
     const mall = { name, rings, box: [w, s, e, n], area };
+    list.push(mall);
     for (let cx = Math.floor(w / CELL); cx <= Math.floor(e / CELL); cx++) {
       for (let cy = Math.floor(s / CELL); cy <= Math.floor(n / CELL); cy++) {
         const k = cellKey(cx, cy);
@@ -43,7 +45,7 @@ export function indexMalls(json) {
       }
     }
   }
-  return { grid };
+  return { grid, list };
 }
 
 function inside(ring, x, y) {
